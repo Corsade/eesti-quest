@@ -78,8 +78,8 @@
           "emotion": "happy",
           "et": "Tere! Minu nimi on Eino Hein. Ma olen neljakümne kuue aastane. Ma elan ja töötan Haapsalus.",
           "ru": "Привет! Меня зовут Эйно Хейн. Мне 46 лет. Я живу и работаю в Хаапсалу.",
-          "start": 37.65,
-          "end": 42.09,
+          "start": 33.13,
+          "end": 41.83,
           "grammarNote": "Возраст образуется через omastav числительного + aastane (или: 46 aastat vana).",
           "glossary": {
             "aastane": "...-летний",
@@ -92,8 +92,8 @@
           "emotion": "happy",
           "et": "Ma olen abielus. Minu naise nimi on Tiina. Ta on kolmekümne seitsme aastane.",
           "ru": "Я женат. Мою жену зовут Тийна. Ей 37 лет.",
-          "start": 47.65,
-          "end": 50.13,
+          "start": 44.69,
+          "end": 52.43,
           "grammarNote": "abielus olema = быть женатым/замужем; vallaline = холост/не замужем.",
           "glossary": {
             "abielus": "в браке",
@@ -106,8 +106,8 @@
           "emotion": "neutral",
           "et": "Meil on kaks last: tütar Anu ja poeg Andres. Anu käib lasteaias, aga Andres käib juba koolis.",
           "ru": "У нас двое детей: дочь Ану и сын Андрес. Ану ходит в детсад, а Андрес уже ходит в школу.",
-          "start": 65.29,
-          "end": 71.41,
+          "start": 62.89,
+          "end": 69.79,
           "grammarNote": "käima = регулярно посещать (требует Kus? lasteaias, koolis, tööl).",
           "glossary": {
             "last": "детей (osastav)",
@@ -122,8 +122,8 @@
           "emotion": "happy",
           "et": "Meie pere elab suures majas mere ääres. Maja taga on väike aed.",
           "ru": "Наша семья живёт в большом доме у моря. За домом есть небольшой сад.",
-          "start": 71.41,
-          "end": 75.17,
+          "start": 70.75,
+          "end": 77.27,
           "grammarNote": "Послелоги стоят ПОСЛЕ существительного в omastav: mere ääres, maja taga, maja ees.",
           "glossary": {
             "pere": "семья",
@@ -137,8 +137,8 @@
           "emotion": "happy",
           "et": "Aias kasvavad õunapuud, pirnipuud ja kirsipuud. Maja ees on lilled.",
           "ru": "В саду растут яблони, груши и вишни. Перед домом растут цветы.",
-          "start": 78.01,
-          "end": 83.49,
+          "start": 78.03,
+          "end": 85.59,
           "grammarNote": "Сложные слова: õuna + puu = õunapuu, pirni + puu = pirnipuu.",
           "glossary": {
             "kasvavad": "растут",
@@ -160,12 +160,13 @@
           "emotion": "thinking",
           "et": "Peeter, mitu venda sul on?",
           "ru": "Пеэтер, сколько у тебя братьев?",
-          "start": 96.31,
-          "end": 103.07,
+          "start": 0.0,
+          "end": 2.8,
           "grammarNote": null,
           "glossary": {
             "venda": "брата"
-          }
+          },
+          "track": "/audio/tts/l07/l07-d2-01.mp3"
         },
         {
           "id": "l07-d2-02",
@@ -173,12 +174,13 @@
           "emotion": "neutral",
           "et": "Mul on ainult üks vend.",
           "ru": "У меня только один брат.",
-          "start": 110.07,
-          "end": 114.55,
           "grammarNote": null,
           "glossary": {
             "ainult": "только"
-          }
+          },
+          "track": "/audio/tts/l07/l07-d2-02.mp3",
+          "start": 0.0,
+          "end": 2.32
         },
         {
           "id": "l07-d2-03",
@@ -186,13 +188,14 @@
           "emotion": "happy",
           "et": "Imelik küll, sinu õde ütleb, et tal on kaks venda!",
           "ru": "Странно, твоя сестра говорит, что у неё два брата!",
-          "start": 23.49,
-          "end": 29.05,
           "grammarNote": "Загадка: в семье два мальчика (Пеэтер и его брат) и одна девочка!",
           "glossary": {
             "imelik": "странный",
             "ütleb": "говорит"
-          }
+          },
+          "track": "/audio/tts/l07/l07-d2-03.mp3",
+          "start": 0.0,
+          "end": 4.02
         },
         {
           "id": "l07-d2-04",
@@ -200,12 +203,13 @@
           "emotion": "neutral",
           "et": "Kas te olete abielus?",
           "ru": "Вы женаты / замужем?",
-          "start": 114.55,
-          "end": 117.79,
+          "start": 0.0,
+          "end": 2.43,
           "grammarNote": null,
           "glossary": {
             "abielus": "в браке"
-          }
+          },
+          "track": "/audio/tts/l07/l07-d2-04.mp3"
         },
         {
           "id": "l07-d2-05",
@@ -213,13 +217,14 @@
           "emotion": "happy",
           "et": "Ei, ma olen veel vallaline.",
           "ru": "Нет, я ещё не замужем.",
-          "start": 130.59,
-          "end": 133.67,
+          "start": 0.0,
+          "end": 2.3,
           "grammarNote": "vallaline = холостой / незамужняя.",
           "glossary": {
             "veel": "ещё",
             "vallaline": "холост/незамужем"
-          }
+          },
+          "track": "/audio/tts/l07/l07-d2-05.mp3"
         }
       ]
     }

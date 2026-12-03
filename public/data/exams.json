@@ -1,0 +1,577 @@
+{
+  "version": 1,
+  "exams": [
+    {
+      "id": "exam-a2",
+      "level": "A2",
+      "title": "Экзамен уровня A2 · Элементарное владение",
+      "subtitle": "4 реальные аудиодорожки аудирования + 12 заданий по чтению, грамматике и бытовой лексике",
+      "passPct": 60,
+      "listeningTracks": [
+        {
+          "id": "a2-1",
+          "title": "Osa 1 · Короткие объявления и диалоги",
+          "path": "/audio/exams/a2_osa1.mp3",
+          "duration": 110.9
+        },
+        {
+          "id": "a2-2",
+          "title": "Osa 2 · Повседневные ситуации в городе",
+          "path": "/audio/exams/a2_osa2.mp3",
+          "duration": 118.9
+        },
+        {
+          "id": "a2-3",
+          "title": "Osa 3 · Информация и расписание",
+          "path": "/audio/exams/a2_osa3.mp3",
+          "duration": 59.3
+        },
+        {
+          "id": "a2-4",
+          "title": "Osa 4 · Телефонные сообщения",
+          "path": "/audio/exams/a2_osa4.mp3",
+          "duration": 90.0
+        }
+      ],
+      "questions": [
+        {
+          "id": "a2-q1",
+          "section": "Грамматика",
+          "prompt": "Ma elan ___ ja töötan kesklinnas.",
+          "options": [
+            "Tallinnas",
+            "Tallinnasse",
+            "Tallinnast",
+            "Tallinnal"
+          ],
+          "answer": "Tallinnas",
+          "explain": "Где? (Kus?) — внутренний падеж seesütlev (-s)."
+        },
+        {
+          "id": "a2-q2",
+          "section": "Грамматика",
+          "prompt": "Suvel sõidame perega ___ puhkama.",
+          "options": [
+            "Saaremaale",
+            "Saaremaasse",
+            "Saaremaal",
+            "Saaremaast"
+          ],
+          "answer": "Saaremaale",
+          "explain": "Острова и названия на -maa используют внешние падежи (-le/-l/-lt)."
+        },
+        {
+          "id": "a2-q3",
+          "section": "Грамматика",
+          "prompt": "Eile ma ___ huvitavat filmi.",
+          "options": [
+            "vaatasin",
+            "vaatan",
+            "vaadata",
+            "vaatama"
+          ],
+          "answer": "vaatasin",
+          "explain": "Простое прошедшее время (lihtminevik) для 1 л. ед. ч.: -sin."
+        },
+        {
+          "id": "a2-q4",
+          "section": "Грамматика",
+          "prompt": "Kahjuks ma ei ___ eile kontserdil.",
+          "options": [
+            "käinud",
+            "käisin",
+            "käi",
+            "käin"
+          ],
+          "answer": "käinud",
+          "explain": "Отрицание в прошедшем времени всегда: ei + -nud."
+        },
+        {
+          "id": "a2-q5",
+          "section": "Грамматика",
+          "prompt": "Ma tahan ___ uut eesti keele kursust.",
+          "options": [
+            "alustada",
+            "alustama",
+            "alustan",
+            "alustas"
+          ],
+          "answer": "alustada",
+          "explain": "После tahtma всегда идёт -da инфинитив."
+        },
+        {
+          "id": "a2-q6",
+          "section": "Грамматика",
+          "prompt": "Kell seitse hommikul ma pean ___ .",
+          "options": [
+            "tõusma",
+            "tõusta",
+            "tõusen",
+            "tõusin"
+          ],
+          "answer": "tõusma",
+          "explain": "После pidama (быть должным) всегда идёт -ma инфинитив."
+        },
+        {
+          "id": "a2-q7",
+          "section": "Чтение",
+          "prompt": "Объявление: «Kauplus on avatud E–R 9–19, L 10–16, P suletud.» Когда магазин закрыт?",
+          "options": [
+            "В воскресенье",
+            "В субботу",
+            "В пятницу",
+            "В понедельник"
+          ],
+          "answer": "В воскресенье",
+          "explain": "P = pühapäev (воскресенье), suletud = закрыт."
+        },
+        {
+          "id": "a2-q8",
+          "section": "Чтение",
+          "prompt": "Письмо: «Tulen sinu juurde kell pool kuus.» Во сколько придёт друг?",
+          "options": [
+            "17:30",
+            "18:30",
+            "16:30",
+            "17:00"
+          ],
+          "answer": "17:30",
+          "explain": "pool kuus = половина шестого = 5:30 / 17:30."
+        },
+        {
+          "id": "a2-q9",
+          "section": "Лексика",
+          "prompt": "Какой вопрос задаст кассир: «Kas maksate ___ või sularahas?»",
+          "options": [
+            "kaardiga",
+            "kaardile",
+            "kaardist",
+            "kaardita"
+          ],
+          "answer": "kaardiga",
+          "explain": "Чем? (Millega?) — совместный падеж kaasaütlev (-ga)."
+        },
+        {
+          "id": "a2-q10",
+          "section": "Лексика",
+          "prompt": "Kuidas öelda «без сахара»?",
+          "options": [
+            "ilma suhkruta",
+            "ilma suhkruga",
+            "suhkrust",
+            "suhkrusse"
+          ],
+          "answer": "ilma suhkruta",
+          "explain": "ilma + ilmaütlev (-ta)."
+        },
+        {
+          "id": "a2-q11",
+          "section": "Чтение",
+          "prompt": "Вывеска: «Sissepääs hoovi poolt.» Где находится вход?",
+          "options": [
+            "Со стороны двора",
+            "Со стороны улицы",
+            "На втором этаже",
+            "Вход закрыт"
+          ],
+          "answer": "Со стороны двора",
+          "explain": "sissepääs = вход, hoov = двор, poolt = со стороны."
+        },
+        {
+          "id": "a2-q12",
+          "section": "Грамматика",
+          "prompt": "Mul ei ole ___ . (У меня нет времени)",
+          "options": [
+            "aega",
+            "aeg",
+            "aja",
+            "ajast"
+          ],
+          "answer": "aega",
+          "explain": "При отрицании обладания (ei ole) существительное стоит в osastav (aega)."
+        }
+      ]
+    },
+    {
+      "id": "exam-b1",
+      "level": "B1",
+      "title": "Экзамен уровня B1 · Пороговый уровень",
+      "subtitle": "4 реальные аудиодорожки аудирования + 12 заданий по падежам, управлению глаголов и чтению",
+      "passPct": 60,
+      "listeningTracks": [
+        {
+          "id": "b1-1",
+          "title": "Osa 1 · Радионовости и объявления",
+          "path": "/audio/exams/b1_osa1.mp3",
+          "duration": 140.1
+        },
+        {
+          "id": "b1-2",
+          "title": "Osa 2 · Интервью и мнения",
+          "path": "/audio/exams/b1_osa2.mp3",
+          "duration": 205.8
+        },
+        {
+          "id": "b1-3",
+          "title": "Osa 3 · Диалог в учреждении",
+          "path": "/audio/exams/b1_osa3.mp3",
+          "duration": 180.3
+        },
+        {
+          "id": "b1-4",
+          "title": "Osa 4 · Развёрнутое сообщение",
+          "path": "/audio/exams/b1_osa4.mp3",
+          "duration": 192.8
+        }
+      ],
+      "questions": [
+        {
+          "id": "b1-q1",
+          "section": "Грамматика",
+          "prompt": "Eestis ___ uued seadused vastu Riigikogus.",
+          "options": [
+            "võetakse",
+            "võttis",
+            "võtma",
+            "võttes"
+          ],
+          "answer": "võetakse",
+          "explain": "Безличный залог настоящего времени: vastu võtma → võetakse vastu."
+        },
+        {
+          "id": "b1-q2",
+          "section": "Грамматика",
+          "prompt": "Kui mul ___ rohkem aega, õpiksin ka soome keelt.",
+          "options": [
+            "oleks",
+            "on",
+            "oli",
+            "olevat"
+          ],
+          "answer": "oleks",
+          "explain": "Условное наклонение (tingiv kõneviis) в придаточном условия."
+        },
+        {
+          "id": "b1-q3",
+          "section": "Грамматика",
+          "prompt": "Ma olen juba mitu korda Tartus ___ .",
+          "options": [
+            "käinud",
+            "käisin",
+            "käin",
+            "käies"
+          ],
+          "answer": "käinud",
+          "explain": "Полное прошедшее время (täisminevik): olen + -nud."
+        },
+        {
+          "id": "b1-q4",
+          "section": "Управление",
+          "prompt": "Kas see korter vastab teie ___ ?",
+          "options": [
+            "nõudmistele",
+            "nõudmistest",
+            "nõudmisi",
+            "nõudmistega"
+          ],
+          "answer": "nõudmistele",
+          "explain": "vastama millele? — соответствовать чему-л. (аллатив)."
+        },
+        {
+          "id": "b1-q5",
+          "section": "Управление",
+          "prompt": "Me jäime reisiga väga ___ .",
+          "options": [
+            "rahule",
+            "rahul",
+            "rahust",
+            "rahusse"
+          ],
+          "answer": "rahule",
+          "explain": "jääma rahule (остаться довольным), olema rahul (быть довольным)."
+        },
+        {
+          "id": "b1-q6",
+          "section": "Грамматика",
+          "prompt": "Enne lepingu ___ kontrolli kõik tingimused üle.",
+          "options": [
+            "allkirjastamist",
+            "allkirjastamine",
+            "allkirjastada",
+            "allkirjastades"
+          ],
+          "answer": "allkirjastamist",
+          "explain": "enne + отглагольное существительное в osastav (-mist)."
+        },
+        {
+          "id": "b1-q7",
+          "section": "Чтение",
+          "prompt": "Текст: «Koolitus toimub veebis ning osalejatele väljastatakse digitaalne tunnistus.» Что получат участники?",
+          "options": [
+            "Цифровой сертификат",
+            "Бумажный учебник",
+            "Скидку на проезд",
+            "Направление к врачу"
+          ],
+          "answer": "Цифровой сертификат",
+          "explain": "tunnistus = сертификат/свидетельство, väljastama = выдавать."
+        },
+        {
+          "id": "b1-q8",
+          "section": "Грамматика",
+          "prompt": "Seda raamatut ___ eesti keelde eelmisel aastal.",
+          "options": [
+            "tõlgiti",
+            "tõlgitakse",
+            "tõlkis",
+            "tõlkinud"
+          ],
+          "answer": "tõlgiti",
+          "explain": "Безличный залог прошедшего времени (eelmisel aastal): tõlgiti."
+        },
+        {
+          "id": "b1-q9",
+          "section": "Лексика",
+          "prompt": "Выбери синоним к «kaugtöö»:",
+          "options": [
+            "töö kodukontorist",
+            "öövahetus",
+            "osaline tööaeg",
+            "praktika"
+          ],
+          "answer": "töö kodukontorist",
+          "explain": "kaugtöö = удалённая работа."
+        },
+        {
+          "id": "b1-q10",
+          "section": "Грамматика",
+          "prompt": "Halvast ilmast ___ läksime matkale.",
+          "options": [
+            "hoolimata",
+            "pärast",
+            "tõttu",
+            "järgi"
+          ],
+          "answer": "hoolimata",
+          "explain": "hoolimata + -st = несмотря на."
+        },
+        {
+          "id": "b1-q11",
+          "section": "Чтение",
+          "prompt": "Объявление: «Remonditööde tõttu on veevarustus katkestatud kell 10–14.» Что произойдёт с 10 до 14?",
+          "options": [
+            "Отключат воду из-за ремонта",
+            "Отключат электричество",
+            "Закроют дорогу",
+            "Будет бесплатный вход"
+          ],
+          "answer": "Отключат воду из-за ремонта",
+          "explain": "veevarustus = водоснабжение, katkestatud = прервано, tõttu = из-за."
+        },
+        {
+          "id": "b1-q12",
+          "section": "Грамматика",
+          "prompt": "Muusikat ___ läheb töö kiiremini.",
+          "options": [
+            "kuulates",
+            "kuulanud",
+            "kuulatud",
+            "kuulama"
+          ],
+          "answer": "kuulates",
+          "explain": "Деепричастие на -des/-tes: kuulata → kuulates (слушая)."
+        }
+      ]
+    },
+    {
+      "id": "exam-b2",
+      "level": "B2",
+      "title": "Экзамен уровня B2 · Свободное владение",
+      "subtitle": "4 реальные аудиодорожки аудирования + 12 заданий по стилю, косвенному наклонению и фразеологии",
+      "passPct": 60,
+      "listeningTracks": [
+        {
+          "id": "b2-1",
+          "title": "Osa 1 · Аналитический репортаж",
+          "path": "/audio/exams/b2_osa1.mp3",
+          "duration": 244.2
+        },
+        {
+          "id": "b2-2",
+          "title": "Osa 2 · Дискуссия экспертов",
+          "path": "/audio/exams/b2_osa2.mp3",
+          "duration": 214.0
+        },
+        {
+          "id": "b2-3",
+          "title": "Osa 3 · Интервью в прямом эфире",
+          "path": "/audio/exams/b2_osa3.mp3",
+          "duration": 219.1
+        },
+        {
+          "id": "b2-4",
+          "title": "Osa 4 · Тематический доклад",
+          "path": "/audio/exams/b2_osa4.mp3",
+          "duration": 292.9
+        }
+      ],
+      "questions": [
+        {
+          "id": "b2-q1",
+          "section": "Грамматика",
+          "prompt": "Косвенное наклонение (чужие слова): Kuuldavasti ___ uus rongiliin juba sügisel.",
+          "options": [
+            "avatavat",
+            "avatakse",
+            "avati",
+            "avaks"
+          ],
+          "answer": "avatavat",
+          "explain": "Безличное косвенное наклонение: avama → avatavat (якобы откроют)."
+        },
+        {
+          "id": "b2-q2",
+          "section": "Синтаксис",
+          "prompt": "Выбери точную связку: Ta ei vastanud kirjale ___ helistanud tagasi.",
+          "options": [
+            "ega",
+            "ja ei",
+            "või ei",
+            "ning"
+          ],
+          "answer": "ega",
+          "explain": "Союз ega соединяет однородные отрицательные сказуемые без повторного ei."
+        },
+        {
+          "id": "b2-q3",
+          "section": "Фразеология",
+          "prompt": "Mida tähendab «arvesse võtma»?",
+          "options": [
+            "Принимать во внимание",
+            "Выписывать счёт",
+            "Брать в долг",
+            "Отменять заказ"
+          ],
+          "answer": "Принимать во внимание",
+          "explain": "Устойчивый выразительный глагол деловой речи."
+        },
+        {
+          "id": "b2-q4",
+          "section": "Грамматика",
+          "prompt": "Страдательное причастие настоящего времени («подлежащий обсуждению вопрос»): ___ küsimus.",
+          "options": [
+            "arutatav",
+            "arutanud",
+            "arutades",
+            "arutav"
+          ],
+          "answer": "arutatav",
+          "explain": "Причастие на -tav/-dav обозначает пассивное действие в настоящем/будущем."
+        },
+        {
+          "id": "b2-q5",
+          "section": "Управление",
+          "prompt": "Komisjon pööras tähelepanu ohutuse ___ .",
+          "options": [
+            "tagamisele",
+            "tagamisest",
+            "tagamisega",
+            "tagamise"
+          ],
+          "answer": "tagamisele",
+          "explain": "tähelepanu pöörama millele? — обращать внимание на что-л. (-le)."
+        },
+        {
+          "id": "b2-q6",
+          "section": "Чтение",
+          "prompt": "Цитата: «Ehkki projekt tundus algul kulukas, tasus investeering end kahe aastaga ära.» Каков итог проекта?",
+          "options": [
+            "Инвестиция окупилась за два года",
+            "Проект закрыли из-за нехватки денег",
+            "Проект ещё не начался",
+            "Затраты выросли вдвое"
+          ],
+          "answer": "Инвестиция окупилась за два года",
+          "explain": "ehkki = хотя, kulukas = затратный, end ära tasuma = окупаться."
+        },
+        {
+          "id": "b2-q7",
+          "section": "Фразеология",
+          "prompt": "Выбери фразовый глагол («справляться с нагрузкой»): Ta tuleb suure koormusega hästi ___ .",
+          "options": [
+            "toime",
+            "läbi",
+            "välja",
+            "kokku"
+          ],
+          "answer": "toime",
+          "explain": "toime tulema millega = справляться с чем-либо."
+        },
+        {
+          "id": "b2-q8",
+          "section": "Грамматика",
+          "prompt": "Падеж состояния (olev -na): Ta töötab meie ettevõttes ___ .",
+          "options": [
+            "arendajana",
+            "arendajaks",
+            "arendajal",
+            "arendajast"
+          ],
+          "answer": "arendajana",
+          "explain": "töötama kellena? — работать кем / в качестве кого (-na)."
+        },
+        {
+          "id": "b2-q9",
+          "section": "Синтаксис",
+          "prompt": "Дополни сложное предложение: ___ eksperdid prognoosisid langust, kasvas majandus 2%.",
+          "options": [
+            "Kuigi",
+            "Kuna",
+            "Selleks et",
+            "Niipea kui"
+          ],
+          "answer": "Kuigi",
+          "explain": "Противопоставление: kuigi = хотя."
+        },
+        {
+          "id": "b2-q10",
+          "section": "Лексика",
+          "prompt": "Что означает «järjekindel»?",
+          "options": [
+            "Последовательный, настойчивый",
+            "Случайный",
+            "Кратковременный",
+            "Поверхностный"
+          ],
+          "answer": "Последовательный, настойчивый"
+        },
+        {
+          "id": "b2-q11",
+          "section": "Чтение",
+          "prompt": "Фрагмент: «Avalik arutelu tõi esile mitu seni tähelepanuta jäänud kitsaskohta.» Что выявило обсуждение?",
+          "options": [
+            "Несколько ранее не замеченных слабых мест",
+            "Полное согласие всех сторон",
+            "Необходимость перенести сроки на год",
+            "Ошибку в переводе документа"
+          ],
+          "answer": "Несколько ранее не замеченных слабых мест",
+          "explain": "esile tooma = выявлять, kitsaskoht = узкое/слабое место."
+        },
+        {
+          "id": "b2-q12",
+          "section": "Грамматика",
+          "prompt": "Предпрошедшее время (enneminevik): Kui ma kohale jõudsin, ___ koosolek juba alanud.",
+          "options": [
+            "oli",
+            "on",
+            "oleks",
+            "olevat"
+          ],
+          "answer": "oli",
+          "explain": "enneminevik = oli + -nud (действие завершилось до другого события в прошлом)."
+        }
+      ]
+    }
+  ]
+}

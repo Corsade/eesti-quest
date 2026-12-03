@@ -87,12 +87,13 @@
           "emotion": "neutral",
           "et": "Tere päevast! Millal algab järgmine saksa keele kursus?",
           "ru": "Добрый день! Когда начинается следующий курс немецкого языка?",
-          "start": 19.38,
-          "end": 23.46,
+          "start": 0.0,
+          "end": 4.68,
           "grammarNote": "algama (начинаться) -> algab.",
           "glossary": {
             "kursus": "курс"
-          }
+          },
+          "track": "/audio/tts/review-oppida/ro-d1-01.mp3"
         },
         {
           "id": "ro-d1-02",

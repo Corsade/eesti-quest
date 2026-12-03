@@ -87,8 +87,8 @@
           "emotion": "neutral",
           "et": "Tere! Kas teie kutsusite elektriku? Mis teil siin siis lahti on?",
           "ru": "Здравствуйте! Это вы вызывали электрика? Что у вас тут случилось?",
-          "start": 10.75,
-          "end": 14.75,
+          "start": 11.05,
+          "end": 18.27,
           "grammarNote": "Mis lahti on? = Mis juhtus? («Что случилось?»).",
           "glossary": {
             "kutsusite": "вызвали",
@@ -101,8 +101,8 @@
           "emotion": "serious",
           "et": "Jaa, kutsusin! Näete ju, et kõik on pime!",
           "ru": "Да, я вызывала! Видите же, что кругом темно!",
-          "start": 17.75,
-          "end": 19.75,
+          "start": 17.47,
+          "end": 19.65,
           "grammarNote": null,
           "glossary": {
             "pime": "темно"
@@ -115,7 +115,7 @@
           "et": "Pime jah, midagi pole näha. Millal elekter ära läks?",
           "ru": "Да уж, темно, ничего не видно. Когда пропало электричество?",
           "start": 19.75,
-          "end": 22.75,
+          "end": 24.55,
           "grammarNote": "elekter läks ära = свет погас / электричество отключилось.",
           "glossary": {
             "elekter": "электричество",
@@ -128,8 +128,8 @@
           "emotion": "serious",
           "et": "Eile õhtul oli tugev torm. Vaatasime just televiisorit, kui äkki läks kõik pimedaks!",
           "ru": "Вчера вечером был сильный шторм. Мы как раз смотрели телевизор, когда вдруг всё стало темно!",
-          "start": 24.75,
-          "end": 30.75,
+          "start": 25.05,
+          "end": 30.37,
           "grammarNote": "läks pimedaks (-ks = переход в новое состояние!).",
           "glossary": {
             "torm": "шторм",
@@ -143,8 +143,8 @@
           "emotion": "happy",
           "et": "Ma kardan, et siin on viga traatides. Lähen vaatan posti otsa!",
           "ru": "Боюсь, тут неисправность в проводах. Пойду проверю на столбе!",
-          "start": 30.75,
-          "end": 37.75,
+          "start": 30.69,
+          "end": 37.33,
           "grammarNote": "traadid = провода.",
           "glossary": {
             "viga": "неисправность, ошибка",
@@ -165,8 +165,8 @@
           "emotion": "neutral",
           "et": "Tere, kas teie kutsusite torulukksepa? Mis teil siin lahti on?",
           "ru": "Здравствуйте, это вы вызывали сантехника? Что у вас случилось?",
-          "start": 40.75,
-          "end": 49.22,
+          "start": 44.28,
+          "end": 49.08,
           "grammarNote": "toru (труба) + lukksepp (слесарь) = torulukksepp (сантехник).",
           "glossary": {
             "torulukksepa": "сантехника"
@@ -178,8 +178,8 @@
           "emotion": "serious",
           "et": "Jaa, meil köögis kraan tilgub ja vannitoas ei tule dušist vett.",
           "ru": "Да, у нас на кухне капает кран, а в ванной из душа не идёт вода.",
-          "start": 49.22,
-          "end": 55.22,
+          "start": 49.62,
+          "end": 55.38,
           "grammarNote": "kraan tilgub = кран капает.",
           "glossary": {
             "kraan": "кран",
@@ -193,12 +193,13 @@
           "emotion": "neutral",
           "et": "Vaatame, mida ma teha saan. Jaa, see kraan on omadega õhtal! Peate uue ostma.",
           "ru": "Посмотрим, что я могу сделать. Да, этому крану конец! Придётся купить новый.",
-          "start": 60.22,
-          "end": 64.22,
+          "start": 0.0,
+          "end": 7.26,
           "grammarNote": "omadega õhtal = «отжил своё, сломан окончательно».",
           "glossary": {
             "omadega õhtal": "кончен, отжил своё"
-          }
+          },
+          "track": "/audio/tts/l25/l25-d2-03.mp3"
         },
         {
           "id": "l25-d2-04",
@@ -206,8 +207,8 @@
           "emotion": "thinking",
           "et": "Aga dušš, mida sellega ette võtta?",
           "ru": "А душ, что с ним делать?",
-          "start": 66.22,
-          "end": 70.22,
+          "start": 67.0,
+          "end": 69.84,
           "grammarNote": null,
           "glossary": {
             "dušš": "душ"
@@ -219,8 +220,8 @@
           "emotion": "happy",
           "et": "Duši ma võin korda teha!",
           "ru": "Душ я могу починить!",
-          "start": 70.22,
-          "end": 73.22,
+          "start": 70.5,
+          "end": 72.94,
           "grammarNote": "korda tegema = parandama (чинить, приводить в порядок).",
           "glossary": {
             "korda teha": "починить"

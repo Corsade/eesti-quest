@@ -9,7 +9,7 @@
   "season": null,
   "assets": {
     "background": "/assets/bg/tallinn_apartment_rent.png",
-    "cover": "/assets/ui/covers/l23.png",
+    "cover": "/assets/ui/covers/l23.png?v=2",
     "characters": {
       "martin": {
         "name": "Martin",
@@ -78,12 +78,13 @@
           "emotion": "neutral",
           "et": "Tere õhtust! Ma helistan ajalehekuulutuse peale. Kas teil on korter üürile anda?",
           "ru": "Добрый вечер! Я звоню по объявлению в газете. Вы сдаёте квартиру в аренду?",
-          "start": 24.18,
-          "end": 29.18,
+          "start": 0.0,
+          "end": 6.48,
           "grammarNote": "üürile andma = välja üürima (сдавать); üürile võtma (снимать).",
           "glossary": {
             "üürile anda": "сдать в аренду"
-          }
+          },
+          "track": "/audio/tts/l23/l23-d1-01.mp3"
         },
         {
           "id": "l23-d1-02",
@@ -91,8 +92,8 @@
           "emotion": "happy",
           "et": "Jaa, nii see on. Kas te olete huvitatud? Mis teid huvitab?",
           "ru": "Да, именно так. Вы заинтересованы? Что вас интересует?",
-          "start": 29.18,
-          "end": 32.18,
+          "start": 29.44,
+          "end": 32.68,
           "grammarNote": "huvitatud olema = быть заинтересованным.",
           "glossary": {
             "huvitatud": "заинтересованный"
@@ -104,13 +105,14 @@
           "emotion": "neutral",
           "et": "Mind huvitab kõigepealt, kas korter on möbleeritud? Aga kuidas on kodumasinatega?",
           "ru": "Меня прежде всего интересует, меблирована ли квартира? А как с бытовой техникой?",
-          "start": 40.18,
-          "end": 44.18,
+          "start": 0.0,
+          "end": 5.67,
           "grammarNote": "kodumasinad = бытовая техника.",
           "glossary": {
             "möbleeritud": "меблированный",
             "kodumasinatega": "с бытовой техникой"
-          }
+          },
+          "track": "/audio/tts/l23/l23-d1-03.mp3"
         },
         {
           "id": "l23-d1-04",
@@ -118,8 +120,8 @@
           "emotion": "neutral",
           "et": "Seal on mõned mööbliesemed: kušett, laud, paar tooli. Kodumasinatest on ainult elektripliit, aga ühendus kesklinnaga on väga hea!",
           "ru": "Там есть немного мебели: кушетка, стол, пара стульев. Из техники только электроплита, зато сообщение с центром очень хорошее!",
-          "start": 44.18,
-          "end": 50.18,
+          "start": 54.2,
+          "end": 64.92,
           "grammarNote": "ühendus kesklinnaga = транспортное сообщение с центром.",
           "glossary": {
             "elektripliit": "электроплита",
@@ -132,12 +134,13 @@
           "emotion": "neutral",
           "et": "Aitäh! Ja veel viimane küsimus: kui suur on üür?",
           "ru": "Спасибо! И последний вопрос: какова арендная плата?",
-          "start": 59.18,
-          "end": 63.18,
+          "start": 0.0,
+          "end": 4.28,
           "grammarNote": null,
           "glossary": {
             "üür": "арендная плата"
-          }
+          },
+          "track": "/audio/tts/l23/l23-d1-05.mp3"
         },
         {
           "id": "l23-d1-06",
@@ -145,8 +148,8 @@
           "emotion": "happy",
           "et": "2000 krooni kuus. Võite kohe sisse kolida — aga tulge ise vaatama, sest oma silm on kuningas!",
           "ru": "2000 крон в месяц (Машина времени 90-х: сегодня ~550 eurot!). Можете сразу въезжать — но приходите посмотреть сами, ведь лучше один раз увидеть!",
-          "start": 84.18,
-          "end": 87.18,
+          "start": 81.86,
+          "end": 93.7,
           "grammarNote": "sisse kolima = въезжать в жильё; «Oma silm on kuningas!» = пословица «Свой глаз — король».",
           "glossary": {
             "sisse kolida": "въехать",
@@ -167,13 +170,14 @@
           "emotion": "happy",
           "et": "Mina olen Reet Rootsi. Ma elan Päikese puiesteel kolmekorruselises kivimajas, teisel korrusel.",
           "ru": "Я Реэт Роотси. Я живу на бульваре Пяйкезе в трёхэтажном каменном доме, на втором этаже.",
-          "start": 24.18,
-          "end": 29.18,
           "grammarNote": "kolmekorruseline = трёхэтажный; kivimaja = каменный дом.",
           "glossary": {
             "puiesteel": "на бульваре",
             "kivimajas": "в каменном доме"
-          }
+          },
+          "track": "/audio/tts/l23/l23-d2-01.mp3",
+          "start": 0.0,
+          "end": 7.47
         },
         {
           "id": "l23-d2-02",

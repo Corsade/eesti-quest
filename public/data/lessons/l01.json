@@ -78,8 +78,8 @@
           "emotion": "happy",
           "et": "Tere hommikust!",
           "ru": "Доброе утро!",
-          "start": 83.22,
-          "end": 88.95,
+          "start": 8.62,
+          "end": 10.02,
           "grammarNote": "Утреннее приветствие (до ~11:00). Днём говорят Tere päevast!, вечером — Tere õhtust!.",
           "glossary": {
             "Tere hommikust": "доброе утро"
@@ -105,8 +105,8 @@
           "emotion": "happy",
           "et": "Kuidas läheb?",
           "ru": "Как дела?",
-          "start": 109.15,
-          "end": 112.75,
+          "start": 52.06,
+          "end": 52.94,
           "grammarNote": "Дословно: «Как идёт?» (глагол minema -> läheb).",
           "glossary": {
             "kuidas": "как",
@@ -119,8 +119,8 @@
           "emotion": "happy",
           "et": "Hästi. Aga sinul?",
           "ru": "Хорошо. А у тебя?",
-          "start": 127.95,
-          "end": 129.95,
+          "start": 53.36,
+          "end": 54.98,
           "grammarNote": "sinul = «у тебя» (падеж alalütlev на -l).",
           "glossary": {
             "hästi": "хорошо",
@@ -134,8 +134,8 @@
           "emotion": "happy",
           "et": "Aitäh, pole viga.",
           "ru": "Спасибо, неплохо.",
-          "start": 129.95,
-          "end": 132.15,
+          "start": 55.38,
+          "end": 56.6,
           "grammarNote": "pole viga = ei ole viga («неплохо», досл. «нет изъяна»).",
           "glossary": {
             "aitäh": "спасибо",
@@ -184,8 +184,8 @@
           "emotion": "happy",
           "et": "Saame tuttavaks. Minu nimi on Tiiu Kivi. Kuidas teie nimi on?",
           "ru": "Давайте познакомимся. Меня зовут Тийу Киви. Как вас зовут?",
-          "start": 57.56,
-          "end": 71.14,
+          "start": 63.8,
+          "end": 67.98,
           "grammarNote": "Saame tuttavaks — «познакомимся». Minu nimi on... — «моё имя...».",
           "glossary": {
             "saame tuttavaks": "давайте познакомимся",
@@ -199,8 +199,8 @@
           "emotion": "neutral",
           "et": "Minu nimi on Peeter Tamm.",
           "ru": "Меня зовут Пеэтер Тамм.",
-          "start": 94.95,
-          "end": 97.25,
+          "start": 68.54,
+          "end": 70.62,
           "grammarNote": null,
           "glossary": {
             "minu": "мой",
@@ -213,8 +213,8 @@
           "emotion": "happy",
           "et": "Väga meeldiv! Kas te elate Tallinnas?",
           "ru": "Очень приятно! Вы живёте в Таллине?",
-          "start": 132.15,
-          "end": 134.75,
+          "start": 70.42,
+          "end": 73.9,
           "grammarNote": "Вопросительная частица Kas всегда стоит на 1-м месте. Tallinnas — «в Таллине» (-s).",
           "glossary": {
             "väga meeldiv": "очень приятно",
@@ -229,8 +229,8 @@
           "emotion": "neutral",
           "et": "Ei, praegu ma elan Tartus, aga sündinud olen Saaremaal.",
           "ru": "Нет, сейчас я живу в Тарту, но родился на Сааремаа.",
-          "start": 134.75,
-          "end": 139.75,
+          "start": 73.94,
+          "end": 78.82,
           "grammarNote": "Острова и -maa берут -l (Saaremaal), города обычно -s (Tartus, Tallinnas).",
           "glossary": {
             "praegu": "сейчас",
@@ -253,8 +253,8 @@
           "emotion": "neutral",
           "et": "Tere hommikust, Liisa! Kuidas läheb?",
           "ru": "Доброе утро, Лийза! Как дела?",
-          "start": 109.15,
-          "end": 112.75,
+          "start": 86.13,
+          "end": 88.67,
           "grammarNote": null,
           "glossary": {
             "hommikust": "утра (из приветствия)"
@@ -266,8 +266,8 @@
           "emotion": "serious",
           "et": "Minu nimi ei ole Liisa.",
           "ru": "Меня зовут не Лийза.",
-          "start": 149.25,
-          "end": 152.35,
+          "start": 89.05,
+          "end": 90.63,
           "grammarNote": "Отрицание глагола olema одинаково во всех лицах: ei ole (или pole).",
           "glossary": {
             "ei ole": "не есть, нет"
@@ -279,8 +279,8 @@
           "emotion": "serious",
           "et": "Kas tõesti? Vabandage palun, mis teie nimi siis on?",
           "ru": "Неужели? Извините, пожалуйста, как же вас зовут?",
-          "start": 57.56,
-          "end": 71.14,
+          "start": 90.43,
+          "end": 94.73,
           "grammarNote": "Kas tõesti? — «Правда? Неужели?». Vabandage palun — вежливое «извините».",
           "glossary": {
             "kas tõesti": "неужели",
@@ -294,8 +294,8 @@
           "emotion": "happy",
           "et": "Minu nimi on Laura.",
           "ru": "Меня зовут Лаура.",
-          "start": 155.75,
-          "end": 159.15,
+          "start": 95.01,
+          "end": 96.55,
           "grammarNote": null,
           "glossary": {
             "nimi": "имя"
@@ -307,8 +307,8 @@
           "emotion": "happy",
           "et": "Tallinn asub Põhja-Eestis. Võru asub Lõuna-Eestis. Jõhvi asub Ida-Eestis. Haapsalu asub Lääne-Eestis.",
           "ru": "Таллин находится в Северной Эстонии. Выру — в Южной. Йыхви — в Восточной. Хаапсалу — в Западной.",
-          "start": 132.15,
-          "end": 134.75,
+          "start": 99.33,
+          "end": 112.53,
           "grammarNote": "Стороны света: põhi (север), lõuna (юг), ida (восток), lääs (запад).",
           "glossary": {
             "asub": "находится",
@@ -322,8 +322,8 @@
           "emotion": "happy",
           "et": "Eesti on ilus maa. Ma armastan Eestimaad.",
           "ru": "Эстония — красивая страна. Я люблю Эстонию.",
-          "start": 134.75,
-          "end": 139.75,
+          "start": 134.81,
+          "end": 138.39,
           "grammarNote": "armastama + osastav: Eestimaad.",
           "glossary": {
             "ilus": "красивый",

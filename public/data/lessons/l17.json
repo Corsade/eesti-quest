@@ -77,13 +77,14 @@
           "emotion": "neutral",
           "et": "Vabandage, kas te võite mulle öelda, milline buss või tramm läheb raudteejaama?",
           "ru": "Извините, не подскажете, какой автобус или трамвай идёт к железнодорожному вокзалу?",
-          "start": 19.23,
-          "end": 24.83,
+          "start": 0.0,
+          "end": 6.14,
           "grammarNote": "võima + -da инфинитив (võite öelda). raudteejaama = «на ж/д вокзал» (Kuhu?).",
           "glossary": {
             "milline": "какой",
             "raudteejaama": "на ж/д вокзал"
-          }
+          },
+          "track": "/audio/tts/l17/l17-d1-01.mp3"
         },
         {
           "id": "l17-d1-02",
@@ -91,8 +92,8 @@
           "emotion": "happy",
           "et": "Jaama saate trammiga number 1 või 2. Trammipeatus on seal, üle tee.",
           "ru": "До вокзала можно доехать на трамвае № 1 или 2. Трамвайная остановка там, через дорогу.",
-          "start": 24.83,
-          "end": 29.15,
+          "start": 25.09,
+          "end": 31.95,
           "grammarNote": "üle tee = «через дорогу» (предлог üle + omastav).",
           "glossary": {
             "trammipeatus": "трамвайная остановка",
@@ -105,12 +106,13 @@
           "emotion": "neutral",
           "et": "Kas mõni buss ka jaama läheb?",
           "ru": "А какой-нибудь автобус тоже идёт на вокзал?",
-          "start": 32.11,
-          "end": 34.75,
+          "start": 0.0,
+          "end": 2.59,
           "grammarNote": null,
           "glossary": {
             "mõni": "какой-нибудь"
-          }
+          },
+          "track": "/audio/tts/l17/l17-d1-03.mp3"
         },
         {
           "id": "l17-d1-04",
@@ -118,8 +120,8 @@
           "emotion": "neutral",
           "et": "Jah, võite sõita number üheksaga, aga bussipeatus on kaugemal ja bussid on alati täis.",
           "ru": "Да, можете поехать на девятом, но автобусная остановка дальше, и автобусы всегда переполнены.",
-          "start": 38.15,
-          "end": 41.99,
+          "start": 34.75,
+          "end": 41.93,
           "grammarNote": "kaugemal = «дальше» (сравнительная степень); täis = «полный».",
           "glossary": {
             "kaugemal": "дальше",
@@ -132,8 +134,8 @@
           "emotion": "happy",
           "et": "Aitäh, ma lähen siis trammiga.",
           "ru": "Спасибо, тогда я поеду на трамвае.",
-          "start": 41.99,
-          "end": 49.34,
+          "start": 41.93,
+          "end": 43.81,
           "grammarNote": null,
           "glossary": {
             "siis": "тогда"
@@ -153,8 +155,8 @@
           "emotion": "neutral",
           "et": "Vabandage, kuidas ma saan Raekoja platsile?",
           "ru": "Извините, как мне пройти к Ратушной площади?",
-          "start": 51.5,
-          "end": 61.83,
+          "start": 56.17,
+          "end": 61.07,
           "grammarNote": "Kuidas ma saan...? — универсальная формула вопроса о маршруте.",
           "glossary": {
             "kuidas ma saan": "как мне добраться",
@@ -167,8 +169,8 @@
           "emotion": "happy",
           "et": "Minge üle tänava ja keerake ümber nurga paremale. Siis minge otse edasi umbes 500 meetrit ja keerake veel kord paremale! Seal juba raekoda paistabki.",
           "ru": "Перейдите улицу и поверните за угол направо. Потом идите прямо около 500 метров и поверните ещё раз направо! Там уже и ратуша видна.",
-          "start": 66.47,
-          "end": 72.31,
+          "start": 61.89,
+          "end": 74.27,
           "grammarNote": "ümber nurga = «за угол»; otse edasi = «прямо вперёд»; paistma = «виднеться».",
           "glossary": {
             "ümber nurga": "за угол",
@@ -182,8 +184,8 @@
           "emotion": "neutral",
           "et": "Vabandage, kas te võiksite juhatada mind Toompeale?",
           "ru": "Извините, не могли бы вы подсказать дорогу на Тоомпеа?",
-          "start": 86.42,
-          "end": 94.07,
+          "start": 19.35,
+          "end": 21.01,
           "grammarNote": "juhatama = «показывать дорогу, направлять».",
           "glossary": {
             "juhatada": "показать дорогу",
@@ -196,14 +198,15 @@
           "emotion": "happy",
           "et": "Praegu oleme Vabaduse väljakul. Minge üle väljaku, trepist üles ja oletegi kohal!",
           "ru": "Сейчас мы на площади Свободы. Перейдите площадь, поднимитесь по лестнице вверх — и вы на месте!",
-          "start": 19.23,
-          "end": 24.83,
           "grammarNote": "kohal olema = «быть на месте»; trepist üles = «вверх по лестнице».",
           "glossary": {
             "Vabaduse väljakul": "на площади Свободы",
             "trepist üles": "вверх по лестнице",
             "kohal": "на месте"
-          }
+          },
+          "track": "/audio/tts/l17/l17-d2-04.mp3",
+          "start": 0.0,
+          "end": 6.48
         }
       ]
     }

@@ -79,7 +79,7 @@
           "et": "Mida sa täna õhtul teed?",
           "ru": "Что ты делаешь сегодня вечером?",
           "start": 26.19,
-          "end": 28.19,
+          "end": 27.93,
           "grammarNote": "tegema -> ma teen, sa teed, ta teeb.",
           "glossary": {
             "täna": "сегодня",
@@ -92,8 +92,8 @@
           "emotion": "thinking",
           "et": "Ma pean eesti keelt õppima.",
           "ru": "Я должен учить эстонский язык.",
-          "start": 28.19,
-          "end": 30.67,
+          "start": 28.81,
+          "end": 30.53,
           "grammarNote": "pidama («должен») всегда требует -ma инфинитива: pean õppima!",
           "glossary": {
             "pean": "должна",
@@ -106,8 +106,8 @@
           "emotion": "happy",
           "et": "Õpi homme! Lähme parem kinno!",
           "ru": "Учи завтра! Пойдём лучше в кино!",
-          "start": 30.67,
-          "end": 33.79,
+          "start": 30.79,
+          "end": 33.65,
           "grammarNote": "kinno = «в кино» (краткий sisseütlev от kino).",
           "glossary": {
             "homme": "завтра",
@@ -121,8 +121,8 @@
           "emotion": "thinking",
           "et": "Ma tõesti ei saa. Mul on juba homme hommikul eksam.",
           "ru": "Я правда не могу. У меня уже завтра утром экзамен.",
-          "start": 33.79,
-          "end": 38.83,
+          "start": 34.11,
+          "end": 38.65,
           "grammarNote": "saama («мочь») требует -da инфинитива: ma ei saa tulla.",
           "glossary": {
             "tõesti": "правда",
@@ -135,8 +135,8 @@
           "emotion": "neutral",
           "et": "Aga kas sa homme õhtul oled vaba?",
           "ru": "А завтра вечером ты свободен?",
-          "start": 38.83,
-          "end": 42.11,
+          "start": 39.15,
+          "end": 41.97,
           "grammarNote": null,
           "glossary": {
             "vaba": "свободный"
@@ -148,8 +148,8 @@
           "emotion": "happy",
           "et": "Jaa, õhtul olen ma vaba. Helista mulle pärast tööd!",
           "ru": "Да, вечером я свободен. Позвони мне после работы!",
-          "start": 44.99,
-          "end": 47.63,
+          "start": 42.29,
+          "end": 47.43,
           "grammarNote": "pärast + osastav: pärast tööd, pärast tundi, pärast kooli.",
           "glossary": {
             "helista": "позвони",
@@ -170,13 +170,14 @@
           "emotion": "neutral",
           "et": "Öelge palun, mitmes rida see on?",
           "ru": "Скажите, пожалуйста, какой это ряд?",
-          "start": 67.87,
-          "end": 70.11,
           "grammarNote": "mitmes? = «который по счёту?» (порядковые числительные).",
           "glossary": {
             "mitmes": "который по счёту",
             "rida": "ряд"
-          }
+          },
+          "track": "/audio/tts/l08/l08-d2-01.mp3",
+          "start": 0.0,
+          "end": 2.85
         },
         {
           "id": "l08-d2-02",
@@ -198,12 +199,13 @@
           "emotion": "neutral",
           "et": "Vabandage, mitmes koht teil on?",
           "ru": "Извините, какое у вас место?",
-          "start": 98.02,
-          "end": 107.46,
           "grammarNote": null,
           "glossary": {
             "koht": "место"
-          }
+          },
+          "track": "/audio/tts/l08/l08-d2-03.mp3",
+          "start": 0.0,
+          "end": 2.8
         },
         {
           "id": "l08-d2-04",
@@ -211,13 +213,14 @@
           "emotion": "neutral",
           "et": "Kaheksateistkümnes. Vaadake, teil on ju üheteistkümnes rida! See siin on kaheteistkümnes.",
           "ru": "Восемнадцатое. Посмотрите, у вас же одиннадцатый ряд! А здесь двенадцатый.",
-          "start": 115.14,
-          "end": 119.46,
           "grammarNote": null,
           "glossary": {
             "üheteistkümnes": "одиннадцатый",
             "kaheteistkümnes": "двенадцатый"
-          }
+          },
+          "track": "/audio/tts/l08/l08-d2-04.mp3",
+          "start": 0.0,
+          "end": 7.29
         },
         {
           "id": "l08-d2-05",
@@ -225,12 +228,13 @@
           "emotion": "happy",
           "et": "Oi, vabandust!",
           "ru": "Ой, извините!",
-          "start": 122.18,
-          "end": 124.34,
           "grammarNote": null,
           "glossary": {
             "vabandust": "извините"
-          }
+          },
+          "track": "/audio/tts/l08/l08-d2-05.mp3",
+          "start": 0.0,
+          "end": 2.01
         }
       ]
     }

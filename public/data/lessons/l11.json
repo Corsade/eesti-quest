@@ -78,14 +78,15 @@
           "emotion": "neutral",
           "et": "Äratuskell heliseb. Ma teen silmad lahti ja tõusen üles.",
           "ru": "Звенит будильник. Я открываю глаза и встаю.",
-          "start": 21.9,
-          "end": 25.9,
           "grammarNote": "lahti tegema = avama (открывать).",
           "glossary": {
             "äratuskell": "будильник",
             "heliseb": "звенит",
             "lahti tegema": "открывать"
-          }
+          },
+          "track": "/audio/tts/l11/l11-d1-01.mp3",
+          "start": 0.0,
+          "end": 4.88
         },
         {
           "id": "l11-d1-02",
@@ -93,14 +94,15 @@
           "emotion": "neutral",
           "et": "Ma lähen vannituppa, pesen nägu ja ajan habet.",
           "ru": "Я иду в ванную, умываюсь и бреюсь.",
-          "start": 33.9,
-          "end": 37.9,
           "grammarNote": "vannituba -> vannituppa (Kuhu?); habet ajama = бриться.",
           "glossary": {
             "vannituppa": "в ванную",
             "pesen nägu": "умываюсь",
             "ajan habet": "бреюсь"
-          }
+          },
+          "track": "/audio/tts/l11/l11-d1-02.mp3",
+          "start": 0.0,
+          "end": 4.13
         },
         {
           "id": "l11-d1-03",

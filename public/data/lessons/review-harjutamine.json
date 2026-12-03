@@ -86,13 +86,14 @@
           "emotion": "neutral",
           "et": "Tere päevast! Kas teil on tööd pakkuda? Kas te vajate tõlki?",
           "ru": "Добрый день! У вас есть работа? Вам нужен переводчик?",
-          "start": 16.03,
-          "end": 22.15,
           "grammarNote": "tööd pakkuda = предложить работу (-da инфинитив).",
           "glossary": {
             "pakkuda": "предложить",
             "tõlki": "переводчика"
-          }
+          },
+          "track": "/audio/tts/review-harjutamine/rh-d1-01.mp3",
+          "start": 0.0,
+          "end": 5.38
         },
         {
           "id": "rh-d1-02",
@@ -100,12 +101,13 @@
           "emotion": "neutral",
           "et": "Kellena te tahaksite töötada? Kas te olete varem tõlgina töötanud?",
           "ru": "Кем бы вы хотели работать? Вы раньше работали переводчиком?",
-          "start": 22.15,
-          "end": 27.67,
           "grammarNote": "tahaksite + -da (töötada); tõlgina (-na).",
           "glossary": {
             "tõlgina": "переводчиком"
-          }
+          },
+          "track": "/audio/tts/review-harjutamine/rh-d1-02.mp3",
+          "start": 0.0,
+          "end": 5.09
         },
         {
           "id": "rh-d1-03",
@@ -113,12 +115,13 @@
           "emotion": "happy",
           "et": "Ma räägin eesti, vene ja inglise keelt. Ma tahaksin teie büroos töötada.",
           "ru": "Я говорю по-эстонски, по-русски и по-английски. Я хотел бы работать в вашем офисе.",
-          "start": 22.15,
-          "end": 27.67,
           "grammarNote": "büroos = «в офисе».",
           "glossary": {
             "büroos": "в офисе"
-          }
+          },
+          "track": "/audio/tts/review-harjutamine/rh-d1-03.mp3",
+          "start": 0.0,
+          "end": 5.59
         },
         {
           "id": "rh-d1-04",
@@ -126,13 +129,14 @@
           "emotion": "happy",
           "et": "Suurepärane! Kas te saate homme kell kümme meie büroosse tulla?",
           "ru": "Прекрасно! Вы можете прийти завтра в десять в наш офис?",
-          "start": 16.03,
-          "end": 22.15,
           "grammarNote": "saate + tulla (-da инфинитив); büroosse (Kuhu?).",
           "glossary": {
             "büroosse": "в офис",
             "tulla": "прийти"
-          }
+          },
+          "track": "/audio/tts/review-harjutamine/rh-d1-04.mp3",
+          "start": 0.0,
+          "end": 5.2
         }
       ]
     }

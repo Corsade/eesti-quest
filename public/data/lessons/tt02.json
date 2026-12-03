@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "id": "tt02-raha-ja-rikkus",
+  "sourceBook": "course-b2",
+  "lessonNumber": 2,
+  "title": "Raha ja rikkus",
+  "subtitle": "Акт VI · Глава II (B1/B2): личный бюджет, налоги EMTA, инвестиции и глаголы финансов",
+  "location": "Таллин · Финансовый центр Торнимяэ",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_classroom_office.png",
+    "cover": "/assets/ui/covers/tt02.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Tuludeklaratsioon ja eelarve · Налоги и бюджет",
+      "setting": "Вечер в офисе на Торнимяэ. Kati объясняет, как в Эстонии подают налоговую декларацию и планируют сбережения.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "tt02-d1-01",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Kas sa oled oma tuludeklaratsiooni juba esitanud? E-MTAs võtab see tavaliselt vaid viis minutit.",
+          "ru": "Ты уже подал свою налоговую декларацию? В e-MTA это обычно занимает всего пять минут.",
+          "grammarNote": "esitama — подавать (заявление, декларацию).",
+          "glossary": {},
+          "track": "/audio/tts/tt02/tt02-d1-01.mp3",
+          "start": 0.0,
+          "end": 6.56
+        },
+        {
+          "id": "tt02-d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Veel mitte, aga kontrollisin juba üle, kui palju tulumaksu mulle tagasi makstakse.",
+          "ru": "Ещё нет, но я уже проверил, сколько подоходного налога мне вернут.",
+          "grammarNote": "makstakse — безличная форма настоящего времени (umbisikuline tegumood).",
+          "glossary": {},
+          "track": "/audio/tts/tt02/tt02-d1-02.mp3",
+          "start": 0.0,
+          "end": 4.86
+        },
+        {
+          "id": "tt02-d1-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Suurepärane! Kui sa igal kuul kasvõi kümnendiku sissetulekust kõrvale paned, tekib kiiresti meelerahufond.",
+          "ru": "Отлично! Если каждый месяц откладывать хотя бы десятую часть дохода, быстро появится подушка безопасности.",
+          "grammarNote": "kõrvale panema — откладывать (деньги).",
+          "glossary": {},
+          "track": "/audio/tts/tt02/tt02-d1-03.mp3",
+          "start": 0.0,
+          "end": 7.81
+        },
+        {
+          "id": "tt02-d1-04",
+          "speaker": "martin",
+          "emotion": "serious",
+          "et": "Ära unusta ka inflatsiooni: arvelduskontol seisev raha kaotab aastaga ostujõudu.",
+          "ru": "Не забывай и про инфляцию: деньги, лежащие на расчётном счёте, за год теряют покупательную способность.",
+          "grammarNote": "seisev — действительное причастие настоящего времени на -v («стоящий/лежащий»).",
+          "glossary": {},
+          "track": "/audio/tts/tt02/tt02-d1-04.mp3",
+          "start": 0.0,
+          "end": 5.8
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Laen ja intress · Кредит и проценты",
+      "setting": "Разговор о банковском кредите, Euribor и разумном риске.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "tt02-d2-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Enne kodulaenu võtmist võrdle kindlasti intressimäärasid ja lepingutasusid mitmes pangas.",
+          "ru": "Перед тем как брать ипотеку, обязательно сравни процентные ставки и комиссии за договор в нескольких банках.",
+          "grammarNote": "enne + -mist (перед тем как сделать что-то).",
+          "glossary": {},
+          "track": "/audio/tts/tt02/tt02-d2-01.mp3",
+          "start": 0.0,
+          "end": 6.19
+        },
+        {
+          "id": "tt02-d2-02",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Just, ja investeerida tasub ainult seda raha, mille kaotamine ei riku sinu igapäevast elu.",
+          "ru": "Именно, а инвестировать стоит только те деньги, потеря которых не испортит твою повседневную жизнь.",
+          "grammarNote": "tasub + -da (стоит сделать что-то).",
+          "glossary": {},
+          "track": "/audio/tts/tt02/tt02-d2-02.mp3",
+          "start": 0.0,
+          "end": 6.92
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Конструкция enne + -mist и pärast + -mist",
+      "summary": "Чтобы сказать «до/после какого-либо действия», используется отглагольное существительное на -mine в osastav (-mist).",
+      "examples": [
+        {
+          "et": "Enne lepingu allkirjastamist loe see läbi.",
+          "ru": "Перед подписанием договора прочитай его."
+        },
+        {
+          "et": "Pärast maksmist saad kviitungi.",
+          "ru": "После оплаты получишь квитанцию."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Причастие на -v (seisev, kasvav)",
+      "summary": "От основы глагола образуется определение «делающий»: kasvama → kasvav (растущий), seisma → seisev (стоящий).",
+      "examples": [
+        {
+          "et": "kasvav tulu",
+          "ru": "растущий доход"
+        },
+        {
+          "et": "kontol seisev raha",
+          "ru": "деньги, лежащие на счёте"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Финансовое управление глаголов",
+      "summary": "säästma milleks (копить на что), investeerima millesse (инвестировать во что), maksma millega (платить чем).",
+      "examples": [
+        {
+          "et": "Ma investeerin indeksifondidesse.",
+          "ru": "Я инвестирую в индексные фонды."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Дополни фразу: Ma investeerin ___ .",
+      "options": [
+        "aktsiatesse",
+        "aktsiatest",
+        "aktsiatega",
+        "aktsiate"
+      ],
+      "answer": "aktsiatesse",
+      "hint": "investeerima + sisseütlev (-sse)."
+    },
+    {
+      "id": "ex2",
+      "kind": "type",
+      "prompt": "Переведи «подоходный налог»:",
+      "answer": "tulumaks",
+      "hint": "tulu + maks"
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Что означает «kõrvale panema» в финансовом контексте?",
+      "options": [
+        "Откладывать деньги",
+        "Тратить всё сразу",
+        "Брать в долг",
+        "Менять валюту"
+      ],
+      "answer": "Откладывать деньги"
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Выбери правильную форму: Enne laenu ___ võrdle panku.",
+      "options": [
+        "võtmist",
+        "võtmine",
+        "võtta",
+        "võttes"
+      ],
+      "answer": "võtmist",
+      "hint": "enne + osastav (-mist)."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Как по-эстонски «покупательная способность»?",
+      "options": [
+        "ostujõud",
+        "ostukorv",
+        "ostutšekk",
+        "ostuhind"
+      ],
+      "answer": "ostujõud"
+    }
+  ],
+  "boss": {
+    "name": "Аудитор Торнимяэ",
+    "title": "Экзамен финансовой грамотности",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Как сказать «подать декларацию»?",
+        "options": [
+          "deklaratsiooni esitama",
+          "deklaratsiooni küsima",
+          "deklaratsiooni ostma",
+          "deklaratsiooni jätma"
+        ],
+        "answer": "deklaratsiooni esitama"
+      },
+      {
+        "id": "b2",
+        "kind": "type",
+        "prompt": "Напиши по-эстонски «процентная ставка»:",
+        "answer": "intressimäär"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Выбери причастие «растущая прибыль»:",
+        "options": [
+          "kasvav kasum",
+          "kasvanud kasum",
+          "kasvatud kasum",
+          "kasvada kasum"
+        ],
+        "answer": "kasvav kasum"
+      },
+      {
+        "id": "b4",
+        "kind": "choice",
+        "prompt": "Что такое «meelerahufond»?",
+        "options": [
+          "Финансовая подушка безопасности",
+          "Пенсионный налог",
+          "Штраф за просрочку",
+          "Кредитная карта"
+        ],
+        "answer": "Финансовая подушка безопасности"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt02-v01",
+      "lesson": 2,
+      "et": "tuludeklaratsioon",
+      "forms": "tuludeklaratsioon · tuludeklaratsiooni · tuludeklaratsiooni",
+      "ru": "налоговая декларация",
+      "en": "tax return",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v02",
+      "lesson": 2,
+      "et": "tulumaks",
+      "forms": "tulumaks · tulumaksu · tulumaksu",
+      "ru": "подоходный налог",
+      "en": "income tax",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v03",
+      "lesson": 2,
+      "et": "sissetulek",
+      "forms": "sissetulek · sissetuleku · sissetulekut",
+      "ru": "доход",
+      "en": "income",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v04",
+      "lesson": 2,
+      "et": "väljaminek",
+      "forms": "väljaminek · väljamineku · väljaminekut",
+      "ru": "расход",
+      "en": "expense",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v05",
+      "lesson": 2,
+      "et": "eelarve",
+      "forms": "eelarve · eelarve · eelarvet",
+      "ru": "бюджет",
+      "en": "budget",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v06",
+      "lesson": 2,
+      "et": "säästma",
+      "forms": "säästma · säästa · säästab",
+      "ru": "копить, экономить",
+      "en": "to save (money)",
+      "pos": "verb"
+    },
+    {
+      "id": "tt02-v07",
+      "lesson": 2,
+      "et": "kõrvale panema",
+      "forms": "kõrvale panema · kõrvale panna · paneb kõrvale",
+      "ru": "откладывать",
+      "en": "to set aside",
+      "pos": "verb"
+    },
+    {
+      "id": "tt02-v08",
+      "lesson": 2,
+      "et": "meelerahufond",
+      "forms": "meelerahufond · meelerahufondi · meelerahufondi",
+      "ru": "подушка безопасности",
+      "en": "emergency fund",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v09",
+      "lesson": 2,
+      "et": "arvelduskonto",
+      "forms": "arvelduskonto · arvelduskonto · arvelduskontot",
+      "ru": "расчётный счёт",
+      "en": "checking account",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v10",
+      "lesson": 2,
+      "et": "ostujõud",
+      "forms": "ostujõud · ostujõu · ostujõudu",
+      "ru": "покупательная способность",
+      "en": "purchasing power",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v11",
+      "lesson": 2,
+      "et": "kodulaen",
+      "forms": "kodulaen · kodulaenu · kodulaenu",
+      "ru": "ипотека",
+      "en": "mortgage",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v12",
+      "lesson": 2,
+      "et": "intressimäär",
+      "forms": "intressimäär · intressimäära · intressimäära",
+      "ru": "процентная ставка",
+      "en": "interest rate",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v13",
+      "lesson": 2,
+      "et": "lepingutasu",
+      "forms": "lepingutasu · lepingutasu · lepingutasu",
+      "ru": "комиссия за договор",
+      "en": "contract fee",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v14",
+      "lesson": 2,
+      "et": "aktsia",
+      "forms": "aktsia · aktsia · aktsiat",
+      "ru": "акция",
+      "en": "stock / share",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v15",
+      "lesson": 2,
+      "et": "kasum",
+      "forms": "kasum · kasumi · kasumit",
+      "ru": "прибыль",
+      "en": "profit",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v16",
+      "lesson": 2,
+      "et": "kahjum",
+      "forms": "kahjum · kahjumi · kahjumit",
+      "ru": "убыток",
+      "en": "loss",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v17",
+      "lesson": 2,
+      "et": "esitama",
+      "forms": "esitama · esitada · esitab",
+      "ru": "подавать, представлять",
+      "en": "to submit",
+      "pos": "verb"
+    },
+    {
+      "id": "tt02-v18",
+      "lesson": 2,
+      "et": "kviitung",
+      "forms": "kviitung · kviitungi · kviitungit",
+      "ru": "квитанция, чек",
+      "en": "receipt",
+      "pos": "noun"
+    }
+  ]
+}

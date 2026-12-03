@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "id": "tt06-keha-ja-vaim",
+  "sourceBook": "course-b2",
+  "lessonNumber": 6,
+  "title": "Keha ja vaim",
+  "subtitle": "Акт VI · Глава VI (B1/B2): здоровье, выгорание, сон, привычки и повелительное наклонение",
+  "location": "Таллин · Спортивный клуб и клиника в центре",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+    "cover": "/assets/ui/covers/tt06.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Läbipõlemise ennetamine · Профилактика выгорания",
+      "setting": "Разговор с Mare о балансе работы и отдыха, качестве сна и отказе от вредных привычек.",
+      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "lines": [
+        {
+          "id": "tt06-d1-01",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Kuula oma keha! Kui uni on katkendlik ja keskendumine kaob, on see selge märk ülekoormusest.",
+          "ru": "Слушай своё тело! Если сон прерывистый и концентрация пропадает, это явный признак перегрузки.",
+          "grammarNote": "kuula! — повелительное наклонение 2 л. ед. ч. (основа настоящего времени без -b).",
+          "glossary": {},
+          "track": "/audio/tts/tt06/tt06-d1-01.mp3",
+          "start": 0.0,
+          "end": 7.21
+        },
+        {
+          "id": "tt06-d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Olen märganud, et hilisõhtune ekraaniaeg ja kofeiin rikuvad mu unekvaliteedi täiesti ära.",
+          "ru": "Я заметил, что экранное время поздно вечером и кофеин полностью портят качество моего сна.",
+          "grammarNote": "ära rikkuma — испортить (составной глагол).",
+          "glossary": {},
+          "track": "/audio/tts/tt06/tt06-d1-02.mp3",
+          "start": 0.0,
+          "end": 6.01
+        },
+        {
+          "id": "tt06-d1-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Tee endale lihtne reegel: pane telefon tund enne magamaminekut käest ja mine värske õhu kätte jalutama.",
+          "ru": "Сделай себе простое правило: отложи телефон за час до сна и выйди прогуляться на свежий воздух.",
+          "grammarNote": "tee! / pane! / mine! — цепочка советов в повелительном наклонении.",
+          "glossary": {},
+          "track": "/audio/tts/tt06/tt06-d1-03.mp3",
+          "start": 0.0,
+          "end": 6.61
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Tervislikud harjumused · Полезные привычки",
+      "setting": "Jüri делится опытом, как удерживать энергию в тёмную эстонскую зиму.",
+      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "lines": [
+        {
+          "id": "tt06-d2-01",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Ärge unustage talvel D-vitamiini võtta ja korrapäraselt liikuda — see hoiab vaimu erksana.",
+          "ru": "Не забывайте зимой принимать витамин D и регулярно двигаться — это держит ум бодрым.",
+          "grammarNote": "ärge unustage! — отрицательный императив мн. ч. / вежливое «вы».",
+          "glossary": {},
+          "track": "/audio/tts/tt06/tt06-d2-01.mp3",
+          "start": 0.0,
+          "end": 6.74
+        },
+        {
+          "id": "tt06-d2-02",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Jätan meelde! Väikesed igapäevased sammud toimivad palju paremini kui järsud keelud.",
+          "ru": "Запомню! Маленькие ежедневные шаги работают намного лучше, чем резкие запреты.",
+          "grammarNote": "meelde jätma — запоминать.",
+          "glossary": {},
+          "track": "/audio/tts/tt06/tt06-d2-02.mp3",
+          "start": 0.0,
+          "end": 6.56
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Повелительное наклонение (käskiv kõneviis)",
+      "summary": "Ты: основа без -b (kuula!, tee!, mine!). Вы: da-основа + -ge/-ke (kuulake!, tehke!, minge!). Отрицание: ära + основа (ära unusta!), ärge + -ge/-ke (ärge unustage!).",
+      "examples": [
+        {
+          "et": "Puhka korralikult!",
+          "ru": "Отдохни как следует!"
+        },
+        {
+          "et": "Ärge töötage öösel!",
+          "ru": "Не работайте ночью!"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Превратительный падеж -ks и состояние -na (olev)",
+      "summary": "Окончание -na обозначает состояние («в качестве / будучи»): hoiab vaimu erksana (держит ум бодрым).",
+      "examples": [
+        {
+          "et": "Tahan püsida tervena.",
+          "ru": "Я хочу оставаться здоровым."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Конструкции совета: soovitan + -da / tasub + -da / tuleks + -da",
+      "summary": "Мягкие советы на B1/B2 вместо прямых приказов.",
+      "examples": [
+        {
+          "et": "Sul tuleks rohkem magada.",
+          "ru": "Тебе следовало бы больше спать."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Вежливый запрет («Не забывайте!»): ___ D-vitamiini võtta!",
+      "options": [
+        "Ärge unustage",
+        "Ära unusta",
+        "Ei unustage",
+        "Ärge unusta"
+      ],
+      "answer": "Ärge unustage"
+    },
+    {
+      "id": "ex2",
+      "kind": "type",
+      "prompt": "Переведи «выгорание» на эстонский:",
+      "answer": "läbipõlemine"
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Выбери падеж состояния (-na): Liikumine hoiab vaimu ___ .",
+      "options": [
+        "erksana",
+        "erksaks",
+        "erksas",
+        "erksat"
+      ],
+      "answer": "erksana"
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Что означает «meelde jätma»?",
+      "options": [
+        "Запомнить",
+        "Забыть",
+        "Подумать",
+        "Напомнить"
+      ],
+      "answer": "Запомнить"
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Образуй форму «Вы» (käskiv) от minema (minna):",
+      "options": [
+        "Minge!",
+        "Minege!",
+        "Mina!",
+        "Minna!"
+      ],
+      "answer": "Minge!"
+    }
+  ],
+  "boss": {
+    "name": "Хранитель Сна",
+    "title": "Испытание баланса и императива",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Форма «Вы» от tegema (teha): ___ iga päev väike paus!",
+        "options": [
+          "Tehke",
+          "Tegege",
+          "Tee",
+          "Tegema"
+        ],
+        "answer": "Tehke"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Мягкий совет: Sul ___ õhtul rahuneda.",
+        "options": [
+          "tuleks",
+          "tuleb",
+          "tuli",
+          "tulnud"
+        ],
+        "answer": "tuleks"
+      },
+      {
+        "id": "b3",
+        "kind": "type",
+        "prompt": "Напиши по-эстонски «привычка»:",
+        "answer": "harjumus"
+      },
+      {
+        "id": "b4",
+        "kind": "choice",
+        "prompt": "Переведи «ülekoormus»:",
+        "options": [
+          "Перегрузка",
+          "Простуда",
+          "Отдых",
+          "Прививка"
+        ],
+        "answer": "Перегрузка"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt06-v01",
+      "lesson": 6,
+      "et": "läbipõlemine",
+      "forms": "läbipõlemine · läbipõlemise · läbipõlemist",
+      "ru": "выгорание",
+      "en": "burnout",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v02",
+      "lesson": 6,
+      "et": "ülekoormus",
+      "forms": "ülekoormus · ülekoormuse · ülekoormust",
+      "ru": "перегрузка",
+      "en": "overload",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v03",
+      "lesson": 6,
+      "et": "unekvaliteet",
+      "forms": "unekvaliteet · unekvaliteedi · unekvaliteeti",
+      "ru": "качество сна",
+      "en": "sleep quality",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v04",
+      "lesson": 6,
+      "et": "katkendlik",
+      "forms": "katkendlik · katkendliku · katkendlikku",
+      "ru": "прерывистый",
+      "en": "interrupted",
+      "pos": "adj"
+    },
+    {
+      "id": "tt06-v05",
+      "lesson": 6,
+      "et": "keskendumine",
+      "forms": "keskendumine · keskendumise · keskendumist",
+      "ru": "концентрация",
+      "en": "focus / concentration",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v06",
+      "lesson": 6,
+      "et": "harjumus",
+      "forms": "harjumus · harjumuse · harjumust",
+      "ru": "привычка",
+      "en": "habit",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v07",
+      "lesson": 6,
+      "et": "tasakaal",
+      "forms": "tasakaal · tasakaalu · tasakaalu",
+      "ru": "баланс, равновесие",
+      "en": "balance",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v08",
+      "lesson": 6,
+      "et": "ennetama",
+      "forms": "ennetama · ennetada · ennetab",
+      "ru": "предотвращать",
+      "en": "to prevent",
+      "pos": "verb"
+    },
+    {
+      "id": "tt06-v09",
+      "lesson": 6,
+      "et": "puhkama",
+      "forms": "puhkama · puhata · puhkab",
+      "ru": "отдыхать",
+      "en": "to rest",
+      "pos": "verb"
+    },
+    {
+      "id": "tt06-v10",
+      "lesson": 6,
+      "et": "liikuma",
+      "forms": "liikuma · liikuda · liigub",
+      "ru": "двигаться",
+      "en": "to move",
+      "pos": "verb"
+    },
+    {
+      "id": "tt06-v11",
+      "lesson": 6,
+      "et": "erksas",
+      "forms": "ergas · erksa · erksat",
+      "ru": "бодрый, ясный",
+      "en": "alert / lively",
+      "pos": "adj"
+    },
+    {
+      "id": "tt06-v12",
+      "lesson": 6,
+      "et": "vaim",
+      "forms": "vaim · vaimu · vaimu",
+      "ru": "дух, разум",
+      "en": "mind / spirit",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v13",
+      "lesson": 6,
+      "et": "keha",
+      "forms": "keha · keha · keha",
+      "ru": "тело",
+      "en": "body",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v14",
+      "lesson": 6,
+      "et": "korrapäraselt",
+      "forms": "korrapäraselt",
+      "ru": "регулярно",
+      "en": "regularly",
+      "pos": "adv"
+    },
+    {
+      "id": "tt06-v15",
+      "lesson": 6,
+      "et": "meelde jätma",
+      "forms": "meelde jätma · meelde jätta · jätab meelde",
+      "ru": "запоминать",
+      "en": "to memorize",
+      "pos": "verb"
+    },
+    {
+      "id": "tt06-v16",
+      "lesson": 6,
+      "et": "keeld",
+      "forms": "keeld · keelu · keeldu",
+      "ru": "запрет",
+      "en": "ban / prohibition",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v17",
+      "lesson": 6,
+      "et": "rahunema",
+      "forms": "rahunema · rahuneda · rahuneb",
+      "ru": "успокаиваться",
+      "en": "to calm down",
+      "pos": "verb"
+    },
+    {
+      "id": "tt06-v18",
+      "lesson": 6,
+      "et": "toimima",
+      "forms": "toimima · toimida · toimib",
+      "ru": "действовать, работать",
+      "en": "to work / function",
+      "pos": "verb"
+    }
+  ]
+}

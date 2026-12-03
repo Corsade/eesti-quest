@@ -78,8 +78,8 @@
           "emotion": "happy",
           "et": "Tere päevast, kas ma saan teid aidata?",
           "ru": "Добрый день, могу я вам помочь?",
-          "start": 19.19,
-          "end": 21.87,
+          "start": 19.49,
+          "end": 21.73,
           "grammarNote": "teid = вас (osastav от teie).",
           "glossary": {
             "aidata": "помочь"
@@ -91,8 +91,8 @@
           "emotion": "neutral",
           "et": "Jaa, ma soovin osta tänavakingi. Ma kannan numbrit 38.",
           "ru": "Да, я хочу купить уличные туфли. Я ношу 38-й размер.",
-          "start": 21.87,
-          "end": 26.07,
+          "start": 21.99,
+          "end": 28.67,
           "grammarNote": "kandma -> ma kannan (носить одежду/размер).",
           "glossary": {
             "tänavakingi": "уличные туфли",
@@ -105,8 +105,8 @@
           "emotion": "happy",
           "et": "Siin on tumedamad ja seal heledamad. Palun proovige jalga! Kas on parajad?",
           "ru": "Здесь потемнее, а там посветлее. Примерьте, пожалуйста! Они впору?",
-          "start": 44.87,
-          "end": 47.87,
+          "start": 37.47,
+          "end": 47.67,
           "grammarNote": "paras (мн.ч. parajad) = «впору, подходящего размера».",
           "glossary": {
             "tumedamad": "темнее",
@@ -120,8 +120,8 @@
           "emotion": "thinking",
           "et": "Ei, need on natuke kitsad. Kas teil suuremat numbrit on?",
           "ru": "Нет, они немного узкие. У вас есть размер побольше?",
-          "start": 47.87,
-          "end": 54.87,
+          "start": 48.17,
+          "end": 54.95,
           "grammarNote": "kitsas (узкий) <-> lai (широкий); suurem -> suuremat (osastav).",
           "glossary": {
             "kitsad": "узкие",
@@ -134,8 +134,8 @@
           "emotion": "happy",
           "et": "Jaa, oodake üks hetk, kohe toon! Proovige palun neid! Hind on 870 krooni.",
           "ru": "Да, подождите минутку, сейчас принесу! Примерьте эти! Цена 870 крон (~55 евро сегодня).",
-          "start": 54.87,
-          "end": 57.87,
+          "start": 55.37,
+          "end": 67.39,
           "grammarNote": "Машина времени 90-х: 870 крон -> сегодня ~55 eurot.",
           "glossary": {
             "oodake": "подождите",
@@ -156,8 +156,8 @@
           "emotion": "happy",
           "et": "Millist mantlit te soovite, pikka või lühikest, heledat või tumedat?",
           "ru": "Какое пальто вы желаете — длинное или короткое, светлое или тёмное?",
-          "start": 83.38,
-          "end": 86.38,
+          "start": 83.12,
+          "end": 87.96,
           "grammarNote": "Антонимы в osastav: pikka / lühikest, heledat / tumedat.",
           "glossary": {
             "pikka": "длинное",
@@ -170,8 +170,8 @@
           "emotion": "thinking",
           "et": "Heledat ja pikka. Ma arvan, et see beež on liiga lai.",
           "ru": "Светлое и длинное. Я думаю, это бежевое слишком широкое.",
-          "start": 103.38,
-          "end": 106.38,
+          "start": 102.2,
+          "end": 106.3,
           "grammarNote": "liiga = «слишком» (liiga suur, liiga lai, liiga kitsas).",
           "glossary": {
             "beež": "бежевый",
@@ -185,8 +185,8 @@
           "emotion": "happy",
           "et": "Aga valge on number väiksem. Proovige seda selga!",
           "ru": "А белое на размер меньше. Примерьте его!",
-          "start": 109.38,
-          "end": 112.38,
+          "start": 109.6,
+          "end": 114.66,
           "grammarNote": "selga proovima = примерять (верхнюю одежду).",
           "glossary": {
             "väiksem": "меньше",
@@ -199,8 +199,8 @@
           "emotion": "happy",
           "et": "See on küll kena ja täiesti paras! Ja sobib suurepäraselt!",
           "ru": "Оно очень симпатичное и идеально впору! И прекрасно подходит!",
-          "start": 114.38,
-          "end": 117.38,
+          "start": 113.88,
+          "end": 119.7,
           "grammarNote": "täiesti paras = абсолютно впору.",
           "glossary": {
             "kena": "симпатичный",

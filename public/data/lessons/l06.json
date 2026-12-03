@@ -78,8 +78,8 @@
           "emotion": "happy",
           "et": "Kuidas sa hommikul tööle lähed?",
           "ru": "Как ты утром добираешься на работу?",
-          "start": 22.84,
-          "end": 25.16,
+          "start": 22.92,
+          "end": 24.96,
           "grammarNote": "hommikul = утром, tööle = на работу.",
           "glossary": {
             "hommikul": "утром",
@@ -92,8 +92,8 @@
           "emotion": "neutral",
           "et": "Tavaliselt jala, aga kui mul on kiire, siis sõidan bussi või trammiga.",
           "ru": "Обычно пешком, но если я тороплюсь, то еду на автобусе или трамвае.",
-          "start": 26.68,
-          "end": 30.88,
+          "start": 25.3,
+          "end": 30.56,
           "grammarNote": "jala = jalgsi («пешком»). При однородных словах окончание -ga ставится у последнего: bussi või trammiga.",
           "glossary": {
             "tavaliselt": "обычно",
@@ -108,8 +108,8 @@
           "emotion": "thinking",
           "et": "Aga õhtul koju?",
           "ru": "А вечером домой?",
-          "start": 30.88,
-          "end": 32.92,
+          "start": 31.1,
+          "end": 32.54,
           "grammarNote": null,
           "glossary": {
             "õhtul": "вечером",
@@ -123,7 +123,7 @@
           "et": "Koju lähen ma alati jalgsi.",
           "ru": "Домой я всегда иду пешком.",
           "start": 32.92,
-          "end": 36.12,
+          "end": 35.76,
           "grammarNote": "jalgsi = jala. Обрати внимание на обратный порядок слов после «Koju»: lähen ma.",
           "glossary": {
             "alati": "всегда",
@@ -144,8 +144,8 @@
           "emotion": "happy",
           "et": "Millal sul puhkus on?",
           "ru": "Когда у тебя отпуск?",
-          "start": 38.84,
-          "end": 44.42,
+          "start": 42.59,
+          "end": 44.2,
           "grammarNote": "puhkus — «отпуск, отдых».",
           "glossary": {
             "millal": "когда",
@@ -158,8 +158,8 @@
           "emotion": "happy",
           "et": "Juulis.",
           "ru": "В июле.",
-          "start": 44.42,
-          "end": 45.7,
+          "start": 44.72,
+          "end": 45.48,
           "grammarNote": "Месяцы на вопрос Millal? берут окончание -s: jaanuaris, juulis, oktoobris.",
           "glossary": {
             "juulis": "в июле"
@@ -171,8 +171,8 @@
           "emotion": "neutral",
           "et": "Kuhu sa siis sõidad? Ja kellega sa sõidad?",
           "ru": "Куда ты тогда поедешь? И с кем ты поедешь?",
-          "start": 49.06,
-          "end": 51.46,
+          "start": 45.72,
+          "end": 51.18,
           "grammarNote": "kellega? = «с кем?», millega? = «на чём / чем?».",
           "glossary": {
             "kellega": "с кем",
@@ -185,8 +185,8 @@
           "emotion": "happy",
           "et": "Prantsusmaale. Oma sõbraga.",
           "ru": "Во Францию. Со своим другом.",
-          "start": 51.46,
-          "end": 53.02,
+          "start": 50.18,
+          "end": 52.68,
           "grammarNote": "sõber -> omastav sõbra + -ga = sõbraga.",
           "glossary": {
             "Prantsusmaale": "во Францию",
@@ -199,8 +199,8 @@
           "emotion": "happy",
           "et": "Ma sõidan puhkusele Norrasse. Nüüd lähen Põhja-Norrasse.",
           "ru": "Я еду в отпуск в Норвегию. Теперь поеду в Северную Норвегию.",
-          "start": 56.82,
-          "end": 61.62,
+          "start": 58.06,
+          "end": 63.84,
           "grammarNote": "puhkusele = «в отпуск» (-le).",
           "glossary": {
             "puhkusele": "в отпуск",
@@ -213,13 +213,14 @@
           "emotion": "happy",
           "et": "Oi, kui tore! Soovin sulle head reisi!",
           "ru": "Ой, как здорово! Желаю тебе хорошей поездки!",
-          "start": 70.18,
-          "end": 72.34,
+          "start": 0.0,
+          "end": 4.31,
           "grammarNote": "soovima + osastav: head reisi! palju õnne!",
           "glossary": {
             "tore": "здорово, славно",
             "head reisi": "хорошей поездки"
-          }
+          },
+          "track": "/audio/tts/l06/l06-d2-06.mp3"
         }
       ]
     }

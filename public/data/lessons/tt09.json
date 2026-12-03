@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "id": "tt09-loodus-ja-varad",
+  "sourceBook": "course-b2",
+  "lessonNumber": 9,
+  "title": "Loodus ja varad",
+  "subtitle": "Акт VI · Глава IX (B1/B2): болота Лахемаа, энергетика, экология и фразовые глаголы (ühendtegusõnad)",
+  "location": "Лахемаа · Болото Виру и побережье Балтики",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/season_autumn_lahemaa.png",
+    "cover": "/assets/ui/covers/tt09.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Viru raba laudteel · На деревянном настиле болота Виру",
+      "setting": "Осень в Лахемаа. Mare и игрок идут по тропе через болото Виру, обсуждая природу и зелёную энергетику.",
+      "background": "/assets/bg/season_autumn_lahemaa.png",
+      "lines": [
+        {
+          "id": "tt09-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Vaata, kui selgelt peegeldub taevas rabalaugastes! Eesti metsad ja rabad on meie suurim loodusvara.",
+          "ru": "Посмотри, как чётко отражается небо в болотных озёрцах! Эстонские леса и болота — наше главное природное богатство.",
+          "grammarNote": "loodusvara — природный ресурс / богатство.",
+          "glossary": {},
+          "track": "/audio/tts/tt09/tt09-d1-01.mp3",
+          "start": 0.0,
+          "end": 7.16
+        },
+        {
+          "id": "tt09-d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Samas arutatakse palju selle üle, kuidas tasakaalustada metsaraie, taastuvenergia ja looduskaitse.",
+          "ru": "При этом много обсуждают, как сбалансировать вырубку леса, возобновляемую энергетику и охрану природы.",
+          "grammarNote": "arutatakse mille üle — обсуждают что-то (безличный залог).",
+          "glossary": {},
+          "track": "/audio/tts/tt09/tt09-d1-02.mp3",
+          "start": 0.0,
+          "end": 6.61
+        },
+        {
+          "id": "tt09-d1-03",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Tuulepargid ja päikesepaneelid aitavad elektritootmist mitmekesistada, kuid võrgu stabiilsus nõuab ka salvestust.",
+          "ru": "Ветропарки и солнечные панели помогают диверсифицировать производство энергии, но стабильность сети требует и накопителей.",
+          "grammarNote": "salvestus — накопление / хранение (энергии).",
+          "glossary": {},
+          "track": "/audio/tts/tt09/tt09-d1-03.mp3",
+          "start": 0.0,
+          "end": 8.33
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Kestlik eluviis · Осознанное потребление",
+      "setting": "Разговор о сортировке отходов и бережном отношении к природе.",
+      "background": "/assets/bg/season_autumn_lahemaa.png",
+      "lines": [
+        {
+          "id": "tt09-d2-01",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Looduses kehtib lihtne põhimõte: kõik, mille metsa kaasa võtad, too ka tagasi ja vii sorteerimispunkti.",
+          "ru": "На природе действует простой принцип: всё, что берёшь с собой в лес, забери обратно и отнеси в пункт сортировки.",
+          "grammarNote": "kaasa võtma / tagasi tooma — фразовые глаголы направления.",
+          "glossary": {},
+          "track": "/audio/tts/tt09/tt09-d2-01.mp3",
+          "start": 0.0,
+          "end": 6.87
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Фразовые глаголы (ühendtegusõnad) в эстонском",
+      "summary": "Глагол + наречие меняют смысл и разделяются в главном предложении: kaasa võtma → ma võtan kaasa; välja lülitama → ma lülitan välja; läbi saama → me saame hästi läbi.",
+      "examples": [
+        {
+          "et": "Lülita tuli toast lahkudes välja!",
+          "ru": "Выключи свет, выходя из комнаты!"
+        },
+        {
+          "et": "Võta vihmavari kaasa.",
+          "ru": "Возьми зонт с собой."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Придаточное с selle üle / sellest",
+      "summary": "arutama selle üle, kuidas... (обсуждать то, как...), muretsema selle pärast, et... (беспокоиться о том, что...).",
+      "examples": [
+        {
+          "et": "Me arutame selle üle, kuidas säästa elektrit.",
+          "ru": "Мы обсуждаем, как экономить электричество."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Сложные слова экологии и энергетики",
+      "summary": "taastuvenergia (возобновляемая энергия), looduskaitse (охрана природы), jäätmete sorteerimine (сортировка отходов).",
+      "examples": [
+        {
+          "et": "Eesti arendab taastuvenergiat.",
+          "ru": "Эстония развивает возобновляемую энергетику."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Дополни фразовый глагол («выключи свет»): Palun lülita tuli ___ !",
+      "options": [
+        "välja",
+        "sisse",
+        "alla",
+        "ette"
+      ],
+      "answer": "välja"
+    },
+    {
+      "id": "ex2",
+      "kind": "type",
+      "prompt": "Переведи «возобновляемая энергия»:",
+      "answer": "taastuvenergia"
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Что означает «raba» в эстонской географии?",
+      "options": [
+        "Верховое болото",
+        "Горный перевал",
+        "Пустыня",
+        "Водопад"
+      ],
+      "answer": "Верховое болото"
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Выбери послелог: Eksperdid arutavad ___ , kuidas hinda langetada.",
+      "options": [
+        "selle üle",
+        "sellest üle",
+        "sellele üle",
+        "selles üle"
+      ],
+      "answer": "selle üle"
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Что означает «hästi läbi saama»?",
+      "options": [
+        "Хорошо ладить",
+        "Быстро бегать",
+        "Далеко уехать",
+        "Рано встать"
+      ],
+      "answer": "Хорошо ладить"
+    }
+  ],
+  "boss": {
+    "name": "Дух Болота Виру",
+    "title": "Испытание фразовых глаголов",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Выбери частицу («возьми с собой»): Võta kaart ___ !",
+        "options": [
+          "kaasa",
+          "vastu",
+          "läbi",
+          "kinni"
+        ],
+        "answer": "kaasa"
+      },
+      {
+        "id": "b2",
+        "kind": "type",
+        "prompt": "Напиши по-эстонски «охрана природы»:",
+        "answer": "looduskaitse"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Что означает «tuulepark»?",
+        "options": [
+          "Ветряная электростанция",
+          "Парк аттракционов",
+          "Заповедник",
+          "Парусный клуб"
+        ],
+        "answer": "Ветряная электростанция"
+      },
+      {
+        "id": "b4",
+        "kind": "choice",
+        "prompt": "Дополни: Me saame kolleegidega suurepäraselt ___ .",
+        "options": [
+          "läbi",
+          "välja",
+          "juurde",
+          "peale"
+        ],
+        "answer": "läbi"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt09-v01",
+      "lesson": 9,
+      "et": "raba",
+      "forms": "raba · raba · raba",
+      "ru": "верховое болото",
+      "en": "bog / peatland",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v02",
+      "lesson": 9,
+      "et": "laudtee",
+      "forms": "laudtee · laudtee · laudteed",
+      "ru": "деревянный настил / тропа",
+      "en": "boardwalk",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v03",
+      "lesson": 9,
+      "et": "loodusvara",
+      "forms": "loodusvara · loodusvara · loodusvara",
+      "ru": "природный ресурс",
+      "en": "natural resource",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v04",
+      "lesson": 9,
+      "et": "looduskaitse",
+      "forms": "looduskaitse · looduskaitse · looduskaitset",
+      "ru": "охрана природы",
+      "en": "nature conservation",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v05",
+      "lesson": 9,
+      "et": "taastuvenergia",
+      "forms": "taastuvenergia · taastuvenergia · taastuvenergiat",
+      "ru": "возобновляемая энергия",
+      "en": "renewable energy",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v06",
+      "lesson": 9,
+      "et": "tuulepark",
+      "forms": "tuulepark · tuulepargi · tuuleparki",
+      "ru": "ветропарк",
+      "en": "wind farm",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v07",
+      "lesson": 9,
+      "et": "päikesepaneel",
+      "forms": "päikesepaneel · päikesepaneeli · päikesepaneeli",
+      "ru": "солнечная панель",
+      "en": "solar panel",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v08",
+      "lesson": 9,
+      "et": "elektritootmine",
+      "forms": "elektritootmine · elektritootmise · elektritootmist",
+      "ru": "производство электроэнергии",
+      "en": "power generation",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v09",
+      "lesson": 9,
+      "et": "salvestus",
+      "forms": "salvestus · salvestuse · salvestust",
+      "ru": "накопление, хранение",
+      "en": "storage",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v10",
+      "lesson": 9,
+      "et": "jäätmed",
+      "forms": "jäätmed · jäätmete · jäätmeid",
+      "ru": "отходы",
+      "en": "waste",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v11",
+      "lesson": 9,
+      "et": "sorteerima",
+      "forms": "sorteerima · sorteerida · sorteerib",
+      "ru": "сортировать",
+      "en": "to sort",
+      "pos": "verb"
+    },
+    {
+      "id": "tt09-v12",
+      "lesson": 9,
+      "et": "kestlik",
+      "forms": "kestlik · kestliku · kestlikku",
+      "ru": "устойчивый (эко)",
+      "en": "sustainable",
+      "pos": "adj"
+    },
+    {
+      "id": "tt09-v13",
+      "lesson": 9,
+      "et": "peegelduma",
+      "forms": "peegelduma · peegelduda · peegeldub",
+      "ru": "отражаться",
+      "en": "to be reflected",
+      "pos": "verb"
+    },
+    {
+      "id": "tt09-v14",
+      "lesson": 9,
+      "et": "tasakaalustama",
+      "forms": "tasakaalustama · tasakaalustada · tasakaalustab",
+      "ru": "сбалансировать",
+      "en": "to balance",
+      "pos": "verb"
+    },
+    {
+      "id": "tt09-v15",
+      "lesson": 9,
+      "et": "välja lülitama",
+      "forms": "välja lülitama · välja lülitada · lülitab välja",
+      "ru": "выключать",
+      "en": "to turn off",
+      "pos": "verb"
+    },
+    {
+      "id": "tt09-v16",
+      "lesson": 9,
+      "et": "kaasa võtma",
+      "forms": "kaasa võtma · kaasa võtta · võtab kaasa",
+      "ru": "брать с собой",
+      "en": "to take along",
+      "pos": "verb"
+    },
+    {
+      "id": "tt09-v17",
+      "lesson": 9,
+      "et": "läbi saama",
+      "forms": "läbi saama · läbi saada · saab läbi",
+      "ru": "ладить",
+      "en": "to get along",
+      "pos": "verb"
+    },
+    {
+      "id": "tt09-v18",
+      "lesson": 9,
+      "et": "põhimõte",
+      "forms": "põhimõte · põhimõtte · põhimõtet",
+      "ru": "принцип",
+      "en": "principle",
+      "pos": "noun"
+    }
+  ]
+}

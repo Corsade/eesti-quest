@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "id": "tt01-too-ja-palk",
+  "sourceBook": "course-b2",
+  "lessonNumber": 1,
+  "title": "Töö ja palk",
+  "subtitle": "Акт VI · Глава I (B1/B2): карьера в IT, собеседование, налоги и трудные глаголы (uskuma, otsima, vastama)",
+  "location": "Таллин · Бизнес-квартал Ülemiste City",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_classroom_office.png",
+    "cover": "/assets/ui/covers/tt01.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Tööintervjuu Ülemiste Citys · Собеседование",
+      "setting": "Стеклянный офис в квартале Ülemiste City. Jüri проводит собеседование на позицию инженера.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "tt01-d1-01",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Tere tulemast vestlusele! Olen teie elulookirjelduse läbi lugenud ja mulle avaldas muljet teie kogemus.",
+          "ru": "Добро пожаловать на собеседование! Я прочитал ваше резюме, и ваш опыт произвёл на меня впечатление.",
+          "grammarNote": "avaldas muljet — произвёл впечатление (устойчивое выражение + аллатив mulle).",
+          "glossary": {},
+          "track": "/audio/tts/tt01/tt01-d1-01.mp3",
+          "start": 0.0,
+          "end": 7.76
+        },
+        {
+          "id": "tt01-d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Aitäh! Otsin praegu uut väljakutset, kus saaksin nii süsteeme arendada kui ka eesti keelt iga päev kasutada.",
+          "ru": "Спасибо! Сейчас я ищу новый вызов, где смог бы и развивать системы, и каждый день использовать эстонский.",
+          "grammarNote": "saaksin — условное наклонение (tingiv kõneviis) от saama.",
+          "glossary": {},
+          "track": "/audio/tts/tt01/tt01-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.21
+        },
+        {
+          "id": "tt01-d1-03",
+          "speaker": "juri",
+          "emotion": "serious",
+          "et": "Meie tiimis vastutab iga insener oma teenuste töökindluse eest. Millist palka te ootate?",
+          "ru": "В нашей команде каждый инженер отвечает за надёжность своих сервисов. Какую зарплату вы ожидаете?",
+          "grammarNote": "vastutama mille eest? — отвечать за что-либо (omastav + eest).",
+          "glossary": {},
+          "track": "/audio/tts/tt01/tt01-d1-03.mp3",
+          "start": 0.0,
+          "end": 6.84
+        },
+        {
+          "id": "tt01-d1-04",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Loodan, et katseaja järel vastab brutopalk turu keskmisele ning pakute ka koolitusvõimalusi.",
+          "ru": "Надеюсь, что после испытательного срока брутто-зарплата будет соответствовать средней по рынку, и вы предлагаете обучение.",
+          "grammarNote": "vastama millele? — соответствовать чему-либо (аллатив keskmisele).",
+          "glossary": {},
+          "track": "/audio/tts/tt01/tt01-d1-04.mp3",
+          "start": 0.0,
+          "end": 6.56
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Lepingu arutelu · Обсуждение контракта",
+      "setting": "После интервью Mare и Martin обсуждают условия трудового договора в кафе на первом этаже.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "tt01-d2-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Noh, kuidas läks? Kas nad lubasid sulle kaugtööd ja paindlikku tööaega?",
+          "ru": "Ну, как прошло? Они пообещали тебе удалённую работу и гибкий график?",
+          "grammarNote": "lubama kellele mida — обещать кому-то что-то.",
+          "glossary": {},
+          "track": "/audio/tts/tt01/tt01-d2-01.mp3",
+          "start": 0.0,
+          "end": 6.16
+        },
+        {
+          "id": "tt01-d2-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Kindlasti loe tööleping hoolikalt läbi: vaata üle puhkusepäevad, katseaeg ja konfidentsiaalsusklausel.",
+          "ru": "Обязательно внимательно прочитай трудовой договор: проверь дни отпуска, испытательный срок и пункт о конфиденциальности.",
+          "grammarNote": "läbi lugema / üle vaatama — составные глаголы (ühendtegusõnad).",
+          "glossary": {},
+          "track": "/audio/tts/tt01/tt01-d2-02.mp3",
+          "start": 0.0,
+          "end": 7.44
+        },
+        {
+          "id": "tt01-d2-03",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Eestis on seadusega ette nähtud vähemalt kakskümmend kaheksa kalendripäeva põhipuhkust aastas.",
+          "ru": "В Эстонии по закону предусмотрено минимум 28 календарных дней основного отпуска в год.",
+          "grammarNote": "on ette nähtud — безличный залог, прошедшее причастие от ette nägema.",
+          "glossary": {},
+          "track": "/audio/tts/tt01/tt01-d2-03.mp3",
+          "start": 0.0,
+          "end": 5.93
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Трудные глаголы управления (rektsioon)",
+      "summary": "Глаголы карьеры требуют точных падежей: vastutama mille eest (отвечать за), vastama millele (соответствовать/отвечать на), kandideerima kuhu (подаваться куда), otsima mida (искать что — osastav!).",
+      "examples": [
+        {
+          "et": "Ma kandideerin uuele ametikohale.",
+          "ru": "Я подаюсь на новую должность."
+        },
+        {
+          "et": "Ta vastutab serverite eest.",
+          "ru": "Он отвечает за серверы."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Условное наклонение в вежливых переговорах (-ks-)",
+      "summary": "На собеседовании и в деловой речи форма -ksin / -ksid / -ks смягчает просьбы и ожидания.",
+      "examples": [
+        {
+          "et": "Sooviksin teada täpsemat infot.",
+          "ru": "Я хотел бы узнать более точную информацию."
+        },
+        {
+          "et": "Kas saaksime kohtuda homme?",
+          "ru": "Могли бы мы встретиться завтра?"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Брутто, нетто и трудовой договор",
+      "summary": "Ключевые термины эстонского рынка труда: brutopalk, netopalk, katseaeg (4 месяца), tähtajatu tööleping (бессрочный договор).",
+      "examples": [
+        {
+          "et": "Katseaeg kestab neli kuud.",
+          "ru": "Испытательный срок длится четыре месяца."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Выбери правильный падеж: Insener vastutab süsteemi ___ .",
+      "options": [
+        "töökindluse eest",
+        "töökindlusest",
+        "töökindlusega",
+        "töökindlusele"
+      ],
+      "answer": "töökindluse eest",
+      "hint": "vastutama + omastav + eest."
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Как сказать «Я подаюсь на новую должность»?",
+      "options": [
+        "Ma kandideerin uuele ametikohale.",
+        "Ma kandideerin uue ametikoha.",
+        "Ma kandideerin uuest ametikohast.",
+        "Ma kandideerin uut ametikohta."
+      ],
+      "answer": "Ma kandideerin uuele ametikohale.",
+      "hint": "kandideerima + alaleütlev (-le)."
+    },
+    {
+      "id": "ex3",
+      "kind": "type",
+      "prompt": "Переведи на эстонский: «испытательный срок»",
+      "answer": "katseaeg",
+      "hint": "katse + aeg"
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Какой падеж требует глагол otsima (искать)? Otsin ___ .",
+      "options": [
+        "uut tööd",
+        "uus töö",
+        "uue töö",
+        "uuele tööle"
+      ],
+      "answer": "uut tööd",
+      "hint": "otsima всегда требует osastav (кого? что?)."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Что означает «tähtajatu tööleping»?",
+      "options": [
+        "Бессрочный трудовой договор",
+        "Срочный контракт на месяц",
+        "Договор аренды",
+        "Заявление об увольнении"
+      ],
+      "answer": "Бессрочный трудовой договор",
+      "hint": "tähtaeg = срок, -tu = без."
+    }
+  ],
+  "boss": {
+    "name": "HR-директор Ülemiste",
+    "title": "Финальное собеседование B1/B2",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Оффер соответствует ожиданиям: Pakkumine vastab minu ___ .",
+        "options": [
+          "ootustele",
+          "ootustest",
+          "ootustega",
+          "ootuste eest"
+        ],
+        "answer": "ootustele"
+      },
+      {
+        "id": "b2",
+        "kind": "type",
+        "prompt": "Напиши по-эстонски «удалённая работа»:",
+        "answer": "kaugtöö"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Вежливо спроси о гибком графике:",
+        "options": [
+          "Kas teil on paindlik tööaeg?",
+          "Kas te olete paindlik tööaeg?",
+          "Millal on paindlik tööaeg?",
+          "Kus on paindlik tööaeg?"
+        ],
+        "answer": "Kas teil on paindlik tööaeg?"
+      },
+      {
+        "id": "b4",
+        "kind": "choice",
+        "prompt": "Выбери верный перевод «повышение зарплаты»:",
+        "options": [
+          "palgatõus",
+          "palgapäev",
+          "palgaleht",
+          "palgalõhe"
+        ],
+        "answer": "palgatõus"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt01-v01",
+      "lesson": 1,
+      "et": "tööintervjuu",
+      "forms": "tööintervjuu · tööintervjuu · tööintervjuud",
+      "ru": "собеседование",
+      "en": "job interview",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v02",
+      "lesson": 1,
+      "et": "elulookirjeldus",
+      "forms": "elulookirjeldus · elulookirjelduse · elulookirjeldust",
+      "ru": "резюме (CV)",
+      "en": "resume / CV",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v03",
+      "lesson": 1,
+      "et": "väljakutse",
+      "forms": "väljakutse · väljakutse · väljakutset",
+      "ru": "вызов, сложная задача",
+      "en": "challenge",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v04",
+      "lesson": 1,
+      "et": "töökindlus",
+      "forms": "töökindlus · töökindluse · töökindlust",
+      "ru": "надёжность (в работе)",
+      "en": "reliability",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v05",
+      "lesson": 1,
+      "et": "vastutama",
+      "forms": "vastutama · vastutada · vastutab",
+      "ru": "отвечать (за что-л.)",
+      "en": "to be responsible for",
+      "pos": "verb"
+    },
+    {
+      "id": "tt01-v06",
+      "lesson": 1,
+      "et": "kandideerima",
+      "forms": "kandideerima · kandideerida · kandideerib",
+      "ru": "подавать кандидатуру",
+      "en": "to apply (for a job)",
+      "pos": "verb"
+    },
+    {
+      "id": "tt01-v07",
+      "lesson": 1,
+      "et": "brutopalk",
+      "forms": "brutopalk · brutopalga · brutopalka",
+      "ru": "зарплата брутто",
+      "en": "gross salary",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v08",
+      "lesson": 1,
+      "et": "netopalk",
+      "forms": "netopalk · netopalga · netopalka",
+      "ru": "зарплата нетто",
+      "en": "net salary",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v09",
+      "lesson": 1,
+      "et": "katseaeg",
+      "forms": "katseaeg · katseaja · katseaega",
+      "ru": "испытательный срок",
+      "en": "probation period",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v10",
+      "lesson": 1,
+      "et": "kaugtöö",
+      "forms": "kaugtöö · kaugtöö · kaugtööd",
+      "ru": "удалённая работа",
+      "en": "remote work",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v11",
+      "lesson": 1,
+      "et": "paindlik",
+      "forms": "paindlik · paindliku · paindlikku",
+      "ru": "гибкий",
+      "en": "flexible",
+      "pos": "adj"
+    },
+    {
+      "id": "tt01-v12",
+      "lesson": 1,
+      "et": "tööleping",
+      "forms": "tööleping · töölepingu · töölepingut",
+      "ru": "трудовой договор",
+      "en": "employment contract",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v13",
+      "lesson": 1,
+      "et": "tähtajatu",
+      "forms": "tähtajatu · tähtajatu · tähtajatut",
+      "ru": "бессрочный",
+      "en": "indefinite / permanent",
+      "pos": "adj"
+    },
+    {
+      "id": "tt01-v14",
+      "lesson": 1,
+      "et": "põhipuhkus",
+      "forms": "põhipuhkus · põhipuhkuse · põhipuhkust",
+      "ru": "основной отпуск",
+      "en": "annual leave",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v15",
+      "lesson": 1,
+      "et": "koolitus",
+      "forms": "koolitus · koolituse · koolitust",
+      "ru": "обучение, тренинг",
+      "en": "training / course",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v16",
+      "lesson": 1,
+      "et": "palgatõus",
+      "forms": "palgatõus · palgatõusu · palgatõusu",
+      "ru": "повышение зарплаты",
+      "en": "salary raise",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v17",
+      "lesson": 1,
+      "et": "kogemus",
+      "forms": "kogemus · kogemuse · kogemust",
+      "ru": "опыт",
+      "en": "experience",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v18",
+      "lesson": 1,
+      "et": "ametikoht",
+      "forms": "ametikoht · ametikoha · ametikohta",
+      "ru": "должность",
+      "en": "position / role",
+      "pos": "noun"
+    }
+  ]
+}

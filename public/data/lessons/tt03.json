@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "tt03-voim-ja-vagi",
+  "sourceBook": "course-b2",
+  "lessonNumber": 3,
+  "title": "Võim ja vägi",
+  "subtitle": "Акт VI · Глава III (B1/B2): Тоомпеа, государство, выборы, e-riik и безличный залог (umbisikuline)",
+  "location": "Таллин · Холм Тоомпеа и замок Рийгикогу",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_oldtown_day.png",
+    "cover": "/assets/ui/covers/tt03.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Toompea lossi ees · У здания парламента",
+      "setting": "Площадь перед замком Тоомпеа. Mare рассказывает об устройстве парламентской республики и e-riik.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "tt03-d1-01",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Siin Toompea lossis võetakse vastu Eesti seadused. Riigikogus töötab sada üks saadikut.",
+          "ru": "Здесь, в замке Тоомпеа, принимаются законы Эстонии. В Рийгикогу работает 101 депутат.",
+          "grammarNote": "võetakse vastu — безличный залог настоящего времени (-takse/-dakse).",
+          "glossary": {},
+          "track": "/audio/tts/tt03/tt03-d1-01.mp3",
+          "start": 0.0,
+          "end": 6.71
+        },
+        {
+          "id": "tt03-d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Kas Eestis saab valimistel tõesti interneti teel hääletada?",
+          "ru": "В Эстонии на выборах действительно можно голосовать через интернет?",
+          "grammarNote": "interneti teel — через интернет (omastav + teel).",
+          "glossary": {},
+          "track": "/audio/tts/tt03/tt03-d1-02.mp3",
+          "start": 0.0,
+          "end": 4.7
+        },
+        {
+          "id": "tt03-d1-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Jah! E-hääletamine võeti kasutusele juba 2005. aastal ning dokumente allkirjastatakse digitaalselt ID-kaardi või Smart-ID-ga.",
+          "ru": "Да! Электронное голосование ввели ещё в 2005 году, а документы подписываются цифрово с помощью ID-карты или Smart-ID.",
+          "grammarNote": "võeti — безличный залог прошедшего времени (-ti/-di).",
+          "glossary": {},
+          "track": "/audio/tts/tt03/tt03-d1-03.mp3",
+          "start": 0.0,
+          "end": 10.0
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Kodanik ja õigused · Права и обязанности",
+      "setting": "Kati дополняет рассказ юридическими терминами для экзамена на уровень B1/B2.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "tt03-d2-01",
+          "speaker": "kati",
+          "emotion": "serious",
+          "et": "Põhiseaduse järgi on kõrgeima riigivõimu kandja rahvas. Igaühel on õigus sõnavabadusele ja haridusele.",
+          "ru": "По конституции носителем высшей государственной власти является народ. У каждого есть право на свободу слова и образование.",
+          "grammarNote": "järgi — согласно, по (+ omastav).",
+          "glossary": {},
+          "track": "/audio/tts/tt03/tt03-d2-01.mp3",
+          "start": 0.0,
+          "end": 7.63
+        },
+        {
+          "id": "tt03-d2-02",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "See teema tuleb kindlasti ka B1- ja B2-eksamil ette, nii et tasub kõik mõisted selgeks õppida.",
+          "ru": "Эта тема наверняка встретится и на экзаменах B1 и B2, так что стоит твёрдо выучить все понятия.",
+          "grammarNote": "ette tulema — встречаться, попадаться.",
+          "glossary": {},
+          "track": "/audio/tts/tt03/tt03-d2-02.mp3",
+          "start": 0.0,
+          "end": 7.47
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Безличный залог настоящего времени (-takse / -dakse / -akse)",
+      "summary": "Используется, когда важнее само действие, а не конкретный исполнитель («принимают», «подписывают», «говорят»).",
+      "examples": [
+        {
+          "et": "Seadused võetakse vastu parlamendis.",
+          "ru": "Законы принимаются в парламенте."
+        },
+        {
+          "et": "Eestis räägitakse eesti keelt.",
+          "ru": "В Эстонии говорят по-эстонски."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Безличный залог прошедшего времени (-ti / -di) и отрицание (ei -tud)",
+      "summary": "В прошедшем времени вместо -takse ставится -ti/-di; в отрицании — ei + причастие на -tud/-dud.",
+      "examples": [
+        {
+          "et": "E-hääletamine võeti kasutusele.",
+          "ru": "Электронное голосование было введено."
+        },
+        {
+          "et": "Seda seadust ei muudetud.",
+          "ru": "Этот закон не изменили."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Послелоги järgi, poolt, vastu",
+      "summary": "seaduse järgi (по закону), kellegi poolt hääletama (голосовать за кого-л.), kellegi vastu olema (быть против).",
+      "examples": [
+        {
+          "et": "Ma hääletasin selle ettepaneku poolt.",
+          "ru": "Я проголосовал за это предложение."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Поставь в безличный залог (наст. вр.): Dokumente ___ digitaalselt.",
+      "options": [
+        "allkirjastatakse",
+        "allkirjastati",
+        "allkirjastab",
+        "allkirjastatud"
+      ],
+      "answer": "allkirjastatakse"
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Отрицание в прошедшем времени (безличный залог): Seda otsust ___ .",
+      "options": [
+        "ei kinnitatud",
+        "ei kinnitati",
+        "ei kinnitatakse",
+        "ei kinnitanud"
+      ],
+      "answer": "ei kinnitatud"
+    },
+    {
+      "id": "ex3",
+      "kind": "type",
+      "prompt": "Переведи «конституция» на эстонский:",
+      "answer": "põhiseadus"
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Выбери послелог: Põhiseaduse ___ on kõik seaduse ees võrdsed.",
+      "options": [
+        "järgi",
+        "vastu",
+        "juurde",
+        "peale"
+      ],
+      "answer": "järgi"
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Как сказать «голосовать на выборах»?",
+      "options": [
+        "valimistel hääletama",
+        "valimistest hääletama",
+        "valimistega hääletama",
+        "valimised hääletama"
+      ],
+      "answer": "valimistel hääletama"
+    }
+  ],
+  "boss": {
+    "name": "Канцлер Тоомпеа",
+    "title": "Испытание безличного залога",
+    "sprite": "/assets/sprites/boss_chancellor.png",
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Безличный залог от tegema (наст. вр.): Siin ___ head tööd.",
+        "options": [
+          "tehakse",
+          "tehti",
+          "teeb",
+          "tehtud"
+        ],
+        "answer": "tehakse"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Безличный залог от tegema (прош. вр.): Eile ___ tähtis otsus.",
+        "options": [
+          "tehti",
+          "tehakse",
+          "tegi",
+          "tehtud"
+        ],
+        "answer": "tehti"
+      },
+      {
+        "id": "b3",
+        "kind": "type",
+        "prompt": "Напиши по-эстонски «гражданин»:",
+        "answer": "kodanik"
+      },
+      {
+        "id": "b4",
+        "kind": "choice",
+        "prompt": "Что означает «sõnavabadus»?",
+        "options": [
+          "Свобода слова",
+          "Свобода передвижения",
+          "Выбор профессии",
+          "Право на отдых"
+        ],
+        "answer": "Свобода слова"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt03-v01",
+      "lesson": 3,
+      "et": "põhiseadus",
+      "forms": "põhiseadus · põhiseaduse · põhiseadust",
+      "ru": "конституция",
+      "en": "constitution",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v02",
+      "lesson": 3,
+      "et": "seadus",
+      "forms": "seadus · seaduse · seadust",
+      "ru": "закон",
+      "en": "law",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v03",
+      "lesson": 3,
+      "et": "riigivõim",
+      "forms": "riigivõim · riigivõimu · riigivõimu",
+      "ru": "государственная власть",
+      "en": "state power",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v04",
+      "lesson": 3,
+      "et": "valitsus",
+      "forms": "valitsus · valitsuse · valitsust",
+      "ru": "правительство",
+      "en": "government",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v05",
+      "lesson": 3,
+      "et": "saadik",
+      "forms": "saadik · saadiku · saadikut",
+      "ru": "депутат",
+      "en": "member of parliament",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v06",
+      "lesson": 3,
+      "et": "valimised",
+      "forms": "valimised · valimiste · valimisi",
+      "ru": "выборы",
+      "en": "elections",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v07",
+      "lesson": 3,
+      "et": "hääletama",
+      "forms": "hääletama · hääletada · hääletab",
+      "ru": "голосовать",
+      "en": "to vote",
+      "pos": "verb"
+    },
+    {
+      "id": "tt03-v08",
+      "lesson": 3,
+      "et": "kodanik",
+      "forms": "kodanik · kodaniku · kodanikku",
+      "ru": "гражданин",
+      "en": "citizen",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v09",
+      "lesson": 3,
+      "et": "kodakondsus",
+      "forms": "kodakondsus · kodakondsuse · kodakondsust",
+      "ru": "гражданство",
+      "en": "citizenship",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v10",
+      "lesson": 3,
+      "et": "õigus",
+      "forms": "õigus · õiguse · õigust",
+      "ru": "право",
+      "en": "right",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v11",
+      "lesson": 3,
+      "et": "kohustus",
+      "forms": "kohustus · kohustuse · kohustust",
+      "ru": "обязанность",
+      "en": "duty / obligation",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v12",
+      "lesson": 3,
+      "et": "sõnavabadus",
+      "forms": "sõnavabadus · sõnavabaduse · sõnavabadust",
+      "ru": "свобода слова",
+      "en": "freedom of speech",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v13",
+      "lesson": 3,
+      "et": "allkirjastama",
+      "forms": "allkirjastama · allkirjastada · allkirjastab",
+      "ru": "подписывать",
+      "en": "to sign",
+      "pos": "verb"
+    },
+    {
+      "id": "tt03-v14",
+      "lesson": 3,
+      "et": "vastu võtma",
+      "forms": "vastu võtma · vastu võtta · võtab vastu",
+      "ru": "принимать (закон)",
+      "en": "to adopt / pass",
+      "pos": "verb"
+    },
+    {
+      "id": "tt03-v15",
+      "lesson": 3,
+      "et": "kasutusele võtma",
+      "forms": "kasutusele võtma · kasutusele võtta · võtab kasutusele",
+      "ru": "вводить в обиход",
+      "en": "to introduce / adopt",
+      "pos": "verb"
+    },
+    {
+      "id": "tt03-v16",
+      "lesson": 3,
+      "et": "otsus",
+      "forms": "otsus · otsuse · otsust",
+      "ru": "решение",
+      "en": "decision",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v17",
+      "lesson": 3,
+      "et": "rahvas",
+      "forms": "rahvas · rahva · rahvast",
+      "ru": "народ",
+      "en": "people / nation",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v18",
+      "lesson": 3,
+      "et": "võrdne",
+      "forms": "võrdne · võrdse · võrdset",
+      "ru": "равный",
+      "en": "equal",
+      "pos": "adj"
+    }
+  ]
+}

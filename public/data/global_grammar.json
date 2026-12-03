@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 103,
+  "count": 133,
   "grammar": [
     {
       "id": "l01-tere-g-olema",
@@ -1617,6 +1617,486 @@
         {
           "et": "Ta räägib nii eesti kui ka inglise keelt. Mul ei ole ei aega ega raha.",
           "ru": "Он говорит как по-эстонски, так и по-английски. У меня нет ни времени, ни денег."
+        }
+      ]
+    },
+    {
+      "id": "tt01-too-ja-palk-g1",
+      "lessonId": "tt01-too-ja-palk",
+      "lessonLabel": "Акт VI · Глава 1 · Töö ja palk",
+      "sourceBook": "course-b2",
+      "title": "Трудные глаголы управления (rektsioon)",
+      "summary": "Глаголы карьеры требуют точных падежей: vastutama mille eest (отвечать за), vastama millele (соответствовать/отвечать на), kandideerima kuhu (подаваться куда), otsima mida (искать что — osastav!).",
+      "examples": [
+        {
+          "et": "Ma kandideerin uuele ametikohale.",
+          "ru": "Я подаюсь на новую должность."
+        },
+        {
+          "et": "Ta vastutab serverite eest.",
+          "ru": "Он отвечает за серверы."
+        }
+      ]
+    },
+    {
+      "id": "tt01-too-ja-palk-g2",
+      "lessonId": "tt01-too-ja-palk",
+      "lessonLabel": "Акт VI · Глава 1 · Töö ja palk",
+      "sourceBook": "course-b2",
+      "title": "Условное наклонение в вежливых переговорах (-ks-)",
+      "summary": "На собеседовании и в деловой речи форма -ksin / -ksid / -ks смягчает просьбы и ожидания.",
+      "examples": [
+        {
+          "et": "Sooviksin teada täpsemat infot.",
+          "ru": "Я хотел бы узнать более точную информацию."
+        },
+        {
+          "et": "Kas saaksime kohtuda homme?",
+          "ru": "Могли бы мы встретиться завтра?"
+        }
+      ]
+    },
+    {
+      "id": "tt01-too-ja-palk-g3",
+      "lessonId": "tt01-too-ja-palk",
+      "lessonLabel": "Акт VI · Глава 1 · Töö ja palk",
+      "sourceBook": "course-b2",
+      "title": "Брутто, нетто и трудовой договор",
+      "summary": "Ключевые термины эстонского рынка труда: brutopalk, netopalk, katseaeg (4 месяца), tähtajatu tööleping (бессрочный договор).",
+      "examples": [
+        {
+          "et": "Katseaeg kestab neli kuud.",
+          "ru": "Испытательный срок длится четыре месяца."
+        }
+      ]
+    },
+    {
+      "id": "tt02-raha-ja-rikkus-g1",
+      "lessonId": "tt02-raha-ja-rikkus",
+      "lessonLabel": "Акт VI · Глава 2 · Raha ja rikkus",
+      "sourceBook": "course-b2",
+      "title": "Конструкция enne + -mist и pärast + -mist",
+      "summary": "Чтобы сказать «до/после какого-либо действия», используется отглагольное существительное на -mine в osastav (-mist).",
+      "examples": [
+        {
+          "et": "Enne lepingu allkirjastamist loe see läbi.",
+          "ru": "Перед подписанием договора прочитай его."
+        },
+        {
+          "et": "Pärast maksmist saad kviitungi.",
+          "ru": "После оплаты получишь квитанцию."
+        }
+      ]
+    },
+    {
+      "id": "tt02-raha-ja-rikkus-g2",
+      "lessonId": "tt02-raha-ja-rikkus",
+      "lessonLabel": "Акт VI · Глава 2 · Raha ja rikkus",
+      "sourceBook": "course-b2",
+      "title": "Причастие на -v (seisev, kasvav)",
+      "summary": "От основы глагола образуется определение «делающий»: kasvama → kasvav (растущий), seisma → seisev (стоящий).",
+      "examples": [
+        {
+          "et": "kasvav tulu",
+          "ru": "растущий доход"
+        },
+        {
+          "et": "kontol seisev raha",
+          "ru": "деньги, лежащие на счёте"
+        }
+      ]
+    },
+    {
+      "id": "tt02-raha-ja-rikkus-g3",
+      "lessonId": "tt02-raha-ja-rikkus",
+      "lessonLabel": "Акт VI · Глава 2 · Raha ja rikkus",
+      "sourceBook": "course-b2",
+      "title": "Финансовое управление глаголов",
+      "summary": "säästma milleks (копить на что), investeerima millesse (инвестировать во что), maksma millega (платить чем).",
+      "examples": [
+        {
+          "et": "Ma investeerin indeksifondidesse.",
+          "ru": "Я инвестирую в индексные фонды."
+        }
+      ]
+    },
+    {
+      "id": "tt03-voim-ja-vagi-g1",
+      "lessonId": "tt03-voim-ja-vagi",
+      "lessonLabel": "Акт VI · Глава 3 · Võim ja vägi",
+      "sourceBook": "course-b2",
+      "title": "Безличный залог настоящего времени (-takse / -dakse / -akse)",
+      "summary": "Используется, когда важнее само действие, а не конкретный исполнитель («принимают», «подписывают», «говорят»).",
+      "examples": [
+        {
+          "et": "Seadused võetakse vastu parlamendis.",
+          "ru": "Законы принимаются в парламенте."
+        },
+        {
+          "et": "Eestis räägitakse eesti keelt.",
+          "ru": "В Эстонии говорят по-эстонски."
+        }
+      ]
+    },
+    {
+      "id": "tt03-voim-ja-vagi-g2",
+      "lessonId": "tt03-voim-ja-vagi",
+      "lessonLabel": "Акт VI · Глава 3 · Võim ja vägi",
+      "sourceBook": "course-b2",
+      "title": "Безличный залог прошедшего времени (-ti / -di) и отрицание (ei -tud)",
+      "summary": "В прошедшем времени вместо -takse ставится -ti/-di; в отрицании — ei + причастие на -tud/-dud.",
+      "examples": [
+        {
+          "et": "E-hääletamine võeti kasutusele.",
+          "ru": "Электронное голосование было введено."
+        },
+        {
+          "et": "Seda seadust ei muudetud.",
+          "ru": "Этот закон не изменили."
+        }
+      ]
+    },
+    {
+      "id": "tt03-voim-ja-vagi-g3",
+      "lessonId": "tt03-voim-ja-vagi",
+      "lessonLabel": "Акт VI · Глава 3 · Võim ja vägi",
+      "sourceBook": "course-b2",
+      "title": "Послелоги järgi, poolt, vastu",
+      "summary": "seaduse järgi (по закону), kellegi poolt hääletama (голосовать за кого-л.), kellegi vastu olema (быть против).",
+      "examples": [
+        {
+          "et": "Ma hääletasin selle ettepaneku poolt.",
+          "ru": "Я проголосовал за это предложение."
+        }
+      ]
+    },
+    {
+      "id": "tt04-info-ja-levi-g1",
+      "lessonId": "tt04-info-ja-levi",
+      "lessonLabel": "Акт VI · Глава 4 · Info ja levi",
+      "sourceBook": "course-b2",
+      "title": "Союз ega («и не / ни»)",
+      "summary": "В отрицательных предложениях вместо ja ei используется ega, причём глагол остаётся без повторного ei.",
+      "examples": [
+        {
+          "et": "Ära ava kirja ega vajuta lingile.",
+          "ru": "Не открывай письмо и не нажимай на ссылку."
+        },
+        {
+          "et": "Mul pole aega ega tahtmist.",
+          "ru": "У меня нет ни времени, ни желания."
+        }
+      ]
+    },
+    {
+      "id": "tt04-info-ja-levi-g2",
+      "lessonId": "tt04-info-ja-levi",
+      "lessonLabel": "Акт VI · Глава 4 · Info ja levi",
+      "sourceBook": "course-b2",
+      "title": "Глаголы медиа: jälgima, jagama, levima, väitma",
+      "summary": "jälgima mida (следить за чем — osastav), jagama mida kellega (делиться), väitma et (утверждать, что).",
+      "examples": [
+        {
+          "et": "Artikkel väidab, et hind langeb.",
+          "ru": "В статье утверждается, что цена падает."
+        }
+      ]
+    },
+    {
+      "id": "tt04-info-ja-levi-g3",
+      "lessonId": "tt04-info-ja-levi",
+      "lessonLabel": "Акт VI · Глава 4 · Info ja levi",
+      "sourceBook": "course-b2",
+      "title": "Словообразование IT и медиа в эстонском",
+      "summary": "Эстонский активно создаёт родные термины: taskuhääling (подкаст), õngitsuskiri (фишинговое письмо), veebileht (веб-страница).",
+      "examples": [
+        {
+          "et": "Kuulan huvitavat taskuhäälingut.",
+          "ru": "Я слушаю интересный подкаст."
+        }
+      ]
+    },
+    {
+      "id": "tt05-voit-ja-kaotus-g1",
+      "lessonId": "tt05-voit-ja-kaotus",
+      "lessonLabel": "Акт VI · Глава 5 · Võit ja kaotus",
+      "sourceBook": "course-b2",
+      "title": "Деепричастие на -des / -tes (des-vorm)",
+      "summary": "Образуется от da-инфинитива и означает одновременное действие («делая»): kuulata → kuulates, joosta → joostes, lugeda → lugedes.",
+      "examples": [
+        {
+          "et": "Muusikat kuulates läheb aeg kiiresti.",
+          "ru": "Слушая музыку, время летит быстро."
+        },
+        {
+          "et": "Vigu analüüsides areneme.",
+          "ru": "Анализируя ошибки, мы развиваемся."
+        }
+      ]
+    },
+    {
+      "id": "tt05-voit-ja-kaotus-g2",
+      "lessonId": "tt05-voit-ja-kaotus",
+      "lessonLabel": "Акт VI · Глава 5 · Võit ja kaotus",
+      "sourceBook": "course-b2",
+      "title": "Причастия -nud (активное) vs -tud (пассивное)",
+      "summary": "väsinud sportlane (уставший спортсмен — сам устал) vs planeeritud treening (спланированная тренировка — её спланировали).",
+      "examples": [
+        {
+          "et": "võitnud meeskond",
+          "ru": "победившая команда"
+        },
+        {
+          "et": "saavutatud tulemus",
+          "ru": "достигнутый результат"
+        }
+      ]
+    },
+    {
+      "id": "tt05-voit-ja-kaotus-g3",
+      "lessonId": "tt05-voit-ja-kaotus",
+      "lessonLabel": "Акт VI · Глава 5 · Võit ja kaotus",
+      "sourceBook": "course-b2",
+      "title": "Устойчивые выражения мотивации",
+      "summary": "isiklikku rekordit purustama (бить личный рекорд), tunda andma (давать о себе знать), alla andma (сдаваться).",
+      "examples": [
+        {
+          "et": "Ära anna kunagi alla!",
+          "ru": "Никогда не сдавайся!"
+        }
+      ]
+    },
+    {
+      "id": "tt06-keha-ja-vaim-g1",
+      "lessonId": "tt06-keha-ja-vaim",
+      "lessonLabel": "Акт VI · Глава 6 · Keha ja vaim",
+      "sourceBook": "course-b2",
+      "title": "Повелительное наклонение (käskiv kõneviis)",
+      "summary": "Ты: основа без -b (kuula!, tee!, mine!). Вы: da-основа + -ge/-ke (kuulake!, tehke!, minge!). Отрицание: ära + основа (ära unusta!), ärge + -ge/-ke (ärge unustage!).",
+      "examples": [
+        {
+          "et": "Puhka korralikult!",
+          "ru": "Отдохни как следует!"
+        },
+        {
+          "et": "Ärge töötage öösel!",
+          "ru": "Не работайте ночью!"
+        }
+      ]
+    },
+    {
+      "id": "tt06-keha-ja-vaim-g2",
+      "lessonId": "tt06-keha-ja-vaim",
+      "lessonLabel": "Акт VI · Глава 6 · Keha ja vaim",
+      "sourceBook": "course-b2",
+      "title": "Превратительный падеж -ks и состояние -na (olev)",
+      "summary": "Окончание -na обозначает состояние («в качестве / будучи»): hoiab vaimu erksana (держит ум бодрым).",
+      "examples": [
+        {
+          "et": "Tahan püsida tervena.",
+          "ru": "Я хочу оставаться здоровым."
+        }
+      ]
+    },
+    {
+      "id": "tt06-keha-ja-vaim-g3",
+      "lessonId": "tt06-keha-ja-vaim",
+      "lessonLabel": "Акт VI · Глава 6 · Keha ja vaim",
+      "sourceBook": "course-b2",
+      "title": "Конструкции совета: soovitan + -da / tasub + -da / tuleks + -da",
+      "summary": "Мягкие советы на B1/B2 вместо прямых приказов.",
+      "examples": [
+        {
+          "et": "Sul tuleks rohkem magada.",
+          "ru": "Тебе следовало бы больше спать."
+        }
+      ]
+    },
+    {
+      "id": "tt07-hada-ja-abi-g1",
+      "lessonId": "tt07-hada-ja-abi",
+      "lessonLabel": "Акт VI · Глава 7 · Häda ja abi",
+      "sourceBook": "course-b2",
+      "title": "Послелоги (tagasõnad) с родительным падежом (omastav)",
+      "summary": "Большинство пространственных слов в эстонском стоят ПОСЛЕ существительного в omastav: peatuse juures (у остановки), rööbaste vahel (между рельсами), maja taga (за домом).",
+      "examples": [
+        {
+          "et": "Kohtume jaama ees.",
+          "ru": "Встретимся перед вокзалом."
+        },
+        {
+          "et": "Võtmed on laua peal.",
+          "ru": "Ключи на столе."
+        }
+      ]
+    },
+    {
+      "id": "tt07-hada-ja-abi-g2",
+      "lessonId": "tt07-hada-ja-abi",
+      "lessonLabel": "Акт VI · Глава 7 · Häda ja abi",
+      "sourceBook": "course-b2",
+      "title": "Предлоги (eessõnad): enne, pärast, ilma, tänu, mööda",
+      "summary": "Предлоги стоят ПЕРЕД словом и требуют свой падеж: enne/pärast/mööda + osastav; ilma + ilmaütlev (-ta); tänu + alaleütlev (-le).",
+      "examples": [
+        {
+          "et": "Tänu kiirele abile sai kõik korda.",
+          "ru": "Благодаря быстрой помощи всё наладилось."
+        },
+        {
+          "et": "Ilma dokumendita ei saa reisida.",
+          "ru": "Без документа нельзя путешествовать."
+        }
+      ]
+    },
+    {
+      "id": "tt07-hada-ja-abi-g3",
+      "lessonId": "tt07-hada-ja-abi",
+      "lessonLabel": "Акт VI · Глава 7 · Häda ja abi",
+      "sourceBook": "course-b2",
+      "title": "Предельный падеж -ni (rajav)",
+      "summary": "Показывает предел во времени или пространстве: saabumiseni (до прибытия), kella viieni (до пяти часов).",
+      "examples": [
+        {
+          "et": "Ootame abi saabumiseni.",
+          "ru": "Ждём до прибытия помощи."
+        }
+      ]
+    },
+    {
+      "id": "tt08-mina-ja-teised-g1",
+      "lessonId": "tt08-mina-ja-teised",
+      "lessonLabel": "Акт VI · Глава 8 · Mina ja teised",
+      "sourceBook": "course-b2",
+      "title": "Косвенное наклонение (kaudne kõneviis, -vat)",
+      "summary": "Используется в новостях и пересказе чужих слов («говорят, что он якобы делает...»): olema → olevat, tulema → tulevat, tegema → tegevat.",
+      "examples": [
+        {
+          "et": "Ta olevat väga kogenud spetsialist.",
+          "ru": "Говорят, он очень опытный специалист."
+        },
+        {
+          "et": "Homme tulevat soe ilm.",
+          "ru": "Обещают, что завтра будет тёплая погода."
+        }
+      ]
+    },
+    {
+      "id": "tt08-mina-ja-teised-g2",
+      "lessonId": "tt08-mina-ja-teised",
+      "lessonLabel": "Акт VI · Глава 8 · Mina ja teised",
+      "sourceBook": "course-b2",
+      "title": "Связки для эссе и дебатов уровня B2",
+      "summary": "ühelt poolt ... teiselt poolt (с одной стороны ... с другой), lisaks sellele (кроме того), kokkuvõttes (в итоге), hoolimata sellest (несмотря на это).",
+      "examples": [
+        {
+          "et": "Raskustest hoolimata jõudsime sihile.",
+          "ru": "Несмотря на трудности, мы достигли цели."
+        }
+      ]
+    },
+    {
+      "id": "tt08-mina-ja-teised-g3",
+      "lessonId": "tt08-mina-ja-teised",
+      "lessonLabel": "Акт VI · Глава 8 · Mina ja teised",
+      "sourceBook": "course-b2",
+      "title": "Вежливое несогласие",
+      "summary": "Ma saan su mõttest aru, aga... (Я понимаю твою мысль, но...), Ma ei ole selles päris kindel (Я в этом не совсем уверен).",
+      "examples": [
+        {
+          "et": "Minu arvates tuleks seda veel kaaluda.",
+          "ru": "По-моему, это следовало бы ещё обдумать."
+        }
+      ]
+    },
+    {
+      "id": "tt09-loodus-ja-varad-g1",
+      "lessonId": "tt09-loodus-ja-varad",
+      "lessonLabel": "Акт VI · Глава 9 · Loodus ja varad",
+      "sourceBook": "course-b2",
+      "title": "Фразовые глаголы (ühendtegusõnad) в эстонском",
+      "summary": "Глагол + наречие меняют смысл и разделяются в главном предложении: kaasa võtma → ma võtan kaasa; välja lülitama → ma lülitan välja; läbi saama → me saame hästi läbi.",
+      "examples": [
+        {
+          "et": "Lülita tuli toast lahkudes välja!",
+          "ru": "Выключи свет, выходя из комнаты!"
+        },
+        {
+          "et": "Võta vihmavari kaasa.",
+          "ru": "Возьми зонт с собой."
+        }
+      ]
+    },
+    {
+      "id": "tt09-loodus-ja-varad-g2",
+      "lessonId": "tt09-loodus-ja-varad",
+      "lessonLabel": "Акт VI · Глава 9 · Loodus ja varad",
+      "sourceBook": "course-b2",
+      "title": "Придаточное с selle üle / sellest",
+      "summary": "arutama selle üle, kuidas... (обсуждать то, как...), muretsema selle pärast, et... (беспокоиться о том, что...).",
+      "examples": [
+        {
+          "et": "Me arutame selle üle, kuidas säästa elektrit.",
+          "ru": "Мы обсуждаем, как экономить электричество."
+        }
+      ]
+    },
+    {
+      "id": "tt09-loodus-ja-varad-g3",
+      "lessonId": "tt09-loodus-ja-varad",
+      "lessonLabel": "Акт VI · Глава 9 · Loodus ja varad",
+      "sourceBook": "course-b2",
+      "title": "Сложные слова экологии и энергетики",
+      "summary": "taastuvenergia (возобновляемая энергия), looduskaitse (охрана природы), jäätmete sorteerimine (сортировка отходов).",
+      "examples": [
+        {
+          "et": "Eesti arendab taastuvenergiat.",
+          "ru": "Эстония развивает возобновляемую энергетику."
+        }
+      ]
+    },
+    {
+      "id": "tt10-eesti-ja-eestlased-g1",
+      "lessonId": "tt10-eesti-ja-eestlased",
+      "lessonLabel": "Акт VI · Глава 10 · Eesti ja eestlased",
+      "sourceBook": "course-b2",
+      "title": "Сложные союзы уровня B2 (sidesõnad)",
+      "summary": "kuigi (хотя), kuna / sest (поскольку), niipea kui (как только), seda enam et (тем более что), selleks et (для того чтобы).",
+      "examples": [
+        {
+          "et": "Kuigi ilm oli jahe, jäime lõpuni.",
+          "ru": "Хотя погода была прохладной, мы остались до конца."
+        },
+        {
+          "et": "Õpin iga päev, selleks et vabalt rääkida.",
+          "ru": "Учусь каждый день, чтобы свободно говорить."
+        }
+      ]
+    },
+    {
+      "id": "tt10-eesti-ja-eestlased-g2",
+      "lessonId": "tt10-eesti-ja-eestlased",
+      "lessonLabel": "Акт VI · Глава 10 · Eesti ja eestlased",
+      "sourceBook": "course-b2",
+      "title": "Выразительные глаголы (väljendtegusõnad)",
+      "summary": "arvesse võtma (принимать во внимание), silmas pidama (иметь в виду), toime tulema (справляться), korda minema (быть важным).",
+      "examples": [
+        {
+          "et": "Sa tuled selle eksamiga suurepäraselt toime!",
+          "ru": "Ты отлично справишься с этим экзаменом!"
+        }
+      ]
+    },
+    {
+      "id": "tt10-eesti-ja-eestlased-g3",
+      "lessonId": "tt10-eesti-ja-eestlased",
+      "lessonLabel": "Акт VI · Глава 10 · Eesti ja eestlased",
+      "sourceBook": "course-b2",
+      "title": "От A1 до B2 — стратегия закрепления",
+      "summary": "Комбинируй чтение ERR.ee, ежедневный SRS, экзаменационную арену A2/B1/B2 и живую речь.",
+      "examples": [
+        {
+          "et": "Harjutamine teeb meistriks!",
+          "ru": "Практика делает мастером!"
         }
       ]
     }

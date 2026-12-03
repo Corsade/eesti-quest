@@ -77,8 +77,8 @@
           "emotion": "neutral",
           "et": "Vabandage palun, kus asub Pargi hotell? Kas ma pean järgmises peatuses maha minema?",
           "ru": "Извините, пожалуйста, где находится отель «Парги»? Мне нужно выходить на следующей остановке?",
-          "start": 17.66,
-          "end": 20.86,
+          "start": 17.46,
+          "end": 24.32,
           "grammarNote": "maha minema = выходить из транспорта; peale minema = садиться в транспорт.",
           "glossary": {
             "maha minema": "выходить (из транспорта)",
@@ -106,12 +106,13 @@
           "emotion": "neutral",
           "et": "Tere õhtust! Pargi hotelli, palun.",
           "ru": "Добрый вечер! В отель «Парги», пожалуйста.",
-          "start": 20.86,
-          "end": 25.86,
+          "start": 0.0,
+          "end": 3.58,
           "grammarNote": null,
           "glossary": {
             "hotelli": "в отель"
-          }
+          },
+          "track": "/audio/tts/l18/l18-d1-03.mp3"
         },
         {
           "id": "l18-d1-04",
@@ -134,12 +135,13 @@
           "emotion": "happy",
           "et": "Vabandage, kas ma võiksin saada kviitungi? Aitäh, head õhtut!",
           "ru": "Извините, можно мне получить квитанцию? Спасибо, доброго вечера!",
-          "start": 17.66,
-          "end": 20.86,
+          "start": 0.0,
+          "end": 5.72,
           "grammarNote": "kviitung -> kviitungi (omastav как целое дополнение).",
           "glossary": {
             "kviitungi": "квитанцию"
-          }
+          },
+          "track": "/audio/tts/l18/l18-d1-05.mp3"
         }
       ]
     },
@@ -169,8 +171,8 @@
           "emotion": "neutral",
           "et": "Tere! Mul on tuba reserveeritud. Minu nimi on Madis Saaremäe.",
           "ru": "Здравствуйте! У меня забронирован номер. Меня зовут Мадис Сааремяэ.",
-          "start": 44.9,
-          "end": 47.9,
+          "start": 109.13,
+          "end": 114.99,
           "grammarNote": "reserveerima = kinni panema («бронировать»).",
           "glossary": {
             "reserveeritud": "забронирован"

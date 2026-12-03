@@ -87,8 +87,8 @@
           "emotion": "happy",
           "et": "Riina, palun saa tuttavaks. See on minu sõber Klaus.",
           "ru": "Рийна, познакомься, пожалуйста. Это мой друг Клаус.",
-          "start": 12.05,
-          "end": 15.61,
+          "start": 12.11,
+          "end": 15.47,
           "grammarNote": "saa tuttavaks — повелительное наклонение на «ты» от tuttavaks saama.",
           "glossary": {
             "sõber": "друг"
@@ -100,8 +100,8 @@
           "emotion": "happy",
           "et": "Väga meeldiv! Minu nimi on Riina.",
           "ru": "Очень приятно! Меня зовут Рийна.",
-          "start": 15.61,
-          "end": 18.45,
+          "start": 15.73,
+          "end": 18.19,
           "grammarNote": null,
           "glossary": {
             "väga meeldiv": "очень приятно"
@@ -113,8 +113,8 @@
           "emotion": "happy",
           "et": "Klaus on pärit Saksamaalt, aga ta ema on eestlane.",
           "ru": "Клаус родом из Германии, но его мама эстонка.",
-          "start": 19.81,
-          "end": 24.53,
+          "start": 19.99,
+          "end": 24.17,
           "grammarNote": "Saksamaalt = «из Германии» (-lt).",
           "glossary": {
             "Saksamaalt": "из Германии",
@@ -127,8 +127,8 @@
           "emotion": "neutral",
           "et": "Kas teie ema on õpetanud teile eesti keelt?",
           "ru": "Ваша мама учила вас эстонскому языку?",
-          "start": 24.53,
-          "end": 27.61,
+          "start": 24.77,
+          "end": 27.41,
           "grammarNote": "teile (кому?) + eesti keelt (чему?).",
           "glossary": {
             "õpetanud": "обучала",
@@ -141,8 +141,8 @@
           "emotion": "happy",
           "et": "Jaa. Minu ema ja vanaema räägivad kodus eesti keelt. Ma õpin siin Eestis iga päev.",
           "ru": "Да. Мои мама и бабушка говорят дома по-эстонски. Я учусь здесь, в Эстонии, каждый день.",
-          "start": 27.61,
-          "end": 33.49,
+          "start": 27.59,
+          "end": 35.37,
           "grammarNote": "iga päev = «каждый день».",
           "glossary": {
             "kodus": "дома",
@@ -163,12 +163,13 @@
           "emotion": "neutral",
           "et": "Vabandage, millal läheb järgmine rong Riiga?",
           "ru": "Извините, когда идёт следующий поезд в Ригу?",
-          "start": 47.46,
-          "end": 57.22,
+          "start": 0.0,
+          "end": 4.15,
           "grammarNote": "Riia -> Riiga (краткий sisseütlev «в Ригу»).",
           "glossary": {
             "Riiga": "в Ригу"
-          }
+          },
+          "track": "/audio/tts/review-kordamine/rk-d2-01.mp3"
         },
         {
           "id": "rk-d2-02",
@@ -206,8 +207,8 @@
           "emotion": "happy",
           "et": "Jaa, see sõidab täpselt kaks tundi. Palun kolm piletit, 96 krooni.",
           "ru": "Да, он едет ровно два часа. Пожалуйста, три билета, 96 крон.",
-          "start": 62.74,
-          "end": 64.66,
+          "start": 59.34,
+          "end": 66.26,
           "grammarNote": "kolm piletit (osastav после 3).",
           "glossary": {
             "kolm piletit": "три билета"

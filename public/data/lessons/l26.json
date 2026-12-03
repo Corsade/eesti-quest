@@ -78,8 +78,8 @@
           "emotion": "thinking",
           "et": "Mis ma täna selga panen? Kas väljas on külm?",
           "ru": "Что мне сегодня надеть? На улице холодно?",
-          "start": 12.08,
-          "end": 19.02,
+          "start": 16.16,
+          "end": 19.16,
           "grammarNote": null,
           "glossary": {
             "väljas": "на улице",
@@ -92,8 +92,8 @@
           "emotion": "neutral",
           "et": "Ma pole väljas käinud, aga raadio lubas 3-5 kraadi. Õhtupoolikul lubas vihma ja tugevat tuult. Nii et pane soojalt riidesse!",
           "ru": "Я на улицу не выходил, но по радио обещали 3-5 градусов. Во второй половине дня обещали дождь и сильный ветер. Так что одевайся тепло!",
-          "start": 19.02,
-          "end": 24.02,
+          "start": 19.24,
+          "end": 35.72,
           "grammarNote": "lubama = обещать / прогнозировать (о погоде); soojalt riidesse panema = тепло одеться.",
           "glossary": {
             "lubas": "обещали (по прогнозу)",
@@ -107,8 +107,8 @@
           "emotion": "serious",
           "et": "Oi, oi kui külm! Ma olen läbi külmunud. Ootasin pool tundi trolli.",
           "ru": "Ой, как холодно! Я промёрзла насквозь. Полчаса ждала троллейбус.",
-          "start": 46.02,
-          "end": 49.02,
+          "start": 41.44,
+          "end": 48.32,
           "grammarNote": "läbi külmunud = промёрзший насквозь.",
           "glossary": {
             "läbi külmunud": "промёрзла насквозь"
@@ -120,8 +120,8 @@
           "emotion": "happy",
           "et": "Mine siis kohe sooja vanni! Ma teen sulle kuuma pärnaõieteed meega.",
           "ru": "Тогда иди скорее в тёплую ванну! Я сделаю тебе горячий липовый чай с мёдом.",
-          "start": 49.02,
-          "end": 54.02,
+          "start": 48.86,
+          "end": 53.32,
           "grammarNote": "pärnaõietee = липовый чай; mesi -> meega (с мёдом).",
           "glossary": {
             "pärnaõieteed": "липового чая",
@@ -134,8 +134,8 @@
           "emotion": "happy",
           "et": "Aga kuidas oleks hõõgveiniga? Siin on päris jahe — jooksin ise ka sinuga ühe klaasikese!",
           "ru": "А как насчёт глинтвейна? Здесь довольно прохладно — я бы тоже выпила с тобой стаканчик!",
-          "start": 59.02,
-          "end": 63.02,
+          "start": 53.66,
+          "end": 63.06,
           "grammarNote": "klaas -> klaasike (уменьшительное на -ke: õunake, õeke).",
           "glossary": {
             "hõõgveiniga": "с глинтвейном",

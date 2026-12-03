@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "id": "tt10-eesti-ja-eestlased",
+  "sourceBook": "course-b2",
+  "lessonNumber": 10,
+  "title": "Eesti ja eestlased",
+  "subtitle": "Акт VI · Финал (B2): Певческий праздник, эстонский менталитет, сложные союзы и финальный босс",
+  "location": "Таллин · Певческое поле (Lauluväljak)",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/estonia_exam_hall.png",
+    "cover": "/assets/ui/covers/tt10.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Lauluväljakul · На Певческом поле",
+      "setting": "Закат над Певческим полем в Таллине. Вся команда собралась, чтобы отпраздновать завершение кампании.",
+      "background": "/assets/bg/estonia_exam_hall.png",
+      "lines": [
+        {
+          "id": "tt10-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kuigi eestlased tunduvad esmapilgul vaiksed ja vaoshoitud, tekib siin Lauluväljakul erakordne ühtsustunne.",
+          "ru": "Хотя эстонцы на первый взгляд кажутся тихими и сдержанными, здесь на Певческом поле возникает необыкновенное чувство единства.",
+          "grammarNote": "kuigi ... — уступительный союз «хотя».",
+          "glossary": {},
+          "track": "/audio/tts/tt10/tt10-d1-01.mp3",
+          "start": 0.0,
+          "end": 7.26
+        },
+        {
+          "id": "tt10-d1-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Seda enam, et laulupidu ühendab põlvkondi juba alates 1869. aastast. See on elav ajalugu, mitte muuseum.",
+          "ru": "Тем более что Певческий праздник объединяет поколения ещё с 1869 года. Это живая история, а не музей.",
+          "grammarNote": "seda enam, et — тем более что.",
+          "glossary": {},
+          "track": "/audio/tts/tt10/tt10-d1-02.mp3",
+          "start": 0.0,
+          "end": 9.27
+        },
+        {
+          "id": "tt10-d1-03",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Sa oled läbinud tee esimestest tervitustest kuni B2-taseme aruteludeni. Nii pea kui hakkad keelt iga päev kasutama, muutub see omaks.",
+          "ru": "Ты прошёл путь от первых приветствий до дискуссий уровня B2. Как только начинаешь использовать язык каждый день, он становится своим.",
+          "grammarNote": "niipea kui — как только.",
+          "glossary": {},
+          "track": "/audio/tts/tt10/tt10-d1-03.mp3",
+          "start": 0.0,
+          "end": 9.2
+        },
+        {
+          "id": "tt10-d1-04",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Aitäh teile kõigile! Eesti keel ei tundu enam võõras — see on nüüd osa minu igapäevasest maailmast.",
+          "ru": "Спасибо вам всем! Эстонский язык больше не кажется чужим — теперь он часть моего повседневного мира.",
+          "grammarNote": "osa millest? — часть чего-л. (seestütlev -st).",
+          "glossary": {},
+          "track": "/audio/tts/tt10/tt10-d1-04.mp3",
+          "start": 0.0,
+          "end": 7.68
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Сложные союзы уровня B2 (sidesõnad)",
+      "summary": "kuigi (хотя), kuna / sest (поскольку), niipea kui (как только), seda enam et (тем более что), selleks et (для того чтобы).",
+      "examples": [
+        {
+          "et": "Kuigi ilm oli jahe, jäime lõpuni.",
+          "ru": "Хотя погода была прохладной, мы остались до конца."
+        },
+        {
+          "et": "Õpin iga päev, selleks et vabalt rääkida.",
+          "ru": "Учусь каждый день, чтобы свободно говорить."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Выразительные глаголы (väljendtegusõnad)",
+      "summary": "arvesse võtma (принимать во внимание), silmas pidama (иметь в виду), toime tulema (справляться), korda minema (быть важным).",
+      "examples": [
+        {
+          "et": "Sa tuled selle eksamiga suurepäraselt toime!",
+          "ru": "Ты отлично справишься с этим экзаменом!"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "От A1 до B2 — стратегия закрепления",
+      "summary": "Комбинируй чтение ERR.ee, ежедневный SRS, экзаменационную арену A2/B1/B2 и живую речь.",
+      "examples": [
+        {
+          "et": "Harjutamine teeb meistriks!",
+          "ru": "Практика делает мастером!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Выбери союз «хотя»: ___ vihma sadas, kontsert toimus.",
+      "options": [
+        "Kuigi",
+        "Sest",
+        "Et",
+        "Või"
+      ],
+      "answer": "Kuigi"
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Что означает «toime tulema»?",
+      "options": [
+        "Справляться",
+        "Приходить вовремя",
+        "Опаздывать",
+        "Отказываться"
+      ],
+      "answer": "Справляться"
+    },
+    {
+      "id": "ex3",
+      "kind": "type",
+      "prompt": "Переведи «Певческий праздник»:",
+      "answer": "laulupidu"
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Как сказать «иметь в виду»?",
+      "options": [
+        "silmas pidama",
+        "käes hoidma",
+        "meelest minema",
+        "kõrvale panema"
+      ],
+      "answer": "silmas pidama"
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Выбери союз цели («чтобы»): Harjutan iga päev, ___ eksam edukalt sooritada.",
+      "options": [
+        "selleks et",
+        "kuigi",
+        "niipea kui",
+        "kuna"
+      ],
+      "answer": "selleks et"
+    }
+  ],
+  "boss": {
+    "name": "Гранд-мастер Эстонского языка",
+    "title": "Финальный бой кампании B2",
+    "sprite": "/assets/sprites/boss_chancellor.png",
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Переведи «принимать во внимание»:",
+        "options": [
+          "arvesse võtma",
+          "ette võtma",
+          "vastu võtma",
+          "kaasa võtma"
+        ],
+        "answer": "arvesse võtma"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Дополни пословицу: Harjutamine teeb ___ !",
+        "options": [
+          "meistriks",
+          "meistris",
+          "meistrile",
+          "meistrist"
+        ],
+        "answer": "meistriks"
+      },
+      {
+        "id": "b3",
+        "kind": "type",
+        "prompt": "Напиши по-эстонски «чувство единства»:",
+        "answer": "ühtsustunne"
+      },
+      {
+        "id": "b4",
+        "kind": "choice",
+        "prompt": "Выбери союз «как только»: ___ koju jõuan, helistan sulle.",
+        "options": [
+          "Niipea kui",
+          "Kuigi",
+          "Selleks et",
+          "Kuna"
+        ],
+        "answer": "Niipea kui"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt10-v01",
+      "lesson": 10,
+      "et": "laulupidu",
+      "forms": "laulupidu · laulupeo · laulupidu",
+      "ru": "Певческий праздник",
+      "en": "Song Festival",
+      "pos": "noun"
+    },
+    {
+      "id": "tt10-v02",
+      "lesson": 10,
+      "et": "ühtsustunne",
+      "forms": "ühtsustunne · ühtsustunde · ühtsustunnet",
+      "ru": "чувство единства",
+      "en": "sense of unity",
+      "pos": "noun"
+    },
+    {
+      "id": "tt10-v03",
+      "lesson": 10,
+      "et": "vaoshoitud",
+      "forms": "vaoshoitud",
+      "ru": "сдержанный",
+      "en": "reserved / restrained",
+      "pos": "adj"
+    },
+    {
+      "id": "tt10-v04",
+      "lesson": 10,
+      "et": "esmapilgul",
+      "forms": "esmapilgul",
+      "ru": "на первый взгляд",
+      "en": "at first glance",
+      "pos": "adv"
+    },
+    {
+      "id": "tt10-v05",
+      "lesson": 10,
+      "et": "erakordne",
+      "forms": "erakordne · erakordse · erakordset",
+      "ru": "необыкновенный",
+      "en": "extraordinary",
+      "pos": "adj"
+    },
+    {
+      "id": "tt10-v06",
+      "lesson": 10,
+      "et": "põlvkond",
+      "forms": "põlvkond · põlvkonna · põlvkonda",
+      "ru": "поколение",
+      "en": "generation",
+      "pos": "noun"
+    },
+    {
+      "id": "tt10-v07",
+      "lesson": 10,
+      "et": "ühendama",
+      "forms": "ühendama · ühendada · ühendab",
+      "ru": "объединять",
+      "en": "to unite",
+      "pos": "verb"
+    },
+    {
+      "id": "tt10-v08",
+      "lesson": 10,
+      "et": "ajalugu",
+      "forms": "ajalugu · ajaloo · ajalugu",
+      "ru": "история",
+      "en": "history",
+      "pos": "noun"
+    },
+    {
+      "id": "tt10-v09",
+      "lesson": 10,
+      "et": "toime tulema",
+      "forms": "toime tulema · toime tulla · tuleb toime",
+      "ru": "справляться",
+      "en": "to cope / manage",
+      "pos": "verb"
+    },
+    {
+      "id": "tt10-v10",
+      "lesson": 10,
+      "et": "arvesse võtma",
+      "forms": "arvesse võtma · arvesse võtta · võtab arvesse",
+      "ru": "принимать во внимание",
+      "en": "to take into account",
+      "pos": "verb"
+    },
+    {
+      "id": "tt10-v11",
+      "lesson": 10,
+      "et": "silmas pidama",
+      "forms": "silmas pidama · silmas pidada · peab silmas",
+      "ru": "иметь в виду",
+      "en": "to keep in mind",
+      "pos": "verb"
+    },
+    {
+      "id": "tt10-v12",
+      "lesson": 10,
+      "et": "kuigi",
+      "forms": "kuigi",
+      "ru": "хотя",
+      "en": "although",
+      "pos": "conj"
+    },
+    {
+      "id": "tt10-v13",
+      "lesson": 10,
+      "et": "niipea kui",
+      "forms": "niipea kui",
+      "ru": "как только",
+      "en": "as soon as",
+      "pos": "conj"
+    },
+    {
+      "id": "tt10-v14",
+      "lesson": 10,
+      "et": "selleks et",
+      "forms": "selleks et",
+      "ru": "для того чтобы",
+      "en": "in order to",
+      "pos": "conj"
+    },
+    {
+      "id": "tt10-v15",
+      "lesson": 10,
+      "et": "sooritama",
+      "forms": "sooritama · sooritada · sooritab",
+      "ru": "сдавать (экзамен)",
+      "en": "to pass / complete",
+      "pos": "verb"
+    },
+    {
+      "id": "tt10-v16",
+      "lesson": 10,
+      "et": "meister",
+      "forms": "meister · meistri · meistrit",
+      "ru": "мастер",
+      "en": "master",
+      "pos": "noun"
+    },
+    {
+      "id": "tt10-v17",
+      "lesson": 10,
+      "et": "pärand",
+      "forms": "pärand · pärandi · pärandit",
+      "ru": "наследие",
+      "en": "heritage",
+      "pos": "noun"
+    },
+    {
+      "id": "tt10-v18",
+      "lesson": 10,
+      "et": "vabadus",
+      "forms": "vabadus · vabaduse · vabadust",
+      "ru": "свобода",
+      "en": "freedom",
+      "pos": "noun"
+    }
+  ]
+}

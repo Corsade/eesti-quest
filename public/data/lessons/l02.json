@@ -78,8 +78,8 @@
           "emotion": "neutral",
           "et": "Vabandage, kas te räägite eesti keelt?",
           "ru": "Извините, вы говорите по-эстонски?",
-          "start": 33.01,
-          "end": 36.37,
+          "start": 33.03,
+          "end": 36.07,
           "grammarNote": "rääkima + язык в osastav: eesti keelt (keel -> keelt). Названия языков пишутся с маленькой буквы!",
           "glossary": {
             "räägite": "говорите",
@@ -92,8 +92,8 @@
           "emotion": "happy",
           "et": "Jaa, räägin.",
           "ru": "Да, говорю.",
-          "start": 36.37,
-          "end": 37.89,
+          "start": 35.87,
+          "end": 37.29,
           "grammarNote": "В кратком утвердительном ответе повторяется глагол: räägin.",
           "glossary": {
             "jaa": "да",
@@ -106,8 +106,8 @@
           "emotion": "happy",
           "et": "Väga meeldiv. Ma olen rootslane, aga räägin ka natuke eesti keelt.",
           "ru": "Очень приятно. Я швед, но тоже немного говорю по-эстонски.",
-          "start": 39.69,
-          "end": 44.89,
+          "start": 37.95,
+          "end": 44.47,
           "grammarNote": "Национальности пишутся с маленькой буквы и часто оканчиваются на -lane: rootslane, eestlane, venelane.",
           "glossary": {
             "rootslane": "швед",
@@ -121,8 +121,8 @@
           "emotion": "neutral",
           "et": "Kas te elate Rootsis?",
           "ru": "Вы живёте в Швеции?",
-          "start": 44.89,
-          "end": 46.41,
+          "start": 44.83,
+          "end": 46.23,
           "grammarNote": "Rootsis — «в Швеции».",
           "glossary": {
             "Rootsis": "в Швеции"
@@ -134,8 +134,8 @@
           "emotion": "neutral",
           "et": "Ei, praegu ma elan ja töötan Inglismaal, kuid sündinud olen Rootsis.",
           "ru": "Нет, сейчас я живу и работаю в Англии, но родился в Швеции.",
-          "start": 47.81,
-          "end": 53.85,
+          "start": 46.39,
+          "end": 53.35,
           "grammarNote": "kuid = aga («но»). Страны на -maa берут -l: Inglismaal, Saksamaal, Venemaal.",
           "glossary": {
             "töötan": "работаю",
@@ -149,8 +149,8 @@
           "emotion": "happy",
           "et": "Aga kus te olete siis eesti keelt õppinud?",
           "ru": "А где же вы учили эстонский язык?",
-          "start": 53.85,
-          "end": 57.21,
+          "start": 53.87,
+          "end": 57.07,
           "grammarNote": "olete õppinud — прошедшее время (täisminevik) от õppima.",
           "glossary": {
             "kus": "где",
@@ -163,8 +163,8 @@
           "emotion": "happy",
           "et": "Minu vanaema on pärit Eestist. Tema õpetab mulle oma emakeelt.",
           "ru": "Моя бабушка родом из Эстонии. Она учит меня своему родному языку.",
-          "start": 61.13,
-          "end": 65.21,
+          "start": 57.21,
+          "end": 64.37,
           "grammarNote": "pärit olema + kust? (-st/-lt): Eestist, Saksamaalt. õppima (учиться) vs õpetama (учить кого-то).",
           "glossary": {
             "vanaema": "бабушка",
@@ -187,8 +187,8 @@
           "emotion": "thinking",
           "et": "Kas te räägite prantsuse keelt?",
           "ru": "Вы говорите по-французски?",
-          "start": 67.41,
-          "end": 72.49,
+          "start": 68.89,
+          "end": 72.19,
           "grammarNote": null,
           "glossary": {
             "prantsuse keel": "французский язык"
@@ -200,8 +200,8 @@
           "emotion": "neutral",
           "et": "Ei, üldse ei räägi. Prantsuse keel on väga raske.",
           "ru": "Нет, совсем не говорю. Французский язык очень трудный.",
-          "start": 72.49,
-          "end": 76.57,
+          "start": 72.61,
+          "end": 76.49,
           "grammarNote": "üldse ei... = «совсем не...».",
           "glossary": {
             "üldse": "вообще, совсем",
@@ -214,8 +214,8 @@
           "emotion": "happy",
           "et": "Kas te oskate saksa keelt?",
           "ru": "Вы знаете немецкий язык?",
-          "start": 102.31,
-          "end": 104.47,
+          "start": 102.29,
+          "end": 104.35,
           "grammarNote": "oskama (уметь/владеть языком): ma oskan, sa oskad, ta oskab.",
           "glossary": {
             "oskate": "умеете, владеете",
@@ -228,14 +228,15 @@
           "emotion": "happy",
           "et": "Jaa, veidi oskan. Koolis olen õppinud. Eriti raske on grammatika.",
           "ru": "Да, немного знаю. Учила в школе. Особенно трудна грамматика.",
-          "start": 111.07,
-          "end": 118.34,
+          "start": 0.0,
+          "end": 6.43,
           "grammarNote": "veidi = natuke («немного»).",
           "glossary": {
             "veidi": "немного",
             "koolis": "в школе",
             "eriti": "особенно"
-          }
+          },
+          "track": "/audio/tts/l02/l02-d2-04.mp3"
         },
         {
           "id": "l02-d2-05",
@@ -243,12 +244,13 @@
           "emotion": "thinking",
           "et": "Kas te räägite taani keelt?",
           "ru": "Вы говорите по-датски?",
-          "start": 121.3,
-          "end": 123.86,
+          "start": 0.0,
+          "end": 2.48,
           "grammarNote": null,
           "glossary": {
             "taani keel": "датский язык"
-          }
+          },
+          "track": "/audio/tts/l02/l02-d2-05.mp3"
         },
         {
           "id": "l02-d2-06",
@@ -256,8 +258,8 @@
           "emotion": "neutral",
           "et": "Ma saan aru, aga ei räägi. Kuid ma oskan rootsi keelt.",
           "ru": "Я понимаю, но не говорю. Но я знаю шведский язык.",
-          "start": 123.86,
-          "end": 126.02,
+          "start": 123.76,
+          "end": 128.68,
           "grammarNote": "aru saama — «понимать» (ma saan aru, ma ei saa aru).",
           "glossary": {
             "saan aru": "понимаю",

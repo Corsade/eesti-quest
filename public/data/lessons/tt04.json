@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "tt04-info-ja-levi",
+  "sourceBook": "course-b2",
+  "lessonNumber": 4,
+  "title": "Info ja levi",
+  "subtitle": "Акт VI · Глава IV (B1/B2): новости, медиаграмотность, кибербезопасность и косвенные вопросы",
+  "location": "Таллин · Медиа-квартал и радиодом ERR",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_cafe_evening.png",
+    "cover": "/assets/ui/covers/tt04.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Uudised ja allikakriitika · Новости и проверка источников",
+      "setting": "Вечер в кафе рядом с радиодомом. Martin и Mare обсуждают свежие новости и фейки в соцсетях.",
+      "background": "/assets/bg/tallinn_cafe_evening.png",
+      "lines": [
+        {
+          "id": "tt04-d1-01",
+          "speaker": "martin",
+          "emotion": "serious",
+          "et": "Kas sa nägid seda pealkirja sotsiaalmeedias? Enne jagamist tasub alati algallikat kontrollida.",
+          "ru": "Ты видел этот заголовок в соцсетях? Перед тем как делиться, всегда стоит проверить первоисточник.",
+          "grammarNote": "algallikas — первоисточник; jagama — делиться.",
+          "glossary": {},
+          "track": "/audio/tts/tt04/tt04-d1-01.mp3",
+          "start": 0.0,
+          "end": 6.92
+        },
+        {
+          "id": "tt04-d1-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Täpselt! Mina jälgin hommikuti ERR-i uudiseid ja kuulan päeval eestikeelseid taskuhäälinguid.",
+          "ru": "Точно! Я по утрам слежу за новостями ERR и днём слушаю подкасты на эстонском.",
+          "grammarNote": "taskuhääling — подкаст (дословно «карманное вещание»).",
+          "glossary": {},
+          "track": "/audio/tts/tt04/tt04-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.58
+        },
+        {
+          "id": "tt04-d1-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Mulle meeldib, et artiklites on sageli selge kokkuvõte, mis aitab kiiresti peamise mõtte kätte saada.",
+          "ru": "Мне нравится, что в статьях часто есть чёткое резюме, которое помогает быстро уловить главную мысль.",
+          "grammarNote": "kätte saama — получить / уловить.",
+          "glossary": {},
+          "track": "/audio/tts/tt04/tt04-d1-03.mp3",
+          "start": 0.0,
+          "end": 6.3
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Küberturvalisus · Цифровая гигиена",
+      "setting": "Обсуждение двухфакторной аутентификации и защиты от фишинга.",
+      "background": "/assets/bg/tallinn_cafe_evening.png",
+      "lines": [
+        {
+          "id": "tt04-d2-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Kui saad kahtlase sõnumi panga nimel, ära kunagi vajuta tundmatule lingile ega sisesta PIN-koodi.",
+          "ru": "Если получишь подозрительное сообщение от имени банка, никогда не нажимай на неизвестную ссылку и не вводи PIN-код.",
+          "grammarNote": "ega — «и не» в отрицательном предложении.",
+          "glossary": {},
+          "track": "/audio/tts/tt04/tt04-d2-01.mp3",
+          "start": 0.0,
+          "end": 7.05
+        },
+        {
+          "id": "tt04-d2-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kaheastmeline autentimine ja tugev parool päästavad enamikust õngitsuskatsetest.",
+          "ru": "Двухфакторная аутентификация и надёжный пароль спасают от большинства попыток фишинга.",
+          "grammarNote": "õngitsus — фишинг (от õng = удочка).",
+          "glossary": {},
+          "track": "/audio/tts/tt04/tt04-d2-02.mp3",
+          "start": 0.0,
+          "end": 5.62
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Союз ega («и не / ни»)",
+      "summary": "В отрицательных предложениях вместо ja ei используется ega, причём глагол остаётся без повторного ei.",
+      "examples": [
+        {
+          "et": "Ära ava kirja ega vajuta lingile.",
+          "ru": "Не открывай письмо и не нажимай на ссылку."
+        },
+        {
+          "et": "Mul pole aega ega tahtmist.",
+          "ru": "У меня нет ни времени, ни желания."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Глаголы медиа: jälgima, jagama, levima, väitma",
+      "summary": "jälgima mida (следить за чем — osastav), jagama mida kellega (делиться), väitma et (утверждать, что).",
+      "examples": [
+        {
+          "et": "Artikkel väidab, et hind langeb.",
+          "ru": "В статье утверждается, что цена падает."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Словообразование IT и медиа в эстонском",
+      "summary": "Эстонский активно создаёт родные термины: taskuhääling (подкаст), õngitsuskiri (фишинговое письмо), veebileht (веб-страница).",
+      "examples": [
+        {
+          "et": "Kuulan huvitavat taskuhäälingut.",
+          "ru": "Я слушаю интересный подкаст."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Выбери правильный союз: Ma ei loe kuulujutte ___ jaga neid edasi.",
+      "options": [
+        "ega",
+        "ja",
+        "või",
+        "aga"
+      ],
+      "answer": "ega"
+    },
+    {
+      "id": "ex2",
+      "kind": "type",
+      "prompt": "Как по-эстонски «подкаст»?",
+      "answer": "taskuhääling"
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Что означает «algallikas»?",
+      "options": [
+        "Первоисточник",
+        "Заголовок",
+        "Комментарий",
+        "Пароль"
+      ],
+      "answer": "Первоисточник"
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Дополни фразу: Ära vajuta ___ lingile!",
+      "options": [
+        "tundmatule",
+        "tundmatu",
+        "tundmatust",
+        "tundmatuga"
+      ],
+      "answer": "tundmatule",
+      "hint": "vajutama millele? (-le)."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Что такое «õngitsuskiri»?",
+      "options": [
+        "Фишинговое письмо",
+        "Деловое письмо",
+        "Приглашение",
+        "Открытка"
+      ],
+      "answer": "Фишинговое письмо"
+    }
+  ],
+  "boss": {
+    "name": "Редактор Дезинформации",
+    "title": "Фактчекинг-дуэль",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Отрицание с ega: Ta ei helistanud ___ saatnud sõnumit.",
+        "options": [
+          "ega",
+          "ja ei",
+          "ning",
+          "kuid"
+        ],
+        "answer": "ega"
+      },
+      {
+        "id": "b2",
+        "kind": "type",
+        "prompt": "Напиши по-эстонски «заголовок»:",
+        "answer": "pealkiri"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Как перевести «jälgin uudiseid»?",
+        "options": [
+          "Я слежу за новостями",
+          "Я пишу новости",
+          "Я удаляю новости",
+          "Я забываю новости"
+        ],
+        "answer": "Я слежу за новостями"
+      },
+      {
+        "id": "b4",
+        "kind": "choice",
+        "prompt": "Выбери верный перевод «двухфакторная аутентификация»:",
+        "options": [
+          "kaheastmeline autentimine",
+          "kahekordne parool",
+          "kaks kontot",
+          "kiire sisselogimine"
+        ],
+        "answer": "kaheastmeline autentimine"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt04-v01",
+      "lesson": 4,
+      "et": "pealkiri",
+      "forms": "pealkiri · pealkirja · pealkirja",
+      "ru": "заголовок",
+      "en": "headline",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v02",
+      "lesson": 4,
+      "et": "algallikas",
+      "forms": "algallikas · algallika · algallikat",
+      "ru": "первоисточник",
+      "en": "primary source",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v03",
+      "lesson": 4,
+      "et": "taskuhääling",
+      "forms": "taskuhääling · taskuhäälingu · taskuhäälingut",
+      "ru": "подкаст",
+      "en": "podcast",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v04",
+      "lesson": 4,
+      "et": "jälgima",
+      "forms": "jälgima · jälgida · jälgib",
+      "ru": "следить, отслеживать",
+      "en": "to follow / monitor",
+      "pos": "verb"
+    },
+    {
+      "id": "tt04-v05",
+      "lesson": 4,
+      "et": "jagama",
+      "forms": "jagama · jagada · jagab",
+      "ru": "делиться",
+      "en": "to share",
+      "pos": "verb"
+    },
+    {
+      "id": "tt04-v06",
+      "lesson": 4,
+      "et": "väitma",
+      "forms": "väitma · väita · väidab",
+      "ru": "утверждать",
+      "en": "to claim",
+      "pos": "verb"
+    },
+    {
+      "id": "tt04-v07",
+      "lesson": 4,
+      "et": "kokkuvõte",
+      "forms": "kokkuvõte · kokkuvõtte · kokkuvõtet",
+      "ru": "резюме, итог",
+      "en": "summary",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v08",
+      "lesson": 4,
+      "et": "kahtlane",
+      "forms": "kahtlane · kahtlase · kahtlast",
+      "ru": "подозрительный",
+      "en": "suspicious",
+      "pos": "adj"
+    },
+    {
+      "id": "tt04-v09",
+      "lesson": 4,
+      "et": "õngitsuskiri",
+      "forms": "õngitsuskiri · õngitsuskirja · õngitsuskirja",
+      "ru": "фишинговое письмо",
+      "en": "phishing email",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v10",
+      "lesson": 4,
+      "et": "parool",
+      "forms": "parool · parooli · parooli",
+      "ru": "пароль",
+      "en": "password",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v11",
+      "lesson": 4,
+      "et": "küberturvalisus",
+      "forms": "küberturvalisus · küberturvalisuse · küberturvalisust",
+      "ru": "кибербезопасность",
+      "en": "cybersecurity",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v12",
+      "lesson": 4,
+      "et": "levima",
+      "forms": "levima · levida · levib",
+      "ru": "распространяться",
+      "en": "to spread",
+      "pos": "verb"
+    },
+    {
+      "id": "tt04-v13",
+      "lesson": 4,
+      "et": "kuulujutt",
+      "forms": "kuulujutt · kuulujutu · kuulujuttu",
+      "ru": "слух, сплетня",
+      "en": "rumor",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v14",
+      "lesson": 4,
+      "et": "usaldusväärne",
+      "forms": "usaldusväärne · usaldusväärse · usaldusväärset",
+      "ru": "надёжный, достоверный",
+      "en": "trustworthy",
+      "pos": "adj"
+    },
+    {
+      "id": "tt04-v15",
+      "lesson": 4,
+      "et": "sisestama",
+      "forms": "sisestama · sisestada · sisestab",
+      "ru": "вводить (данные)",
+      "en": "to enter / input",
+      "pos": "verb"
+    },
+    {
+      "id": "tt04-v16",
+      "lesson": 4,
+      "et": "tundmatu",
+      "forms": "tundmatu · tundmatu · tundmatut",
+      "ru": "неизвестный",
+      "en": "unknown",
+      "pos": "adj"
+    },
+    {
+      "id": "tt04-v17",
+      "lesson": 4,
+      "et": "uudis",
+      "forms": "uudis · uudise · uudist",
+      "ru": "новость",
+      "en": "news item",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v18",
+      "lesson": 4,
+      "et": "päästma",
+      "forms": "päästma · päästa · päästab",
+      "ru": "спасать",
+      "en": "to save / rescue",
+      "pos": "verb"
+    }
+  ]
+}

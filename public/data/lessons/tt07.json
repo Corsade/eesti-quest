@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "tt07-hada-ja-abi",
+  "sourceBook": "course-b2",
+  "lessonNumber": 7,
+  "title": "Häda ja abi",
+  "subtitle": "Акт VI · Глава VII (B1/B2): экстренные ситуации, 112, страховка, предлоги и послелоги",
+  "location": "Таллин · Узел Хобуяама и центр помощи",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_tram_station.png",
+    "cover": "/assets/ui/covers/tt07.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Kõne häirekeskusesse 112 · Звонок в 112",
+      "setting": "На перекрёстке у Хобуяама велосипедист упал на мокрых рельсах. Игрок и Mare вызывают помощь.",
+      "background": "/assets/bg/tallinn_tram_station.png",
+      "lines": [
+        {
+          "id": "tt07-d1-01",
+          "speaker": "player",
+          "emotion": "serious",
+          "et": "Tere, helistan Hobujaama peatuse juurest. Üks jalgrattur kukkus trammirööbaste vahel ja vigastas jalga.",
+          "ru": "Здравствуйте, звоню от остановки Хобуяама. Один велосипедист упал между трамвайными рельсами и повредил ногу.",
+          "grammarNote": "peatuse juurest (от остановки) / rööbaste vahel (между рельсами) — послелоги с omastav.",
+          "glossary": {},
+          "track": "/audio/tts/tt07/tt07-d1-01.mp3",
+          "start": 0.0,
+          "end": 7.05
+        },
+        {
+          "id": "tt07-d1-02",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Ta on teadvusel ja hingab rahulikult, aga ei saa püsti tõusta. Palun saatke kiirabi nii kiiresti kui võimalik.",
+          "ru": "Он в сознании и спокойно дышит, но не может встать. Пожалуйста, пришлите скорую как можно быстрее.",
+          "grammarNote": "teadvusel — в сознании (alalütlev).",
+          "glossary": {},
+          "track": "/audio/tts/tt07/tt07-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.76
+        },
+        {
+          "id": "tt07-d1-03",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Õnneks on mul telefonis täpne asukoht näha. Jääme temaga koos kiirabi saabumiseni.",
+          "ru": "К счастью, в телефоне видно точное местоположение. Останемся с ним до прибытия скорой.",
+          "grammarNote": "saabumiseni — до прибытия (rajav -ni).",
+          "glossary": {},
+          "track": "/audio/tts/tt07/tt07-d1-03.mp3",
+          "start": 0.0,
+          "end": 5.9
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Kindlustus ja avaldus · Страховка и заявление",
+      "setting": "Kati напоминает, какие предлоги и послелоги нужны в официальных обращениях.",
+      "background": "/assets/bg/tallinn_tram_station.png",
+      "lines": [
+        {
+          "id": "tt07-d2-01",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Kui juhtub õnnetus või kaotad dokumendid, teavita kohe politseid ja esita kahjuavaldus kindlustusele.",
+          "ru": "Если случится происшествие или потеряешь документы, сразу уведоми полицию и подай заявление об ущербе в страховую.",
+          "grammarNote": "teavitama keda? — уведомлять кого-л. (osastav).",
+          "glossary": {},
+          "track": "/audio/tts/tt07/tt07-d2-01.mp3",
+          "start": 0.0,
+          "end": 7.08
+        },
+        {
+          "id": "tt07-d2-02",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Hea teada! Tänu selgetele fraasidele ei satu ma hädaolukorras paanikasse.",
+          "ru": "Хорошо знать! Благодаря чётким фразам я не впаду в панику в экстренной ситуации.",
+          "grammarNote": "tänu millele? — благодаря чему-л. (предлог + аллатив -le).",
+          "glossary": {},
+          "track": "/audio/tts/tt07/tt07-d2-02.mp3",
+          "start": 0.0,
+          "end": 6.06
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Послелоги (tagasõnad) с родительным падежом (omastav)",
+      "summary": "Большинство пространственных слов в эстонском стоят ПОСЛЕ существительного в omastav: peatuse juures (у остановки), rööbaste vahel (между рельсами), maja taga (за домом).",
+      "examples": [
+        {
+          "et": "Kohtume jaama ees.",
+          "ru": "Встретимся перед вокзалом."
+        },
+        {
+          "et": "Võtmed on laua peal.",
+          "ru": "Ключи на столе."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Предлоги (eessõnad): enne, pärast, ilma, tänu, mööda",
+      "summary": "Предлоги стоят ПЕРЕД словом и требуют свой падеж: enne/pärast/mööda + osastav; ilma + ilmaütlev (-ta); tänu + alaleütlev (-le).",
+      "examples": [
+        {
+          "et": "Tänu kiirele abile sai kõik korda.",
+          "ru": "Благодаря быстрой помощи всё наладилось."
+        },
+        {
+          "et": "Ilma dokumendita ei saa reisida.",
+          "ru": "Без документа нельзя путешествовать."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Предельный падеж -ni (rajav)",
+      "summary": "Показывает предел во времени или пространстве: saabumiseni (до прибытия), kella viieni (до пяти часов).",
+      "examples": [
+        {
+          "et": "Ootame abi saabumiseni.",
+          "ru": "Ждём до прибытия помощи."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Выбери правильный падеж после tänu: Tänu ___ jõudsime õigeks ajaks.",
+      "options": [
+        "sinu abile",
+        "sinu abi",
+        "sinu abist",
+        "sinu abiga"
+      ],
+      "answer": "sinu abile"
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Выбери послелог «между рельсами»: trammirööbaste ___ .",
+      "options": [
+        "vahel",
+        "ees",
+        "peale",
+        "kõrvalt"
+      ],
+      "answer": "vahel"
+    },
+    {
+      "id": "ex3",
+      "kind": "type",
+      "prompt": "Переведи «скорая помощь» на эстонский:",
+      "answer": "kiirabi"
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Дополни форму -ni: Jääme siia kiirabi ___ .",
+      "options": [
+        "saabumiseni",
+        "saabumisest",
+        "saabumisele",
+        "saabumisega"
+      ],
+      "answer": "saabumiseni"
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Какой падеж требует ilma? Ilma ___ .",
+      "options": [
+        "kindlustuseta",
+        "kindlustusega",
+        "kindlustusele",
+        "kindlustuses"
+      ],
+      "answer": "kindlustuseta"
+    }
+  ],
+  "boss": {
+    "name": "Диспетчер 112",
+    "title": "Экзамен экстренной связи",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Как сказать «он в сознании»?",
+        "options": [
+          "Ta on teadvusel.",
+          "Ta on teadvusesse.",
+          "Ta on teadvuseta.",
+          "Ta on teadvusest."
+        ],
+        "answer": "Ta on teadvusel."
+      },
+      {
+        "id": "b2",
+        "kind": "type",
+        "prompt": "Напиши по-эстонски «страховка»:",
+        "answer": "kindlustus"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Выбери верный падеж: Jalutasin mööda ___ .",
+        "options": [
+          "tänavat",
+          "tänava",
+          "tänaval",
+          "tänavast"
+        ],
+        "answer": "tänavat"
+      },
+      {
+        "id": "b4",
+        "kind": "choice",
+        "prompt": "Что означает «hädaolukord»?",
+        "options": [
+          "Чрезвычайная ситуация",
+          "Обычный день",
+          "Расписание",
+          "Скидка"
+        ],
+        "answer": "Чрезвычайная ситуация"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt07-v01",
+      "lesson": 7,
+      "et": "häirekeskus",
+      "forms": "häirekeskus · häirekeskuse · häirekeskust",
+      "ru": "центр тревоги (112)",
+      "en": "emergency center",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v02",
+      "lesson": 7,
+      "et": "hädaolukord",
+      "forms": "hädaolukord · hädaolukorra · hädaolukorda",
+      "ru": "экстренная ситуация",
+      "en": "emergency",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v03",
+      "lesson": 7,
+      "et": "kiirabi",
+      "forms": "kiirabi · kiirabi · kiirabi",
+      "ru": "скорая помощь",
+      "en": "ambulance",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v04",
+      "lesson": 7,
+      "et": "õnnetus",
+      "forms": "õnnetus · õnnetuse · õnnetust",
+      "ru": "несчастный случай, авария",
+      "en": "accident",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v05",
+      "lesson": 7,
+      "et": "vigastama",
+      "forms": "vigastama · vigastada · vigastab",
+      "ru": "травмировать, повредить",
+      "en": "to injure",
+      "pos": "verb"
+    },
+    {
+      "id": "tt07-v06",
+      "lesson": 7,
+      "et": "teadvusel",
+      "forms": "teadvusel",
+      "ru": "в сознании",
+      "en": "conscious",
+      "pos": "adv"
+    },
+    {
+      "id": "tt07-v07",
+      "lesson": 7,
+      "et": "hingama",
+      "forms": "hingama · hingata · hingab",
+      "ru": "дышать",
+      "en": "to breathe",
+      "pos": "verb"
+    },
+    {
+      "id": "tt07-v08",
+      "lesson": 7,
+      "et": "asukoht",
+      "forms": "asukoht · asukoha · asukohta",
+      "ru": "местоположение",
+      "en": "location",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v09",
+      "lesson": 7,
+      "et": "saabumine",
+      "forms": "saabumine · saabumise · saabumist",
+      "ru": "прибытие",
+      "en": "arrival",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v10",
+      "lesson": 7,
+      "et": "kindlustus",
+      "forms": "kindlustus · kindlustuse · kindlustust",
+      "ru": "страховка",
+      "en": "insurance",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v11",
+      "lesson": 7,
+      "et": "kahjuavaldus",
+      "forms": "kahjuavaldus · kahjuavalduse · kahjuavaldust",
+      "ru": "заявление об ущербе",
+      "en": "damage claim",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v12",
+      "lesson": 7,
+      "et": "teavitama",
+      "forms": "teavitama · teavitada · teavitab",
+      "ru": "уведомлять",
+      "en": "to notify",
+      "pos": "verb"
+    },
+    {
+      "id": "tt07-v13",
+      "lesson": 7,
+      "et": "paanika",
+      "forms": "paanika · paanika · paanikat",
+      "ru": "паника",
+      "en": "panic",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v14",
+      "lesson": 7,
+      "et": "püsti tõusma",
+      "forms": "püsti tõusma · püsti tõusta · tõuseb püsti",
+      "ru": "вставать на ноги",
+      "en": "to stand up",
+      "pos": "verb"
+    },
+    {
+      "id": "tt07-v15",
+      "lesson": 7,
+      "et": "jalgrattur",
+      "forms": "jalgrattur · jalgratturi · jalgratturit",
+      "ru": "велосипедист",
+      "en": "cyclist",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v16",
+      "lesson": 7,
+      "et": "tänu",
+      "forms": "tänu (+ -le)",
+      "ru": "благодаря",
+      "en": "thanks to",
+      "pos": "prep"
+    },
+    {
+      "id": "tt07-v17",
+      "lesson": 7,
+      "et": "vahel",
+      "forms": "vahel (+ omastav)",
+      "ru": "между",
+      "en": "between",
+      "pos": "postp"
+    },
+    {
+      "id": "tt07-v18",
+      "lesson": 7,
+      "et": "võimalik",
+      "forms": "võimalik · võimaliku · võimalikku",
+      "ru": "возможный",
+      "en": "possible",
+      "pos": "adj"
+    }
+  ]
+}

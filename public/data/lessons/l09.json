@@ -77,8 +77,8 @@
           "emotion": "neutral",
           "et": "Vabandage, kellena te töötate?",
           "ru": "Извините, кем вы работаете?",
-          "start": 26.19,
-          "end": 35.19,
+          "start": 26.37,
+          "end": 28.61,
           "grammarNote": "Kellena? (падеж olev на -na) = «в качестве кого? кем?».",
           "glossary": {
             "kellena": "кем (в качестве кого)",
@@ -91,8 +91,8 @@
           "emotion": "happy",
           "et": "Ma töötan arstina. Ja kellena töötab teie abikaasa?",
           "ru": "Я работаю врачом. А кем работает ваш супруг / ваша супруга?",
-          "start": 45.14,
-          "end": 48.14,
+          "start": 29.05,
+          "end": 33.05,
           "grammarNote": "arst -> omastav arsti + -na = arstina.",
           "glossary": {
             "arstina": "врачом"
@@ -104,8 +104,8 @@
           "emotion": "neutral",
           "et": "Tema on fotograaf.",
           "ru": "Он/она фотограф.",
-          "start": 45.14,
-          "end": 48.14,
+          "start": 33.53,
+          "end": 34.89,
           "grammarNote": "С глаголом olema (on) профессия стоит в nimetav: ta on fotograaf.",
           "glossary": {
             "fotograaf": "фотограф"
@@ -131,8 +131,8 @@
           "emotion": "happy",
           "et": "Ma töötan ühes firmas raamatupidajana. Arvuti aitab mind.",
           "ru": "Я работаю в одной фирме бухгалтером. Компьютер помогает мне.",
-          "start": 55.14,
-          "end": 59.14,
+          "start": 45.76,
+          "end": 53.9,
           "grammarNote": "aitama + osastav (keda?): mind, sind, teda, meid, teid, neid.",
           "glossary": {
             "raamatupidajana": "бухгалтером",
@@ -169,13 +169,14 @@
           "emotion": "happy",
           "et": "Aga kelleks sina tahad saada?",
           "ru": "А кем ты хочешь стать?",
-          "start": 74.14,
-          "end": 77.14,
           "grammarNote": "Kelleks? (падеж saav на -ks) = «кем стать?».",
           "glossary": {
             "kelleks": "кем (стать)",
             "saada": "стать"
-          }
+          },
+          "track": "/audio/tts/l09/l09-d2-02.mp3",
+          "start": 0.0,
+          "end": 2.72
         },
         {
           "id": "l09-d2-03",
@@ -183,12 +184,13 @@
           "emotion": "happy",
           "et": "Mina tahan saada bussijuhiks!",
           "ru": "Я хочу стать водителем автобуса!",
-          "start": 77.14,
-          "end": 81.14,
           "grammarNote": "bussijuht -> omastav bussijuhi + -ks = bussijuhiks.",
           "glossary": {
             "bussijuhiks": "водителем автобуса"
-          }
+          },
+          "track": "/audio/tts/l09/l09-d2-03.mp3",
+          "start": 0.0,
+          "end": 2.72
         },
         {
           "id": "l09-d2-04",

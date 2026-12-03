@@ -87,8 +87,8 @@
           "emotion": "thinking",
           "et": "Kuule, mitmes täna on?",
           "ru": "Слушай, какое сегодня число?",
-          "start": 11.27,
-          "end": 16.71,
+          "start": 13.89,
+          "end": 16.31,
           "grammarNote": "Mitmes täna on? = Mis kuupäev täna on?",
           "glossary": {
             "kuule": "слушай",
@@ -101,8 +101,8 @@
           "emotion": "neutral",
           "et": "Seitsmeteistkümnes.",
           "ru": "Семнадцатое.",
-          "start": 16.71,
-          "end": 18.47,
+          "start": 16.87,
+          "end": 18.17,
           "grammarNote": null,
           "glossary": {
             "seitsmeteistkümnes": "семнадцатый"
@@ -114,8 +114,8 @@
           "emotion": "thinking",
           "et": "Kas täna tulevad need Rootsi külalised?",
           "ru": "Сегодня приезжают те шведские гости?",
-          "start": 18.47,
-          "end": 20.99,
+          "start": 18.55,
+          "end": 20.75,
           "grammarNote": null,
           "glossary": {
             "Rootsi": "шведские"
@@ -127,8 +127,8 @@
           "emotion": "neutral",
           "et": "Algul nad ütlesid, et tulevad seitsmeteistkümnendal, aga eile keegi helistas ja ütles, et tulevad kahekümnendal.",
           "ru": "Сначала они сказали, что приедут семнадцатого, но вчера кто-то позвонил и сказал, что приедут двадцатого.",
-          "start": 22.91,
-          "end": 30.99,
+          "start": 22.95,
+          "end": 30.97,
           "grammarNote": "Склонение порядковых: seitsmeteistkümnes -> seitsmeteistkümnendal (на -ndal!).",
           "glossary": {
             "algul": "сначала",
@@ -142,8 +142,8 @@
           "emotion": "happy",
           "et": "Mine küsi sekretärilt, võib-olla temal on viimane info.",
           "ru": "Сходи спроси у секретаря, может быть, у неё есть последняя информация.",
-          "start": 35.59,
-          "end": 39.99,
+          "start": 35.57,
+          "end": 39.49,
           "grammarNote": "küsima + kellelt? (-lt): sekretärilt («у секретаря»).",
           "glossary": {
             "küsi": "спроси",
@@ -165,8 +165,8 @@
           "emotion": "neutral",
           "et": "Vabandage, mitmendal korrusel asub personaliosakond?",
           "ru": "Извините, на каком этаже находится отдел кадров?",
-          "start": 43.39,
-          "end": 50.87,
+          "start": 46.87,
+          "end": 50.57,
           "grammarNote": "mitmendal korrusel? = «на каком этаже?».",
           "glossary": {
             "mitmendal": "на котором",
@@ -179,8 +179,8 @@
           "emotion": "happy",
           "et": "Seitsmendal. Nad on kahes toas, seitsmesajas üheksandas ja üheteistkümnendas.",
           "ru": "На седьмом. Они в двух кабинетах — в 709-м и 711-м.",
-          "start": 57.43,
-          "end": 61.79,
+          "start": 50.91,
+          "end": 61.61,
           "grammarNote": null,
           "glossary": {
             "seitsmendal": "на седьмом",

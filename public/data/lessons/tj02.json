@@ -9,7 +9,7 @@
   "season": null,
   "assets": {
     "background": "/assets/bg/tallinn_clinic_pharmacy.png",
-    "cover": "/assets/ui/covers/tj02.png",
+    "cover": "/assets/ui/covers/tj02.png?v=2",
     "characters": {
       "lepp": {
         "name": "Dr. Lepp",

@@ -9,7 +9,7 @@
   "season": null,
   "assets": {
     "background": "/assets/bg/tallinn_classroom_office.png",
-    "cover": "/assets/ui/covers/l19.png",
+    "cover": "/assets/ui/covers/l19.png?v=2",
     "characters": {
       "martin": {
         "name": "Martin",
@@ -78,8 +78,8 @@
           "emotion": "neutral",
           "et": "Advokaadibüroo Peeter ja Pojad, tere päevast!",
           "ru": "Адвокатское бюро «Пеэтер и сыновья», добрый день!",
-          "start": 11.08,
-          "end": 17.57,
+          "start": 15.11,
+          "end": 17.25,
           "grammarNote": null,
           "glossary": {
             "advokaadibüroo": "адвокатское бюро"
@@ -91,7 +91,7 @@
           "emotion": "neutral",
           "et": "Tere! Kas ma võiksin rääkida härra Järvega?",
           "ru": "Здравствуйте! Могу я поговорить с господином Ярвом?",
-          "start": 17.57,
+          "start": 17.95,
           "end": 21.57,
           "grammarNote": "rääkima + kellega? (-ga): härra Järvega.",
           "glossary": {
@@ -104,8 +104,8 @@
           "emotion": "neutral",
           "et": "Vabandage, härra Järv räägib praegu teise telefoniga. Kas te soovite oodata või helistate hiljem uuesti?",
           "ru": "Извините, господин Ярв сейчас говорит по другому телефону. Вы хотите подождать или перезвоните позже?",
-          "start": 27.57,
-          "end": 30.57,
+          "start": 24.03,
+          "end": 30.69,
           "grammarNote": "hiljem = позже; uuesti = снова.",
           "glossary": {
             "hiljem": "позже",
@@ -118,8 +118,8 @@
           "emotion": "neutral",
           "et": "Ma helistan poole tunni pärast. Palun öelge talle, et Hannes Lind helistas ja et ma ootan tema kõnet täna pärast lõunat.",
           "ru": "Я перезвоню через полчаса. Пожалуйста, передайте ему, что звонил Ханнес Линд и что я жду его звонка сегодня после обеда.",
-          "start": 54.88,
-          "end": 57.88,
+          "start": 49.74,
+          "end": 58.08,
           "grammarNote": "poole tunni pärast = «через полчаса» (omastav + pärast).",
           "glossary": {
             "poole tunni pärast": "через полчаса",
@@ -132,8 +132,8 @@
           "emotion": "happy",
           "et": "Aitäh, ütlen edasi! Head päeva!",
           "ru": "Спасибо, передам! Хорошего дня!",
-          "start": 57.88,
-          "end": 59.88,
+          "start": 58.42,
+          "end": 60.74,
           "grammarNote": "edasi ütlema = «передать (сообщение)».",
           "glossary": {
             "ütlen edasi": "передам"
@@ -153,8 +153,8 @@
           "emotion": "neutral",
           "et": "Härra Valget täna ei ole, ta on komandeeringus. Ta on tagasi järgmisel nädalal.",
           "ru": "Господина Валге сегодня нет, он в командировке. Он вернётся на следующей неделе.",
-          "start": 82.75,
-          "end": 84.75,
+          "start": 84.17,
+          "end": 91.19,
           "grammarNote": "komandeeringus = в командировке.",
           "glossary": {
             "komandeeringus": "в командировке"
@@ -166,8 +166,8 @@
           "emotion": "neutral",
           "et": "Kas te võiksite talle edasi öelda, et koosoleku aeg on muutunud? See toimub teisipäeval kell 12.15.",
           "ru": "Не могли бы вы передать ему, что время собрания изменилось? Оно состоится во вторник в 12:15.",
-          "start": 92.75,
-          "end": 96.75,
+          "start": 93.09,
+          "end": 99.71,
           "grammarNote": "muutuma -> on muutunud («изменилось»).",
           "glossary": {
             "on muutunud": "изменилось",

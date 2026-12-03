@@ -63,7 +63,7 @@
       "title": "Mis kell on?",
       "subtitle": "Который час, расписание автобусов и поездов, Kuhu / Kus / Kust, глагол minema",
       "location": "Балтийский вокзал и автовокзал Таллина",
-      "cover": "/assets/ui/covers/l05.png",
+      "cover": "/assets/ui/covers/l05.png?v=2",
       "dataPath": "/data/lessons/l05.json"
     },
     {
@@ -271,7 +271,7 @@
       "title": "Helistame",
       "subtitle": "Телефонные разговоры, передача сообщений, управление глаголов (küsima/vastama/tänama) и приставки sisse/välja",
       "location": "Офис и таксофон 90-х в Таллине",
-      "cover": "/assets/ui/covers/l19.png",
+      "cover": "/assets/ui/covers/l19.png?v=2",
       "dataPath": "/data/lessons/l19.json"
     },
     {
@@ -336,7 +336,7 @@
       "title": "Üürime korterit",
       "subtitle": "Аренда и покупка жилья, части дома, словообразование (-lane/-line/-nik/-lik) и соседи",
       "location": "Квартира в аренду на Päikese puiestee, Таллин",
-      "cover": "/assets/ui/covers/l23.png",
+      "cover": "/assets/ui/covers/l23.png?v=2",
       "dataPath": "/data/lessons/l23.json"
     },
     {
@@ -453,7 +453,7 @@
       "title": "Ega haigus käi mööda puid",
       "subtitle": "Акт V · Глава II: дигирецепт, формы лекарств (-na), запись в поликлинике, isikukood и täisminevik (olema + -nud)",
       "location": "Стоматологическая клиника Тынисмяэ и аптека",
-      "cover": "/assets/ui/covers/tj02.png",
+      "cover": "/assets/ui/covers/tj02.png?v=2",
       "dataPath": "/data/lessons/tj02.json"
     },
     {
@@ -559,6 +559,136 @@
       "location": "Экзаменационный зал Тартуского университета",
       "cover": "/assets/ui/covers/tj10.png",
       "dataPath": "/data/lessons/tj10.json"
+    },
+    {
+      "id": "tt01-too-ja-palk",
+      "lessonNumber": 1,
+      "sourceBook": "course-b2",
+      "act": "act6",
+      "kind": "lesson",
+      "season": null,
+      "title": "Töö ja palk",
+      "subtitle": "Акт VI · Глава I (B1/B2): карьера в IT, собеседование, налоги и трудные глаголы (uskuma, otsima, vastama)",
+      "location": "Таллин · Бизнес-квартал Ülemiste City",
+      "cover": "/assets/ui/covers/tt01.png",
+      "dataPath": "/data/lessons/tt01.json"
+    },
+    {
+      "id": "tt02-raha-ja-rikkus",
+      "lessonNumber": 2,
+      "sourceBook": "course-b2",
+      "act": "act6",
+      "kind": "lesson",
+      "season": null,
+      "title": "Raha ja rikkus",
+      "subtitle": "Акт VI · Глава II (B1/B2): личный бюджет, налоги EMTA, инвестиции и глаголы финансов",
+      "location": "Таллин · Финансовый центр Торнимяэ",
+      "cover": "/assets/ui/covers/tt02.png",
+      "dataPath": "/data/lessons/tt02.json"
+    },
+    {
+      "id": "tt03-voim-ja-vagi",
+      "lessonNumber": 3,
+      "sourceBook": "course-b2",
+      "act": "act6",
+      "kind": "lesson",
+      "season": null,
+      "title": "Võim ja vägi",
+      "subtitle": "Акт VI · Глава III (B1/B2): Тоомпеа, государство, выборы, e-riik и безличный залог (umbisikuline)",
+      "location": "Таллин · Холм Тоомпеа и замок Рийгикогу",
+      "cover": "/assets/ui/covers/tt03.png",
+      "dataPath": "/data/lessons/tt03.json"
+    },
+    {
+      "id": "tt04-info-ja-levi",
+      "lessonNumber": 4,
+      "sourceBook": "course-b2",
+      "act": "act6",
+      "kind": "lesson",
+      "season": null,
+      "title": "Info ja levi",
+      "subtitle": "Акт VI · Глава IV (B1/B2): новости, медиаграмотность, кибербезопасность и косвенные вопросы",
+      "location": "Таллин · Медиа-квартал и радиодом ERR",
+      "cover": "/assets/ui/covers/tt04.png",
+      "dataPath": "/data/lessons/tt04.json"
+    },
+    {
+      "id": "tt05-voit-ja-kaotus",
+      "lessonNumber": 5,
+      "sourceBook": "course-b2",
+      "act": "act6",
+      "kind": "lesson",
+      "season": null,
+      "title": "Võit ja kaotus",
+      "subtitle": "Акт VI · Глава V (B1/B2): спорт, марафон, мотивация и причастия/деепричастия (-des, -nud, -tud)",
+      "location": "Таллин · Стадион Кадриорг и набережная Пирита",
+      "cover": "/assets/ui/covers/tt05.png",
+      "dataPath": "/data/lessons/tt05.json"
+    },
+    {
+      "id": "tt06-keha-ja-vaim",
+      "lessonNumber": 6,
+      "sourceBook": "course-b2",
+      "act": "act6",
+      "kind": "lesson",
+      "season": null,
+      "title": "Keha ja vaim",
+      "subtitle": "Акт VI · Глава VI (B1/B2): здоровье, выгорание, сон, привычки и повелительное наклонение",
+      "location": "Таллин · Спортивный клуб и клиника в центре",
+      "cover": "/assets/ui/covers/tt06.png",
+      "dataPath": "/data/lessons/tt06.json"
+    },
+    {
+      "id": "tt07-hada-ja-abi",
+      "lessonNumber": 7,
+      "sourceBook": "course-b2",
+      "act": "act6",
+      "kind": "lesson",
+      "season": null,
+      "title": "Häda ja abi",
+      "subtitle": "Акт VI · Глава VII (B1/B2): экстренные ситуации, 112, страховка, предлоги и послелоги",
+      "location": "Таллин · Узел Хобуяама и центр помощи",
+      "cover": "/assets/ui/covers/tt07.png",
+      "dataPath": "/data/lessons/tt07.json"
+    },
+    {
+      "id": "tt08-mina-ja-teised",
+      "lessonNumber": 8,
+      "sourceBook": "course-b2",
+      "act": "act6",
+      "kind": "lesson",
+      "season": null,
+      "title": "Mina ja teised",
+      "subtitle": "Акт VI · Глава VIII (B1/B2): дискуссия, аргументация, вежливое несогласие и косвенное наклонение (-vat)",
+      "location": "Таллин · Культурный центр Теллискиви",
+      "cover": "/assets/ui/covers/tt08.png",
+      "dataPath": "/data/lessons/tt08.json"
+    },
+    {
+      "id": "tt09-loodus-ja-varad",
+      "lessonNumber": 9,
+      "sourceBook": "course-b2",
+      "act": "act6",
+      "kind": "lesson",
+      "season": null,
+      "title": "Loodus ja varad",
+      "subtitle": "Акт VI · Глава IX (B1/B2): болота Лахемаа, энергетика, экология и фразовые глаголы (ühendtegusõnad)",
+      "location": "Лахемаа · Болото Виру и побережье Балтики",
+      "cover": "/assets/ui/covers/tt09.png",
+      "dataPath": "/data/lessons/tt09.json"
+    },
+    {
+      "id": "tt10-eesti-ja-eestlased",
+      "lessonNumber": 10,
+      "sourceBook": "course-b2",
+      "act": "act6",
+      "kind": "lesson",
+      "season": null,
+      "title": "Eesti ja eestlased",
+      "subtitle": "Акт VI · Финал (B2): Певческий праздник, эстонский менталитет, сложные союзы и финальный босс",
+      "location": "Таллин · Певческое поле (Lauluväljak)",
+      "cover": "/assets/ui/covers/tt10.png",
+      "dataPath": "/data/lessons/tt10.json"
     }
   ]
 }

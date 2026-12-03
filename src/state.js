@@ -11,6 +11,7 @@ function defaultState() {
     scenesDone: {},
     exercisesDone: {},
     bossesDone: {},
+    examsDone: {},
     dialogsDone: {},
     mapDone: {},
     seasonsDone: {},

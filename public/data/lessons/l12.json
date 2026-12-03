@@ -78,8 +78,8 @@
           "emotion": "happy",
           "et": "Mida teile?",
           "ru": "Что вам подать?",
-          "start": 26.04,
-          "end": 29.04,
+          "start": 17.8,
+          "end": 18.8,
           "grammarNote": null,
           "glossary": {
             "mida teile": "что вам"
@@ -91,8 +91,8 @@
           "emotion": "neutral",
           "et": "Palun mulle üks leib, üks sai, pakk piima ja 300 grammi juustu!",
           "ru": "Мне, пожалуйста, один чёрный хлеб, один белый, пачку молока и 300 граммов сыра!",
-          "start": 19.04,
-          "end": 26.04,
+          "start": 19.48,
+          "end": 26.52,
           "grammarNote": "После мер веса и упаковки (pakk, pudel, kilo, gramm) всегда ainsuse osastav: pakk piima, 300 grammi juustu.",
           "glossary": {
             "leib": "чёрный хлеб",
@@ -107,8 +107,8 @@
           "emotion": "neutral",
           "et": "Palun, ja mida veel?",
           "ru": "Пожалуйста, и что ещё?",
-          "start": 37.04,
-          "end": 39.04,
+          "start": 26.98,
+          "end": 29.26,
           "grammarNote": null,
           "glossary": {
             "veel": "ещё"
@@ -120,8 +120,8 @@
           "emotion": "neutral",
           "et": "Kaks pudelit mineraalvett ja pakk mahla. Palun apelsinimahla!",
           "ru": "Две бутылки минеральной воды и пачку сока. Пожалуйста, апельсинового сока!",
-          "start": 29.04,
-          "end": 33.04,
+          "start": 29.7,
+          "end": 34.96,
           "grammarNote": "mineraalvesi -> mineraalvett (osastav).",
           "glossary": {
             "pudelit": "бутылки",
@@ -134,8 +134,8 @@
           "emotion": "happy",
           "et": "Palun! Kas see on kõik? Kokku 165 krooni palun.",
           "ru": "Пожалуйста! Это всё? Итого 165 крон, пожалуйста. (Машина времени 90-х: сегодня ~10.50 eurot!)",
-          "start": 39.04,
-          "end": 42.04,
+          "start": 39.12,
+          "end": 49.04,
           "grammarNote": "Машина времени 90-х: 165 krooni (EEK) -> сегодня в Эстонии платят в eurot (EUR).",
           "glossary": {
             "kokku": "всего, итого",
@@ -156,8 +156,8 @@
           "emotion": "happy",
           "et": "Oi, kui ilusad kartulid teil on! Mis need maksavad?",
           "ru": "Ой, какая красивая у вас картошка! Сколько она стоит?",
-          "start": 56.83,
-          "end": 66.46,
+          "start": 62.84,
+          "end": 66.0,
           "grammarNote": "kartulid — мн.ч., поэтому глагол во мн.ч.: maksavad.",
           "glossary": {
             "kartulid": "картофель"
@@ -169,13 +169,14 @@
           "emotion": "neutral",
           "et": "Viis krooni kilo. Ei ole üldse kallis! Kevadel on see tavaline hind.",
           "ru": "Пять крон за килограмм. Совсем не дорого! Весной это обычная цена.",
-          "start": 70.46,
-          "end": 74.46,
+          "start": 0.0,
+          "end": 6.45,
           "grammarNote": "kallis (дорогой) <-> odav (дешёвый).",
           "glossary": {
             "kallis": "дорогой",
             "hind": "цена"
-          }
+          },
+          "track": "/audio/tts/l12/l12-d2-02.mp3"
         },
         {
           "id": "l12-d2-03",
@@ -183,8 +184,8 @@
           "emotion": "thinking",
           "et": "Öelge palun, missugused pirnid on paremad, kas kollased või punased?",
           "ru": "Скажите, пожалуйста, какие груши лучше — жёлтые или красные?",
-          "start": 92.7,
-          "end": 100.86,
+          "start": 97.46,
+          "end": 104.82,
           "grammarNote": "hea -> parem -> kõige parem (хороший -> лучше -> лучший).",
           "glossary": {
             "pirnid": "груши",
@@ -197,8 +198,8 @@
           "emotion": "happy",
           "et": "Kollased. Need on küll kallimad, aga magusamad.",
           "ru": "Жёлтые. Они хоть и дороже, но слаще.",
-          "start": 106.86,
-          "end": 109.86,
+          "start": 105.28,
+          "end": 110.34,
           "grammarNote": "Сравнительная степень: omastav + -m (kallis -> kalli -> kallim; magus -> magusa -> magusam).",
           "glossary": {
             "kallimad": "дороже",
@@ -211,8 +212,8 @@
           "emotion": "happy",
           "et": "Siis ma võtan ühe kilo. Andke mulle palun veel pool kilo tomateid ja mõned apelsinid!",
           "ru": "Тогда я возьму один килограмм. Дайте мне, пожалуйста, ещё полкило помидоров и несколько апельсинов!",
-          "start": 112.86,
-          "end": 118.86,
+          "start": 110.42,
+          "end": 119.36,
           "grammarNote": "andma -> andke! («дайте!»); võtma -> ma võtan («я возьму»).",
           "glossary": {
             "võtan": "возьму",

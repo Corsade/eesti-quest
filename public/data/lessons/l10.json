@@ -78,8 +78,8 @@
           "emotion": "neutral",
           "et": "Tere päevast! Kas Päevalehe toimetus?",
           "ru": "Добрый день! Это редакция «Päevaleht»?",
-          "start": 28.35,
-          "end": 31.31,
+          "start": 28.01,
+          "end": 31.23,
           "grammarNote": "toimetus = редакция; peatoimetaja = главный редактор.",
           "glossary": {
             "toimetus": "редакция"
@@ -91,8 +91,8 @@
           "emotion": "neutral",
           "et": "Jaa, peatoimetaja Pärnamäe kuulab.",
           "ru": "Да, главный редактор Пярнамяэ слушает.",
-          "start": 31.31,
-          "end": 34.39,
+          "start": 31.25,
+          "end": 34.03,
           "grammarNote": null,
           "glossary": {
             "peatoimetaja": "главный редактор",
@@ -105,8 +105,8 @@
           "emotion": "happy",
           "et": "Kas teil tublit ajakirjanikku on vaja?",
           "ru": "Вам нужен способный журналист?",
-          "start": 34.39,
-          "end": 37.59,
+          "start": 34.57,
+          "end": 37.39,
           "grammarNote": "vaja olema = vajama («нуждаться»). Объект стоит в osastav: ajakirjanikku.",
           "glossary": {
             "ajakirjanikku": "журналиста",
@@ -119,8 +119,8 @@
           "emotion": "neutral",
           "et": "Jaa, meil on üks vaba koht. Kas te olete varem ajakirjanikuna töötanud?",
           "ru": "Да, у нас есть одно свободное место. Вы раньше работали журналистом?",
-          "start": 40.55,
-          "end": 43.19,
+          "start": 37.73,
+          "end": 43.09,
           "grammarNote": "olete töötanud = вы работали (прошедшее время täisminevik).",
           "glossary": {
             "varem": "раньше",
@@ -133,8 +133,8 @@
           "emotion": "happy",
           "et": "Ei ole, kuid ma lõpetan sel kevadel Tartu Ülikooli.",
           "ru": "Нет, но этой весной я оканчиваю Тартуский университет.",
-          "start": 43.19,
-          "end": 48.11,
+          "start": 44.03,
+          "end": 48.09,
           "grammarNote": "sel kevadel = «этой весной», järgmisel kevadel = «следующей весной».",
           "glossary": {
             "lõpetan": "оканчиваю",
@@ -148,8 +148,8 @@
           "emotion": "happy",
           "et": "Hästi, aga ma tahaksin teiega lähemalt tutvuda! Kas pool kümme sobib teile?",
           "ru": "Хорошо, но я хотел бы познакомиться с вами поближе! Половина десятого вам подходит?",
-          "start": 48.11,
-          "end": 53.11,
+          "start": 48.21,
+          "end": 54.31,
           "grammarNote": "tahaksin — вежливое условное наклонение (tingiv kõneviis) на -ks(in).",
           "glossary": {
             "tahaksin": "я хотел бы",
@@ -163,8 +163,8 @@
           "emotion": "happy",
           "et": "Sobib! Kohtume siis homme hommikul kell pool kümme.",
           "ru": "Подходит! Тогда встретимся завтра утром в полдесятого.",
-          "start": 63.51,
-          "end": 67.03,
+          "start": 62.53,
+          "end": 66.73,
           "grammarNote": null,
           "glossary": {
             "kohtume": "встретимся"
@@ -184,8 +184,8 @@
           "emotion": "happy",
           "et": "Tervist, kas teie olete härra Pärnamäe? Minu nimi on Külli Kirsipuu.",
           "ru": "Здравствуйте, вы господин Пярнамяэ? Меня зовут Кюлли Кирсипуу.",
-          "start": 74.01,
-          "end": 77.53,
+          "start": 74.25,
+          "end": 79.03,
           "grammarNote": null,
           "glossary": {
             "härra": "господин"
@@ -197,8 +197,8 @@
           "emotion": "happy",
           "et": "Väga meeldiv! Istuge, palun! Ajame veidi juttu!",
           "ru": "Очень приятно! Садитесь, пожалуйста! Немного побеседуем!",
-          "start": 90.57,
-          "end": 92.57,
+          "start": 88.17,
+          "end": 92.31,
           "grammarNote": "juttu ajama = juttu rääkima («беседовать»).",
           "glossary": {
             "istuge": "садитесь",

@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "id": "tt08-mina-ja-teised",
+  "sourceBook": "course-b2",
+  "lessonNumber": 8,
+  "title": "Mina ja teised",
+  "subtitle": "Акт VI · Глава VIII (B1/B2): дискуссия, аргументация, вежливое несогласие и косвенное наклонение (-vat)",
+  "location": "Таллин · Культурный центр Теллискиви",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_cafe.png",
+    "cover": "/assets/ui/covers/tt08.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Arutelu Telliskivis · Дебаты в Теллискиви",
+      "setting": "Лофт-кафе в Теллискиви. Martin, Kati и игрок спорят о роли ИИ в повседневной работе.",
+      "background": "/assets/bg/tallinn_cafe.png",
+      "lines": [
+        {
+          "id": "tt08-d1-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Kuuldavasti hakkavat enamik ettevõtteid juba sel aastal tehisintellekti igapäevaselt kasutama.",
+          "ru": "По слухам, большинство компаний якобы уже в этом году начнут ежедневно использовать ИИ.",
+          "grammarNote": "hakkavat — косвенное наклонение (kaudne kõneviis, -vat): передача чужих слов или слухов.",
+          "glossary": {},
+          "track": "/audio/tts/tt08/tt08-d1-01.mp3",
+          "start": 0.0,
+          "end": 6.3
+        },
+        {
+          "id": "tt08-d1-02",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Ühelt poolt kiirendab see rutiinset tööd, kuid teiselt poolt peame vastutuse ja privaatsuse selgelt paika panema.",
+          "ru": "С одной стороны, это ускоряет рутинную работу, но с другой стороны, мы должны чётко определить ответственность и приватность.",
+          "grammarNote": "ühelt poolt ... teiselt poolt — классическая связка для аргументации на B2.",
+          "glossary": {},
+          "track": "/audio/tts/tt08/tt08-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.5
+        },
+        {
+          "id": "tt08-d1-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Olen sinuga põhimõtteliselt nõus, kuid minu arvates jääb kriitiline mõtlemine alati inimese ülesandeks.",
+          "ru": "Я с тобой в принципе согласен, но, по-моему, критическое мышление всегда останется задачей человека.",
+          "grammarNote": "põhimõtteliselt nõus / minu arvates — вежливые маркеры дискуссии.",
+          "glossary": {},
+          "track": "/audio/tts/tt08/tt08-d1-03.mp3",
+          "start": 0.0,
+          "end": 7.37
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Kompromissi leidmine · Поиск компромисса",
+      "setting": "Mare подводит итог спору.",
+      "background": "/assets/bg/tallinn_cafe.png",
+      "lines": [
+        {
+          "id": "tt08-d2-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Mulle meeldib, kuidas te oskate erimeelsustest hoolimata rahulikult argumenteerida ja ühise lahenduseni jõuda.",
+          "ru": "Мне нравится, как вы умеете, несмотря на разногласия, спокойно аргументировать и приходить к общему решению.",
+          "grammarNote": "hoolimata + seestütlev (-st): erimeelsustest hoolimata (несмотря на разногласия).",
+          "glossary": {},
+          "track": "/audio/tts/tt08/tt08-d2-01.mp3",
+          "start": 0.0,
+          "end": 7.5
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Косвенное наклонение (kaudne kõneviis, -vat)",
+      "summary": "Используется в новостях и пересказе чужих слов («говорят, что он якобы делает...»): olema → olevat, tulema → tulevat, tegema → tegevat.",
+      "examples": [
+        {
+          "et": "Ta olevat väga kogenud spetsialist.",
+          "ru": "Говорят, он очень опытный специалист."
+        },
+        {
+          "et": "Homme tulevat soe ilm.",
+          "ru": "Обещают, что завтра будет тёплая погода."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Связки для эссе и дебатов уровня B2",
+      "summary": "ühelt poolt ... teiselt poolt (с одной стороны ... с другой), lisaks sellele (кроме того), kokkuvõttes (в итоге), hoolimata sellest (несмотря на это).",
+      "examples": [
+        {
+          "et": "Raskustest hoolimata jõudsime sihile.",
+          "ru": "Несмотря на трудности, мы достигли цели."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Вежливое несогласие",
+      "summary": "Ma saan su mõttest aru, aga... (Я понимаю твою мысль, но...), Ma ei ole selles päris kindel (Я в этом не совсем уверен).",
+      "examples": [
+        {
+          "et": "Minu arvates tuleks seda veel kaaluda.",
+          "ru": "По-моему, это следовало бы ещё обдумать."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Поставь глагол olema в косвенное наклонение (-vat): See film ___ väga põnev.",
+      "options": [
+        "olevat",
+        "oleks",
+        "oli",
+        "on"
+      ],
+      "answer": "olevat"
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Какой падеж требует hoolimata? ___ hoolimata läksime välja.",
+      "options": [
+        "Vihmast",
+        "Vihmale",
+        "Vihmaga",
+        "Vihmas"
+      ],
+      "answer": "Vihmast",
+      "hint": "hoolimata + seestütlev (-st)."
+    },
+    {
+      "id": "ex3",
+      "kind": "type",
+      "prompt": "Переведи «разногласие» на эстонский:",
+      "answer": "erimeelsus"
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Как сказать «с одной стороны»?",
+      "options": [
+        "ühelt poolt",
+        "ühest poolest",
+        "ühe poolega",
+        "ühel poolel"
+      ],
+      "answer": "ühelt poolt"
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Что означает «kuuldavasti»?",
+      "options": [
+        "По слухам / как слышно",
+        "Точно известно",
+        "Недавно",
+        "Наоборот"
+      ],
+      "answer": "По слухам / как слышно"
+    }
+  ],
+  "boss": {
+    "name": "Оратор Теллискиви",
+    "title": "Дебаты уровня B2",
+    "sprite": "/assets/sprites/boss_chancellor.png",
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Косвенное наклонение от elama: Ta ___ praegu Tartus.",
+        "options": [
+          "elavat",
+          "elaks",
+          "elas",
+          "elades"
+        ],
+        "answer": "elavat"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Переведи «в принципе согласен»:",
+        "options": [
+          "põhimõtteliselt nõus",
+          "täiesti vastu",
+          "ilmselt vale",
+          "kindlasti mitte"
+        ],
+        "answer": "põhimõtteliselt nõus"
+      },
+      {
+        "id": "b3",
+        "kind": "type",
+        "prompt": "Напиши по-эстонски «искусственный интеллект»:",
+        "answer": "tehisintellekt"
+      },
+      {
+        "id": "b4",
+        "kind": "choice",
+        "prompt": "Выбери верную пару: Ühelt poolt on see mugav, ___ kallis.",
+        "options": [
+          "teiselt poolt",
+          "teisel pool",
+          "teisele poole",
+          "teisest poolest"
+        ],
+        "answer": "teiselt poolt"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt08-v01",
+      "lesson": 8,
+      "et": "tehisintellekt",
+      "forms": "tehisintellekt · tehisintellekti · tehisintellekti",
+      "ru": "искусственный интеллект",
+      "en": "artificial intelligence",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v02",
+      "lesson": 8,
+      "et": "kuuldavasti",
+      "forms": "kuuldavasti",
+      "ru": "по слухам",
+      "en": "reportedly / allegedly",
+      "pos": "adv"
+    },
+    {
+      "id": "tt08-v03",
+      "lesson": 8,
+      "et": "erimeelsus",
+      "forms": "erimeelsus · erimeelsuse · erimeelsust",
+      "ru": "разногласие",
+      "en": "disagreement",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v04",
+      "lesson": 8,
+      "et": "arutelu",
+      "forms": "arutelu · arutelu · arutelu",
+      "ru": "дискуссия, обсуждение",
+      "en": "discussion",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v05",
+      "lesson": 8,
+      "et": "argumenteerima",
+      "forms": "argumenteerima · argumenteerida · argumenteerib",
+      "ru": "аргументировать",
+      "en": "to argue / reason",
+      "pos": "verb"
+    },
+    {
+      "id": "tt08-v06",
+      "lesson": 8,
+      "et": "lahendus",
+      "forms": "lahendus · lahenduse · lahendust",
+      "ru": "решение (проблемы)",
+      "en": "solution",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v07",
+      "lesson": 8,
+      "et": "põhimõtteliselt",
+      "forms": "põhimõtteliselt",
+      "ru": "в принципе",
+      "en": "in principle",
+      "pos": "adv"
+    },
+    {
+      "id": "tt08-v08",
+      "lesson": 8,
+      "et": "privaatsus",
+      "forms": "privaatsus · privaatsuse · privaatsust",
+      "ru": "приватность",
+      "en": "privacy",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v09",
+      "lesson": 8,
+      "et": "rutiinne",
+      "forms": "rutiinne · rutiinse · rutiinset",
+      "ru": "рутинный",
+      "en": "routine",
+      "pos": "adj"
+    },
+    {
+      "id": "tt08-v10",
+      "lesson": 8,
+      "et": "kiirendama",
+      "forms": "kiirendama · kiirendada · kiirendab",
+      "ru": "ускорять",
+      "en": "to accelerate",
+      "pos": "verb"
+    },
+    {
+      "id": "tt08-v11",
+      "lesson": 8,
+      "et": "paika panema",
+      "forms": "paika panema · paika panna · paneb paika",
+      "ru": "чётко определять",
+      "en": "to establish / set",
+      "pos": "verb"
+    },
+    {
+      "id": "tt08-v12",
+      "lesson": 8,
+      "et": "hoolimata",
+      "forms": "hoolimata (+ -st)",
+      "ru": "несмотря на",
+      "en": "despite",
+      "pos": "postp"
+    },
+    {
+      "id": "tt08-v13",
+      "lesson": 8,
+      "et": "kaaluma",
+      "forms": "kaaluma · kaaluda · kaalub",
+      "ru": "взвешивать, обдумывать",
+      "en": "to consider / weigh",
+      "pos": "verb"
+    },
+    {
+      "id": "tt08-v14",
+      "lesson": 8,
+      "et": "seisukoht",
+      "forms": "seisukoht · seisukoha · seisukohta",
+      "ru": "точка зрения, позиция",
+      "en": "standpoint",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v15",
+      "lesson": 8,
+      "et": "väide",
+      "forms": "väide · väite · väidet",
+      "ru": "утверждение, тезис",
+      "en": "claim / statement",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v16",
+      "lesson": 8,
+      "et": "ülesanne",
+      "forms": "ülesanne · ülesande · ülesannet",
+      "ru": "задача",
+      "en": "task",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v17",
+      "lesson": 8,
+      "et": "kriitiline",
+      "forms": "kriitiline · kriitilise · kriitilist",
+      "ru": "критический",
+      "en": "critical",
+      "pos": "adj"
+    },
+    {
+      "id": "tt08-v18",
+      "lesson": 8,
+      "et": "ühelt poolt",
+      "forms": "ühelt poolt",
+      "ru": "с одной стороны",
+      "en": "on the one hand",
+      "pos": "adv"
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "id": "tt05-voit-ja-kaotus",
+  "sourceBook": "course-b2",
+  "lessonNumber": 5,
+  "title": "Võit ja kaotus",
+  "subtitle": "Акт VI · Глава V (B1/B2): спорт, марафон, мотивация и причастия/деепричастия (-des, -nud, -tud)",
+  "location": "Таллин · Стадион Кадриорг и набережная Пирита",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/season_spring_kadriorg.png",
+    "cover": "/assets/ui/covers/tt05.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Pirita rannas enne jooksu · Перед забегом в Пирита",
+      "setting": "Утренняя набережная Пирита. Kati и игрок разминаются перед полумарафоном.",
+      "background": "/assets/bg/season_spring_kadriorg.png",
+      "lines": [
+        {
+          "id": "tt05-d1-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Kuulates merekohinat ja joostes mööda Pirita teed, ununevad kõik töömured hetkega!",
+          "ru": "Слушая шум моря и бежа по дороге Пирита, все рабочие заботы мгновенно забываются!",
+          "grammarNote": "kuulates / joostes — деепричастие на -des/-tes («делая что-то»).",
+          "glossary": {},
+          "track": "/audio/tts/tt05/tt05-d1-01.mp3",
+          "start": 0.0,
+          "end": 6.43
+        },
+        {
+          "id": "tt05-d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Olen kolm kuud järjekindlalt treeninud, nii et täna tahan kindlasti oma isikliku rekordi purustada.",
+          "ru": "Я три месяца последовательно тренировался, так что сегодня точно хочу побить свой личный рекорд.",
+          "grammarNote": "olen treeninud — полное прошедшее время (täisminevik).",
+          "glossary": {},
+          "track": "/audio/tts/tt05/tt05-d1-02.mp3",
+          "start": 0.0,
+          "end": 6.09
+        },
+        {
+          "id": "tt05-d1-03",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Isegi kaotades õpib inimene midagi väärtuslikku, kui ta analüüsib oma vigu rahulikult.",
+          "ru": "Даже проигрывая, человек учится чему-то ценному, если спокойно анализирует свои ошибки.",
+          "grammarNote": "kaotades — проигрывая (-des форма).",
+          "glossary": {},
+          "track": "/audio/tts/tt05/tt05-d1-03.mp3",
+          "start": 0.0,
+          "end": 5.85
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Finišijoonel · На финише",
+      "setting": "После финиша Jüri поздравляет команду с результатом.",
+      "background": "/assets/bg/season_spring_kadriorg.png",
+      "lines": [
+        {
+          "id": "tt05-d2-01",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Suurepärane saavutus! Hästi planeeritud treeningud ja tugev tahtejõud tõid teile edu.",
+          "ru": "Отличное достижение! Хорошо спланированные тренировки и сильная воля принесли вам успех.",
+          "grammarNote": "planeeritud — страдательное причастие прошедшего времени (-tud).",
+          "glossary": {},
+          "track": "/audio/tts/tt05/tt05-d2-01.mp3",
+          "start": 0.0,
+          "end": 7.16
+        },
+        {
+          "id": "tt05-d2-02",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Aitäh! Väsinud jalad annavad küll tunda, aga enesetunne on võrratu.",
+          "ru": "Спасибо! Уставшие ноги дают о себе знать, но самочувствие потрясающее.",
+          "grammarNote": "väsinud — действительное причастие прошедшего времени (-nud).",
+          "glossary": {},
+          "track": "/audio/tts/tt05/tt05-d2-02.mp3",
+          "start": 0.0,
+          "end": 5.41
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Деепричастие на -des / -tes (des-vorm)",
+      "summary": "Образуется от da-инфинитива и означает одновременное действие («делая»): kuulata → kuulates, joosta → joostes, lugeda → lugedes.",
+      "examples": [
+        {
+          "et": "Muusikat kuulates läheb aeg kiiresti.",
+          "ru": "Слушая музыку, время летит быстро."
+        },
+        {
+          "et": "Vigu analüüsides areneme.",
+          "ru": "Анализируя ошибки, мы развиваемся."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Причастия -nud (активное) vs -tud (пассивное)",
+      "summary": "väsinud sportlane (уставший спортсмен — сам устал) vs planeeritud treening (спланированная тренировка — её спланировали).",
+      "examples": [
+        {
+          "et": "võitnud meeskond",
+          "ru": "победившая команда"
+        },
+        {
+          "et": "saavutatud tulemus",
+          "ru": "достигнутый результат"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "Устойчивые выражения мотивации",
+      "summary": "isiklikku rekordit purustama (бить личный рекорд), tunda andma (давать о себе знать), alla andma (сдаваться).",
+      "examples": [
+        {
+          "et": "Ära anna kunagi alla!",
+          "ru": "Никогда не сдавайся!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Образуй деепричастие от lugema (lugeda): Raamatut ___ õpin uusi sõnu.",
+      "options": [
+        "lugedes",
+        "lugenud",
+        "loetud",
+        "lugev"
+      ],
+      "answer": "lugedes"
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Выбери страдательное причастие («выигранный матч»): ___ mäng.",
+      "options": [
+        "võidetud",
+        "võitnud",
+        "võites",
+        "võitev"
+      ],
+      "answer": "võidetud"
+    },
+    {
+      "id": "ex3",
+      "kind": "type",
+      "prompt": "Переведи «сила воли» на эстонский:",
+      "answer": "tahtejõud"
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Что означает «alla andma»?",
+      "options": [
+        "Сдаваться",
+        "Побеждать",
+        "Начинать заново",
+        "Поддерживать"
+      ],
+      "answer": "Сдаваться"
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Выбери деепричастие от jooksma (joosta):",
+      "options": [
+        "joostes",
+        "jooksnud",
+        "jooksev",
+        "jooksma"
+      ],
+      "answer": "joostes"
+    }
+  ],
+  "boss": {
+    "name": "Чемпион Кадриорга",
+    "title": "Марафон причастий",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Деепричастие от tegema (teha): Sporti ___ püsid terve.",
+        "options": [
+          "tehes",
+          "teinud",
+          "tehtud",
+          "tegev"
+        ],
+        "answer": "tehes"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Активное причастие («уставший бегун»): ___ jooksja.",
+        "options": [
+          "väsinud",
+          "väsitud",
+          "väsides",
+          "väsima"
+        ],
+        "answer": "väsinud"
+      },
+      {
+        "id": "b3",
+        "kind": "type",
+        "prompt": "Напиши по-эстонски «достижение»:",
+        "answer": "saavutus"
+      },
+      {
+        "id": "b4",
+        "kind": "choice",
+        "prompt": "Как сказать «последовательно»?",
+        "options": [
+          "järjekindlalt",
+          "juhuslikult",
+          "aeglaselt",
+          "harva"
+        ],
+        "answer": "järjekindlalt"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt05-v01",
+      "lesson": 5,
+      "et": "võit",
+      "forms": "võit · võidu · võitu",
+      "ru": "победа",
+      "en": "victory",
+      "pos": "noun"
+    },
+    {
+      "id": "tt05-v02",
+      "lesson": 5,
+      "et": "kaotus",
+      "forms": "kaotus · kaotuse · kaotust",
+      "ru": "поражение",
+      "en": "defeat / loss",
+      "pos": "noun"
+    },
+    {
+      "id": "tt05-v03",
+      "lesson": 5,
+      "et": "saavutus",
+      "forms": "saavutus · saavutuse · saavutust",
+      "ru": "достижение",
+      "en": "achievement",
+      "pos": "noun"
+    },
+    {
+      "id": "tt05-v04",
+      "lesson": 5,
+      "et": "tahtejõud",
+      "forms": "tahtejõud · tahtejõu · tahtejõudu",
+      "ru": "сила воли",
+      "en": "willpower",
+      "pos": "noun"
+    },
+    {
+      "id": "tt05-v05",
+      "lesson": 5,
+      "et": "järjekindel",
+      "forms": "järjekindel · järjekindla · järjekindlat",
+      "ru": "последовательный",
+      "en": "consistent",
+      "pos": "adj"
+    },
+    {
+      "id": "tt05-v06",
+      "lesson": 5,
+      "et": "treenima",
+      "forms": "treenima · treenida · treenib",
+      "ru": "тренироваться",
+      "en": "to train",
+      "pos": "verb"
+    },
+    {
+      "id": "tt05-v07",
+      "lesson": 5,
+      "et": "purustama",
+      "forms": "purustama · purustada · purustab",
+      "ru": "побивать (рекорд), разбивать",
+      "en": "to break (a record)",
+      "pos": "verb"
+    },
+    {
+      "id": "tt05-v08",
+      "lesson": 5,
+      "et": "isiklik",
+      "forms": "isiklik · isikliku · isiklikku",
+      "ru": "личный",
+      "en": "personal",
+      "pos": "adj"
+    },
+    {
+      "id": "tt05-v09",
+      "lesson": 5,
+      "et": "väärtuslik",
+      "forms": "väärtuslik · väärtusliku · väärtuslikku",
+      "ru": "ценный",
+      "en": "valuable",
+      "pos": "adj"
+    },
+    {
+      "id": "tt05-v10",
+      "lesson": 5,
+      "et": "alla andma",
+      "forms": "alla andma · alla anda · annab alla",
+      "ru": "сдаваться",
+      "en": "to give up",
+      "pos": "verb"
+    },
+    {
+      "id": "tt05-v11",
+      "lesson": 5,
+      "et": "meeskond",
+      "forms": "meeskond · meeskonna · meeskonda",
+      "ru": "команда",
+      "en": "team",
+      "pos": "noun"
+    },
+    {
+      "id": "tt05-v12",
+      "lesson": 5,
+      "et": "võistlus",
+      "forms": "võistlus · võistluse · võistlust",
+      "ru": "соревнование",
+      "en": "competition",
+      "pos": "noun"
+    },
+    {
+      "id": "tt05-v13",
+      "lesson": 5,
+      "et": "tulemus",
+      "forms": "tulemus · tulemuse · tulemust",
+      "ru": "результат",
+      "en": "result",
+      "pos": "noun"
+    },
+    {
+      "id": "tt05-v14",
+      "lesson": 5,
+      "et": "enesetunne",
+      "forms": "enesetunne · enesetunde · enesetunnet",
+      "ru": "самочувствие",
+      "en": "well-being / how one feels",
+      "pos": "noun"
+    },
+    {
+      "id": "tt05-v15",
+      "lesson": 5,
+      "et": "võrratu",
+      "forms": "võrratu · võrratu · võrratut",
+      "ru": "потрясающий, бесподобный",
+      "en": "incomparable / awesome",
+      "pos": "adj"
+    },
+    {
+      "id": "tt05-v16",
+      "lesson": 5,
+      "et": "edu",
+      "forms": "edu · edu · edu",
+      "ru": "успех",
+      "en": "success",
+      "pos": "noun"
+    },
+    {
+      "id": "tt05-v17",
+      "lesson": 5,
+      "et": "pingutama",
+      "forms": "pingutama · pingutada · pingutab",
+      "ru": "прилагать усилия",
+      "en": "to make an effort",
+      "pos": "verb"
+    },
+    {
+      "id": "tt05-v18",
+      "lesson": 5,
+      "et": "tunda andma",
+      "forms": "tunda andma · tunda anda · annab tunda",
+      "ru": "давать о себе знать",
+      "en": "to make itself felt",
+      "pos": "verb"
+    }
+  ]
+}

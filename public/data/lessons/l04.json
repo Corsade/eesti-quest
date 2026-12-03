@@ -87,8 +87,8 @@
           "emotion": "neutral",
           "et": "Vabanda, mis on sinu telefoninumber?",
           "ru": "Извини, какой у тебя номер телефона?",
-          "start": 30.12,
-          "end": 33.04,
+          "start": 29.8,
+          "end": 32.58,
           "grammarNote": "Vabanda — на «ты», Vabandage — на «вы».",
           "glossary": {
             "vabanda": "извини",
@@ -101,8 +101,8 @@
           "emotion": "neutral",
           "et": "Minu töötelefon on viis, üks, kaheksa, null, kolm, kuus.",
           "ru": "Мой рабочий телефон: 518 036.",
-          "start": 33.04,
-          "end": 41.44,
+          "start": 33.0,
+          "end": 43.14,
           "grammarNote": "töö + telefon = töötelefon (сложное слово).",
           "glossary": {
             "töötelefon": "рабочий телефон",
@@ -115,8 +115,8 @@
           "emotion": "neutral",
           "et": "Tere päevast, kas see on Raamatu korter?",
           "ru": "Добрый день, это квартира Раамата?",
-          "start": 47.96,
-          "end": 53.24,
+          "start": 49.7,
+          "end": 52.7,
           "grammarNote": "Чья квартира? Raamatu korter (omastav).",
           "glossary": {
             "korter": "квартира"
@@ -128,8 +128,8 @@
           "emotion": "neutral",
           "et": "Vabandage, ma ei saa aru! Palun rääkige veidi aeglasemalt!",
           "ru": "Извините, я не понимаю! Пожалуйста, говорите немного медленнее!",
-          "start": 53.24,
-          "end": 59.4,
+          "start": 53.34,
+          "end": 58.76,
           "grammarNote": "aeglasemalt — «медленнее». Золотая фраза для начинающих!",
           "glossary": {
             "ei saa aru": "не понимаю",
@@ -142,8 +142,8 @@
           "emotion": "neutral",
           "et": "Kas see on 511 898? Kas see pole siis Raamatu korter?",
           "ru": "Это 511 898? Значит, это не квартира Раамата?",
-          "start": 68.48,
-          "end": 71.36,
+          "start": 59.38,
+          "end": 71.08,
           "grammarNote": null,
           "glossary": {
             "pole": "не есть"
@@ -155,8 +155,8 @@
           "emotion": "neutral",
           "et": "Ei, teil on vale number. Teil on valeühendus.",
           "ru": "Нет, у вас неправильный номер. Вы не туда попали.",
-          "start": 71.36,
-          "end": 74.56,
+          "start": 71.44,
+          "end": 75.74,
           "grammarNote": "vale = неправильный, ложный; valeühendus = неверное соединение.",
           "glossary": {
             "vale": "неверный",
@@ -177,8 +177,8 @@
           "emotion": "neutral",
           "et": "Mis on teie nimi?",
           "ru": "Как ваше имя?",
-          "start": 94.32,
-          "end": 99.02,
+          "start": 97.22,
+          "end": 98.82,
           "grammarNote": null,
           "glossary": {
             "nimi": "имя"
@@ -190,8 +190,8 @@
           "emotion": "neutral",
           "et": "Toomas Tark.",
           "ru": "Тоомас Тарк.",
-          "start": 99.02,
-          "end": 100.9,
+          "start": 99.36,
+          "end": 100.58,
           "grammarNote": null,
           "glossary": {
             "tark": "умный"
@@ -203,8 +203,8 @@
           "emotion": "neutral",
           "et": "Mis on teie aadress?",
           "ru": "Какой у вас адрес?",
-          "start": 100.9,
-          "end": 103.22,
+          "start": 101.02,
+          "end": 102.92,
           "grammarNote": "Обрати внимание на двойное aa в слове aadress.",
           "glossary": {
             "aadress": "адрес"
@@ -216,8 +216,8 @@
           "emotion": "neutral",
           "et": "Lai tänav 17.",
           "ru": "Улица Лай, 17.",
-          "start": 103.22,
-          "end": 106.3,
+          "start": 103.38,
+          "end": 105.54,
           "grammarNote": "Сокращения в адресах: tn = tänav (улица), pst = puiestee (бульвар), mnt = maantee (шоссе).",
           "glossary": {
             "lai": "широкий",
@@ -230,8 +230,8 @@
           "emotion": "neutral",
           "et": "Aga korterinumber?",
           "ru": "А номер квартиры?",
-          "start": 106.3,
-          "end": 108.1,
+          "start": 106.48,
+          "end": 107.96,
           "grammarNote": null,
           "glossary": {
             "korterinumber": "номер квартиры"
@@ -243,8 +243,8 @@
           "emotion": "happy",
           "et": "Meil on eramaja.",
           "ru": "У нас частный дом.",
-          "start": 108.1,
-          "end": 109.7,
+          "start": 108.36,
+          "end": 109.5,
           "grammarNote": "eramaja = era (частный) + maja (дом).",
           "glossary": {
             "eramaja": "частный дом"

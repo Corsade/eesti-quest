@@ -78,8 +78,8 @@
           "emotion": "happy",
           "et": "Tiit, mitu õde-venda sul on?",
           "ru": "Тийт, сколько у тебя братьев и сестёр?",
-          "start": 26.34,
-          "end": 28.34,
+          "start": 25.62,
+          "end": 28.16,
           "grammarNote": "После mitu («сколько?») существительное стоит в ainsuse osastav: mitu õde, mitu venda.",
           "glossary": {
             "mitu": "сколько",
@@ -94,8 +94,8 @@
           "emotion": "neutral",
           "et": "Mul on kaks venda.",
           "ru": "У меня два брата.",
-          "start": 28.34,
-          "end": 30.34,
+          "start": 28.42,
+          "end": 29.92,
           "grammarNote": "После числительных 2, 3, 4... всегда ainsuse osastav: kaks venda (vend · venna · venda).",
           "glossary": {
             "mul on": "у меня есть",
@@ -109,8 +109,8 @@
           "emotion": "thinking",
           "et": "Kus sinu vennad elavad?",
           "ru": "Где живут твои братья?",
-          "start": 30.34,
-          "end": 32.34,
+          "start": 30.17,
+          "end": 32.12,
           "grammarNote": "Множественное число (mitmuse nimetav) образуется от omastav + -d: vend -> venna -> vennad.",
           "glossary": {
             "vennad": "братья",
@@ -123,8 +123,8 @@
           "emotion": "happy",
           "et": "Viljandimaal Võrtsjärve ääres.",
           "ru": "В Вильяндимаа, на берегу озера Выртсъярв.",
-          "start": 32.34,
-          "end": 35.34,
+          "start": 32.32,
+          "end": 35.22,
           "grammarNote": "ääres = «у края, на берегу» (требует omastav: Võrtsjärve ääres).",
           "glossary": {
             "ääres": "у, на берегу"
@@ -144,8 +144,8 @@
           "emotion": "happy",
           "et": "Mis värv sulle meeldib?",
           "ru": "Какой цвет тебе нравится?",
-          "start": 39.34,
-          "end": 42.34,
+          "start": 40.26,
+          "end": 42.6,
           "grammarNote": "kellele meeldib? («кому нравится?»): mulle, sulle, talle, meile, teile, neile.",
           "glossary": {
             "värv": "цвет",
@@ -159,8 +159,8 @@
           "emotion": "neutral",
           "et": "Kollane. Aga sulle?",
           "ru": "Жёлтый. А тебе?",
-          "start": 44.34,
-          "end": 45.34,
+          "start": 42.82,
+          "end": 45.28,
           "grammarNote": null,
           "glossary": {
             "kollane": "жёлтый"
@@ -172,8 +172,8 @@
           "emotion": "happy",
           "et": "Mulle meeldib roheline. See on minu lemmikvärv.",
           "ru": "Мне нравится зелёный. Это мой любимый цвет.",
-          "start": 45.34,
-          "end": 48.34,
+          "start": 45.38,
+          "end": 48.6,
           "grammarNote": "lemmikvärv = lemmik + värv («любимый цвет»).",
           "glossary": {
             "roheline": "зелёный",
@@ -186,13 +186,14 @@
           "emotion": "happy",
           "et": "Mis värvi lilled sulle meeldivad?",
           "ru": "Какого цвета цветы тебе нравятся?",
-          "start": 50.34,
-          "end": 58.21,
+          "start": 0.0,
+          "end": 3.0,
           "grammarNote": "Во множественном числе глагол согласуется: lilled meeldivad.",
           "glossary": {
             "lilled": "цветы",
             "meeldivad": "нравятся (мн.ч.)"
-          }
+          },
+          "track": "/audio/tts/l03/l03-d2-04.mp3"
         },
         {
           "id": "l03-d2-05",
@@ -200,8 +201,8 @@
           "emotion": "happy",
           "et": "Minu lemmiklilled on valged.",
           "ru": "Мои любимые цветы — белые.",
-          "start": 58.21,
-          "end": 61.21,
+          "start": 58.71,
+          "end": 60.87,
           "grammarNote": null,
           "glossary": {
             "valged": "белые"
@@ -213,13 +214,14 @@
           "emotion": "happy",
           "et": "Aga mulle meeldivad punased. Punane on armastuse värv.",
           "ru": "А мне нравятся красные. Красный — цвет любви.",
-          "start": 64.21,
-          "end": 68.21,
+          "start": 0.0,
+          "end": 4.52,
           "grammarNote": "armastuse — omastav от armastus («любовь»).",
           "glossary": {
             "punased": "красные",
             "armastuse": "любви"
-          }
+          },
+          "track": "/audio/tts/l03/l03-d2-06.mp3"
         }
       ]
     }

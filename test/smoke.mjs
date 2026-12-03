@@ -30,7 +30,7 @@ assert.equal(imported.xp, 140);
 // 2. Validate catalog, every lesson JSON, and every referenced asset/audio file
 const pub = path.resolve(import.meta.dirname, '../public');
 const idx = JSON.parse(fs.readFileSync(path.join(pub, 'data/lessons/index.json'), 'utf8'));
-assert.ok(idx.lessons.length >= 43, `expected >= 43 chapters (30 A1 + 3 reviews + 10 A2/B1), got ${idx.lessons.length}`);
+assert.ok(idx.lessons.length >= 53, `expected >= 53 chapters (30 A1 + 3 reviews + 10 A2/B1 + 10 B1/B2), got ${idx.lessons.length}`);
 
 let totalVocab = 0;
 let totalExercises = 0;
@@ -74,16 +74,34 @@ for (const entry of idx.lessons) {
   totalVocab += lesson.vocab.length;
 }
 
-// 3. Validate global banks + 99 audio dialogs
+// 3. Validate global banks + 99 audio dialogs + Grammar Codex + Phrasebook + CEFR Exams
 const gv = JSON.parse(fs.readFileSync(path.join(pub, 'data/global_vocab.json'), 'utf8'));
 const gg = JSON.parse(fs.readFileSync(path.join(pub, 'data/global_grammar.json'), 'utf8'));
 const dlgs = JSON.parse(fs.readFileSync(path.join(pub, 'data/dialogs.json'), 'utf8'));
+const codex = JSON.parse(fs.readFileSync(path.join(pub, 'data/grammar_codex.json'), 'utf8'));
+const pb = JSON.parse(fs.readFileSync(path.join(pub, 'data/phrasebook.json'), 'utf8'));
+const exams = JSON.parse(fs.readFileSync(path.join(pub, 'data/exams.json'), 'utf8'));
 
-assert.ok(gv.vocab.length >= 800, `global vocab too small: ${gv.vocab.length}`);
-assert.ok(gg.grammar.length >= 100, `global grammar too small: ${gg.grammar.length}`);
+assert.ok(gv.vocab.length >= 1100, `global vocab too small: ${gv.vocab.length}`);
+assert.ok(gg.grammar.length >= 130, `global grammar too small: ${gg.grammar.length}`);
 assert.equal(dlgs.dialogs.length, 99, `expected 99 separate dialogs, got ${dlgs.dialogs.length}`);
 for (const d of dlgs.dialogs) {
   assert.ok(fs.existsSync(path.join(pub, d.path.replace(/^\//, '').replace(/\?.*$/, ''))), `missing dialog audio: ${d.path}`);
 }
+const codexItems = codex.grammar || codex.topics || [];
+assert.ok(codexItems.length >= 50, `grammar codex too small: ${codexItems.length}`);
+assert.ok(pb.phrases.length >= 1000, `phrasebook too small: ${pb.phrases.length}`);
+assert.equal(exams.exams.length, 3, `expected 3 CEFR exams, got ${exams.exams.length}`);
+let examTracks = 0;
+let examQuestions = 0;
+for (const ex of exams.exams) {
+  assert.ok(ex.listeningTracks.length >= 4, `${ex.id}: needs >= 4 listening tracks`);
+  assert.ok(ex.questions.length >= 10, `${ex.id}: needs >= 10 questions`);
+  for (const tr of ex.listeningTracks) {
+    assert.ok(fs.existsSync(path.join(pub, tr.path.replace(/^\//, '').replace(/\?.*$/, ''))), `missing exam audio: ${tr.path}`);
+    examTracks += 1;
+  }
+  examQuestions += ex.questions.length;
+}
 
-console.log(`SMOKE_TEST_OK: ${idx.lessons.length} chapters, ${totalScenes} scenes, ${totalExercises} exercises, ${gv.vocab.length} vocab, ${gg.grammar.length} grammar, ${dlgs.dialogs.length} separate dialogs`);
+console.log(`SMOKE_TEST_OK: ${idx.lessons.length} chapters, ${totalScenes} scenes, ${totalExercises} exercises, ${gv.vocab.length} vocab, ${gg.grammar.length} grammar, ${codexItems.length} codex topics, ${pb.phrases.length} phrases, ${examTracks} exam tracks/${examQuestions} Qs, ${dlgs.dialogs.length} dialogs`);

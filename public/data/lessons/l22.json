@@ -86,12 +86,13 @@
           "emotion": "neutral",
           "et": "Tere päevast! Siin on köharohu retsept. Kas ma saaksin selle veel täna kätte?",
           "ru": "Добрый день! Вот рецепт на лекарство от кашля. Могу я получить его ещё сегодня?",
-          "start": 13.59,
-          "end": 19.11,
+          "start": 0.0,
+          "end": 6.19,
           "grammarNote": "kätte saama = получить на руки.",
           "glossary": {
             "kätte saama": "получить на руки"
-          }
+          },
+          "track": "/audio/tts/l22/l22-d1-01.mp3"
         },
         {
           "id": "l22-d1-02",
@@ -99,8 +100,8 @@
           "emotion": "neutral",
           "et": "No hea küll, tulge pärast kuut! Makske palun kassasse, rohu saate kätte kassatšekiga.",
           "ru": "Ну ладно, приходите после шести! Оплатите, пожалуйста, в кассу, лекарство получите по чеку.",
-          "start": 35.11,
-          "end": 40.11,
+          "start": 25.81,
+          "end": 38.71,
           "grammarNote": "pärast / enne + osastav: pärast kuut, pärast sööki, enne kahte.",
           "glossary": {
             "pärast kuut": "после шести",
@@ -113,12 +114,13 @@
           "emotion": "thinking",
           "et": "Vabandage, aga ma ei saa aru, kui palju seda tuleb võtta.",
           "ru": "Извините, но я не понимаю, сколько его нужно принимать.",
-          "start": 40.11,
-          "end": 45.11,
+          "start": 0.0,
+          "end": 3.76,
           "grammarNote": "tuleb + -da инфинитив = «нужно / следует».",
           "glossary": {
             "tuleb võtta": "следует принимать"
-          }
+          },
+          "track": "/audio/tts/l22/l22-d1-03.mp3"
         },
         {
           "id": "l22-d1-04",
@@ -126,8 +128,8 @@
           "emotion": "happy",
           "et": "Arst on kirjutanud, et üks supilusikatäis kolm korda päevas pärast sööki.",
           "ru": "Врач написал: одна столовая ложка три раза в день после еды.",
-          "start": 45.11,
-          "end": 51.11,
+          "start": 44.83,
+          "end": 51.21,
           "grammarNote": null,
           "glossary": {
             "pärast sööki": "после еды"
@@ -139,13 +141,14 @@
           "emotion": "serious",
           "et": "Tere, kas te võiksite mulle soovitada midagi seljavalu vastu? Ma kukkusin eile tänaval.",
           "ru": "Здравствуйте, не посоветуете что-нибудь от боли в спине? Я вчера упал на улице.",
-          "start": 58.55,
-          "end": 65.55,
+          "start": 0.0,
+          "end": 6.66,
           "grammarNote": "midagi... vastu = «что-нибудь от (против) чего-то».",
           "glossary": {
             "soovitada": "посоветовать",
             "seljavalu vastu": "от боли в спине"
-          }
+          },
+          "track": "/audio/tts/l22/l22-d1-05.mp3"
         },
         {
           "id": "l22-d1-06",
@@ -153,8 +156,8 @@
           "emotion": "serious",
           "et": "Siis peate küll arsti juurde minema! Rohud siin ei aita, seal võib midagi tõsist olla.",
           "ru": "Тогда вам точно нужно идти к врачу! Лекарства тут не помогут, там может быть что-то серьёзное.",
-          "start": 73.55,
-          "end": 77.55,
+          "start": 73.47,
+          "end": 78.75,
           "grammarNote": "tõsine = серьёзный.",
           "glossary": {
             "rohud": "лекарства",
@@ -175,13 +178,14 @@
           "emotion": "neutral",
           "et": "Ma palun aspiriini, nohusalvi ja C-vitamiini. Ja ma võtaksin sidet ka — ühe laia ja ühe kitsa!",
           "ru": "Мне, пожалуйста, аспирин, мазь от насморка и витамин C. И ещё я возьму бинт — один широкий и один узкий!",
-          "start": 89.19,
-          "end": 93.19,
+          "start": 0.0,
+          "end": 7.92,
           "grammarNote": "side · sideme · sidet («бинт»).",
           "glossary": {
             "nohusalvi": "мазь от насморка",
             "sidet": "бинта"
-          }
+          },
+          "track": "/audio/tts/l22/l22-d2-01.mp3"
         },
         {
           "id": "l22-d2-02",
@@ -189,8 +193,8 @@
           "emotion": "happy",
           "et": "Kas te soovite ehk veel midagi? Väsimuse vastu aitavad ju vitamiinid — üks kuni kaks tükki päevas!",
           "ru": "Желаете ещё что-нибудь? От усталости ведь помогают витамины — от одной до двух штук в день!",
-          "start": 111.19,
-          "end": 117.37,
+          "start": 132.19,
+          "end": 146.91,
           "grammarNote": "väsimus -> väsimuse vastu («от усталости»).",
           "glossary": {
             "väsimuse vastu": "от усталости",
