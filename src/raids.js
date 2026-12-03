@@ -8,6 +8,7 @@ import {
   recordDailyRaidWin,
   computeSocialLinks,
   localDateKey,
+  getRaidBossUnlockStatus,
 } from './state.js';
 
 function esc(s) {
@@ -239,9 +240,9 @@ export const RAID_BOSSES = [
     topicFilter: 'аудирование',
     weaknesses: ['аудирование'],
     sprites: {
-      calm: '/assets/sprites/kati_thinking.png',
-      pressured: '/assets/sprites/kati_happy.png',
-      desperate: '/assets/sprites/boss_inspector.png',
+      calm: '/assets/sprites/boss_inspector.png',
+      pressured: '/assets/sprites/martin_serious.png',
+      desperate: '/assets/sprites/boss_chancellor.png',
     },
     quotes: {
       calm: '«Слушай внимательно — ответ скрыт в живой речи!»',
@@ -1151,12 +1152,13 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
           <div class="raid-grid">
             ${visibleBosses.map((boss) => {
               const done = state.raidsDone[boss.id];
+              const lock = getRaidBossUnlockStatus(state, boss, catalog);
               return `
-                <article class="panel raid-card ${boss.group === 'finals' ? 'is-exam-card' : ''}">
+                <article class="panel raid-card ${boss.group === 'finals' ? 'is-exam-card' : ''} ${lock.unlocked ? '' : 'is-locked'}">
                   <div class="raid-card-top">
                     <img class="raid-card-sprite" src="${esc(boss.sprites.calm)}" alt="${esc(boss.name)}" />
                     <div>
-                      <span class="badge">${esc(boss.level)} · ${boss.hp} HP</span>
+                      <span class="badge">${lock.unlocked ? '' : '🔒 '}${esc(boss.level)} · ${boss.hp} HP</span>
                       ${done ? '<span class="chapter-cleared" style="position:static;margin-left:6px">★ ПОВЕРЖЕН</span>' : ''}
                       <h3 style="margin:6px 0 4px">${esc(boss.name)}</h3>
                       <p class="muted" style="margin:0;font-size:0.88rem">${esc(boss.title)}</p>
@@ -1166,7 +1168,17 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
                     ${boss.weaknesses.map((w) => `<span class="weak-pill">WEAK: ${esc(w)}</span>`).join('')}
                     <span class="badge">+${boss.xp} XP</span>
                   </div>
-                  <button type="button" class="btn-primary" data-raid="${esc(boss.id)}" style="width:100%">⚔️ Начать рейд</button>
+                  ${lock.unlocked ? `
+                    <button type="button" class="btn-primary" data-raid="${esc(boss.id)}" style="width:100%">⚔️ Начать рейд</button>
+                  ` : `
+                    <div class="lock-box">
+                      <div class="lock-reason">🔒 ${esc(lock.reason)}</div>
+                      ${lock.neededXp > 0 ? `
+                        <div class="hp-track" style="margin:6px 0"><div class="hp-fill is-sp" style="width:${lock.xpPct}%"></div></div>
+                        <div class="muted" style="font-size:0.78rem">Опыт: ${state.xp}/${lock.neededXp} XP · Добери XP в Дейлике Мементоса выше</div>
+                      ` : ''}
+                    </div>
+                  `}
                 </article>
               `;
             }).join('')}

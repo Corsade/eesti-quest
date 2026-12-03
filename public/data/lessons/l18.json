@@ -77,13 +77,14 @@
           "emotion": "neutral",
           "et": "Vabandage palun, kus asub Pargi hotell? Kas ma pean järgmises peatuses maha minema?",
           "ru": "Извините, пожалуйста, где находится отель «Парги»? Мне нужно выходить на следующей остановке?",
-          "start": 17.46,
-          "end": 24.32,
           "grammarNote": "maha minema = выходить из транспорта; peale minema = садиться в транспорт.",
           "glossary": {
             "maha minema": "выходить (из транспорта)",
             "peatuses": "на остановке"
-          }
+          },
+          "track": "/audio/tts/l18/l18-d1-01.mp3",
+          "start": 0.0,
+          "end": 6.01
         },
         {
           "id": "l18-d1-02",

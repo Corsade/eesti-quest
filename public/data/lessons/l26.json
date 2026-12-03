@@ -92,14 +92,15 @@
           "emotion": "neutral",
           "et": "Ma pole väljas käinud, aga raadio lubas 3-5 kraadi. Õhtupoolikul lubas vihma ja tugevat tuult. Nii et pane soojalt riidesse!",
           "ru": "Я на улицу не выходил, но по радио обещали 3-5 градусов. Во второй половине дня обещали дождь и сильный ветер. Так что одевайся тепло!",
-          "start": 19.24,
-          "end": 35.72,
           "grammarNote": "lubama = обещать / прогнозировать (о погоде); soojalt riidesse panema = тепло одеться.",
           "glossary": {
             "lubas": "обещали (по прогнозу)",
             "kraadi": "градусов",
             "soojalt": "тепло"
-          }
+          },
+          "track": "/audio/tts/l26/l26-d1-02.mp3",
+          "start": 0.0,
+          "end": 9.4
         },
         {
           "id": "l26-d1-03",

@@ -144,14 +144,15 @@
           "emotion": "happy",
           "et": "Mis värv sulle meeldib?",
           "ru": "Какой цвет тебе нравится?",
-          "start": 40.26,
-          "end": 42.6,
           "grammarNote": "kellele meeldib? («кому нравится?»): mulle, sulle, talle, meile, teile, neile.",
           "glossary": {
             "värv": "цвет",
             "sulle": "тебе",
             "meeldib": "нравится"
-          }
+          },
+          "track": "/audio/tts/l03/l03-d2-01.mp3",
+          "start": 0.0,
+          "end": 2.51
         },
         {
           "id": "l03-d2-02",
@@ -172,13 +173,14 @@
           "emotion": "happy",
           "et": "Mulle meeldib roheline. See on minu lemmikvärv.",
           "ru": "Мне нравится зелёный. Это мой любимый цвет.",
-          "start": 45.38,
-          "end": 48.6,
           "grammarNote": "lemmikvärv = lemmik + värv («любимый цвет»).",
           "glossary": {
             "roheline": "зелёный",
             "lemmikvärv": "любимый цвет"
-          }
+          },
+          "track": "/audio/tts/l03/l03-d2-03.mp3",
+          "start": 0.0,
+          "end": 4.26
         },
         {
           "id": "l03-d2-04",
@@ -201,12 +203,13 @@
           "emotion": "happy",
           "et": "Minu lemmiklilled on valged.",
           "ru": "Мои любимые цветы — белые.",
-          "start": 58.71,
-          "end": 60.87,
           "grammarNote": null,
           "glossary": {
             "valged": "белые"
-          }
+          },
+          "track": "/audio/tts/l03/l03-d2-05.mp3",
+          "start": 0.0,
+          "end": 2.72
         },
         {
           "id": "l03-d2-06",

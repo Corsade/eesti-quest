@@ -78,8 +78,8 @@
           "emotion": "happy",
           "et": "Tere hommikust!",
           "ru": "Доброе утро!",
-          "start": 8.62,
-          "end": 10.02,
+          "start": 10.45,
+          "end": 11.58,
           "grammarNote": "Утреннее приветствие (до ~11:00). Днём говорят Tere päevast!, вечером — Tere õhtust!.",
           "glossary": {
             "Tere hommikust": "доброе утро"
@@ -119,14 +119,15 @@
           "emotion": "happy",
           "et": "Hästi. Aga sinul?",
           "ru": "Хорошо. А у тебя?",
-          "start": 53.36,
-          "end": 54.98,
           "grammarNote": "sinul = «у тебя» (падеж alalütlev на -l).",
           "glossary": {
             "hästi": "хорошо",
             "aga": "а, но",
             "sinul": "у тебя"
-          }
+          },
+          "track": "/audio/tts/l01/l01-d1-04.mp3",
+          "start": 0.0,
+          "end": 2.95
         },
         {
           "id": "l01-d1-05",
@@ -134,13 +135,14 @@
           "emotion": "happy",
           "et": "Aitäh, pole viga.",
           "ru": "Спасибо, неплохо.",
-          "start": 55.38,
-          "end": 56.6,
           "grammarNote": "pole viga = ei ole viga («неплохо», досл. «нет изъяна»).",
           "glossary": {
             "aitäh": "спасибо",
             "pole viga": "неплохо"
-          }
+          },
+          "track": "/audio/tts/l01/l01-d1-05.mp3",
+          "start": 0.0,
+          "end": 2.56
         }
       ]
     },
@@ -253,12 +255,13 @@
           "emotion": "neutral",
           "et": "Tere hommikust, Liisa! Kuidas läheb?",
           "ru": "Доброе утро, Лийза! Как дела?",
-          "start": 86.13,
-          "end": 88.67,
           "grammarNote": null,
           "glossary": {
             "hommikust": "утра (из приветствия)"
-          }
+          },
+          "track": "/audio/tts/l01/l01-d3-01.mp3",
+          "start": 0.0,
+          "end": 3.84
         },
         {
           "id": "l01-d3-02",
@@ -279,14 +282,15 @@
           "emotion": "serious",
           "et": "Kas tõesti? Vabandage palun, mis teie nimi siis on?",
           "ru": "Неужели? Извините, пожалуйста, как же вас зовут?",
-          "start": 90.43,
-          "end": 94.73,
           "grammarNote": "Kas tõesti? — «Правда? Неужели?». Vabandage palun — вежливое «извините».",
           "glossary": {
             "kas tõesti": "неужели",
             "vabandage": "извините",
             "siis": "тогда, же"
-          }
+          },
+          "track": "/audio/tts/l01/l01-d3-03.mp3",
+          "start": 0.0,
+          "end": 4.81
         },
         {
           "id": "l01-d3-04",

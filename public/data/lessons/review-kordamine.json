@@ -127,13 +127,14 @@
           "emotion": "neutral",
           "et": "Kas teie ema on õpetanud teile eesti keelt?",
           "ru": "Ваша мама учила вас эстонскому языку?",
-          "start": 24.77,
-          "end": 27.41,
           "grammarNote": "teile (кому?) + eesti keelt (чему?).",
           "glossary": {
             "õpetanud": "обучала",
             "teile": "вам"
-          }
+          },
+          "track": "/audio/tts/review-kordamine/rk-d1-04.mp3",
+          "start": 0.0,
+          "end": 3.34
         },
         {
           "id": "rk-d1-05",
@@ -141,13 +142,14 @@
           "emotion": "happy",
           "et": "Jaa. Minu ema ja vanaema räägivad kodus eesti keelt. Ma õpin siin Eestis iga päev.",
           "ru": "Да. Мои мама и бабушка говорят дома по-эстонски. Я учусь здесь, в Эстонии, каждый день.",
-          "start": 27.59,
-          "end": 35.37,
           "grammarNote": "iga päev = «каждый день».",
           "glossary": {
             "kodus": "дома",
             "iga päev": "каждый день"
-          }
+          },
+          "track": "/audio/tts/review-kordamine/rk-d1-05.mp3",
+          "start": 0.0,
+          "end": 6.84
         }
       ]
     },

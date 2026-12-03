@@ -1,5 +1,15 @@
 import './style.css';
-import { loadState, levelForXp, exportSaveJson, importSaveJson } from './state.js';
+import {
+  loadState,
+  saveState,
+  resetState,
+  levelForXp,
+  exportSaveJson,
+  importSaveJson,
+  getActUnlockStatus,
+  getChapterUnlockStatus,
+} from './state.js';
+import { playSfx } from './audio.js';
 import { renderVisualNovel } from './vn.js';
 import { renderPractice } from './practice.js';
 import { renderVocab } from './vocab.js';
@@ -29,6 +39,192 @@ let activeLesson = null;
 let activeView = 'hub'; // 'hub' | 'vn' | 'exercises' | 'boss' | 'vocab' | 'map' | 'seasons' | 'dialogs' | 'timemachine' | 'exams' | 'listening' | 'reading' | 'global'
 let activeAct = 'all';
 let cleanupView = null;
+let lastKnownLevel = levelForXp(state.xp).level;
+let lastUnlockedIds = new Set();
+let settingsOpen = false;
+let resetConfirmStep = false;
+
+function downloadBackupJson() {
+  const blob = new Blob([exportSaveJson(state)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `eesti-quest-save-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function showPersonaToast(badge, title, sub = '') {
+  const host = document.querySelector('#toastHost');
+  if (!host) return;
+  const el = document.createElement('div');
+  el.className = 'persona-toast';
+  el.innerHTML = `
+    <span class="persona-toast-badge">${esc(badge)}</span>
+    <strong>${esc(title)}</strong>
+    ${sub ? `<small>${esc(sub)}</small>` : ''}
+  `;
+  host.appendChild(el);
+  setTimeout(() => el.classList.add('is-out'), 2900);
+  setTimeout(() => el.remove(), 3400);
+}
+
+function computeUnlockedSet() {
+  const s = new Set();
+  for (const c of catalog) {
+    if (getChapterUnlockStatus(state, c, catalog).unlocked) s.add(c.id);
+  }
+  return s;
+}
+
+function checkProgressionNotifications() {
+  const curLvl = levelForXp(state.xp).level;
+  if (curLvl > lastKnownLevel) {
+    playSfx('allout');
+    showPersonaToast('⚡ LEVEL UP!', `Уровень ${curLvl} достигнут!`, `${state.xp} XP · Проверь новые главы и рейды`);
+  }
+  lastKnownLevel = curLvl;
+
+  if (catalog.length && !state.freeMode) {
+    const nowUnlocked = computeUnlockedSet();
+    if (lastUnlockedIds.size > 0) {
+      for (const c of catalog) {
+        if (nowUnlocked.has(c.id) && !lastUnlockedIds.has(c.id)) {
+          playSfx('ok');
+          showPersonaToast('🔓 NEW CHAPTER UNLOCKED', c.title, c.subtitle || 'Новая глава открыта в кампании');
+          break;
+        }
+      }
+    }
+    lastUnlockedIds = nowUnlocked;
+  }
+}
+
+function renderSettingsModal() {
+  const host = document.querySelector('#modalHost');
+  if (!host) return;
+  if (!settingsOpen) {
+    host.innerHTML = '';
+    return;
+  }
+  const lvl = levelForXp(state.xp);
+  host.innerHTML = `
+    <div class="modal-backdrop" data-act="close-modal">
+      <div class="panel modal-card" role="dialog" aria-modal="true" aria-label="Настройки">
+        <div class="modal-head">
+          <div>
+            <span class="badge">НАСТРОЙКИ И ПРОГРЕСС</span>
+            <h2 style="margin:6px 0 0">Управление кампанией</h2>
+          </div>
+          <button type="button" class="btn-icon" data-act="close-modal" title="Закрыть">✕</button>
+        </div>
+
+        <div class="settings-section">
+          <label class="toggle-row">
+            <input type="checkbox" id="freeModeToggle" ${state.freeMode ? 'checked' : ''} />
+            <div>
+              <strong>Свободный режим (открыть все главы)</strong>
+              <div class="muted" style="font-size:0.84rem">Режим песочницы: снимает замки со всех глав, актов и рейд-боссов. По умолчанию выключен.</div>
+            </div>
+          </label>
+        </div>
+
+        <div class="settings-section">
+          <div class="muted" style="font-size:0.85rem;margin-bottom:8px">
+            Текущий прогресс: <strong>LVL ${lvl.level}</strong> (${state.xp} XP) · Глав пройдено: <strong>${Object.keys(state.bossesDone || {}).length}/${catalog.length}</strong> · Рейдов: <strong>${Object.keys(state.raidsDone || {}).length}</strong> · Стрик дейликов: <strong>${state.dailyRaid?.streak || 0}</strong>
+          </div>
+          <div class="row-actions">
+            <button type="button" class="btn-ghost" data-act="modal-export">💾 Скачать бэкап JSON</button>
+            <label class="btn-ghost" style="cursor:pointer">
+              📂 Импорт JSON<input type="file" accept="application/json" id="modalImportInput" hidden />
+            </label>
+          </div>
+        </div>
+
+        <div class="settings-section is-danger">
+          ${!resetConfirmStep ? `
+            <strong>Сброс прогресса (New Game)</strong>
+            <p class="muted" style="margin:4px 0 10px;font-size:0.84rem">Начать игру полностью с нуля: LVL 1, 0 XP, открыта только Глава 1.</p>
+            <button type="button" class="btn-danger" data-act="ask-reset">🔄 Сбросить прогресс</button>
+          ` : `
+            <strong style="color:#fda4af">⚠️ Точно сбросить весь прогресс?</strong>
+            <p class="muted" style="margin:6px 0 10px;font-size:0.84rem">
+              Будут полностью очищены уровень (→ 1), XP (→ 0), пройденные главы, открытые акты, ранги Social Links, стрик дейликов, статистика рейдов и история SRS.
+            </p>
+            <div class="row-actions">
+              <button type="button" class="btn-ghost" data-act="modal-export">💾 Сначала скачать бэкап JSON</button>
+              <button type="button" class="btn-danger" data-act="confirm-reset">Да, сбросить всё</button>
+              <button type="button" class="btn-ghost" data-act="cancel-reset">Отмена</button>
+            </div>
+          `}
+        </div>
+      </div>
+    </div>
+  `;
+
+  host.querySelectorAll('[data-act="close-modal"]').forEach((el) => {
+    el.onclick = (e) => {
+      if (e.target !== el && el.classList.contains('modal-backdrop')) return;
+      settingsOpen = false;
+      resetConfirmStep = false;
+      renderSettingsModal();
+    };
+  });
+  const toggle = host.querySelector('#freeModeToggle');
+  if (toggle) {
+    toggle.onchange = () => {
+      state.freeMode = toggle.checked;
+      saveState(state);
+      if (!state.freeMode) lastUnlockedIds = computeUnlockedSet();
+      renderHeader();
+      renderCurrentView();
+    };
+  }
+  host.querySelectorAll('[data-act="modal-export"]').forEach((b) => {
+    b.onclick = downloadBackupJson;
+  });
+  const imp = host.querySelector('#modalImportInput');
+  if (imp) {
+    imp.onchange = async () => {
+      const file = imp.files?.[0];
+      if (!file) return;
+      try {
+        state = importSaveJson(await file.text());
+        lastKnownLevel = levelForXp(state.xp).level;
+        lastUnlockedIds = computeUnlockedSet();
+        settingsOpen = false;
+        resetConfirmStep = false;
+        renderSettingsModal();
+        renderHeader();
+        renderCurrentView();
+      } catch (err) {
+        alert(err.message);
+      }
+    };
+  }
+  const askReset = host.querySelector('[data-act="ask-reset"]');
+  if (askReset) askReset.onclick = () => { resetConfirmStep = true; renderSettingsModal(); };
+  const cancelReset = host.querySelector('[data-act="cancel-reset"]');
+  if (cancelReset) cancelReset.onclick = () => { resetConfirmStep = false; renderSettingsModal(); };
+  const confirmReset = host.querySelector('[data-act="confirm-reset"]');
+  if (confirmReset) {
+    confirmReset.onclick = () => {
+      state = resetState();
+      activeLesson = null;
+      activeAct = 'all';
+      activeView = 'hub';
+      lastKnownLevel = 1;
+      lastUnlockedIds = computeUnlockedSet();
+      settingsOpen = false;
+      resetConfirmStep = false;
+      if (cleanupView) { cleanupView(); cleanupView = null; }
+      renderSettingsModal();
+      renderHeader();
+      renderCurrentView();
+      showPersonaToast('🔄 NEW GAME', 'Прогресс сброшен', 'Открыта только Глава 1 · Удачи!');
+    };
+  }
+}
 
 const ACTS = [
   { id: 'all', label: 'Все главы' },
@@ -48,6 +244,7 @@ function esc(s) {
 }
 
 function renderHeader() {
+  checkProgressionNotifications();
   const lvl = levelForXp(state.xp);
   const headerEl = app.querySelector('#topHud');
   if (!headerEl) return;
@@ -93,6 +290,7 @@ function renderHeader() {
       <label class="btn-icon" title="Загрузить сохранение">
         📂<input type="file" accept="application/json" id="importSaveInput" hidden />
       </label>
+      <button type="button" class="btn-icon" data-act="open-settings" title="Настройки, песочница и сброс">⚙️</button>
     </div>
   `;
 
@@ -100,17 +298,9 @@ function renderHeader() {
     btn.onclick = () => switchView(btn.dataset.nav);
   });
   const exp = headerEl.querySelector('[data-act="export-save"]');
-  if (exp) {
-    exp.onclick = () => {
-      const blob = new Blob([exportSaveJson(state)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'eesti-quest-save.json';
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
-    };
-  }
+  if (exp) exp.onclick = downloadBackupJson;
+  const cfg = headerEl.querySelector('[data-act="open-settings"]');
+  if (cfg) cfg.onclick = () => { settingsOpen = true; resetConfirmStep = false; renderSettingsModal(); };
   const imp = headerEl.querySelector('#importSaveInput');
   if (imp) {
     imp.onchange = async () => {
@@ -118,6 +308,8 @@ function renderHeader() {
       if (!file) return;
       try {
         state = importSaveJson(await file.text());
+        lastKnownLevel = levelForXp(state.xp).level;
+        lastUnlockedIds = computeUnlockedSet();
         renderHeader();
         renderCurrentView();
       } catch (err) {
@@ -128,6 +320,11 @@ function renderHeader() {
 }
 
 async function openLesson(entry, initialView = 'vn') {
+  const lock = getChapterUnlockStatus(state, entry, catalog);
+  if (!lock.unlocked) {
+    showPersonaToast('🔒 ГЛАВА ЗАКРЫТА', entry.title, lock.reason);
+    return;
+  }
   const res = await fetch(entry.dataPath);
   if (!res.ok) throw new Error(`Не удалось загрузить ${entry.dataPath}`);
   activeLesson = await res.json();
@@ -170,14 +367,37 @@ function renderHub(stage) {
       </div>
 
       <div class="sub-tabs" role="tablist">
-        ${ACTS.map((a) => `
-          <button type="button" class="vn-tab ${activeAct === a.id ? 'is-active' : ''}" data-act-tab="${a.id}">${esc(a.label)}</button>
-        `).join('')}
+        ${ACTS.map((a) => {
+          const aLock = getActUnlockStatus(state, a.id, catalog);
+          return `
+            <button type="button" class="vn-tab ${activeAct === a.id ? 'is-active' : ''} ${aLock.unlocked ? '' : 'is-locked-tab'}" data-act-tab="${a.id}">${aLock.unlocked ? '' : '🔒 '}${esc(a.label)}</button>
+          `;
+        }).join('')}
       </div>
+
+      ${activeAct !== 'all' && !getActUnlockStatus(state, activeAct, catalog).unlocked ? (() => {
+        const aLock = getActUnlockStatus(state, activeAct, catalog);
+        return `
+          <div class="panel act-lock-banner">
+            <div>
+              <span class="badge badge-danger">🔒 АКТ ЗАКРЫТ</span>
+              <p style="margin:8px 0 6px"><strong>${esc(aLock.reason)}</strong></p>
+              ${aLock.neededXp > 0 ? `<div class="hp-track" style="max-width:360px"><div class="hp-fill is-sp" style="width:${aLock.xpPct}%"></div></div><div class="muted" style="font-size:0.82rem;margin-top:4px">Опыт: ${state.xp} / ${aLock.neededXp} XP (нужен LVL ${aLock.minLevel})</div>` : ''}
+              <div class="muted" style="font-size:0.84rem;margin-top:6px">💡 Быстрее всего добрать XP: Ежедневный рейд (Mementos), SRS-словарь или повтор босса.</div>
+            </div>
+            <div class="row-actions">
+              <button type="button" class="btn-primary" data-quick="raids">⚔️ Дейлик Mementos</button>
+              <button type="button" class="btn-ghost" data-quick="global">📚 SRS-словарь</button>
+              <button type="button" class="btn-ghost" data-act="open-settings-inline">⚙️ Песочница</button>
+            </div>
+          </div>
+        `;
+      })() : ''}
 
       <div class="chapter-grid">
         ${filtered.map((item) => {
           const bossWon = !!state.bossesDone[item.id];
+          const lock = getChapterUnlockStatus(state, item, catalog);
           const label = item.kind === 'review'
             ? 'ЭКЗАМЕН'
             : item.sourceBook === 'course-b2-bonus'
@@ -188,20 +408,31 @@ function renderHub(stage) {
                   ? `Акт V · Глава ${item.lessonNumber}`
                   : `Урок ${item.lessonNumber}`;
           return `
-            <article class="chapter-card ${item.kind === 'review' ? 'is-exam-card' : ''}">
+            <article class="chapter-card ${item.kind === 'review' ? 'is-exam-card' : ''} ${lock.unlocked ? '' : 'is-locked'}">
               <div class="chapter-cover" style="background-image:url('${esc(item.cover)}')">
-                <span class="chapter-num">${esc(label)}</span>
-                ${bossWon ? '<span class="chapter-cleared">★ ПРОЙДЕН</span>' : ''}
+                <span class="chapter-num">${lock.unlocked ? '' : '🔒 '}${esc(label)}</span>
+                ${bossWon ? '<span class="chapter-cleared">★ ПРОЙДЕН</span>' : (!lock.unlocked ? '<span class="chapter-locked-badge">🔒 ЗАКРЫТО</span>' : '')}
               </div>
               <div class="chapter-body">
                 <div class="chapter-loc">${esc(item.location)}</div>
                 <h2 lang="et">${esc(item.title)}</h2>
                 <p>${esc(item.subtitle)}</p>
-                <div class="row-actions">
-                  <button type="button" class="btn-primary" data-open="${esc(item.id)}" data-mode="vn">Начать →</button>
-                  <button type="button" class="btn-ghost" data-open="${esc(item.id)}" data-mode="exercises">Практика</button>
-                  <button type="button" class="btn-ghost" data-open="${esc(item.id)}" data-mode="vocab">Слова</button>
-                </div>
+                ${lock.unlocked ? `
+                  <div class="row-actions">
+                    <button type="button" class="btn-primary" data-open="${esc(item.id)}" data-mode="vn">Начать →</button>
+                    <button type="button" class="btn-ghost" data-open="${esc(item.id)}" data-mode="exercises">Практика</button>
+                    <button type="button" class="btn-ghost" data-open="${esc(item.id)}" data-mode="vocab">Слова</button>
+                  </div>
+                ` : `
+                  <div class="lock-box">
+                    <div class="lock-reason">🔒 ${esc(lock.reason)}</div>
+                    ${lock.neededXp > 0 ? `
+                      <div class="hp-track" style="margin:6px 0"><div class="hp-fill is-sp" style="width:${lock.xpPct}%"></div></div>
+                      <div class="muted" style="font-size:0.78rem">Опыт: ${state.xp}/${lock.neededXp} XP (LVL ${lock.minLevel})</div>
+                    ` : ''}
+                    <div class="lock-tip">💡 XP быстрее: <button type="button" class="btn-link" data-quick="raids">Дейлик</button> · <button type="button" class="btn-link" data-quick="global">SRS</button></div>
+                  </div>
+                `}
               </div>
             </article>
           `;
@@ -216,6 +447,8 @@ function renderHub(stage) {
   stage.querySelectorAll('[data-quick]').forEach((b) => {
     b.onclick = () => switchView(b.dataset.quick);
   });
+  const openCfg = stage.querySelector('[data-act="open-settings-inline"]');
+  if (openCfg) openCfg.onclick = () => { settingsOpen = true; resetConfirmStep = false; renderSettingsModal(); };
   stage.querySelectorAll('[data-open]').forEach((btn) => {
     btn.onclick = () => {
       const entry = catalog.find((c) => c.id === btn.dataset.open);
@@ -296,6 +529,8 @@ async function boot() {
   app.innerHTML = `
     <header class="top-hud" id="topHud"></header>
     <main class="stage" id="stage"><div class="panel">Загрузка кампании Eesti-Quest...</div></main>
+    <div class="toast-host" id="toastHost" aria-live="polite"></div>
+    <div id="modalHost"></div>
   `;
   const [idxRes, dlgRes, vocRes, gramRes, codexRes, pbRes, examRes, lstRes, rdRes] = await Promise.all([
     fetch('/data/lessons/index.json'),
@@ -325,6 +560,8 @@ async function boot() {
   if (examRes?.ok) examsBank = (await examRes.json()).exams || [];
   if (lstRes?.ok) listeningBank = (await lstRes.json()).tracks || [];
   if (rdRes?.ok) readingBank = (await rdRes.json()).texts || [];
+  lastKnownLevel = levelForXp(state.xp).level;
+  lastUnlockedIds = computeUnlockedSet();
   renderHeader();
   renderCurrentView();
 }

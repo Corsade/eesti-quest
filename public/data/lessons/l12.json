@@ -91,15 +91,16 @@
           "emotion": "neutral",
           "et": "Palun mulle üks leib, üks sai, pakk piima ja 300 grammi juustu!",
           "ru": "Мне, пожалуйста, один чёрный хлеб, один белый, пачку молока и 300 граммов сыра!",
-          "start": 19.48,
-          "end": 26.52,
           "grammarNote": "После мер веса и упаковки (pakk, pudel, kilo, gramm) всегда ainsuse osastav: pakk piima, 300 grammi juustu.",
           "glossary": {
             "leib": "чёрный хлеб",
             "sai": "белый хлеб",
             "pakk": "пачка",
             "juustu": "сыра"
-          }
+          },
+          "track": "/audio/tts/l12/l12-d1-02.mp3",
+          "start": 0.0,
+          "end": 5.62
         },
         {
           "id": "l12-d1-03",
@@ -120,13 +121,14 @@
           "emotion": "neutral",
           "et": "Kaks pudelit mineraalvett ja pakk mahla. Palun apelsinimahla!",
           "ru": "Две бутылки минеральной воды и пачку сока. Пожалуйста, апельсинового сока!",
-          "start": 29.7,
-          "end": 34.96,
           "grammarNote": "mineraalvesi -> mineraalvett (osastav).",
           "glossary": {
             "pudelit": "бутылки",
             "apelsinimahla": "апельсинового сока"
-          }
+          },
+          "track": "/audio/tts/l12/l12-d1-04.mp3",
+          "start": 0.0,
+          "end": 5.17
         },
         {
           "id": "l12-d1-05",

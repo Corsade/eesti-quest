@@ -77,13 +77,14 @@
           "emotion": "neutral",
           "et": "Vabandage, kellena te töötate?",
           "ru": "Извините, кем вы работаете?",
-          "start": 26.37,
-          "end": 28.61,
           "grammarNote": "Kellena? (падеж olev на -na) = «в качестве кого? кем?».",
           "glossary": {
             "kellena": "кем (в качестве кого)",
             "töötate": "работаете"
-          }
+          },
+          "track": "/audio/tts/l09/l09-d1-01.mp3",
+          "start": 0.0,
+          "end": 2.87
         },
         {
           "id": "l09-d1-02",
@@ -131,14 +132,15 @@
           "emotion": "happy",
           "et": "Ma töötan ühes firmas raamatupidajana. Arvuti aitab mind.",
           "ru": "Я работаю в одной фирме бухгалтером. Компьютер помогает мне.",
-          "start": 45.76,
-          "end": 53.9,
           "grammarNote": "aitama + osastav (keda?): mind, sind, teda, meid, teid, neid.",
           "glossary": {
             "raamatupidajana": "бухгалтером",
             "arvuti": "компьютер",
             "mind": "мне/меня (osastav)"
-          }
+          },
+          "track": "/audio/tts/l09/l09-d1-05.mp3",
+          "start": 0.0,
+          "end": 4.99
         }
       ]
     },

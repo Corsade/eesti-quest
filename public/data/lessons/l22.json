@@ -100,13 +100,14 @@
           "emotion": "neutral",
           "et": "No hea küll, tulge pärast kuut! Makske palun kassasse, rohu saate kätte kassatšekiga.",
           "ru": "Ну ладно, приходите после шести! Оплатите, пожалуйста, в кассу, лекарство получите по чеку.",
-          "start": 25.81,
-          "end": 38.71,
           "grammarNote": "pärast / enne + osastav: pärast kuut, pärast sööki, enne kahte.",
           "glossary": {
             "pärast kuut": "после шести",
             "kassatšekiga": "по кассовому чеку"
-          }
+          },
+          "track": "/audio/tts/l22/l22-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.39
         },
         {
           "id": "l22-d1-03",
@@ -193,13 +194,14 @@
           "emotion": "happy",
           "et": "Kas te soovite ehk veel midagi? Väsimuse vastu aitavad ju vitamiinid — üks kuni kaks tükki päevas!",
           "ru": "Желаете ещё что-нибудь? От усталости ведь помогают витамины — от одной до двух штук в день!",
-          "start": 132.19,
-          "end": 146.91,
           "grammarNote": "väsimus -> väsimuse vastu («от усталости»).",
           "glossary": {
             "väsimuse vastu": "от усталости",
             "tükki": "штуки"
-          }
+          },
+          "track": "/audio/tts/l22/l22-d2-02.mp3",
+          "start": 0.0,
+          "end": 7.08
         },
         {
           "id": "l22-d2-03",

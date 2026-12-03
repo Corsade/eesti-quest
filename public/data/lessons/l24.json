@@ -78,14 +78,15 @@
           "emotion": "serious",
           "et": "Naine! Ma ei leia oma vihmavarju! Minu vihmavari on kadunud. Väljas sajab, ma ei saa ju ometi ilma vihmavarjuta välja minna!",
           "ru": "Жена! Я не могу найти свой зонтик! Мой зонт пропал. На улице дождь, не могу же я выйти без зонта!",
-          "start": 14.91,
-          "end": 24.05,
           "grammarNote": "ilma + -ta (падеж ilmaütlev): ilma vihmavarjuta («без зонта»).",
           "glossary": {
             "vihmavari": "зонтик",
             "kadunud": "пропал",
             "ilma vihmavarjuta": "без зонта"
-          }
+          },
+          "track": "/audio/tts/l24/l24-d1-01.mp3",
+          "start": 0.0,
+          "end": 10.42
         },
         {
           "id": "l24-d1-02",

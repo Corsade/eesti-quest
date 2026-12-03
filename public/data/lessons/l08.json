@@ -106,14 +106,15 @@
           "emotion": "happy",
           "et": "Õpi homme! Lähme parem kinno!",
           "ru": "Учи завтра! Пойдём лучше в кино!",
-          "start": 30.79,
-          "end": 33.65,
           "grammarNote": "kinno = «в кино» (краткий sisseütlev от kino).",
           "glossary": {
             "homme": "завтра",
             "parem": "лучше",
             "kinno": "в кино"
-          }
+          },
+          "track": "/audio/tts/l08/l08-d1-03.mp3",
+          "start": 0.0,
+          "end": 3.68
         },
         {
           "id": "l08-d1-04",

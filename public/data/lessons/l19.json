@@ -118,13 +118,14 @@
           "emotion": "neutral",
           "et": "Ma helistan poole tunni pärast. Palun öelge talle, et Hannes Lind helistas ja et ma ootan tema kõnet täna pärast lõunat.",
           "ru": "Я перезвоню через полчаса. Пожалуйста, передайте ему, что звонил Ханнес Линд и что я жду его звонка сегодня после обеда.",
-          "start": 49.74,
-          "end": 58.08,
           "grammarNote": "poole tunni pärast = «через полчаса» (omastav + pärast).",
           "glossary": {
             "poole tunni pärast": "через полчаса",
             "kõnet": "звонка"
-          }
+          },
+          "track": "/audio/tts/l19/l19-d1-04.mp3",
+          "start": 0.0,
+          "end": 7.44
         },
         {
           "id": "l19-d1-05",
@@ -132,12 +133,13 @@
           "emotion": "happy",
           "et": "Aitäh, ütlen edasi! Head päeva!",
           "ru": "Спасибо, передам! Хорошего дня!",
-          "start": 58.42,
-          "end": 60.74,
           "grammarNote": "edasi ütlema = «передать (сообщение)».",
           "glossary": {
             "ütlen edasi": "передам"
-          }
+          },
+          "track": "/audio/tts/l19/l19-d1-05.mp3",
+          "start": 0.0,
+          "end": 3.94
         }
       ]
     },
@@ -153,12 +155,13 @@
           "emotion": "neutral",
           "et": "Härra Valget täna ei ole, ta on komandeeringus. Ta on tagasi järgmisel nädalal.",
           "ru": "Господина Валге сегодня нет, он в командировке. Он вернётся на следующей неделе.",
-          "start": 84.17,
-          "end": 91.19,
           "grammarNote": "komandeeringus = в командировке.",
           "glossary": {
             "komandeeringus": "в командировке"
-          }
+          },
+          "track": "/audio/tts/l19/l19-d2-01.mp3",
+          "start": 0.0,
+          "end": 5.64
         },
         {
           "id": "l19-d2-02",

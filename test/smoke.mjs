@@ -11,6 +11,10 @@ import {
   recordMistake,
   recordDailyRaidWin,
   computeSocialLinks,
+  resetState,
+  getActUnlockStatus,
+  getChapterUnlockStatus,
+  getRaidBossUnlockStatus,
 } from '../src/state.js';
 import { RAID_BOSSES, buildDailyQuestions } from '../src/raids.js';
 
@@ -145,5 +149,25 @@ assert.ok(sl[0].rank >= 1, 'Mare Social Link should reach rank >= 1 after 2 Act 
 for (const l of sl) {
   assert.ok(fs.existsSync(path.join(pub, l.sprite.replace(/^\//, ''))), `social link sprite missing: ${l.id} -> ${l.sprite}`);
 }
+
+// 5. Validate Stage 3 Level & XP Gating, Sandbox freeMode, and Reset
+const fresh = resetState();
+assert.equal(fresh.xp, 0);
+assert.equal(fresh.freeMode, false);
+assert.equal(getChapterUnlockStatus(fresh, idx.lessons[0], idx.lessons).unlocked, true, 'Chapter 1 must be unlocked at start');
+assert.equal(getChapterUnlockStatus(fresh, idx.lessons[1], idx.lessons).unlocked, false, 'Chapter 2 must be locked before Chapter 1 boss');
+assert.equal(getActUnlockStatus(fresh, 'act2', idx.lessons).unlocked, false, 'Act II must be locked at LVL 1');
+assert.equal(getRaidBossUnlockStatus(fresh, RAID_BOSSES.find((b) => b.id === 'act2'), idx.lessons).unlocked, false, 'Act II raid boss must be locked at LVL 1');
+fresh.bossesDone[idx.lessons[0].id] = true;
+assert.equal(getChapterUnlockStatus(fresh, idx.lessons[1], idx.lessons).unlocked, true, 'Chapter 2 unlocks after Chapter 1 boss');
+fresh.freeMode = true;
+assert.equal(getActUnlockStatus(fresh, 'act7', idx.lessons).unlocked, true, 'freeMode unlocks all acts');
+assert.equal(getChapterUnlockStatus(fresh, idx.lessons[idx.lessons.length - 1], idx.lessons).unlocked, true, 'freeMode unlocks all chapters');
+const roundtrip = importSaveJson(exportSaveJson(fresh));
+assert.equal(roundtrip.freeMode, true, 'freeMode survives export/import JSON');
+const wiped = resetState();
+assert.equal(wiped.xp, 0);
+assert.equal(Object.keys(wiped.bossesDone).length, 0);
+assert.equal(wiped.freeMode, false);
 
 console.log(`SMOKE_TEST_OK: ${idx.lessons.length} chapters, ${totalScenes} scenes, ${totalExercises} exercises, ${gv.vocab.length} vocab, ${gg.grammar.length} grammar, ${codexItems.length} codex topics, ${pb.phrases.length} phrases, ${examTracks} exam tracks/${examQuestions} Qs, ${dlgs.dialogs.length} dialogs, ${lst.tracks.length} listening, ${rdg.texts.length} reading_b2, ${RAID_BOSSES.length} raid_bosses, ${sl.length} social_links`);

@@ -187,12 +187,13 @@
           "emotion": "thinking",
           "et": "Kas te räägite prantsuse keelt?",
           "ru": "Вы говорите по-французски?",
-          "start": 68.89,
-          "end": 72.19,
           "grammarNote": null,
           "glossary": {
             "prantsuse keel": "французский язык"
-          }
+          },
+          "track": "/audio/tts/l02/l02-d2-01.mp3",
+          "start": 0.0,
+          "end": 2.8
         },
         {
           "id": "l02-d2-02",

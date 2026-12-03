@@ -134,12 +134,13 @@
           "emotion": "happy",
           "et": "Aitäh, ma lähen siis trammiga.",
           "ru": "Спасибо, тогда я поеду на трамвае.",
-          "start": 41.93,
-          "end": 43.81,
           "grammarNote": null,
           "glossary": {
             "siis": "тогда"
-          }
+          },
+          "track": "/audio/tts/l17/l17-d1-05.mp3",
+          "start": 0.0,
+          "end": 3.13
         }
       ]
     },

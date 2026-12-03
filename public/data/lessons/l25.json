@@ -101,12 +101,13 @@
           "emotion": "serious",
           "et": "Jaa, kutsusin! Näete ju, et kõik on pime!",
           "ru": "Да, я вызывала! Видите же, что кругом темно!",
-          "start": 17.47,
-          "end": 19.65,
           "grammarNote": null,
           "glossary": {
             "pime": "темно"
-          }
+          },
+          "track": "/audio/tts/l25/l25-d1-02.mp3",
+          "start": 0.0,
+          "end": 4.62
         },
         {
           "id": "l25-d1-03",
@@ -165,12 +166,13 @@
           "emotion": "neutral",
           "et": "Tere, kas teie kutsusite torulukksepa? Mis teil siin lahti on?",
           "ru": "Здравствуйте, это вы вызывали сантехника? Что у вас случилось?",
-          "start": 44.28,
-          "end": 49.08,
           "grammarNote": "toru (труба) + lukksepp (слесарь) = torulukksepp (сантехник).",
           "glossary": {
             "torulukksepa": "сантехника"
-          }
+          },
+          "track": "/audio/tts/l25/l25-d2-01.mp3",
+          "start": 0.0,
+          "end": 5.9
         },
         {
           "id": "l25-d2-02",

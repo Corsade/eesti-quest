@@ -101,13 +101,14 @@
           "emotion": "neutral",
           "et": "Minu töötelefon on viis, üks, kaheksa, null, kolm, kuus.",
           "ru": "Мой рабочий телефон: 518 036.",
-          "start": 33.0,
-          "end": 43.14,
           "grammarNote": "töö + telefon = töötelefon (сложное слово).",
           "glossary": {
             "töötelefon": "рабочий телефон",
             "null": "ноль"
-          }
+          },
+          "track": "/audio/tts/l04/l04-d1-02.mp3",
+          "start": 0.0,
+          "end": 5.46
         },
         {
           "id": "l04-d1-03",
@@ -203,12 +204,13 @@
           "emotion": "neutral",
           "et": "Mis on teie aadress?",
           "ru": "Какой у вас адрес?",
-          "start": 101.02,
-          "end": 102.92,
           "grammarNote": "Обрати внимание на двойное aa в слове aadress.",
           "glossary": {
             "aadress": "адрес"
-          }
+          },
+          "track": "/audio/tts/l04/l04-d2-03.mp3",
+          "start": 0.0,
+          "end": 2.32
         },
         {
           "id": "l04-d2-04",

@@ -108,13 +108,14 @@
           "emotion": "thinking",
           "et": "Aga õhtul koju?",
           "ru": "А вечером домой?",
-          "start": 31.1,
-          "end": 32.54,
           "grammarNote": null,
           "glossary": {
             "õhtul": "вечером",
             "koju": "домой"
-          }
+          },
+          "track": "/audio/tts/l06/l06-d1-03.mp3",
+          "start": 0.0,
+          "end": 2.17
         },
         {
           "id": "l06-d1-04",
@@ -144,13 +145,14 @@
           "emotion": "happy",
           "et": "Millal sul puhkus on?",
           "ru": "Когда у тебя отпуск?",
-          "start": 42.59,
-          "end": 44.2,
           "grammarNote": "puhkus — «отпуск, отдых».",
           "glossary": {
             "millal": "когда",
             "puhkus": "отпуск"
-          }
+          },
+          "track": "/audio/tts/l06/l06-d2-01.mp3",
+          "start": 0.0,
+          "end": 2.51
         },
         {
           "id": "l06-d2-02",
@@ -158,12 +160,13 @@
           "emotion": "happy",
           "et": "Juulis.",
           "ru": "В июле.",
-          "start": 44.72,
-          "end": 45.48,
           "grammarNote": "Месяцы на вопрос Millal? берут окончание -s: jaanuaris, juulis, oktoobris.",
           "glossary": {
             "juulis": "в июле"
-          }
+          },
+          "track": "/audio/tts/l06/l06-d2-02.mp3",
+          "start": 0.0,
+          "end": 1.83
         },
         {
           "id": "l06-d2-03",

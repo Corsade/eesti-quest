@@ -217,14 +217,14 @@
           "emotion": "happy",
           "et": "Ei, ma olen veel vallaline.",
           "ru": "Нет, я ещё не замужем.",
-          "start": 0.0,
-          "end": 2.3,
           "grammarNote": "vallaline = холостой / незамужняя.",
           "glossary": {
             "veel": "ещё",
             "vallaline": "холост/незамужем"
           },
-          "track": "/audio/tts/l07/l07-d2-05.mp3"
+          "track": "/audio/tts/l07/l07-d2-05.mp3",
+          "start": 0.0,
+          "end": 2.51
         }
       ]
     }

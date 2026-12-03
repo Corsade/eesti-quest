@@ -23,6 +23,7 @@ function defaultState() {
     timeMachineDone: {},
     seasonOverride: null,
     playbackRate: 1.0,
+    freeMode: false,
     srs: {},
   };
 }
@@ -47,6 +48,123 @@ export function saveState(state) {
   } catch {
     // storage quota ignored in private mode
   }
+}
+
+export function resetState() {
+  try {
+    localStorage.removeItem(STORAGE_KEY);
+  } catch {
+    // ignore
+  }
+  const fresh = defaultState();
+  saveState(fresh);
+  return fresh;
+}
+
+export const ACT_REQUIREMENTS = {
+  act1: { minLevel: 1, prevAct: null, label: 'Акт I · A1' },
+  act2: { minLevel: 3, prevAct: 'act1', label: 'Акт II · A1' },
+  act3: { minLevel: 6, prevAct: 'act2', label: 'Акт III · A1–A2' },
+  act4: { minLevel: 9, prevAct: 'act3', label: 'Акт IV · A2' },
+  act5: { minLevel: 12, prevAct: 'act4', label: 'Акт V · A2/B1' },
+  act6: { minLevel: 16, prevAct: 'act5', label: 'Акт VI · B1/B2' },
+  act7: { minLevel: 20, prevAct: 'act6', label: 'Акт VII · Бонус B1/B2' },
+};
+
+export function xpForLevel(level) {
+  return Math.max(0, (Math.max(1, level) - 1) * 120);
+}
+
+export function getActUnlockStatus(state, actId, catalog = []) {
+  if (state?.freeMode || !actId || actId === 'all' || actId === 'act1') {
+    return { unlocked: true, minLevel: 1, neededXp: 0, xpPct: 100, needPrevBoss: false, reason: '' };
+  }
+  const req = ACT_REQUIREMENTS[actId];
+  if (!req) return { unlocked: true, minLevel: 1, neededXp: 0, xpPct: 100, needPrevBoss: false, reason: '' };
+  const lvl = levelForXp(state.xp || 0);
+  const neededXp = xpForLevel(req.minLevel);
+  const xpPct = neededXp > 0 ? Math.min(100, Math.round(((state.xp || 0) / neededXp) * 100)) : 100;
+  const needLevel = lvl.level < req.minLevel;
+
+  const prevChapters = catalog.filter((c) => c.act === req.prevAct);
+  const prevFinal = prevChapters[prevChapters.length - 1] || null;
+  const prevBossCleared = !prevFinal
+    || Boolean(state.bossesDone?.[prevFinal.id])
+    || Boolean(state.raidsDone?.[req.prevAct]);
+  const needPrevBoss = !prevBossCleared;
+
+  const parts = [];
+  if (needPrevBoss && prevFinal) parts.push(`Победи финального босса предыдущего акта («${prevFinal.title}»)`);
+  if (needLevel) parts.push(`Нужен LVL ${req.minLevel} (${neededXp} XP)`);
+  return {
+    unlocked: !needLevel && !needPrevBoss,
+    minLevel: req.minLevel,
+    neededXp,
+    xpPct,
+    needLevel,
+    needPrevBoss,
+    prevBossTitle: prevFinal?.title || '',
+    reason: parts.join(' · '),
+  };
+}
+
+export function getChapterUnlockStatus(state, chapter, catalog = []) {
+  if (!chapter) return { unlocked: false, minLevel: 1, neededXp: 0, xpPct: 0, reason: 'Глава не найдена' };
+  if (state?.freeMode) return { unlocked: true, minLevel: 1, neededXp: 0, xpPct: 100, reason: '' };
+  const idx = catalog.findIndex((c) => c.id === chapter.id);
+  if (idx <= 0) return { unlocked: true, minLevel: 1, neededXp: 0, xpPct: 100, reason: '' };
+
+  const actStatus = getActUnlockStatus(state, chapter.act, catalog);
+  if (!actStatus.unlocked) return actStatus;
+
+  const prev = catalog[idx - 1];
+  const prevDone = Boolean(state.bossesDone?.[prev.id]);
+  const minLevel = Math.max(ACT_REQUIREMENTS[chapter.act]?.minLevel || 1, Math.floor(idx / 3) + 1);
+  const neededXp = xpForLevel(minLevel);
+  const lvl = levelForXp(state.xp || 0);
+  const needLevel = lvl.level < minLevel;
+  const xpPct = neededXp > 0 ? Math.min(100, Math.round(((state.xp || 0) / neededXp) * 100)) : 100;
+
+  const parts = [];
+  if (!prevDone) parts.push(`Пройди предыдущую главу («${prev.title}»)`);
+  if (needLevel) parts.push(`Нужен LVL ${minLevel} (${neededXp} XP)`);
+  return {
+    unlocked: prevDone && !needLevel,
+    minLevel,
+    neededXp,
+    xpPct,
+    needPrevChapter: !prevDone,
+    prevTitle: prev.title,
+    reason: parts.join(' · '),
+  };
+}
+
+export function getRaidBossUnlockStatus(state, boss, catalog = []) {
+  if (!boss || state?.freeMode || boss.isDaily) {
+    return { unlocked: true, minLevel: 1, neededXp: 0, xpPct: 100, reason: '' };
+  }
+  if (boss.act) return getActUnlockStatus(state, boss.act, catalog);
+  const levelMap = {
+    'topic-cases': 2,
+    'topic-verbs': 3,
+    'topic-listening': 4,
+    'final-a1': 5,
+    'final-a2': 10,
+    'final-b1': 15,
+    'final-b2': 19,
+  };
+  const minLevel = levelMap[boss.id] || 1;
+  const neededXp = xpForLevel(minLevel);
+  const lvl = levelForXp(state.xp || 0);
+  const xpPct = neededXp > 0 ? Math.min(100, Math.round(((state.xp || 0) / neededXp) * 100)) : 100;
+  const unlocked = lvl.level >= minLevel;
+  return {
+    unlocked,
+    minLevel,
+    neededXp,
+    xpPct,
+    reason: unlocked ? '' : `Нужен LVL ${minLevel} (${neededXp} XP)`,
+  };
 }
 
 export function levelForXp(xp) {

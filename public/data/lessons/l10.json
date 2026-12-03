@@ -148,14 +148,15 @@
           "emotion": "happy",
           "et": "Hästi, aga ma tahaksin teiega lähemalt tutvuda! Kas pool kümme sobib teile?",
           "ru": "Хорошо, но я хотел бы познакомиться с вами поближе! Половина десятого вам подходит?",
-          "start": 48.21,
-          "end": 54.31,
           "grammarNote": "tahaksin — вежливое условное наклонение (tingiv kõneviis) на -ks(in).",
           "glossary": {
             "tahaksin": "я хотел бы",
             "tutvuda": "познакомиться",
             "sobib": "подходит"
-          }
+          },
+          "track": "/audio/tts/l10/l10-d1-06.mp3",
+          "start": 0.0,
+          "end": 5.8
         },
         {
           "id": "l10-d1-07",
@@ -163,12 +164,13 @@
           "emotion": "happy",
           "et": "Sobib! Kohtume siis homme hommikul kell pool kümme.",
           "ru": "Подходит! Тогда встретимся завтра утром в полдесятого.",
-          "start": 62.53,
-          "end": 66.73,
           "grammarNote": null,
           "glossary": {
             "kohtume": "встретимся"
-          }
+          },
+          "track": "/audio/tts/l10/l10-d1-07.mp3",
+          "start": 0.0,
+          "end": 4.7
         }
       ]
     },
@@ -184,12 +186,13 @@
           "emotion": "happy",
           "et": "Tervist, kas teie olete härra Pärnamäe? Minu nimi on Külli Kirsipuu.",
           "ru": "Здравствуйте, вы господин Пярнамяэ? Меня зовут Кюлли Кирсипуу.",
-          "start": 74.25,
-          "end": 79.03,
           "grammarNote": null,
           "glossary": {
             "härra": "господин"
-          }
+          },
+          "track": "/audio/tts/l10/l10-d2-01.mp3",
+          "start": 0.0,
+          "end": 6.43
         },
         {
           "id": "l10-d2-02",

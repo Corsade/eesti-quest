@@ -76,14 +76,15 @@
           "emotion": "neutral",
           "et": "Tere päevast! Mida teile?",
           "ru": "Добрый день! Что вам?",
-          "start": 18.2,
-          "end": 20.7,
           "grammarNote": "Mida teile? — вежливое «Что вам подать?» (teile = вам, падеж alaleütlev).",
           "glossary": {
             "Tere päevast": "добрый день",
             "mida": "что",
             "teile": "вам"
-          }
+          },
+          "track": "/audio/tts/l13/d1-01.mp3",
+          "start": 0.0,
+          "end": 3.63
         },
         {
           "id": "d1-02",
@@ -107,14 +108,15 @@
           "emotion": "neutral",
           "et": "Suhkruga või ilma?",
           "ru": "С сахаром или без?",
-          "start": 24.1,
-          "end": 25.62,
           "grammarNote": "Окончание -ga (kaasaütlev) = «с чем-то»: suhkur -> suhkruga. ilma = «без».",
           "glossary": {
             "suhkruga": "с сахаром",
             "või": "или",
             "ilma": "без"
-          }
+          },
+          "track": "/audio/tts/l13/d1-03.mp3",
+          "start": 0.0,
+          "end": 2.38
         },
         {
           "id": "d1-04",
@@ -181,14 +183,15 @@
           "emotion": "neutral",
           "et": "Mis pirukaid teil on?",
           "ru": "Какие пирожки у вас есть?",
-          "start": 33.26,
-          "end": 35.6,
           "grammarNote": "pirukaid — mitmuse osastav (партитив мн. ч.) от pirukas.",
           "glossary": {
             "mis": "какие",
             "pirukaid": "пирожки (мн. osastav)",
             "teil on": "у вас есть"
-          }
+          },
+          "track": "/audio/tts/l13/d1-08.mp3",
+          "start": 0.0,
+          "end": 2.4
         },
         {
           "id": "d1-09",
@@ -292,14 +295,15 @@
           "emotion": "neutral",
           "et": "Ei. Ma võtaksin veel veini.",
           "ru": "Нет. Я бы взял ещё вина.",
-          "start": 67.5,
-          "end": 70.08,
           "grammarNote": "võtaksin («я бы взял») + veini (osastav для неисчисляемого напитка).",
           "glossary": {
             "võtaksin": "взял бы",
             "veel": "ещё",
             "veini": "вина (osastav)"
-          }
+          },
+          "track": "/audio/tts/l13/d2-03.mp3",
+          "start": 0.0,
+          "end": 3.24
         },
         {
           "id": "d2-04",
@@ -393,14 +397,15 @@
           "emotion": "happy",
           "et": "Kokku 96 krooni palun!",
           "ru": "Итого 96 крон, пожалуйста!",
-          "start": 83.86,
-          "end": 86.5,
           "grammarNote": "курс из 90-х, поэтому цены в кронах (krooni — ainsuse osastav после числительных > 1).",
           "glossary": {
             "kokku": "итого",
             "krooni": "крон",
             "palun": "пожалуйста"
-          }
+          },
+          "track": "/audio/tts/l13/d2-10.mp3",
+          "start": 0.0,
+          "end": 3.08
         }
       ]
     },

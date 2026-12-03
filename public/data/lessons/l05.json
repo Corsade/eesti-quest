@@ -226,13 +226,14 @@
           "emotion": "happy",
           "et": "21 krooni ja 50 senti.",
           "ru": "21 крона и 50 центов. (90-е гг., сегодня в евро!)",
-          "start": 88.24,
-          "end": 91.54,
           "grammarNote": "Машина времени 90-х: до 2011 года были kroonid (21 krooni), сейчас — eurod (eurot).",
           "glossary": {
             "kroon": "крона (ист.)",
             "sent": "цент"
-          }
+          },
+          "track": "/audio/tts/l05/l05-d2-04.mp3",
+          "start": 0.0,
+          "end": 3.58
         },
         {
           "id": "l05-d2-05",

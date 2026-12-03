@@ -145,13 +145,14 @@
           "emotion": "neutral",
           "et": "Tere hommikust! Istuge palun! Mille üle te kaebate?",
           "ru": "Доброе утро! Садитесь, пожалуйста! На что жалуетесь?",
-          "start": 54.01,
-          "end": 59.91,
           "grammarNote": "kaebama mille üle? = жаловаться на что-то.",
           "glossary": {
             "mille üle": "на что",
             "kaebate": "жалуетесь"
-          }
+          },
+          "track": "/audio/tts/l21/l21-d2-01.mp3",
+          "start": 0.0,
+          "end": 5.69
         },
         {
           "id": "l21-d2-02",
@@ -188,13 +189,14 @@
           "emotion": "neutral",
           "et": "Eile õhtul oli 37,5, aga täna hommikul ma ei ole veel kraadinud. Ei, peavalu mul ei ole.",
           "ru": "Вчера вечером было 37,5, а сегодня утром я ещё не мерил(а) температуру. Нет, головной боли у меня нет.",
-          "start": 69.03,
-          "end": 81.57,
           "grammarNote": "kraadima = измерять температуру; ei ole kraadinud = ещё не мерил(а) (täisminevik).",
           "glossary": {
             "kraadinud": "измерял температуру",
             "peavalu": "головная боль"
-          }
+          },
+          "track": "/audio/tts/l21/l21-d2-04.mp3",
+          "start": 0.0,
+          "end": 7.18
         },
         {
           "id": "l21-d2-05",

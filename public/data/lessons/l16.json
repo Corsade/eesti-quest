@@ -101,12 +101,13 @@
           "emotion": "neutral",
           "et": "Seitsmeteistkümnes.",
           "ru": "Семнадцатое.",
-          "start": 16.87,
-          "end": 18.17,
           "grammarNote": null,
           "glossary": {
             "seitsmeteistkümnes": "семнадцатый"
-          }
+          },
+          "track": "/audio/tts/l16/l16-d1-02.mp3",
+          "start": 0.0,
+          "end": 2.27
         },
         {
           "id": "l16-d1-03",
@@ -114,12 +115,13 @@
           "emotion": "thinking",
           "et": "Kas täna tulevad need Rootsi külalised?",
           "ru": "Сегодня приезжают те шведские гости?",
-          "start": 18.55,
-          "end": 20.75,
           "grammarNote": null,
           "glossary": {
             "Rootsi": "шведские"
-          }
+          },
+          "track": "/audio/tts/l16/l16-d1-03.mp3",
+          "start": 0.0,
+          "end": 3.13
         },
         {
           "id": "l16-d1-04",
@@ -165,13 +167,14 @@
           "emotion": "neutral",
           "et": "Vabandage, mitmendal korrusel asub personaliosakond?",
           "ru": "Извините, на каком этаже находится отдел кадров?",
-          "start": 46.87,
-          "end": 50.57,
           "grammarNote": "mitmendal korrusel? = «на каком этаже?».",
           "glossary": {
             "mitmendal": "на котором",
             "personaliosakond": "отдел кадров"
-          }
+          },
+          "track": "/audio/tts/l16/l16-d2-01.mp3",
+          "start": 0.0,
+          "end": 4.05
         },
         {
           "id": "l16-d2-02",

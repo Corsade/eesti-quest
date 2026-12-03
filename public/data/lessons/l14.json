@@ -91,13 +91,14 @@
           "emotion": "neutral",
           "et": "Jaa, ma soovin osta tänavakingi. Ma kannan numbrit 38.",
           "ru": "Да, я хочу купить уличные туфли. Я ношу 38-й размер.",
-          "start": 21.99,
-          "end": 28.67,
           "grammarNote": "kandma -> ma kannan (носить одежду/размер).",
           "glossary": {
             "tänavakingi": "уличные туфли",
             "kannan": "ношу"
-          }
+          },
+          "track": "/audio/tts/l14/l14-d1-02.mp3",
+          "start": 0.0,
+          "end": 5.46
         },
         {
           "id": "l14-d1-03",
@@ -120,13 +121,14 @@
           "emotion": "thinking",
           "et": "Ei, need on natuke kitsad. Kas teil suuremat numbrit on?",
           "ru": "Нет, они немного узкие. У вас есть размер побольше?",
-          "start": 48.17,
-          "end": 54.95,
           "grammarNote": "kitsas (узкий) <-> lai (широкий); suurem -> suuremat (osastav).",
           "glossary": {
             "kitsad": "узкие",
             "suuremat": "больший"
-          }
+          },
+          "track": "/audio/tts/l14/l14-d1-04.mp3",
+          "start": 0.0,
+          "end": 4.83
         },
         {
           "id": "l14-d1-05",

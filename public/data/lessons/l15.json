@@ -172,13 +172,14 @@
           "emotion": "happy",
           "et": "Pererahva terviseks! Palun proovige seenesalatit ja suitsukalasalatit!",
           "ru": "За здоровье хозяев! Пожалуйста, попробуйте грибной и рыбный салат!",
-          "start": 103.28,
-          "end": 112.66,
           "grammarNote": "Terviseks! = «За здоровье!» / «На здоровье!».",
           "glossary": {
             "pererahva": "хозяев дома",
             "terviseks": "за здоровье"
-          }
+          },
+          "track": "/audio/tts/l15/l15-d2-03.mp3",
+          "start": 0.0,
+          "end": 5.9
         },
         {
           "id": "l15-d2-04",

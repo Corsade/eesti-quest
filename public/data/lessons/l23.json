@@ -120,13 +120,14 @@
           "emotion": "neutral",
           "et": "Seal on mõned mööbliesemed: kušett, laud, paar tooli. Kodumasinatest on ainult elektripliit, aga ühendus kesklinnaga on väga hea!",
           "ru": "Там есть немного мебели: кушетка, стол, пара стульев. Из техники только электроплита, зато сообщение с центром очень хорошее!",
-          "start": 54.2,
-          "end": 64.92,
           "grammarNote": "ühendus kesklinnaga = транспортное сообщение с центром.",
           "glossary": {
             "elektripliit": "электроплита",
             "ühendus": "сообщение, связь"
-          }
+          },
+          "track": "/audio/tts/l23/l23-d1-04.mp3",
+          "start": 0.0,
+          "end": 9.48
         },
         {
           "id": "l23-d1-05",
@@ -148,13 +149,14 @@
           "emotion": "happy",
           "et": "2000 krooni kuus. Võite kohe sisse kolida — aga tulge ise vaatama, sest oma silm on kuningas!",
           "ru": "2000 крон в месяц (Машина времени 90-х: сегодня ~550 eurot!). Можете сразу въезжать — но приходите посмотреть сами, ведь лучше один раз увидеть!",
-          "start": 81.86,
-          "end": 93.7,
           "grammarNote": "sisse kolima = въезжать в жильё; «Oma silm on kuningas!» = пословица «Свой глаз — король».",
           "glossary": {
             "sisse kolida": "въехать",
             "kuningas": "король"
-          }
+          },
+          "track": "/audio/tts/l23/l23-d1-06.mp3",
+          "start": 0.0,
+          "end": 7.29
         }
       ]
     },
