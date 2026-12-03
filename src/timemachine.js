@@ -1,5 +1,6 @@
 import { awardXp, saveState } from './state.js';
 import { playSfx } from './audio.js';
+import { armGhostClickGuard } from './practice.js';
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({
@@ -55,6 +56,8 @@ const CHALLENGES = [
 export function renderTimeMachine(root, { state, onHeaderUpdate }) {
   let idx = 0;
   let feedback = null;
+  let solvedNow = false;
+  let wrongPicks = new Set();
 
   function draw() {
     const doneCount = Object.keys(state.timeMachineDone || {}).length;
@@ -77,7 +80,7 @@ export function renderTimeMachine(root, { state, onHeaderUpdate }) {
           <div class="tm-vintage" lang="et">📼 1990s: «${esc(item.vintage)}»</div>
           <h3 class="practice-prompt">${esc(item.prompt)}</h3>
           <div class="choice-grid">
-            ${item.options.map((o) => `<button type="button" class="choice-btn" data-tm-opt="${esc(o)}">${esc(o)}</button>`).join('')}
+            ${item.options.map((o) => `<button type="button" class="choice-btn ${wrongPicks.has(o) ? 'is-bad' : ''} ${solvedNow && o === item.answer ? 'is-ok' : ''}" data-tm-opt="${esc(o)}" ${solvedNow || wrongPicks.has(o) ? 'disabled' : ''}>${esc(o)}</button>`).join('')}
           </div>
           ${feedback ? `<div class="feedback ${feedback.ok ? 'is-ok' : 'is-bad'}">${esc(feedback.text)}</div>` : ''}
           <div class="row-actions">
@@ -90,8 +93,10 @@ export function renderTimeMachine(root, { state, onHeaderUpdate }) {
 
     root.querySelectorAll('[data-tm-opt]').forEach((b) => {
       b.onclick = () => {
+        if (solvedNow) return;
         const ok = b.dataset.tmOpt === item.answer;
         if (ok) {
+          solvedNow = true;
           playSfx('ok');
           if (!state.timeMachineDone[item.id]) {
             state.timeMachineDone[item.id] = true;
@@ -106,15 +111,17 @@ export function renderTimeMachine(root, { state, onHeaderUpdate }) {
           playSfx('bad');
           awardXp(state, 0, false);
           onHeaderUpdate();
+          wrongPicks.add(b.dataset.tmOpt);
           feedback = { ok: false, text: 'Попробуй другой вариант — ищи современную норму и верный падеж!' };
         }
         draw();
       };
     });
     const prev = root.querySelector('[data-act="prev"]');
-    if (prev) prev.onclick = () => { idx -= 1; feedback = null; draw(); };
+    const go = (d) => { idx = Math.max(0, Math.min(CHALLENGES.length - 1, idx + d)); feedback = null; solvedNow = false; wrongPicks = new Set(); draw(); armGhostClickGuard(root); };
+    if (prev) prev.onclick = () => go(-1);
     const next = root.querySelector('[data-act="next"]');
-    if (next) next.onclick = () => { idx += 1; feedback = null; draw(); };
+    if (next) next.onclick = () => go(1);
   }
 
   draw();

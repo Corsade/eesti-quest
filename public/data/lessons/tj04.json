@@ -200,7 +200,7 @@
     "title": "Викторина «Tuntud eestlased»",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Проверь знания об эстонской культуре и лексике биографий!",
-    "victory": "Раздел IV Eesti-Quest пройден!",
+    "victory": "Раздел IV пройден!",
     "hp": 3,
     "rounds": [
       {

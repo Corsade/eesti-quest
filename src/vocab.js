@@ -158,12 +158,15 @@ export function renderVocab(root, { lesson, state, onHeaderUpdate }) {
       btn.onclick = () => {
         const q = btn.dataset.grade;
         const card = reviewQueue.shift();
+        if (!card) return;
+        const wasDue = isDue(state, card.id);
         gradeSrs(state, card.id, q);
         if (q === 'again') {
           reviewQueue.push(card);
           playSfx('bad');
         } else {
-          awardXp(state, q === 'easy' ? 10 : 5, true);
+          // Extra drill rounds on not-yet-due cards are free practice: no XP farming.
+          if (wasDue) awardXp(state, q === 'easy' ? 10 : 5, true);
           playSfx('ok');
           onHeaderUpdate();
         }

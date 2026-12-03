@@ -159,5 +159,9 @@ export function renderDialogs(root, { dialogs, state, onHeaderUpdate }) {
   }
 
   draw();
-  return () => stopSegment();
+  return () => {
+    stopSegment();
+    if (micRecording && micRecorder) micRecorder.cancel?.();
+    micRecording = false;
+  };
 }

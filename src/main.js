@@ -43,6 +43,7 @@ let lastKnownLevel = levelForXp(state.xp).level;
 let lastUnlockedIds = new Set();
 let settingsOpen = false;
 let resetConfirmStep = false;
+let openingLesson = false;
 
 function downloadBackupJson() {
   const blob = new Blob([exportSaveJson(state)], { type: 'application/json' });
@@ -98,6 +99,25 @@ function checkProgressionNotifications() {
     }
     lastUnlockedIds = nowUnlocked;
   }
+}
+
+/** Re-render the current view after a state swap (import / sandbox toggle / reset), cleaning up the old one first. */
+function rerenderAfterStateChange({ toHub = false } = {}) {
+  if (cleanupView) { cleanupView(); cleanupView = null; }
+  if (toHub || (activeLesson && !getChapterUnlockStatus(state, catalog.find((c) => c.id === activeLesson.id) || { id: activeLesson.id }, catalog).unlocked)) {
+    activeLesson = null;
+    activeView = 'hub';
+  }
+  renderHeader();
+  renderCurrentView();
+}
+
+function applyImportedState(next) {
+  state = next;
+  lastKnownLevel = levelForXp(state.xp).level;
+  lastUnlockedIds = computeUnlockedSet();
+  rerenderAfterStateChange({ toHub: true });
+  showPersonaToast('📂 СОХРАНЕНИЕ ЗАГРУЖЕНО', `LVL ${lastKnownLevel} · ${state.xp} XP`);
 }
 
 function renderSettingsModal() {
@@ -176,8 +196,7 @@ function renderSettingsModal() {
       state.freeMode = toggle.checked;
       saveState(state);
       if (!state.freeMode) lastUnlockedIds = computeUnlockedSet();
-      renderHeader();
-      renderCurrentView();
+      rerenderAfterStateChange();
     };
   }
   host.querySelectorAll('[data-act="modal-export"]').forEach((b) => {
@@ -189,16 +208,15 @@ function renderSettingsModal() {
       const file = imp.files?.[0];
       if (!file) return;
       try {
-        state = importSaveJson(await file.text());
-        lastKnownLevel = levelForXp(state.xp).level;
-        lastUnlockedIds = computeUnlockedSet();
+        const next = importSaveJson(await file.text());
         settingsOpen = false;
         resetConfirmStep = false;
         renderSettingsModal();
-        renderHeader();
-        renderCurrentView();
+        applyImportedState(next);
       } catch (err) {
-        alert(err.message);
+        showPersonaToast('⚠️ ОШИБКА ИМПОРТА', err instanceof SyntaxError ? 'Файл повреждён или это не JSON.' : err.message);
+      } finally {
+        imp.value = '';
       }
     };
   }
@@ -209,6 +227,7 @@ function renderSettingsModal() {
   const confirmReset = host.querySelector('[data-act="confirm-reset"]');
   if (confirmReset) {
     confirmReset.onclick = () => {
+      if (cleanupView) { cleanupView(); cleanupView = null; }
       state = resetState();
       activeLesson = null;
       activeAct = 'all';
@@ -217,10 +236,8 @@ function renderSettingsModal() {
       lastUnlockedIds = computeUnlockedSet();
       settingsOpen = false;
       resetConfirmStep = false;
-      if (cleanupView) { cleanupView(); cleanupView = null; }
       renderSettingsModal();
-      renderHeader();
-      renderCurrentView();
+      rerenderAfterStateChange({ toHub: true });
       showPersonaToast('🔄 NEW GAME', 'Прогресс сброшен', 'Открыта только Глава 1 · Удачи!');
     };
   }
@@ -307,13 +324,11 @@ function renderHeader() {
       const file = imp.files?.[0];
       if (!file) return;
       try {
-        state = importSaveJson(await file.text());
-        lastKnownLevel = levelForXp(state.xp).level;
-        lastUnlockedIds = computeUnlockedSet();
-        renderHeader();
-        renderCurrentView();
+        applyImportedState(importSaveJson(await file.text()));
       } catch (err) {
-        alert(err.message);
+        showPersonaToast('⚠️ ОШИБКА ИМПОРТА', err instanceof SyntaxError ? 'Файл повреждён или это не JSON.' : err.message);
+      } finally {
+        imp.value = '';
       }
     };
   }
@@ -325,10 +340,18 @@ async function openLesson(entry, initialView = 'vn') {
     showPersonaToast('🔒 ГЛАВА ЗАКРЫТА', entry.title, lock.reason);
     return;
   }
-  const res = await fetch(entry.dataPath);
-  if (!res.ok) throw new Error(`Не удалось загрузить ${entry.dataPath}`);
-  activeLesson = await res.json();
-  switchView(initialView);
+  if (openingLesson) return; // ignore double clicks while the chapter is loading
+  openingLesson = true;
+  try {
+    const res = await fetch(entry.dataPath);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    activeLesson = await res.json();
+    switchView(initialView);
+  } catch (err) {
+    showPersonaToast('⚠️ ОШИБКА ЗАГРУЗКИ', entry.title, `Не удалось открыть главу (${err.message}). Проверь соединение.`);
+  } finally {
+    openingLesson = false;
+  }
 }
 
 function switchView(view) {
@@ -566,4 +589,15 @@ async function boot() {
   renderCurrentView();
 }
 
-boot();
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && settingsOpen) {
+    settingsOpen = false;
+    resetConfirmStep = false;
+    renderSettingsModal();
+  }
+});
+
+boot().catch((err) => {
+  const stage = document.querySelector('#stage');
+  if (stage) stage.innerHTML = `<section class="panel"><h2>Не удалось загрузить кампанию</h2><p class="muted">${esc(err.message)}</p></section>`;
+});

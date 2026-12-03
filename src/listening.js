@@ -1,5 +1,5 @@
-import { awardXp, saveState } from './state.js';
-import { playSfx, stopSegment } from './audio.js';
+import { claimXpOnce, saveState, maskSpoilers } from './state.js';
+import { playSfx, stopSegment, preserveMedia } from './audio.js';
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => (
@@ -26,7 +26,9 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
   const categories = ['Все', ...new Set(tracks.map((t) => t.category))];
   let activeCat = 'Все';
   let activeId = tracks[0].id;
-  let showRu = true;
+  // Subtitles/translation are hidden by default: the comprehension quiz must be answered by ear first.
+  let showEt = false;
+  let showRu = false;
   let activeSegIdx = -1;
   let activeRate = 1;
   const answers = {};
@@ -34,6 +36,10 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
   const revealedHints = {};
 
   function draw() {
+    preserveMedia(root, drawInner);
+  }
+
+  function drawInner() {
     const filtered = activeCat === 'Все' ? tracks : tracks.filter((t) => t.category === activeCat);
     let track = filtered.find((t) => t.id === activeId) || filtered[0];
     activeId = track.id;
@@ -94,10 +100,13 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
                     ${[0.75, 0.9, 1, 1.15].map((r) => `<button type="button" class="speed-btn ${activeRate === r ? 'is-on' : ''}" data-rate="${r}">${r}×</button>`).join('')}
                   </div>
                 </div>
-                <button type="button" class="btn-ghost" data-act="toggle-ru">${showRu ? 'Скрыть перевод' : 'Показать перевод'}</button>
+                <div class="row-actions" style="gap:8px">
+                  <button type="button" class="btn-ghost" data-act="toggle-et">${showEt ? 'Скрыть субтитры' : '📝 Субтитры ET'}</button>
+                  ${showEt ? `<button type="button" class="btn-ghost" data-act="toggle-ru">${showRu ? 'Скрыть перевод' : 'Перевод RU'}</button>` : ''}
+                </div>
               </div>
 
-              <div class="listening-transcript" id="listeningTranscript">
+              ${showEt ? `<div class="listening-transcript" id="listeningTranscript">
                 ${(track.segments || []).map((seg, idx) => `
                   <div class="listening-seg ${idx === activeSegIdx ? 'is-active' : ''}" data-seg-idx="${idx}" data-start="${seg.start}">
                     <span class="listening-ts">${fmtTime(seg.start)}</span>
@@ -107,7 +116,7 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
                     </div>
                   </div>
                 `).join('')}
-              </div>
+              </div>` : '<p class="muted" style="margin:12px 0 0;font-size:0.86rem">🎧 Сначала послушай и ответь на вопросы на слух. Субтитры можно открыть кнопкой «Субтитры ET».</p>'}
             </div>
 
             <div class="panel" style="margin:0 0 14px">
@@ -128,7 +137,7 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
             <div class="panel" style="margin:0">
               <div class="row-actions" style="justify-content:space-between;align-items:center;margin-bottom:10px">
                 <h3 style="margin:0">Проверка понимания (${(track.questions || []).length})</h3>
-                ${res ? `<span class="badge">${res.correct}/${res.total} (${res.pct}%)</span>` : ''}
+                ${res ? `<span class="badge">${res.correct}/${res.total} (${res.pct}%)${res.pct >= 67 ? (res.gained > 0 ? ` · +${res.gained} XP` : ' · XP уже получен') : ' · нужно ≥ 67%'}</span>` : ''}
               </div>
 
               <div class="listening-quiz">
@@ -146,13 +155,13 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
                           } else if (opt === picked) {
                             cls += ' is-selected';
                           }
-                          return `<button type="button" class="${cls}" data-q="${esc(q.id)}" data-opt="${esc(opt)}">${esc(opt)}</button>`;
+                          return `<button type="button" class="${cls}" data-q="${esc(q.id)}" data-opt="${esc(opt)}" ${res ? 'disabled' : ''}>${esc(opt)}</button>`;
                         }).join('')}
                       </div>
                       ${!res ? `
                         <div style="margin-top:8px">
                           <button type="button" class="btn-link" data-hint-q="${esc(q.id)}">${revealedHints[`${track.id}:${q.id}`] ? 'Скрыть подсказку' : '💡 Подсказка'}</button>
-                          ${revealedHints[`${track.id}:${q.id}`] ? `<p class="hint-text">${esc(q.hint || 'Переслушай нужную реплику в субтитрах выше — нажми на любую строку, чтобы перемотать к ней.')}</p>` : ''}
+                          ${revealedHints[`${track.id}:${q.id}`] ? `<p class="hint-text">${esc(maskSpoilers(q.hint || 'Переслушай запись (кнопка −5с, скорость 0.75×) или открой субтитры ET и нажми на нужную строку, чтобы перемотать к ней.', [q.answer]))}</p>` : ''}
                         </div>
                       ` : ''}
                       ${res && q.explanation ? `<p class="muted" style="margin:8px 0 0;font-size:0.9rem">💡 ${esc(q.explanation)}</p>` : ''}
@@ -163,7 +172,7 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
 
               <div class="row-actions">
                 ${!res
-                  ? `<button type="button" class="btn-primary" data-act="submit-quiz">Проверить ответы</button>`
+                  ? `<button type="button" class="btn-primary" data-act="submit-quiz" ${Object.keys(curAns).length < (track.questions || []).length ? 'disabled' : ''}>Проверить ответы (${Object.keys(curAns).length}/${(track.questions || []).length})</button>`
                   : `<button type="button" class="btn-ghost" data-act="reset-quiz">Пройти заново</button>`}
               </div>
             </div>
@@ -187,10 +196,16 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
     }
 
     root.querySelectorAll('[data-cat]').forEach((b) => {
-      b.onclick = () => { activeCat = b.dataset.cat; activeSegIdx = -1; draw(); };
+      b.onclick = () => { if (audio) audio.pause(); activeCat = b.dataset.cat; activeSegIdx = -1; draw(); };
     });
     root.querySelectorAll('[data-track-id]').forEach((b) => {
-      b.onclick = () => { activeId = b.dataset.trackId; activeSegIdx = -1; draw(); };
+      b.onclick = () => {
+        if (b.dataset.trackId === activeId) return;
+        if (audio) audio.pause();
+        activeId = b.dataset.trackId;
+        activeSegIdx = -1;
+        draw();
+      };
     });
     if (audio) audio.playbackRate = activeRate;
     const rep5 = root.querySelector('[data-act="replay-5s"]');
@@ -215,6 +230,8 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
         draw();
       };
     });
+    const etBtn = root.querySelector('[data-act="toggle-et"]');
+    if (etBtn) etBtn.onclick = () => { showEt = !showEt; if (!showEt) showRu = false; draw(); };
     const ruBtn = root.querySelector('[data-act="toggle-ru"]');
     if (ruBtn) ruBtn.onclick = () => { showRu = !showRu; draw(); };
 
@@ -251,21 +268,23 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
     const subBtn = root.querySelector('[data-act="submit-quiz"]');
     if (subBtn) {
       subBtn.onclick = () => {
+        if (submitted[track.id]) return;
         const cur = answers[track.id] || {};
+        if ((track.questions || []).some((q) => !cur[q.id])) return; // answer everything first
         let correct = 0;
         for (const q of track.questions || []) {
           if (cur[q.id] === q.answer) correct += 1;
         }
         const total = (track.questions || []).length || 1;
         const pct = Math.round((correct / total) * 100);
-        submitted[track.id] = { correct, total, pct };
+        submitted[track.id] = { correct, total, pct, gained: 0 };
         const prev = state.listeningDone[track.id];
         if (!prev || pct > prev.pct) {
           state.listeningDone[track.id] = { pct, ts: Date.now() };
           saveState(state);
         }
         if (pct >= 67) {
-          awardXp(state, 50, true);
+          submitted[track.id].gained = claimXpOnce(state, `listening:${track.id}`, 50);
           playSfx('ok');
           onHeaderUpdate();
         } else {

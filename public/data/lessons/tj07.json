@@ -201,7 +201,7 @@
     "title": "Четыре формы безличного залога",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Выдай точный прогноз во всех четырёх формах umbisikuline tegumood!",
-    "victory": "Раздел VII Eesti-Quest пройден! Остался финальный экзамен!",
+    "victory": "Раздел VII пройден! Остался финальный экзамен!",
     "hp": 3,
     "rounds": [
       {

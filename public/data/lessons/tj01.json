@@ -76,13 +76,13 @@
           "id": "tj01-d1-01",
           "speaker": "mare",
           "emotion": "happy",
-          "et": "Eesti-Quest Tere tulemast Tartusse! Täna aitame perekond Metsal uue kodu leida.",
-          "ru": "Здравствуй снова! Добро пожаловать в Тарту! Сегодня поможем семье Метс найти новое жильё.",
+          "et": "Tere taas! Tere tulemast Tartusse! Täna aitame perekond Metsal uue kodu leida.",
+          "ru": "Снова здравствуй! Добро пожаловать в Тарту! Сегодня поможем семье Метс найти новое жильё.",
           "start": 0.0,
-          "end": 6.06,
-          "grammarNote": "Eesti-Quest — название курса уровня A2-B1.",
+          "end": 7.24,
+          "grammarNote": "«Tere taas!» — «Снова здравствуй!». Tere tulemast + куда? (-sse): Tartusse.",
           "glossary": {
-            "tere jälle": "здравствуй снова",
+            "tere taas": "снова здравствуй",
             "tere tulemast": "добро пожаловать"
           },
           "track": "/audio/tts/tj01/tj01-d1-01.mp3"
@@ -292,7 +292,7 @@
     "title": "Сделка в Аннелинне (A2–B1)",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Проверь сложные прилагательные, объявления о недвижимости и причастия на -tud/-dud!",
-    "victory": "Раздел I Eesti-Quest пройден! Добро пожаловать в Тарту!",
+    "victory": "Раздел I пройден! Добро пожаловать в Тарту!",
     "hp": 3,
     "rounds": [
       {

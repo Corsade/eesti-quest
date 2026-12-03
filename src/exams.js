@@ -1,5 +1,5 @@
-import { awardXp, saveState } from './state.js';
-import { playSfx, stopSegment } from './audio.js';
+import { claimXpOnce, saveState } from './state.js';
+import { playSfx, stopSegment, preserveMedia } from './audio.js';
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({
@@ -19,6 +19,10 @@ export function renderExams(root, { examsBank, state, onHeaderUpdate }) {
   let submitted = {}; // { [examId]: { correct, total, pct, passed } }
 
   function draw() {
+    preserveMedia(root, drawInner);
+  }
+
+  function drawInner() {
     const exam = examsBank.find((e) => e.id === activeId) || examsBank[0];
     if (!exam) {
       root.innerHTML = '<section class="panel"><h2>Экзамены не загружены</h2></section>';
@@ -53,7 +57,7 @@ export function renderExams(root, { examsBank, state, onHeaderUpdate }) {
                   <strong>${esc(tr.title)}</strong>
                   <span class="srs-pill">${fmtDur(tr.duration)}</span>
                 </div>
-                <audio controls preload="none" data-track-audio="${esc(tr.id)}" src="${esc(tr.path)}" style="width:100%;margin-top:8px"></audio>
+                <audio controls preload="none" data-track-audio="${esc(tr.id)}" data-media-key="exam-${esc(tr.id)}" src="${esc(tr.path)}" style="width:100%;margin-top:8px"></audio>
               </article>
             `).join('')}
           </div>
@@ -66,7 +70,7 @@ export function renderExams(root, { examsBank, state, onHeaderUpdate }) {
               <p class="muted" style="margin:6px 0 0">Отвечено: ${answeredCount} / ${exam.questions.length}</p>
             </div>
             <div class="row-actions">
-              <button type="button" class="btn-primary" data-act="submit-exam">Проверить экзамен</button>
+              ${!res ? `<button type="button" class="btn-primary" data-act="submit-exam" ${answeredCount < exam.questions.length ? 'disabled' : ''} title="Ответь на все вопросы">Проверить экзамен${answeredCount < exam.questions.length ? ` (${answeredCount}/${exam.questions.length})` : ''}</button>` : ''}
               ${res ? '<button type="button" class="btn-ghost" data-act="reset-exam">Пройти заново</button>' : ''}
             </div>
           </div>
@@ -74,7 +78,7 @@ export function renderExams(root, { examsBank, state, onHeaderUpdate }) {
           ${res ? `
             <div class="panel" style="margin-bottom:14px;border-color:${res.passed ? '#10B981' : '#EF4444'}">
               <strong>${res.passed ? '★ ЭКЗАМЕН СДАН!' : 'Попробуй ещё раз'}</strong> — ${res.correct} из ${res.total} (${res.pct}%).
-              ${res.passed ? 'Начислено +120 XP за успешную сдачу!' : `Для сдачи нужно минимум ${exam.passPct}%.`}
+              ${res.passed ? (res.gained > 0 ? `Начислено +${res.gained} XP за успешную сдачу!` : 'XP за этот экзамен уже был получен ранее.') : `Для сдачи нужно минимум ${exam.passPct}%.`}
             </div>
           ` : ''}
 
@@ -98,7 +102,7 @@ export function renderExams(root, { examsBank, state, onHeaderUpdate }) {
                       } else if (opt === chosen) {
                         cls = 'btn-primary';
                       }
-                      return `<button type="button" class="${cls}" data-q="${esc(q.id)}" data-opt="${esc(opt)}">${esc(opt)}</button>`;
+                      return `<button type="button" class="${cls}" data-q="${esc(q.id)}" data-opt="${esc(opt)}" ${res ? 'disabled' : ''}>${esc(opt)}</button>`;
                     }).join('')}
                   </div>
                   ${res && q.explain ? `<p class="muted" style="margin:8px 0 0;font-size:0.9rem">💡 ${esc(q.explain)}</p>` : ''}
@@ -128,7 +132,9 @@ export function renderExams(root, { examsBank, state, onHeaderUpdate }) {
     const subBtn = root.querySelector('[data-act="submit-exam"]');
     if (subBtn) {
       subBtn.onclick = () => {
+        if (submitted[exam.id]) return;
         const cur = answers[exam.id] || {};
+        if (exam.questions.some((q) => !cur[q.id])) return; // every question must be answered first
         let correct = 0;
         for (const q of exam.questions) {
           if (cur[q.id] === q.answer) correct += 1;
@@ -136,14 +142,14 @@ export function renderExams(root, { examsBank, state, onHeaderUpdate }) {
         const total = exam.questions.length;
         const pct = Math.round((correct / total) * 100);
         const passed = pct >= (exam.passPct || 60);
-        submitted[exam.id] = { correct, total, pct, passed };
+        submitted[exam.id] = { correct, total, pct, passed, gained: 0 };
         const prev = state.examsDone[exam.id];
         if (!prev || pct > prev.pct) {
           state.examsDone[exam.id] = { pct, passed, ts: Date.now() };
           saveState(state);
         }
         if (passed) {
-          awardXp(state, 120, true);
+          submitted[exam.id].gained = claimXpOnce(state, `exam:${exam.id}`, 120);
           playSfx('ok');
           onHeaderUpdate();
         } else {

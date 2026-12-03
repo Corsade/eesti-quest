@@ -133,7 +133,7 @@
     {
       "id": "d2",
       "title": "Kiri Eestist · Прощальное письмо и финал курса",
-      "setting": "Подводим итог всему курсу базового курса A1 перед переходом к уровню A2–B1 (Eesti-Quest).",
+      "setting": "Подводим итог всему базовому курсу A1 перед переходом к уровню A2–B1.",
       "background": "/assets/bg/season_winter_oldtown.png",
       "lines": [
         {
@@ -170,13 +170,14 @@
           "id": "l30-d2-03",
           "speaker": "mare",
           "emotion": "happy",
-          "et": "Ega talv taeva jää! Palju õnne — sa oled lõpetanud kogu \"Eesti-Quest\" kursuse! Kohtume Tartus, raamatus \"Eesti-Quest\"",
-          "ru": "Зима в небе не останется (придёт точно)! Поздравляю — ты прошёл весь курс базового курса A1! Встретимся в Тарту, в книге Eesti-Quest",
+          "et": "Ega talv taeva jää! Palju õnne — sa oled lõpetanud kogu algkursuse! Kohtume Tartus!",
+          "ru": "Зима в небе не останется (придёт точно)! Поздравляю — ты прошёл весь базовый курс A1! Встретимся в Тарту!",
           "start": 0.0,
-          "end": 9.43,
+          "end": 7.18,
           "grammarNote": "Пословица «Ega talv taeva jää!».",
           "glossary": {
-            "taeva jääma": "остаться в небе (не наступить)"
+            "taeva jääma": "остаться в небе (не наступить)",
+            "algkursus": "базовый курс"
           },
           "track": "/audio/tts/l30/l30-d2-03.mp3"
         }
@@ -304,7 +305,7 @@
     "name": "Peainspektor · Хранитель базового курса A1",
     "title": "ФИНАЛЬНЫЙ БОСС КУРСА (30 уроков!)",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
-    "intro": "Пять финальных раундов по зиме и всему курсу базового курса A1. Победи — и открой Акт V: Eesti-Quest (Тарту, A2–B1)!",
+    "intro": "Пять финальных раундов по зиме и всему базовому курсу A1. Победи — и открой Акт V: Тарту (A2–B1)!",
     "victory": "КУРС базового курса A1 ПОЛНОСТЬЮ ПРОЙДЕН! Добро пожаловать на уровень A2–B1 в Тарту!",
     "hp": 5,
     "rounds": [

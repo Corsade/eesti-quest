@@ -24,8 +24,41 @@ function defaultState() {
     seasonOverride: null,
     playbackRate: 1.0,
     freeMode: false,
+    xpClaims: {},
     srs: {},
   };
+}
+
+const MAP_KEYS = ['scenesDone', 'exercisesDone', 'bossesDone', 'examsDone', 'dialogsDone', 'listeningDone', 'readingDone',
+  'raidsDone', 'mapDone', 'seasonsDone', 'timeMachineDone', 'xpClaims', 'srs'];
+
+/** Coerce a loaded/imported save into a structurally valid state (corrupt fields fall back to defaults). */
+export function sanitizeState(raw) {
+  const base = defaultState();
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return base;
+  const out = { ...base, ...raw };
+  const num = (v, d = 0) => (Number.isFinite(Number(v)) && Number(v) >= 0 ? Math.floor(Number(v)) : d);
+  out.xp = num(raw.xp);
+  out.combo = num(raw.combo);
+  out.maxCombo = num(raw.maxCombo);
+  for (const k of MAP_KEYS) {
+    if (!out[k] || typeof out[k] !== 'object' || Array.isArray(out[k])) out[k] = {};
+  }
+  if (!Array.isArray(out.raidMistakes)) out.raidMistakes = [];
+  out.raidMistakes = out.raidMistakes.filter((m) => m && typeof m === 'object' && m.prompt && m.answer).slice(0, 40);
+  const dr = out.dailyRaid && typeof out.dailyRaid === 'object' ? out.dailyRaid : {};
+  out.dailyRaid = {
+    streak: num(dr.streak),
+    bestStreak: num(dr.bestStreak),
+    lastDate: typeof dr.lastDate === 'string' ? dr.lastDate : null,
+    totalCleared: num(dr.totalCleared),
+  };
+  out.freeMode = raw.freeMode === true;
+  const rate = Number(raw.playbackRate);
+  out.playbackRate = Number.isFinite(rate) && rate >= 0.5 && rate <= 1.5 ? rate : 1.0;
+  if (!['spring', 'summer', 'autumn', 'winter'].includes(out.seasonOverride)) out.seasonOverride = null;
+  out.version = 2;
+  return out;
 }
 
 export function loadState() {
@@ -34,7 +67,7 @@ export function loadState() {
     if (!raw) return defaultState();
     const parsed = JSON.parse(raw);
     if (parsed && typeof parsed === 'object') {
-      return { ...defaultState(), ...parsed };
+      return sanitizeState(parsed);
     }
   } catch {
     // ignore corrupt storage
@@ -233,7 +266,10 @@ export function importSaveJson(text) {
   if (!parsed || parsed.format !== 'Eesti-Quest-Anime' || !parsed.state) {
     throw new Error('Неверный формат файла сохранения.');
   }
-  const merged = { ...defaultState(), ...parsed.state };
+  if (typeof parsed.state !== 'object' || Array.isArray(parsed.state)) {
+    throw new Error('Неверный формат файла сохранения.');
+  }
+  const merged = sanitizeState(parsed.state);
   saveState(merged);
   return merged;
 }
@@ -245,6 +281,43 @@ export function normalizeEstonian(str) {
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim()
     .replace(/\s+/g, ' ');
+}
+
+/** Strict answer check: normalized exact match only; empty/punctuation-only input is never correct. */
+export function isAnswerCorrect(userValue, accepted) {
+  const u = normalizeEstonian(userValue);
+  if (!u) return false;
+  const list = (Array.isArray(accepted) ? accepted : [accepted]).map(normalizeEstonian).filter(Boolean);
+  return list.some((a) => a === u);
+}
+
+function escapeRx(s) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/**
+ * Mask every occurrence of the expected answer(s) inside a pre-answer text (hint, prompt helper):
+ * «lugema -> ma loen» with answer «loen» becomes «lugema -> ma l…». Short answers are fully masked.
+ */
+export function maskSpoilers(text, answers) {
+  let out = String(text ?? '');
+  const list = [...new Set((Array.isArray(answers) ? answers : [answers])
+    .map((a) => String(a ?? '').trim())
+    .filter((a) => normalizeEstonian(a).length >= 2))]
+    .sort((a, b) => b.length - a.length);
+  for (const a of list) {
+    const rx = new RegExp(`(^|[^\\p{L}\\p{N}])(${escapeRx(a)})(?=$|[^\\p{L}\\p{N}])`, 'giu');
+    out = out.replace(rx, (_m, pre, word) => `${pre}${word.length <= 3 ? '___' : `${word[0]}…`}`);
+  }
+  return out;
+}
+
+/** Award XP for a reward key only once (exam pass, listening/reading quiz, boss round...). */
+export function claimXpOnce(state, key, baseXp) {
+  state.xpClaims ||= {};
+  if (state.xpClaims[key]) return 0;
+  state.xpClaims[key] = Date.now();
+  return awardXp(state, baseXp, true);
 }
 
 export function localDateKey(date = new Date()) {

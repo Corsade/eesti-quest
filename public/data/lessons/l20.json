@@ -257,7 +257,7 @@
     {
       "id": "l20-ex3",
       "kind": "fill_gap",
-      "prompt": "Поставь «tort» в команду на завершение (Nimetav!): «Söö ___ ära!»",
+      "prompt": "Вставь слово «торт» по-эстонски в нужной форме (команда «доешь» требует Nimetav): «Söö ___ ära!»",
       "etTemplate": "Söö ___ ära!",
       "answer": "tort",
       "accepted": [

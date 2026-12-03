@@ -201,7 +201,7 @@
     "title": "Олимпийский зачёт по -ma / -mas / -mast",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Не перепутай -ma, -mas и -mast и назови виды спорта!",
-    "victory": "Золотая медаль! Раздел III Eesti-Quest пройден!",
+    "victory": "Золотая медаль! Раздел III пройден!",
     "hp": 3,
     "rounds": [
       {

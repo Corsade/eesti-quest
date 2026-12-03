@@ -192,6 +192,11 @@ export async function createMicRecorder() {
   recorder.ondataavailable = (e) => { if (e.data.size > 0) chunks.push(e.data); };
   return {
     start: () => recorder.start(),
+    /** Release the microphone without producing a recording (view switched / question changed). */
+    cancel: () => {
+      try { if (recorder.state !== 'inactive') recorder.stop(); } catch { /* already stopped */ }
+      stream.getTracks().forEach((t) => t.stop());
+    },
     stop: () =>
       new Promise((resolve) => {
         recorder.onstop = () => {
@@ -202,4 +207,29 @@ export async function createMicRecorder() {
         recorder.stop();
       }),
   };
+}
+
+/**
+ * Re-render a view without interrupting <audio> players inside it: snapshot position,
+ * rate and play state of every audio keyed by data-media-key (or src), render, restore.
+ */
+export function preserveMedia(root, render) {
+  const snap = new Map();
+  root.querySelectorAll('audio').forEach((el) => {
+    const key = el.dataset.mediaKey || el.getAttribute('src');
+    if (key) snap.set(key, { t: el.currentTime, rate: el.playbackRate, playing: !el.paused && !el.ended });
+  });
+  render();
+  root.querySelectorAll('audio').forEach((el) => {
+    const key = el.dataset.mediaKey || el.getAttribute('src');
+    const s = key && snap.get(key);
+    if (!s) return;
+    el.playbackRate = s.rate;
+    const restore = () => {
+      try { el.currentTime = s.t; } catch { /* not seekable yet */ }
+      if (s.playing) el.play().catch(() => {});
+    };
+    if (el.readyState >= 1) restore();
+    else el.addEventListener('loadedmetadata', restore, { once: true });
+  });
 }

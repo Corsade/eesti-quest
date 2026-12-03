@@ -1,5 +1,5 @@
 import { playSegment, stopSegment, playSfx, createMicRecorder, setPlaybackRate, getPlaybackRate } from './audio.js';
-import { awardXp, normalizeEstonian, saveState, recordMistake } from './state.js';
+import { awardXp, saveState, recordMistake, isAnswerCorrect, maskSpoilers, claimXpOnce } from './state.js';
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({
@@ -14,6 +14,18 @@ function shuffle(list) {
     [arr[i], arr[j]] = [arr[j], arr[i]];
   }
   return arr;
+}
+
+/** Swallow the 2nd click of a double-click on «Дальше» so it cannot answer the next question blindly. */
+export function armGhostClickGuard(root, ms = 400) {
+  const until = Date.now() + ms;
+  const block = (e) => {
+    if (Date.now() > until) { root.removeEventListener('click', block, true); return; }
+    e.stopPropagation();
+    e.preventDefault();
+  };
+  root.addEventListener('click', block, true);
+  setTimeout(() => root.removeEventListener('click', block, true), ms + 50);
 }
 
 export function renderPractice(root, { lesson, state, mode = 'exercises', onHeaderUpdate, onGoBoss, onGoVocab }) {
@@ -31,9 +43,23 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
   let micRecording = false;
   let micAudioUrl = '';
   let micError = '';
+  let typed = '';
+  let wrongPicks = new Set();
+  let samplePlayed = false;
+
+  function releaseMic() {
+    if (micRecorder && micRecording) micRecorder.cancel?.();
+    micRecorder = null;
+    micRecording = false;
+  }
 
   function initRound() {
     const item = items[idx];
+    stopSegment();
+    releaseMic();
+    typed = '';
+    wrongPicks = new Set();
+    samplePlayed = false;
     builtTokens = [];
     bankTokens = item?.tokens ? shuffle(item.tokens.map((t, i) => ({ id: i, text: t }))) : [];
     feedback = null;
@@ -49,8 +75,9 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
   function checkAnswer(userValue) {
     if (solved) return;
     const item = items[idx];
-    const accepted = (item.accepted && item.accepted.length ? item.accepted : [item.answer]).map(normalizeEstonian);
-    const ok = accepted.includes(normalizeEstonian(userValue));
+    if (!String(userValue ?? '').trim()) return; // empty submit is ignored, never graded
+    const accepted = item.accepted && item.accepted.length ? item.accepted : [item.answer];
+    const ok = isAnswerCorrect(userValue, accepted);
     if (ok) {
       solved = true;
       playSfx('ok');
@@ -64,9 +91,11 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
         saveState(state);
       } else {
         bossHp = Math.max(0, bossHp - 1);
+        // XP per boss round only once ever: losing on purpose and replaying must not farm XP.
         if (!state.bossesDone[lesson.id]) {
-          gained = awardXp(state, 30, true);
+          gained = claimXpOnce(state, `boss:${lesson.id}:${item.id}`, 30);
         }
+        saveState(state);
       }
       onHeaderUpdate();
       feedback = {
@@ -77,6 +106,7 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
       };
     } else {
       playSfx('bad');
+      if (item.kind === 'choice') wrongPicks.add(String(userValue));
       awardXp(state, 0, false);
       recordMistake(state, { ...item, topic: item.kind === 'listen_build' ? 'аудирование' : 'грамматика' });
       if (isBoss) playerHp = Math.max(0, playerHp - 1);
@@ -85,7 +115,11 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
         ok: false,
         text: isBoss
           ? `Промах! Босс атакует. Попробуй точнее.`
-          : `Почти! Проверь падеж или диакритику (õ, ä, ö, ü).`,
+          : item.kind === 'choice'
+            ? 'Неверно. Попробуй другой вариант.'
+            : item.kind === 'listen_build'
+              ? 'Порядок слов не совпадает. Переслушай фразу и собери заново.'
+              : 'Почти! Проверь падеж, окончание или диакритику (õ, ä, ö, ü).',
       };
     }
     draw();
@@ -185,7 +219,7 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
       bodyHtml = `
         <div class="choice-grid">
           ${item.options.map((opt, i) => `
-            <button type="button" class="choice-btn" data-choice="${i}" ${solved ? 'disabled' : ''}>${esc(opt)}</button>
+            <button type="button" class="choice-btn ${wrongPicks.has(opt) ? 'is-bad' : ''} ${solved && isAnswerCorrect(opt, [item.answer]) ? 'is-ok' : ''}" data-choice="${i}" ${solved || wrongPicks.has(opt) ? 'disabled' : ''}>${esc(opt)}</button>
           `).join('')}
         </div>
       `;
@@ -221,7 +255,7 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
           </div>
           ${micError ? `<p class="feedback is-bad">${esc(micError)}</p>` : ''}
           ${micAudioUrl ? `<audio controls src="${micAudioUrl}" class="mic-player"></audio>` : ''}
-          ${!solved ? `<button type="button" class="btn-primary" data-act="speak-ok">Я произнёс и сверил с образцом ✓</button>` : ''}
+          ${!solved ? `<button type="button" class="btn-primary" data-act="speak-ok" ${samplePlayed || micAudioUrl ? '' : 'disabled'} title="Сначала прослушай образец или запиши себя">Я произнёс и сверил с образцом ✓</button>` : ''}
         </div>
       `;
     } else {
@@ -229,11 +263,11 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
       bodyHtml = `
         ${item.etTemplate ? `<p class="et-template" lang="et">${esc(item.etTemplate)}</p>` : ''}
         <div class="diacritic-bar">
-          ${['õ', 'ä', 'ö', 'ü', 'š', 'ž'].map((ch) => `<button type="button" class="dia-btn" data-char="${ch}">${ch}</button>`).join('')}
+          ${['õ', 'ä', 'ö', 'ü', 'š', 'ž'].map((ch) => `<button type="button" class="dia-btn" data-char="${ch}" ${solved ? 'disabled' : ''}>${ch}</button>`).join('')}
         </div>
         <form class="gap-form" data-act="gap-form">
-          <input type="text" class="text-input" id="gapInput" placeholder="Введи ответ на эстонском..." autocomplete="off" ${solved ? 'disabled' : ''} />
-          <button type="submit" class="btn-primary" ${solved ? 'disabled' : ''}>Проверить</button>
+          <input type="text" class="text-input" id="gapInput" placeholder="Введи ответ на эстонском..." autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(typed)}" ${solved ? 'disabled' : ''} />
+          <button type="submit" class="btn-primary" data-act="check-gap" ${solved || !typed.trim() ? 'disabled' : ''}>Проверить</button>
         </form>
       `;
     }
@@ -251,7 +285,7 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
           ${!isBoss && !solved ? `
             <div class="hint-area">
               ${item.hint ? `<button type="button" class="btn-link" data-act="hint">${showHint ? 'Скрыть подсказку' : 'Показать подсказку'}</button>` : ''}
-              ${showHint && item.hint ? `<p class="hint-text">${esc(item.hint)}</p>` : ''}
+              ${showHint && item.hint ? `<p class="hint-text">${esc(maskSpoilers(item.hint, [item.answer, ...(item.accepted || [])]))}</p>` : ''}
               <details style="margin-top:8px;background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:8px;font-size:0.84rem">
                 <summary style="cursor:pointer;font-weight:600">📊 Грамматическая шпаргалка (падежи · глаголы · -ma/-da)</summary>
                 <div style="margin-top:8px;display:grid;gap:6px">
@@ -295,7 +329,14 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
     const checkBuild = root.querySelector('[data-act="check-build"]');
     if (checkBuild) checkBuild.onclick = () => checkAnswer(builtTokens.map((t) => t.text).join(' '));
 
-    const doPlayClip = () => playSegment(item.audioTrack || lesson.audio?.track, item.audioStart, item.audioEnd, { fallbackText: item.answer });
+    const doPlayClip = () => {
+      playSegment(item.audioTrack || lesson.audio?.track, item.audioStart, item.audioEnd, { fallbackText: item.answer });
+      if (item.kind === 'speak' && !samplePlayed) {
+        samplePlayed = true;
+        const ok = root.querySelector('[data-act="speak-ok"]');
+        if (ok) ok.disabled = false;
+      }
+    };
     const playClip = root.querySelector('[data-act="play-clip"]');
     if (playClip) playClip.onclick = doPlayClip;
     const playClipRep = root.querySelector('[data-act="play-clip-repeat"]');
@@ -322,7 +363,9 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
         }
       } else {
         micRecording = false;
-        micAudioUrl = await micRecorder.stop();
+        const rec = micRecorder;
+        micRecorder = null;
+        micAudioUrl = rec ? await rec.stop() : '';
         draw();
       }
     };
@@ -333,16 +376,34 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
     const gapForm = root.querySelector('[data-act="gap-form"]');
     const gapInput = root.querySelector('#gapInput');
     if (gapForm && gapInput) {
+      const checkBtn = root.querySelector('[data-act="check-gap"]');
+      const syncBtn = () => {
+        typed = gapInput.value;
+        if (checkBtn) checkBtn.disabled = solved || !typed.trim();
+      };
+      gapInput.oninput = syncBtn;
       gapForm.onsubmit = (e) => {
         e.preventDefault();
-        if (gapInput.value.trim()) checkAnswer(gapInput.value);
+        if (solved || !gapInput.value.trim()) return;
+        checkAnswer(gapInput.value);
       };
       root.querySelectorAll('[data-char]').forEach((btn) => {
+        // keep focus/caret in the input while clicking the diacritic key
+        btn.onmousedown = (e) => e.preventDefault();
         btn.onclick = () => {
-          gapInput.value += btn.dataset.char;
+          if (gapInput.disabled) return;
+          const ch = btn.dataset.char;
+          const start = gapInput.selectionStart ?? gapInput.value.length;
+          const end = gapInput.selectionEnd ?? gapInput.value.length;
+          gapInput.setRangeText(ch, start, end, 'end');
           gapInput.focus();
+          syncBtn();
         };
       });
+      if (!solved && feedback && !feedback.ok) {
+        gapInput.focus();
+        gapInput.setSelectionRange(gapInput.value.length, gapInput.value.length);
+      }
     }
 
     const hintBtn = root.querySelector('[data-act="hint"]');
@@ -354,10 +415,14 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
       idx += 1;
       initRound();
       draw();
+      armGhostClickGuard(root);
     };
   }
 
   initRound();
   draw();
-  return () => stopSegment();
+  return () => {
+    stopSegment();
+    releaseMic();
+  };
 }

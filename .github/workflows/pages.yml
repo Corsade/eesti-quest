@@ -25,6 +25,12 @@ jobs:
           cache: npm
       - run: npm ci
       - run: node test/smoke.mjs
+      - name: Adversarial E2E QA in headless Chrome
+        run: |
+          npx vite build
+          npx vite preview --host 127.0.0.1 --port 4180 --strictPort &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:4180/ >/dev/null && break; sleep 1; done
+          CHROMIUM="$(command -v google-chrome || command -v chromium)" BASE_URL=http://127.0.0.1:4180 node test/qa-e2e.mjs
       - name: Build for /<repo>/ sub-path
         env:
           BASE: /${{ github.event.repository.name }}/

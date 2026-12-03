@@ -30,7 +30,7 @@ const SEASONS = {
     lessons: ['l29-sugis'],
     weather: 'Sajab vihma, puhub tuul ja puulehed on kuldsed.',
     weatherRu: 'Идёт дождь, дует ветер, а листья на деревьях золотые.',
-    quiz: { q: 'Как сказать «идёт дождь»?', answer: 'Sajab vihma.', options: ['Sajab vihma.', 'Sajab lund.', 'Päike paistab.'] }
+    quiz: { q: 'Как по-эстонски «осенью» (Millal?)?', answer: 'sügisel', options: ['sügisel', 'sügises', 'sügisele'] }
   },
   winter: {
     id: 'winter', name: 'Talv · Зима и Рождество', months: 'detsember, jaanuar, veebruar',
@@ -45,6 +45,8 @@ const SEASONS = {
 export function renderSeasons(root, { catalog, state, onOpenLesson, onHeaderUpdate }) {
   const realSeason = currentCalendarSeason();
   let feedback = null;
+  let solvedNow = false;
+  let wrongPicks = new Set();
 
   function activeId() {
     return state.seasonOverride || realSeason;
@@ -98,7 +100,7 @@ export function renderSeasons(root, { catalog, state, onOpenLesson, onHeaderUpda
             </div>
             <h3>${esc(s.quiz.q)}</h3>
             <div class="choice-grid" style="margin-top:12px">
-              ${s.quiz.options.map((o) => `<button type="button" class="choice-btn" data-sq="${esc(o)}">${esc(o)}</button>`).join('')}
+              ${s.quiz.options.map((o) => `<button type="button" class="choice-btn ${wrongPicks.has(o) ? 'is-bad' : ''} ${solvedNow && o === s.quiz.answer ? 'is-ok' : ''}" data-sq="${esc(o)}" ${solvedNow || wrongPicks.has(o) ? 'disabled' : ''}>${esc(o)}</button>`).join('')}
             </div>
             ${feedback ? `<div class="feedback ${feedback.ok ? 'is-ok' : 'is-bad'}">${esc(feedback.text)}</div>` : ''}
           </div>
@@ -111,6 +113,8 @@ export function renderSeasons(root, { catalog, state, onOpenLesson, onHeaderUpda
         state.seasonOverride = b.dataset.setSeason === 'auto' ? null : b.dataset.setSeason;
         saveState(state);
         feedback = null;
+        solvedNow = false;
+        wrongPicks = new Set();
         playSfx('click');
         draw();
       };
@@ -126,8 +130,10 @@ export function renderSeasons(root, { catalog, state, onOpenLesson, onHeaderUpda
     });
     root.querySelectorAll('[data-sq]').forEach((b) => {
       b.onclick = () => {
+        if (solvedNow) return;
         const ok = b.dataset.sq === s.quiz.answer;
         if (ok) {
+          solvedNow = true;
           playSfx('ok');
           if (!state.seasonsDone) state.seasonsDone = {};
           if (!state.seasonsDone[s.id]) {
@@ -143,7 +149,8 @@ export function renderSeasons(root, { catalog, state, onOpenLesson, onHeaderUpda
           playSfx('bad');
           awardXp(state, 0, false);
           onHeaderUpdate();
-          feedback = { ok: false, text: `Неа! Правильный ответ: ${s.quiz.answer}.` };
+          wrongPicks.add(b.dataset.sq);
+          feedback = { ok: false, text: 'Неа! Подумай ещё — вопрос Millal? (когда?) требует формы на -l.' };
         }
         draw();
       };

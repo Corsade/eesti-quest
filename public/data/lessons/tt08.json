@@ -307,13 +307,13 @@
     {
       "id": "ex8",
       "kind": "fill_gap",
-      "prompt": "Вставь форму условного наклонения (tingiv): Kui ___ teadnud, oleksin teid hoiatanud.",
-      "etTemplate": "Kui ___ teadnud, oleksin teid hoiatanud.",
+      "prompt": "Вставь форму условного наклонения (tingiv) глагола olema для «я» («Если бы я это знал, я бы не пришёл»): Kui ma ___ seda teadnud, ei oleks ma tulnud.",
+      "etTemplate": "Kui ma ___ seda teadnud, ei oleks ma tulnud.",
       "answer": "oleksin",
       "accepted": [
         "oleksin"
       ],
-      "hint": "olema → oleksin (1-е лицо ед. ч. tingiv)."
+      "hint": "olema → tingiv: 1-е лицо ед. ч. оканчивается на -ksin."
     }
   ],
   "boss": {

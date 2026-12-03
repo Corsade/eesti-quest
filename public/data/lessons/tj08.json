@@ -68,7 +68,7 @@
     {
       "id": "d1",
       "title": "Vaikust! Töövestlus! · Собеседование в Tartu Kaubamaja",
-      "setting": "Ролевая игра из Eesti-Quest: начальник отдела кадров (personalijuht) проводит собеседование с кандидатом.",
+      "setting": "Ролевая игра: начальник отдела кадров (personalijuht) проводит собеседование с кандидатом.",
       "background": "/assets/bg/tallinn_classroom_office.png",
       "lines": [
         {
@@ -212,11 +212,11 @@
     }
   ],
   "boss": {
-    "name": "Peainspektor · Директор Eesti-Quest",
+    "name": "Peainspektor · Директор отдела кадров",
     "title": "ГРАНД-ФИНАЛ «EESTI-QUEST» (A1 -> B1!)",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
-    "intro": "Пять финальных вопросов на собеседовании B1. Пройди их — и ты официально прошёл оба курса: базового курса A1 и Eesti-Quest",
-    "victory": "ПАРАД ПОБЕДЫ! ТЫ ПРОШЁЛ ВЕСЬ EESTI-QUEST — 30 УРОКОВ базового курса A1, 3 ЭКЗАМЕНА И 8 ГЛАВ Eesti-Quest PALJU ÕNNE!",
+    "intro": "Пять финальных вопросов на собеседовании B1. Пройди их — и ты официально прошёл оба курса: базовый A1 и продвинутый A2–B1",
+    "victory": "ПАРАД ПОБЕДЫ! ТЫ ПРОШЁЛ ВЕСЬ EESTI-QUEST — 30 УРОКОВ БАЗОВОГО КУРСА A1, 3 ЭКЗАМЕНА И 8 ГЛАВ ПРОДВИНУТОГО КУРСА PALJU ÕNNE!",
     "hp": 5,
     "rounds": [
       {

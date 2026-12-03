@@ -15,7 +15,12 @@ import {
   getActUnlockStatus,
   getChapterUnlockStatus,
   getRaidBossUnlockStatus,
+  isAnswerCorrect,
+  maskSpoilers,
+  claimXpOnce,
+  sanitizeState,
 } from '../src/state.js';
+import { execFileSync } from 'node:child_process';
 import { RAID_BOSSES, buildDailyQuestions } from '../src/raids.js';
 
 // 1. Validate core state helpers
@@ -169,5 +174,38 @@ const wiped = resetState();
 assert.equal(wiped.xp, 0);
 assert.equal(Object.keys(wiped.bossesDone).length, 0);
 assert.equal(wiped.freeMode, false);
+
+
+// ---------- QA regression: answer validation, spoilers, XP farming, save hygiene ----------
+for (const junk of ['', '   ', '\t\n', '!!!', '.', '-', '?', '…', '«»']) {
+  assert.equal(isAnswerCorrect(junk, 'loen'), false, `empty/punctuation «${junk}» must never be correct`);
+  assert.equal(isAnswerCorrect(junk, ['', '  ']), false, 'empty expected answer must never match');
+}
+assert.equal(isAnswerCorrect('l', 'loen'), false, 'prefix must not match (no .includes)');
+assert.equal(isAnswerCorrect('loen raamatut', 'loen'), false, 'superstring must not match');
+assert.equal(isAnswerCorrect('lo', 'loen'), false, 'partial must not match');
+assert.equal(isAnswerCorrect('  LOEN!  ', 'loen'), true, 'case/space/punctuation are normalized');
+assert.equal(isAnswerCorrect('Tere   hommikust', 'Tere hommikust!'), true);
+assert.equal(isAnswerCorrect('olen', 'õlen'), false, 'diacritics are significant');
+assert.equal(isAnswerCorrect('9:15', '9.15'), true);
+assert.equal(maskSpoilers('lugema → ma loen', 'loen').includes('loen'), false, 'hint must mask the answer');
+assert.equal(maskSpoilers('ma olen kodus', 'ol'), 'ma olen kodus', 'mask only whole words');
+{
+  const s = sanitizeState({});
+  const first = claimXpOnce(s, 'exam:x', 50);
+  assert.ok(first > 0, 'first claim awards XP');
+  assert.equal(claimXpOnce(s, 'exam:x', 50), 0, 'second claim must not award XP');
+  assert.equal(s.xp, first);
+  const reset = resetState();
+  assert.equal(reset.xp, 0);
+  assert.deepEqual(reset.xpClaims || {}, {}, 'reset clears XP claims');
+  assert.throws(() => importSaveJson('{"format":"Eesti-Quest-Anime","state":[]}'), 'array state rejected');
+  assert.throws(() => importSaveJson('{oops'), 'corrupt JSON rejected');
+  const weird = sanitizeState({ xp: -50, raidMistakes: [null, { prompt: 'a' }, { prompt: 'p', answer: 'a' }] });
+  assert.ok(weird.xp >= 0, 'negative XP sanitized');
+  assert.equal(weird.raidMistakes.length, 1, 'broken mistake entries dropped');
+}
+// Data integrity + white-label + answer leaks (full audit lives in test/qa-data.mjs)
+execFileSync(process.execPath, [path.join(path.dirname(new URL(import.meta.url).pathname), 'qa-data.mjs')], { stdio: 'inherit' });
 
 console.log(`SMOKE_TEST_OK: ${idx.lessons.length} chapters, ${totalScenes} scenes, ${totalExercises} exercises, ${gv.vocab.length} vocab, ${gg.grammar.length} grammar, ${codexItems.length} codex topics, ${pb.phrases.length} phrases, ${examTracks} exam tracks/${examQuestions} Qs, ${dlgs.dialogs.length} dialogs, ${lst.tracks.length} listening, ${rdg.texts.length} reading_b2, ${RAID_BOSSES.length} raid_bosses, ${sl.length} social_links`);

@@ -1,4 +1,4 @@
-import { awardXp, normalizeEstonian, saveState } from './state.js';
+import { awardXp, isAnswerCorrect, maskSpoilers, saveState } from './state.js';
 import { playSfx, speakFallback } from './audio.js';
 
 function esc(s) {
@@ -79,11 +79,28 @@ export function renderMap(root, { state, onHeaderUpdate }) {
   let selectedPlace = ESTONIA_PLACES[0];
   let selectedStop = TRAM_STOPS[2];
   let feedback = null;
+  const solvedNow = new Set();
+  const wrongNow = new Map();
+  // The Kuhu/Kus/Kust table contains the drill answer, so it is revealed only after the point is solved.
+  const triad = (key, item, labels) => (state.mapDone[key] ? `
+    <div class="case-triad">
+      <div><span>${labels[0]}</span><strong lang="et">${esc(item.kuhu)}</strong></div>
+      <div><span>${labels[1]}</span><strong lang="et">${esc(item.kus)}</strong></div>
+      <div><span>${labels[2]}</span><strong lang="et">${esc(item.kust)}</strong></div>
+    </div>` : '<p class="muted" style="font-size:0.86rem">🔒 Таблица форм Kuhu / Kus / Kust откроется после верного ответа в мини-тесте.</p>');
+  const optBtn = (attr, key, o, answer, accepted) => {
+    const solved = solvedNow.has(key);
+    const wrong = wrongNow.get(key)?.has(o);
+    const right = solved && isAnswerCorrect(o, accepted || [answer]);
+    return `<button type="button" class="choice-btn ${wrong ? 'is-bad' : ''} ${right ? 'is-ok' : ''}" ${attr}="${esc(o)}" ${solved || wrong ? 'disabled' : ''}>${esc(o)}</button>`;
+  };
 
   function answerDrill(key, chosen, expected, accepted) {
-    const list = (accepted || [expected]).map(normalizeEstonian);
-    const ok = list.includes(normalizeEstonian(chosen));
+    if (state.mapDone[key] && solvedNow.has(key)) return; // already solved in this visit: no repeat grading
+    const ok = isAnswerCorrect(chosen, accepted || [expected]);
     if (ok) {
+      solvedNow.add(key);
+      wrongNow.delete(key);
       playSfx('ok');
       if (!state.mapDone[key]) {
         state.mapDone[key] = true;
@@ -98,7 +115,8 @@ export function renderMap(root, { state, onHeaderUpdate }) {
       playSfx('bad');
       awardXp(state, 0, false);
       onHeaderUpdate();
-      feedback = { ok: false, text: `Не совсем! Правильный ответ: ${expected}. Проверь внутренние (-sse/-s/-st) и внешние (-le/-l/-lt) окончания.` };
+      wrongNow.set(key, new Set([...(wrongNow.get(key) || []), chosen]));
+      feedback = { ok: false, text: 'Не совсем! Подумай: вопрос Kuhu? / Kus? / Kust? и тип места — внутренние (-sse/-s/-st) или внешние (-le/-l/-lt) окончания.' };
     }
     draw();
   }
@@ -147,19 +165,15 @@ export function renderMap(root, { state, onHeaderUpdate }) {
             <div class="panel map-detail">
               <div class="practice-head">
                 <span class="badge">${selectedPlace.group === 'external' ? 'ВНЕШНИЕ (-le / -l / -lt)' : 'ВНУТРЕННИЕ (-sse / -s / -st)'}</span>
-                <button type="button" class="btn-icon" data-speak="${esc(selectedPlace.kuhu)}, ${esc(selectedPlace.kus)}, ${esc(selectedPlace.kust)}">🔊</button>
+                ${state.mapDone['ee:' + selectedPlace.id] ? `<button type="button" class="btn-icon" data-speak="${esc(selectedPlace.kuhu)}, ${esc(selectedPlace.kus)}, ${esc(selectedPlace.kust)}">🔊</button>` : ''}
               </div>
               <h3>${esc(selectedPlace.name)} <span class="muted">(${esc(selectedPlace.ru)})</span></h3>
-              <div class="case-triad">
-                <div><span>Kuhu? (Куда?)</span><strong lang="et">${esc(selectedPlace.kuhu)}</strong></div>
-                <div><span>Kus? (Где?)</span><strong lang="et">${esc(selectedPlace.kus)}</strong></div>
-                <div><span>Kust? (Откуда?)</span><strong lang="et">${esc(selectedPlace.kust)}</strong></div>
-              </div>
-              <p class="muted">${esc(selectedPlace.note)}</p>
+              ${triad('ee:' + selectedPlace.id, selectedPlace, ['Kuhu? (Куда?)', 'Kus? (Где?)', 'Kust? (Откуда?)'])}
+              <p class="muted">${esc(state.mapDone['ee:' + selectedPlace.id] ? selectedPlace.note : maskSpoilers(selectedPlace.note, [selectedPlace.drill.answer, ...(selectedPlace.drill.accepted || [])]))}</p>
               <div class="map-drill">
                 <strong>Мини-тест:</strong> ${esc(selectedPlace.drill.q)}
                 <div class="choice-grid" style="margin-top:10px">
-                  ${selectedPlace.drill.options.map((o) => `<button type="button" class="choice-btn" data-ee-opt="${esc(o)}">${esc(o)}</button>`).join('')}
+                  ${selectedPlace.drill.options.map((o) => optBtn('data-ee-opt', 'ee:' + selectedPlace.id, o, selectedPlace.drill.answer, selectedPlace.drill.accepted)).join('')}
                 </div>
               </div>
               ${feedback ? `<div class="feedback ${feedback.ok ? 'is-ok' : 'is-bad'}">${esc(feedback.text)}</div>` : ''}
@@ -189,19 +203,15 @@ export function renderMap(root, { state, onHeaderUpdate }) {
             <div class="panel map-detail">
               <div class="practice-head">
                 <span class="badge">TRAMM ${esc(selectedStop.lines.join(' · '))}</span>
-                <button type="button" class="btn-icon" data-speak="${esc(selectedStop.kuhu)}, ${esc(selectedStop.kus)}, ${esc(selectedStop.kust)}">🔊</button>
+                ${state.mapDone['tram:' + selectedStop.id] ? `<button type="button" class="btn-icon" data-speak="${esc(selectedStop.kuhu)}, ${esc(selectedStop.kus)}, ${esc(selectedStop.kust)}">🔊</button>` : ''}
               </div>
               <h3>${esc(selectedStop.name)}</h3>
               <p class="muted">${esc(selectedStop.ru)}</p>
-              <div class="case-triad">
-                <div><span>Kuhu?</span><strong lang="et">${esc(selectedStop.kuhu)}</strong></div>
-                <div><span>Kus?</span><strong lang="et">${esc(selectedStop.kus)}</strong></div>
-                <div><span>Kust?</span><strong lang="et">${esc(selectedStop.kust)}</strong></div>
-              </div>
+              ${triad('tram:' + selectedStop.id, selectedStop, ['Kuhu?', 'Kus?', 'Kust?'])}
               <div class="map-drill">
                 <strong>Маршрутное задание:</strong> ${esc(selectedStop.task)}
                 <div class="choice-grid" style="margin-top:10px">
-                  ${selectedStop.options.map((o) => `<button type="button" class="choice-btn" data-tram-opt="${esc(o)}">${esc(o)}</button>`).join('')}
+                  ${selectedStop.options.map((o) => optBtn('data-tram-opt', 'tram:' + selectedStop.id, o, selectedStop.answer)).join('')}
                 </div>
               </div>
               ${feedback ? `<div class="feedback ${feedback.ok ? 'is-ok' : 'is-bad'}">${esc(feedback.text)}</div>` : ''}

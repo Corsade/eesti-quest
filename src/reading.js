@@ -1,4 +1,4 @@
-import { awardXp, saveState } from './state.js';
+import { claimXpOnce, saveState } from './state.js';
 import { playSfx, stopSegment } from './audio.js';
 
 function esc(s) {
@@ -145,7 +145,7 @@ export function renderReading(root, { readingBank, state, onHeaderUpdate }) {
             <div class="panel" style="margin:0">
               <div class="row-actions" style="justify-content:space-between;align-items:center;margin-bottom:10px">
                 <h3 style="margin:0">Тест на понимание (${(item.questions || []).length})</h3>
-                ${res ? `<span class="badge">${res.correct}/${res.total} (${res.pct}%)</span>` : ''}
+                ${res ? `<span class="badge">${res.correct}/${res.total} (${res.pct}%)${res.pct >= 67 ? (res.gained > 0 ? ` · +${res.gained} XP` : ' · XP уже получен') : ' · нужно ≥ 67%'}</span>` : ''}
               </div>
 
               ${(item.questions || []).map((q, qi) => {
@@ -162,7 +162,7 @@ export function renderReading(root, { readingBank, state, onHeaderUpdate }) {
                         } else if (opt === picked) {
                           cls += ' is-selected';
                         }
-                        return `<button type="button" class="${cls}" data-q="${esc(q.id)}" data-opt="${esc(opt)}">${esc(opt)}</button>`;
+                        return `<button type="button" class="${cls}" data-q="${esc(q.id)}" data-opt="${esc(opt)}" ${res ? 'disabled' : ''}>${esc(opt)}</button>`;
                       }).join('')}
                     </div>
                     ${res && q.explanation ? `<p class="muted" style="margin:8px 0 0;font-size:0.9rem">💡 ${esc(q.explanation)}</p>` : ''}
@@ -172,7 +172,7 @@ export function renderReading(root, { readingBank, state, onHeaderUpdate }) {
 
               <div class="row-actions">
                 ${!res
-                  ? `<button type="button" class="btn-primary" data-act="submit-quiz">Проверить ответы</button>`
+                  ? `<button type="button" class="btn-primary" data-act="submit-quiz" ${Object.keys(curAns).length < (item.questions || []).length ? 'disabled' : ''}>Проверить ответы (${Object.keys(curAns).length}/${(item.questions || []).length})</button>`
                   : `<button type="button" class="btn-ghost" data-act="reset-quiz">Пройти заново</button>`}
               </div>
             </div>
@@ -236,21 +236,23 @@ export function renderReading(root, { readingBank, state, onHeaderUpdate }) {
     const subBtn = root.querySelector('[data-act="submit-quiz"]');
     if (subBtn) {
       subBtn.onclick = () => {
+        if (submitted[item.id]) return;
         const cur = answers[item.id] || {};
+        if ((item.questions || []).some((q) => !cur[q.id])) return; // answer everything first
         let correct = 0;
         for (const q of item.questions || []) {
           if (cur[q.id] === q.answer) correct += 1;
         }
         const total = (item.questions || []).length || 1;
         const pct = Math.round((correct / total) * 100);
-        submitted[item.id] = { correct, total, pct };
+        submitted[item.id] = { correct, total, pct, gained: 0 };
         const prev = state.readingDone[item.id];
         if (!prev || pct > prev.pct) {
           state.readingDone[item.id] = { pct, ts: Date.now() };
           saveState(state);
         }
         if (pct >= 67) {
-          awardXp(state, 50, true);
+          submitted[item.id].gained = claimXpOnce(state, `reading:${item.id}`, 50);
           playSfx('ok');
           onHeaderUpdate();
         } else {

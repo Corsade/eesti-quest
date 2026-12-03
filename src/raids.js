@@ -1,4 +1,5 @@
-import { playSfx, stopSegment, setPlaybackRate, getPlaybackRate, playSegment } from './audio.js';
+import { playSfx, stopSegment, setPlaybackRate, getPlaybackRate, preserveMedia } from './audio.js';
+import { armGhostClickGuard } from './practice.js';
 import {
   awardXp,
   saveState,
@@ -9,6 +10,7 @@ import {
   computeSocialLinks,
   localDateKey,
   getRaidBossUnlockStatus,
+  maskSpoilers,
 } from './state.js';
 
 function esc(s) {
@@ -368,6 +370,23 @@ const DAILY_BOSS = {
   },
 };
 
+/** Options must be unique after normalization and contain the answer exactly once. */
+export function hasCleanOptions(options, answer) {
+  if (!Array.isArray(options) || options.length < 2) return false;
+  const norm = options.map(normalizeEstonian);
+  if (norm.some((o) => !o)) return false;
+  if (new Set(norm).size !== norm.length) return false;
+  return norm.filter((o) => o === normalizeEstonian(answer)).length === 1;
+}
+
+/** Pre-answer hint: never reveal the answer (falls back to a generic tip instead of the explanation). */
+export function safeHint(hint, answer, fallback = 'Вспомни правило и проверь форму слова.') {
+  const h = String(hint || '').trim();
+  if (!h) return fallback;
+  const masked = maskSpoilers(h, [answer]);
+  return masked.replace(/[_…\s.,:;!?()«»"'-]/g, '') ? masked : fallback;
+}
+
 function inferTopic(prompt = '', hint = '') {
   const text = `${prompt} ${hint}`.toLowerCase();
   if (/аудир|слуш|запис|реплик|радио|audio/.test(text)) return 'аудирование';
@@ -378,9 +397,17 @@ function inferTopic(prompt = '', hint = '') {
 }
 
 function makeVocabQuestion(word, vocabBank, prefix = 'Как переводится эстонское слово') {
-  const pool = vocabBank.filter((v) => v.ru && v.ru !== word.ru && v.et !== word.et);
-  const distractors = shuffle(pool).slice(0, 3).map((v) => v.ru);
-  if (distractors.length < 3) return null;
+  const ansNorm = normalizeEstonian(word.ru);
+  const seenRu = new Set([ansNorm]);
+  const distractors = [];
+  for (const v of shuffle(vocabBank)) {
+    if (distractors.length >= 3) break;
+    const n = normalizeEstonian(v.ru);
+    if (!n || seenRu.has(n) || v.et === word.et) continue;
+    seenRu.add(n);
+    distractors.push(v.ru);
+  }
+  if (distractors.length < 3 || !ansNorm) return null;
   return {
     id: `voc-${word.id || word.et}`,
     kind: 'choice',
@@ -401,7 +428,7 @@ export function buildDailyQuestions(state, vocabBank = [], grammarBank = [], cou
   // 1. Recent mistakes first
   for (const m of (state.raidMistakes || []).slice(0, 4)) {
     if (!m.prompt || !m.answer || seen.has(m.prompt)) continue;
-    if (Array.isArray(m.options) && m.options.length >= 2) {
+    if (hasCleanOptions(m.options, m.answer)) {
       seen.add(m.prompt);
       out.push({
         id: `err-${out.length}`,
@@ -411,7 +438,7 @@ export function buildDailyQuestions(state, vocabBank = [], grammarBank = [], cou
         prompt: `Работа над ошибкой: ${m.prompt}`,
         options: shuffle(m.options),
         answer: m.answer,
-        hint: m.hint || 'Вспомни правило, где раньше была ошибка.',
+        hint: safeHint(m.hint, m.answer, 'Вспомни правило, где раньше была ошибка.'),
         explanation: `Правильный ответ: ${m.answer}${m.hint ? ` — ${m.hint}` : ''}`,
       });
     }
@@ -505,6 +532,7 @@ async function buildBossQuestions(boss, { catalog, vocabBank, grammarBank, exams
   if (boss.topicFilter === 'аудирование') {
     for (const tr of shuffle(listeningBank || [])) {
       for (const q of tr.questions || []) {
+        if (!hasCleanOptions(q.options, q.answer)) continue;
         pool.push({
           id: `lst-${tr.id}-${q.id}`,
           kind: 'choice',
@@ -514,7 +542,7 @@ async function buildBossQuestions(boss, { catalog, vocabBank, grammarBank, exams
           prompt: `🎧 [${tr.title}] ${q.prompt}`,
           options: shuffle(q.options || []),
           answer: q.answer,
-          hint: q.hint || q.explanation || 'Прослушай аудиоотрывок ещё раз на скорости 0.75×.',
+          hint: safeHint(q.hint, q.answer, 'Прослушай аудиоотрывок ещё раз на скорости 0.75×.'),
           explanation: q.explanation || `Правильный ответ: ${q.answer}`,
         });
       }
@@ -526,17 +554,23 @@ async function buildBossQuestions(boss, { catalog, vocabBank, grammarBank, exams
   if (boss.examId && examsBank?.length) {
     const exam = examsBank.find((e) => e.id === boss.examId);
     if (exam) {
+      const trackById = new Map((exam.listeningTracks || []).map((t) => [t.id, t]));
       for (const q of exam.questions || []) {
-        if (!q.options?.length) continue;
-        const topic = /аудир|kuul/i.test(q.section || '') ? 'аудирование' : inferTopic(q.prompt, q.explain);
+        if (!hasCleanOptions(q.options, q.answer)) continue;
+        const isListening = /аудир|kuul/i.test(q.section || '');
+        const track = q.trackId ? trackById.get(q.trackId) : null;
+        if (isListening && !track) continue; // a listening question without its recording is unanswerable
+        const topic = isListening ? 'аудирование' : inferTopic(q.prompt, q.explain);
         pool.push({
           id: `exm-${exam.id}-${q.id}`,
           kind: 'choice',
           topic,
+          audioUrl: track?.path,
+          audioTitle: track?.title,
           prompt: `[${exam.level} · ${q.section}] ${q.prompt}`,
           options: shuffle(q.options),
           answer: q.answer,
-          hint: q.explain || 'Внимательно проверь форму слова и контекст экзамена.',
+          hint: safeHint('', q.answer, 'Внимательно проверь форму слова и контекст экзамена.'),
           explanation: q.explain || `Правильный ответ: ${q.answer}`,
         });
       }
@@ -558,7 +592,7 @@ async function buildBossQuestions(boss, { catalog, vocabBank, grammarBank, exams
   for (const lesson of lessons) {
     const items = [...(lesson.exercises || []), ...(lesson.boss?.rounds || [])];
     for (const q of items) {
-      if (q.kind !== 'choice' || !Array.isArray(q.options) || q.options.length < 2) continue;
+      if (q.kind !== 'choice' || !hasCleanOptions(q.options, q.answer)) continue;
       const topic = inferTopic(q.prompt, q.hint || q.explanation || '');
       if (boss.topicFilter && topic !== boss.topicFilter) continue;
       pool.push({
@@ -568,7 +602,7 @@ async function buildBossQuestions(boss, { catalog, vocabBank, grammarBank, exams
         prompt: q.prompt,
         options: shuffle(q.options),
         answer: q.answer,
-        hint: q.hint || q.explanation || `Глава «${lesson.title}»: проверь грамматическую форму.`,
+        hint: safeHint(q.hint, q.answer, `Глава «${lesson.title}»: проверь грамматическую форму.`),
         explanation: q.explanation || q.hint || `Правильный ответ: ${q.answer}`,
       });
     }
@@ -599,6 +633,10 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
   let activeGroup = 'all'; // 'all' | 'acts' | 'topics' | 'finals'
   let battle = null;
   let audioEl = null;
+  let disposed = false;
+  let battleSeq = 0;
+  /** setTimeout that only fires if the same battle is still on screen (no leaks after retreat/rematch/view switch). */
+  const later = (b, fn, ms) => setTimeout(() => { if (!disposed && battle === b) fn(); }, ms);
 
   function getLinkBonuses() {
     const links = computeSocialLinks(state, catalog);
@@ -616,8 +654,12 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
   }
 
   async function startRaid(boss) {
+    if (!boss.isDaily && !getRaidBossUnlockStatus(state, boss, catalog).unlocked) return;
+    const seq = ++battleSeq;
+    battle = null;
     root.innerHTML = `<section class="panel"><span class="badge">ПОДГОТОВКА РЕЙДА</span><h2>Призываем босса: ${esc(boss.name)}...</h2></section>`;
     const questions = await buildBossQuestions(boss, { catalog, vocabBank, grammarBank, examsBank, listeningBank, state });
+    if (disposed || seq !== battleSeq) return; // user left or started another raid while loading
     if (!questions.length) {
       root.innerHTML = `<section class="panel"><h2>Не удалось собрать вопросы для рейда.</h2><button class="btn-primary" data-act="back-hub">Назад</button></section>`;
       root.querySelector('[data-act="back-hub"]').onclick = () => { battle = null; draw(); };
@@ -671,8 +713,7 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
     battle.redVignette = redVignette;
     battle.aoaOverlay = aoaOverlay;
     draw();
-    setTimeout(() => {
-      if (!battle) return;
+    later(battle, () => {
       battle.shake = false;
       battle.redVignette = false;
       if (aoaOverlay) battle.aoaOverlay = false;
@@ -684,12 +725,17 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
   }
 
   function finishVictory() {
+    if (!battle || battle.status !== 'finishing') return; // exactly one reward per battle
     battle.status = 'victory';
     const b = battle.boss;
+    const repeatToday = b.isDaily && state.dailyRaid?.lastDate === localDateKey();
+    const repeatBoss = !b.isDaily && Boolean(state.raidsDone[b.id]);
     const baseXp = b.isDaily
       ? b.xp + ((state.dailyRaid?.streak || 0) * 10)
       : b.xp;
-    const finalXp = Math.round(baseXp * battle.bonuses.xpMult);
+    // Rematches stay rewarding but cannot out-earn new content: 30% for a beaten boss, 25% for a repeat daily.
+    const mult = repeatToday ? 0.25 : repeatBoss ? 0.3 : 1;
+    const finalXp = Math.round(baseXp * battle.bonuses.xpMult * mult);
     const gained = awardXp(state, finalXp, true);
 
     let dailyRes = null;
@@ -704,7 +750,7 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
       };
       saveState(state);
     }
-    battle.rewardSummary = { gained, dailyRes };
+    battle.rewardSummary = { gained, dailyRes, repeat: repeatToday || repeatBoss };
     playSfx('allout');
     onHeaderUpdate();
     draw();
@@ -776,12 +822,14 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
       };
 
       if (battle.bossHp <= 0) {
+        battle.status = 'finishing'; // locks answers, skills and the next-turn button
+        const b = battle;
         triggerFx({
           floatingText: { text: tag, kind: aoaTriggered ? 'aoa' : isWeak ? 'weak' : 'hit' },
           shake: true,
           aoaOverlay: aoaTriggered,
         });
-        setTimeout(() => { if (battle) finishVictory(); }, aoaTriggered ? 1300 : 650);
+        later(b, finishVictory, aoaTriggered ? 1300 : 650);
         return;
       }
 
@@ -862,7 +910,7 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
   }
 
   function nextTurn() {
-    if (!battle) return;
+    if (!battle || battle.status !== 'fighting' || !battle.answered) return;
     stopSegment();
     if (audioEl) { audioEl.pause(); audioEl = null; }
     battle.qIdx += 1;
@@ -877,6 +925,7 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
     battle.lastFeedback = null;
     battle.floatingText = null;
     draw();
+    armGhostClickGuard(root);
   }
 
   function drawBattle() {
@@ -890,7 +939,7 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
             <span class="badge">★ РЕЙД ЗАВЕРШЁН · VICTORY</span>
             <h2>${esc(b.boss.name)} повержен!</h2>
             <p>Точных ударов: <strong>${b.correctCount}</strong> · Промахов: <strong>${b.wrongCount}</strong> · Попаданий по слабостям (WEAK!): <strong>${b.weakHits}</strong></p>
-            <p>Награда: <strong>+${r.gained || 0} XP</strong>${r.dailyRes ? ` · 🔥 Серия дней (стрик): <strong>${r.dailyRes.streak}</strong> (рекорд: ${r.dailyRes.bestStreak})` : ''}</p>
+            <p>Награда: <strong>+${r.gained || 0} XP</strong>${r.repeat ? ' <span class="muted">(повторная победа — сниженная награда)</span>' : ''}${r.dailyRes ? ` · 🔥 Серия дней (стрик): <strong>${r.dailyRes.streak}</strong> (рекорд: ${r.dailyRes.bestStreak})` : ''}</p>
             <div class="row-actions">
               <button type="button" class="btn-primary" data-act="back-hub">← К списку рейдов</button>
               <button type="button" class="btn-ghost" data-act="rematch">Сразиться снова</button>
@@ -924,6 +973,7 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
     }
 
     const q = b.questions[b.qIdx];
+    const locked = b.answered || b.status !== 'fighting';
     const phase = bossPhase(b);
     const bossPct = Math.max(0, Math.round((b.bossHp / b.bossMaxHp) * 100));
     const playerPct = Math.max(0, Math.round((b.playerHp / b.playerMaxHp) * 100));
@@ -989,16 +1039,16 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
         </div>
 
         <div class="raid-skills-bar">
-          <button type="button" class="skill-btn" data-skill="fifty" ${b.answered || b.sp < 20 || b.eliminatedOpts.size > 0 || (q.options || []).length < 4 ? 'disabled' : ''}>
+          <button type="button" class="skill-btn" data-skill="fifty" ${locked || b.sp < 20 || b.eliminatedOpts.size > 0 || (q.options || []).length < 4 ? 'disabled' : ''}>
             ✂️ 50/50 <small>20 SP</small>
           </button>
-          <button type="button" class="skill-btn" data-skill="hint" ${b.answered || b.hintRevealed || (b.freeHintsLeft <= 0 && b.sp < 15) ? 'disabled' : ''}>
+          <button type="button" class="skill-btn" data-skill="hint" ${locked || b.hintRevealed || (b.freeHintsLeft <= 0 && b.sp < 15) ? 'disabled' : ''}>
             💡 Подсказка <small>${b.freeHintsLeft > 0 ? 'БЕСПЛАТНО (Кати)' : '15 SP'}</small>
           </button>
-          <button type="button" class="skill-btn ${b.shieldActive ? 'is-active' : ''}" data-skill="shield" ${b.answered || b.shieldActive || b.sp < 25 ? 'disabled' : ''}>
+          <button type="button" class="skill-btn ${b.shieldActive ? 'is-active' : ''}" data-skill="shield" ${locked || b.shieldActive || b.sp < 25 ? 'disabled' : ''}>
             🛡 ${b.shieldActive ? 'Щит активен' : 'Щит (1 ошибка)'} <small>25 SP</small>
           </button>
-          <button type="button" class="skill-btn" data-skill="heal" ${b.answered || b.sp < 30 || b.playerHp >= b.playerMaxHp ? 'disabled' : ''}>
+          <button type="button" class="skill-btn" data-skill="heal" ${locked || b.sp < 30 || b.playerHp >= b.playerMaxHp ? 'disabled' : ''}>
             💚 Лечение +35 HP <small>30 SP</small>
           </button>
         </div>
@@ -1012,7 +1062,7 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
 
           ${q.audioUrl ? `
             <div class="row-actions" style="align-items:center;margin-bottom:12px">
-              <audio id="raidAudio" controls preload="metadata" src="${esc(q.audioUrl)}" style="flex:1;min-width:220px"></audio>
+              <audio id="raidAudio" controls preload="metadata" data-media-key="raid-${esc(q.id)}" src="${esc(q.audioUrl)}" style="flex:1;min-width:220px"></audio>
               <button type="button" class="btn-ghost" data-act="raid-replay">🔁 −5с</button>
               <div class="speed-group">
                 ${[0.75, 1].map((r) => `<button type="button" class="speed-btn ${Math.abs(curRate - r) < 0.05 ? 'is-on' : ''}" data-rate="${r}">${r}×</button>`).join('')}
@@ -1029,7 +1079,7 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
               if (b.answered) {
                 if (normalizeEstonian(opt) === normalizeEstonian(q.answer)) cls += ' is-ok';
               }
-              return `<button type="button" class="${cls}" data-opt="${i}" ${b.answered || hidden ? 'disabled' : ''} style="${hidden ? 'opacity:0.22;text-decoration:line-through' : ''}">${esc(opt)}</button>`;
+              return `<button type="button" class="${cls}" data-opt="${i}" ${locked || hidden ? 'disabled' : ''} style="${hidden ? 'opacity:0.22;text-decoration:line-through' : ''}">${esc(opt)}</button>`;
             }).join('')}
           </div>
 
@@ -1038,9 +1088,9 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
               <strong>${esc(b.lastFeedback.headline)}</strong><br/>
               <span>${esc(b.lastFeedback.text)}</span>
             </div>
-            <div class="row-actions" style="margin-top:12px">
+            ${b.status === 'fighting' ? `<div class="row-actions" style="margin-top:12px">
               <button type="button" class="btn-primary" data-act="next-turn">Следующий ход →</button>
-            </div>
+            </div>` : ''}
           ` : ''}
         </div>
       </section>
@@ -1048,7 +1098,9 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
 
     root.querySelector('[data-act="back-hub"]').onclick = () => {
       stopSegment();
+      if (audioEl) { audioEl.pause(); audioEl = null; }
       battle = null;
+      battleSeq += 1;
       draw();
     };
     root.querySelectorAll('[data-skill]').forEach((btn) => {
@@ -1203,12 +1255,15 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
   }
 
   function draw() {
-    if (battle) drawBattle();
+    if (disposed) return;
+    if (battle) preserveMedia(root, drawBattle);
     else drawHub();
   }
 
   draw();
   return () => {
+    disposed = true;
+    battle = null;
     stopSegment();
     if (audioEl) audioEl.pause();
   };

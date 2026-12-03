@@ -263,7 +263,7 @@
     "title": "Экзамен по дигирецепту и täisminevik",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Пройди регистратуру, аптеку и täisminevik без единой ошибки!",
-    "victory": "Раздел II Eesti-Quest пройден!",
+    "victory": "Раздел II пройден!",
     "hp": 3,
     "rounds": [
       {
