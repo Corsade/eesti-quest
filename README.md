@@ -1,5 +1,7 @@
 # Eesti-Quest (Anime RPG)
 
+▶ **Играть онлайн:** https://corsade.github.io/eesti-quest/ (GitHub Pages, автодеплой при пуше в `main`)
+
 Интерактивное веб-приложение **Eesti-Quest ANIME RPG** для изучения эстонского языка (A1 → A2/B1) в стиле аниме-визуальной новеллы и RPG.
 
 ## Возможности
