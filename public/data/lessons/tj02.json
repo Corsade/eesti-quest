@@ -8,8 +8,8 @@
   "location": "Стоматологическая клиника Тынисмяэ и аптека",
   "season": null,
   "assets": {
-    "background": "/assets/bg/tallinn_clinic_pharmacy.png",
-    "cover": "/assets/ui/covers/tj02.png?v=2",
+    "background": "/assets/bg/tallinn_polyclinic_pharmacy.png",
+    "cover": "/assets/ui/covers/tj02.png?v=3",
     "characters": {
       "lepp": {
         "name": "Dr. Lepp",
@@ -69,7 +69,7 @@
       "id": "d1",
       "title": "Registratuuris · Личный код, дигирецепт и запись к врачу",
       "setting": "Реальный эстонский опыт A2–B1: называем isikukood, проверяем запись и оплачиваем visiiditasu картой.",
-      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "background": "/assets/bg/tallinn_polyclinic_pharmacy.png",
       "lines": [
         {
           "id": "tj02-d1-01",
@@ -122,7 +122,7 @@
       "id": "d2",
       "title": "Digiretsept · В аптеке: формы лекарств на -na",
       "setting": "Получаем лекарство по цифровому рецепту и выбираем форму — таблетки, сироп или аэрозоль.",
-      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "background": "/assets/bg/tallinn_polyclinic_pharmacy.png",
       "lines": [
         {
           "id": "tj02-d2-01",
