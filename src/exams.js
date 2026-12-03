@@ -48,12 +48,12 @@ export function renderExams(root, { examsBank, state, onHeaderUpdate }) {
           <p class="muted" style="margin:6px 0 12px">Прослушай реальные экзаменационные записи уровня ${esc(exam.level)}. Можно замедлять или ускорять воспроизведение в плеере.</p>
           <div class="vocab-grid">
             ${exam.listeningTracks.map((tr) => `
-              <article class="vocab-card">
+              <article class="vocab-card" id="track-${esc(tr.id)}">
                 <div class="vocab-card-top">
                   <strong>${esc(tr.title)}</strong>
                   <span class="srs-pill">${fmtDur(tr.duration)}</span>
                 </div>
-                <audio controls preload="none" src="${esc(tr.path)}" style="width:100%;margin-top:8px"></audio>
+                <audio controls preload="none" data-track-audio="${esc(tr.id)}" src="${esc(tr.path)}" style="width:100%;margin-top:8px"></audio>
               </article>
             `).join('')}
           </div>

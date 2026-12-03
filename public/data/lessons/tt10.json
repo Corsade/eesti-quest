@@ -4,7 +4,7 @@
   "sourceBook": "course-b2",
   "lessonNumber": 10,
   "title": "Eesti ja eestlased",
-  "subtitle": "Акт VI · Финал (B2): Певческий праздник, эстонский менталитет, сложные союзы и финальный босс",
+  "subtitle": "Акт VI · Финал (B2): символы Эстонии, Лидия Койдула, путаемые глаголы и составные глаголы (Ühendtegusõnad 3)",
   "location": "Таллин · Певческое поле (Lauluväljak)",
   "season": null,
   "assets": {
@@ -63,63 +63,64 @@
     }
   },
   "audio": {
-    "track": "",
-    "duration": 0
+    "track": "/audio/lessons/tt_track_20.mp3",
+    "duration": 65.3,
+    "title": "Стихотворение Лидии Койдулы «Mu isamaa on minu arm» (1867)"
   },
   "scenes": [
     {
       "id": "d1",
-      "title": "Lauluväljakul · На Певческом поле",
-      "setting": "Закат над Певческим полем в Таллине. Вся команда собралась, чтобы отпраздновать завершение кампании.",
+      "title": "Mu isamaa on minu arm · Символы Эстонии и финал пути",
+      "setting": "Певческое поле (Lauluväljak) на закате. Mare, Kati и Martin поздравляют тебя с финальной главой курса.",
       "background": "/assets/bg/estonia_exam_hall.png",
       "lines": [
         {
-          "id": "tt10-d1-01",
+          "id": "tt10-bk-d1-01",
           "speaker": "mare",
           "emotion": "happy",
-          "et": "Kuigi eestlased tunduvad esmapilgul vaiksed ja vaoshoitud, tekib siin Lauluväljakul erakordne ühtsustunne.",
-          "ru": "Хотя эстонцы на первый взгляд кажутся тихими и сдержанными, здесь на Певческом поле возникает необыкновенное чувство единства.",
-          "grammarNote": "kuigi ... — уступительный союз «хотя».",
+          "et": "Kuula Lydia Koidula 1867. aastal ilmunud luuletust \"Mu isamaa on minu arm\" — Gustav Ernesaksa viisiga on sellest saanud Eesti laulupidude süda.",
+          "ru": "Послушай стихотворение Лидии Койдулы 1867 года «Моя отчизна — моя любовь» — с музыкой Густава Эрнесакса оно стало сердцем эстонских Певческих праздников.",
+          "grammarNote": "ilmunud (вышедшее, -nud); laulupidu (Певческий праздник).",
           "glossary": {},
-          "track": "/audio/tts/tt10/tt10-d1-01.mp3",
+          "track": "/audio/tts/tt10/tt10-bk-d1-01.mp3",
           "start": 0.0,
-          "end": 7.26
+          "end": 11.05
         },
         {
-          "id": "tt10-d1-02",
-          "speaker": "kati",
-          "emotion": "happy",
-          "et": "Seda enam, et laulupidu ühendab põlvkondi juba alates 1869. aastast. See on elav ajalugu, mitte muuseum.",
-          "ru": "Тем более что Певческий праздник объединяет поколения ещё с 1869 года. Это живая история, а не музей.",
-          "grammarNote": "seda enam, et — тем более что.",
-          "glossary": {},
-          "track": "/audio/tts/tt10/tt10-d1-02.mp3",
-          "start": 0.0,
-          "end": 9.27
-        },
-        {
-          "id": "tt10-d1-03",
+          "id": "tt10-bk-d1-02",
           "speaker": "martin",
-          "emotion": "neutral",
-          "et": "Sa oled läbinud tee esimestest tervitustest kuni B2-taseme aruteludeni. Nii pea kui hakkad keelt iga päev kasutama, muutub see omaks.",
-          "ru": "Ты прошёл путь от первых приветствий до дискуссий уровня B2. Как только начинаешь использовать язык каждый день, он становится своим.",
-          "grammarNote": "niipea kui — как только.",
+          "emotion": "happy",
+          "et": "Ja vaata, millised sõnad sümboliseerivad Eestit: Emajõgi, suitsupääsuke, rukkileib, põlevkivi, Munamägi, tiigrihüpe, kamajahu ja Soomaa!",
+          "ru": "И посмотри, какие слова символизируют Эстонию: Эмайыги, деревенская ласточка, ржаной хлеб, горючий сланец, Мунамяги, «прыжок тигра», толокно кама и Соомаа!",
+          "grammarNote": "Сложные слова (liitsõnad) из Unit 20 p.191 & p.231.",
           "glossary": {},
-          "track": "/audio/tts/tt10/tt10-d1-03.mp3",
+          "track": "/audio/tts/tt10/tt10-bk-d1-02.mp3",
           "start": 0.0,
-          "end": 9.2
+          "end": 11.6
         },
         {
-          "id": "tt10-d1-04",
+          "id": "tt10-bk-d1-03",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Lõpuks korda üle veel ühendtegusõnad: läbi astuma, kokku hoidma, alla kirjutama, ette nägema ja vaeva nägema!",
+          "ru": "Напоследок повтори составные глаголы: заглянуть (läbi astuma), экономить (kokku hoidma), подписывать (alla kirjutama), предвидеть (ette nägema) и трудиться (vaeva nägema)!",
+          "grammarNote": "Keeletark p.190: Ühendtegusõnad 3.",
+          "glossary": {},
+          "track": "/audio/tts/tt10/tt10-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 7.84
+        },
+        {
+          "id": "tt10-bk-d1-04",
           "speaker": "player",
           "emotion": "happy",
-          "et": "Aitäh teile kõigile! Eesti keel ei tundu enam võõras — see on nüüd osa minu igapäevasest maailmast.",
-          "ru": "Спасибо вам всем! Эстонский язык больше не кажется чужим — теперь он часть моего повседневного мира.",
-          "grammarNote": "osa millest? — часть чего-л. (seestütlev -st).",
+          "et": "Ma olen selle kursusega kõvasti vaeva näinud, aga nüüd ei kuku ma ühelgi eksamil läbi. Aitäh, sõbrad!",
+          "ru": "Я много трудился над этим курсом, но теперь не провалюсь ни на одном экзамене. Спасибо, друзья!",
+          "grammarNote": "vaeva nägema (трудиться); läbi kukkuma (провалиться на экзамене).",
           "glossary": {},
-          "track": "/audio/tts/tt10/tt10-d1-04.mp3",
+          "track": "/audio/tts/tt10/tt10-bk-d1-04.mp3",
           "start": 0.0,
-          "end": 7.68
+          "end": 7.03
         }
       ]
     }
@@ -127,38 +128,46 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Сложные союзы уровня B2 (sidesõnad)",
-      "summary": "kuigi (хотя), kuna / sest (поскольку), niipea kui (как только), seda enam et (тем более что), selleks et (для того чтобы).",
+      "title": "Составные глаголы 3 (Keeletark p.190)",
+      "summary": "läbi astuma (заглянуть по пути), pihta hakkama (приступить), kokku hoidma (экономить), ära hoidma (предотвратить), kõrvale hoiduma (уклоняться), kohale jõudma (прибыть), alla kirjutama (подписать), läbi kukkuma (провалиться), lahti laskma (уволить), ette nägema (предвидеть), vaeva nägema (трудиться), välja nägema (выглядеть).",
       "examples": [
         {
-          "et": "Kuigi ilm oli jahe, jäime lõpuni.",
-          "ru": "Хотя погода была прохладной, мы остались до конца."
+          "et": "Kas direktor kirjutas avaldusele juba alla?",
+          "ru": "Директор уже подписал заявление?"
         },
         {
-          "et": "Õpin iga päev, selleks et vabalt rääkida.",
-          "ru": "Учусь каждый день, чтобы свободно говорить."
+          "et": "Me ei osanud niisugust olukorda ette näha.",
+          "ru": "Мы не сумели предвидеть такую ситуацию."
+        },
+        {
+          "et": "Seda õnnetust ei olnud võimalik ära hoida.",
+          "ru": "Эту аварию невозможно было предотвратить."
         }
       ]
     },
     {
       "id": "g2",
-      "title": "Выразительные глаголы (väljendtegusõnad)",
-      "summary": "arvesse võtma (принимать во внимание), silmas pidama (иметь в виду), toime tulema (справляться), korda minema (быть важным).",
+      "title": "Часто путаемые глаголы уровня B2 (Kordamine 16–20, ключ p.232)",
+      "summary": "sisestama (вводить данные) / sisenema (входить) / sisustama (обставлять) / sisaldama (содержать). meenutama (вспоминать) / mäletama (помнить) / mälestama (чтить память). asutama (основывать) / asustama (заселять) / asuma (находиться) / austama (уважать/чтить).",
       "examples": [
         {
-          "et": "Sa tuled selle eksamiga suurepäraselt toime!",
-          "ru": "Ты отлично справишься с этим экзаменом!"
+          "et": "Sisestage PIN-kood, et internetipanka siseneda.",
+          "ru": "Введите PIN-код, чтобы войти в интернет-банк."
+        },
+        {
+          "et": "Ülikool on asutatud 1632. aastal ja asub Tartus.",
+          "ru": "Университет основан в 1632 году и находится в Тарту."
         }
       ]
     },
     {
       "id": "g3",
-      "title": "От A1 до B2 — стратегия закрепления",
-      "summary": "Комбинируй чтение ERR.ee, ежедневный SRS, экзаменационную арену A2/B1/B2 и живую речь.",
+      "title": "Синонимы и антонимы черт характера (Unit 20, ключ p.232)",
+      "summary": "elurõõmus = optimistlik (жизнерадостный), töökas = tragi (трудолюбивый) ↔ laisk (ленивый), tasakaalukas ↔ tujukas (уравновешенный ↔ капризный), avameelne ↔ kinnine (откровенный ↔ замкнутый), julge ↔ arg (смелый ↔ трусливый), aus ↔ valelik (честный ↔ лживый).",
       "examples": [
         {
-          "et": "Harjutamine teeb meistriks!",
-          "ru": "Практика делает мастером!"
+          "et": "Ta on tasakaalukas, aus ja töökas inimene.",
+          "ru": "Он уравновешенный, честный и трудолюбивый человек."
         }
       ]
     }
@@ -167,56 +176,104 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Выбери союз «хотя»: ___ vihma sadas, kontsert toimus.",
+      "prompt": "Аудирование (Unit 20): Кто написал стихотворение «Mu isamaa on minu arm» (1867)?",
       "options": [
-        "Kuigi",
-        "Sest",
-        "Et",
-        "Või"
+        "Lydia Koidula",
+        "Jaan Tätte",
+        "Voldemar Panso",
+        "Anton Hansen Tammsaare"
       ],
-      "answer": "Kuigi"
+      "answer": "Lydia Koidula",
+      "hint": "Из Unit 20 p.191: «Lydia Koidula 1867. aastal ilmunud luuletus». Музыку написал Gustav Ernesaks."
     },
     {
       "id": "ex2",
       "kind": "choice",
-      "prompt": "Что означает «toime tulema»?",
+      "prompt": "Культурные сложные слова (ключ Unit 20 p.231): Какое слово означает национальную птицу Эстонии (деревенская ласточка)?",
       "options": [
-        "Справляться",
-        "Приходить вовремя",
-        "Опаздывать",
-        "Отказываться"
+        "suitsupääsuke",
+        "rukkileib",
+        "põlevkivi",
+        "torupill"
       ],
-      "answer": "Справляться"
+      "answer": "suitsupääsuke",
+      "hint": "suits (дым) + pääsuke (ласточка)."
     },
     {
       "id": "ex3",
-      "kind": "type",
-      "prompt": "Переведи «Певческий праздник»:",
-      "answer": "laulupidu"
+      "kind": "choice",
+      "prompt": "Keeletark (ühendtegusõnad): «Seda õnnetust ei olnud võimalik ___ hoida.» (предотвратить)",
+      "options": [
+        "ära",
+        "kokku",
+        "kinni",
+        "kõrvale"
+      ],
+      "answer": "ära",
+      "hint": "ära hoidma = предотвращать; kokku hoidma = экономить."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Как сказать «иметь в виду»?",
+      "prompt": "Keeletark (ühendtegusõnad): «Firma püüdis maksudest ___ hoiduda.» (уклоняться)",
       "options": [
-        "silmas pidama",
-        "käes hoidma",
-        "meelest minema",
-        "kõrvale panema"
+        "kõrvale",
+        "ära",
+        "kokku",
+        "läbi"
       ],
-      "answer": "silmas pidama"
+      "answer": "kõrvale",
+      "hint": "kõrvale hoiduma millest = уклоняться от чего-либо."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Выбери союз цели («чтобы»): Harjutan iga päev, ___ eksam edukalt sooritada.",
+      "prompt": "Путаемые глаголы (ключ p.232): «Palun ___ oma PIN-kood!» (введите)",
       "options": [
-        "selleks et",
-        "kuigi",
-        "niipea kui",
-        "kuna"
+        "sisestage",
+        "sisenege",
+        "sisustage",
+        "sisaldage"
       ],
-      "answer": "selleks et"
+      "answer": "sisestage",
+      "hint": "sisestama (вводить данные) vs sisenema (входить в помещение/систему)."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Путаемые глаголы (ключ p.232): «Tartu Ülikool on ___ 1632. aastal.» (основан)",
+      "options": [
+        "asutatud",
+        "asustatud",
+        "asutud",
+        "austatud"
+      ],
+      "answer": "asutatud",
+      "hint": "asutama (основывать) vs asustama (заселять) vs austama (уважать)."
+    },
+    {
+      "id": "ex7",
+      "kind": "choice",
+      "prompt": "Антонимы (ключ p.232): Выбери антоним к слову «tasakaalukas» (уравновешенный):",
+      "options": [
+        "tujukas",
+        "tragi",
+        "avameelne",
+        "aus"
+      ],
+      "answer": "tujukas",
+      "hint": "tasakaalukas ↔ tujukas (капризный/вспыльчивый)."
+    },
+    {
+      "id": "ex8",
+      "kind": "fill_gap",
+      "prompt": "Вставь компонент составного глагола «провалиться на экзамене»: Tiina kukkus eksamil ___.",
+      "etTemplate": "Tiina kukkus eksamil ___.",
+      "answer": "läbi",
+      "accepted": [
+        "läbi"
+      ],
+      "hint": "läbi kukkuma = провалиться."
     }
   ],
   "boss": {
@@ -227,46 +284,51 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Переведи «принимать во внимание»:",
+        "prompt": "Финал B2 · Раунд 1: «Me võime koosolekuga ___ hakata.» (приступить)",
         "options": [
-          "arvesse võtma",
-          "ette võtma",
-          "vastu võtma",
-          "kaasa võtma"
+          "pihta",
+          "peale",
+          "välja",
+          "maha"
         ],
-        "answer": "arvesse võtma"
+        "answer": "pihta"
       },
       {
         "id": "b2",
         "kind": "choice",
-        "prompt": "Дополни пословицу: Harjutamine teeb ___ !",
+        "prompt": "Финал B2 · Раунд 2: «Meie osakonnast lasti kolm inimest ___.» (уволили)",
         "options": [
-          "meistriks",
-          "meistris",
-          "meistrile",
-          "meistrist"
+          "lahti",
+          "maha",
+          "läbi",
+          "sisse"
         ],
-        "answer": "meistriks"
+        "answer": "lahti"
       },
       {
         "id": "b3",
-        "kind": "type",
-        "prompt": "Напиши по-эстонски «чувство единства»:",
-        "answer": "ühtsustunne"
+        "kind": "choice",
+        "prompt": "Финал B2 · Раунд 3: «See jook ___ palju vitamiine.» (содержит)",
+        "options": [
+          "sisaldab",
+          "sisestab",
+          "sisustab",
+          "siseneb"
+        ],
+        "answer": "sisaldab"
       },
       {
         "id": "b4",
-        "kind": "choice",
-        "prompt": "Выбери союз «как только»: ___ koju jõuan, helistan sulle.",
-        "options": [
-          "Niipea kui",
-          "Kuigi",
-          "Selleks et",
-          "Kuna"
-        ],
-        "answer": "Niipea kui"
+        "kind": "fill_gap",
+        "prompt": "Финал B2 · Раунд 4: «Isa nägi selle majaga kõvasti ___ .» (много трудился)",
+        "etTemplate": "Isa nägi selle majaga kõvasti ___.",
+        "answer": "vaeva",
+        "accepted": [
+          "vaeva"
+        ]
       }
-    ]
+    ],
+    "hp": 4
   },
   "vocab": [
     {
@@ -430,6 +492,60 @@
       "ru": "свобода",
       "en": "freedom",
       "pos": "noun"
+    },
+    {
+      "id": "tt10-v19",
+      "lesson": 10,
+      "et": "suitsupääsuke",
+      "forms": "suitsupääsuke · suitsupääsukese · suitsupääsukest",
+      "ru": "деревенская ласточка (символ Эстонии)",
+      "en": "barn swallow",
+      "pos": "noun"
+    },
+    {
+      "id": "tt10-v20",
+      "lesson": 10,
+      "et": "põlevkivi",
+      "forms": "põlevkivi · põlevkivi · põlevkivi",
+      "ru": "горючий сланец",
+      "en": "oil shale",
+      "pos": "noun"
+    },
+    {
+      "id": "tt10-v21",
+      "lesson": 10,
+      "et": "sisestama",
+      "forms": "sisestama · sisestada · sisestab",
+      "ru": "вводить (данные/код)",
+      "en": "to enter / input",
+      "pos": "verb"
+    },
+    {
+      "id": "tt10-v22",
+      "lesson": 10,
+      "et": "asutama",
+      "forms": "asutama · asutada · asutab",
+      "ru": "основывать, учреждать",
+      "en": "to found / establish",
+      "pos": "verb"
+    },
+    {
+      "id": "tt10-v23",
+      "lesson": 10,
+      "et": "tasakaalukas",
+      "forms": "tasakaalukas · tasakaaluka · tasakaalukat",
+      "ru": "уравновешенный",
+      "en": "balanced / composed",
+      "pos": "adj"
+    },
+    {
+      "id": "tt10-v24",
+      "lesson": 10,
+      "et": "ära hoidma",
+      "forms": "ära hoidma · hoida · hoiab ära",
+      "ru": "предотвращать",
+      "en": "to prevent",
+      "pos": "verb"
     }
   ]
 }

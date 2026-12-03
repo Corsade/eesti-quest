@@ -4,7 +4,7 @@
   "sourceBook": "course-b2",
   "lessonNumber": 3,
   "title": "Võim ja vägi",
-  "subtitle": "Акт VI · Глава III (B1/B2): Тоомпеа, государство, выборы, e-riik и безличный залог (umbisikuline)",
+  "subtitle": "Акт VI · Глава III (B1/B2): парламент, законопроекты, радиодебаты о квотах и безличный залог (Umbisikuline tegumood)",
   "location": "Таллин · Холм Тоомпеа и замок Рийгикогу",
   "season": null,
   "assets": {
@@ -63,83 +63,108 @@
     }
   },
   "audio": {
-    "track": "",
-    "duration": 0
+    "track": "/audio/lessons/tt_track_09.mp3",
+    "duration": 225.3,
+    "title": "Радиодискуссия «Vox populi»: Женщины в политике и квоты в Рийгикогу"
   },
   "scenes": [
     {
       "id": "d1",
-      "title": "Toompea lossi ees · У здания парламента",
-      "setting": "Площадь перед замком Тоомпеа. Mare рассказывает об устройстве парламентской республики и e-riik.",
+      "title": "Kvoodid ja parlament · Дебаты о политике",
+      "setting": "Тоомпеа, площадь у Рийгикогу. Mare и Kati обсуждают радиодискуссию о квотах и представительстве в парламенте.",
       "background": "/assets/bg/tallinn_oldtown_day.png",
       "lines": [
         {
-          "id": "tt03-d1-01",
+          "id": "tt03-bk-d1-01",
           "speaker": "mare",
           "emotion": "neutral",
-          "et": "Siin Toompea lossis võetakse vastu Eesti seadused. Riigikogus töötab sada üks saadikut.",
-          "ru": "Здесь, в замке Тоомпеа, принимаются законы Эстонии. В Рийгикогу работает 101 депутат.",
-          "grammarNote": "võetakse vastu — безличный залог настоящего времени (-takse/-dakse).",
+          "et": "Kuulasin raadiost arutelu, kas Riigikogus peaks olema rohkem naisi ja kas kvoote on üldse vaja.",
+          "ru": "Я слушала по радио дискуссию, должно ли быть больше женщин в Рийгикогу и нужны ли вообще квоты.",
+          "grammarNote": "arutelu (обсуждение); Riigikogu (парламент Эстонии).",
           "glossary": {},
-          "track": "/audio/tts/tt03/tt03-d1-01.mp3",
+          "track": "/audio/tts/tt03/tt03-bk-d1-01.mp3",
           "start": 0.0,
-          "end": 6.71
+          "end": 6.35
         },
         {
-          "id": "tt03-d1-02",
+          "id": "tt03-bk-d1-02",
+          "speaker": "kati",
+          "emotion": "serious",
+          "et": "Üks esineja ütles otse, et tema ei armasta kvoote — tema meelest on kvoodid demokraatia surm ja seadusega reguleerimist pole vaja.",
+          "ru": "Одна участница прямо сказала, что не любит квоты — по её мнению, квоты — смерть демократии, и законодательное регулирование не нужно.",
+          "grammarNote": "tema meelest (по её мнению); seadusega reguleerimine (регулирование законом).",
+          "glossary": {},
+          "track": "/audio/tts/tt03/tt03-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 9.8
+        },
+        {
+          "id": "tt03-bk-d1-03",
           "speaker": "player",
           "emotion": "neutral",
-          "et": "Kas Eestis saab valimistel tõesti interneti teel hääletada?",
-          "ru": "В Эстонии на выборах действительно можно голосовать через интернет?",
-          "grammarNote": "interneti teel — через интернет (omastav + teel).",
+          "et": "Samuti märgiti, et parteides on juba võrdne arv naisi ja mehi, aga kõrgemale tasandile ei jõuta mingitel muudel põhjustel.",
+          "ru": "Также отметили, что в партиях уже равное число женщин и мужчин, но на высший уровень не попадают по каким-то другим причинам.",
+          "grammarNote": "märgiti — безличный прош. от märkima; võrdne arv — равное число.",
           "glossary": {},
-          "track": "/audio/tts/tt03/tt03-d1-02.mp3",
+          "track": "/audio/tts/tt03/tt03-bk-d1-03.mp3",
           "start": 0.0,
-          "end": 4.7
+          "end": 8.25
         },
         {
-          "id": "tt03-d1-03",
+          "id": "tt03-bk-d1-04",
           "speaker": "mare",
           "emotion": "happy",
-          "et": "Jah! E-hääletamine võeti kasutusele juba 2005. aastal ning dokumente allkirjastatakse digitaalselt ID-kaardi või Smart-ID-ga.",
-          "ru": "Да! Электронное голосование ввели ещё в 2005 году, а документы подписываются цифрово с помощью ID-карты или Smart-ID.",
-          "grammarNote": "võeti — безличный залог прошедшего времени (-ti/-di).",
+          "et": "Nii ongi! Valimised korraldatakse regulaarselt ja eelnõud pannakse hääletusele, aga otsused tuleb ka ellu viia.",
+          "ru": "Так и есть! Выборы организуются регулярно и законопроекты ставятся на голосование, но решения нужно и воплощать в жизнь.",
+          "grammarNote": "korraldatakse, pannakse — безличный залог; ellu viima — воплощать в жизнь.",
           "glossary": {},
-          "track": "/audio/tts/tt03/tt03-d1-03.mp3",
+          "track": "/audio/tts/tt03/tt03-bk-d1-04.mp3",
           "start": 0.0,
-          "end": 10.0
+          "end": 7.94
         }
       ]
     },
     {
       "id": "d2",
-      "title": "Kodanik ja õigused · Права и обязанности",
-      "setting": "Kati дополняет рассказ юридическими терминами для экзамена на уровень B1/B2.",
+      "title": "Umbisikuline tegumood · Как говорят в новостях и пословицах",
+      "setting": "В библиотеке Тоомпеа Martin показывает разницу между личным и безличным залогом.",
       "background": "/assets/bg/tallinn_oldtown_day.png",
       "lines": [
         {
-          "id": "tt03-d2-01",
-          "speaker": "kati",
-          "emotion": "serious",
-          "et": "Põhiseaduse järgi on kõrgeima riigivõimu kandja rahvas. Igaühel on õigus sõnavabadusele ja haridusele.",
-          "ru": "По конституции носителем высшей государственной власти является народ. У каждого есть право на свободу слова и образование.",
-          "grammarNote": "järgi — согласно, по (+ omastav).",
+          "id": "tt03-bk-d2-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Uudistes kasutatakse tihti umbisikulist tegumoodi: \"Koosolekul arutati tähtsaid küsimusi\" ja \"Eelarve kinnitati ühehäälselt\".",
+          "ru": "В новостях часто используют безличный залог: «На собрании обсуждали важные вопросы» и «Бюджет утвердили единогласно».",
+          "grammarNote": "arutati, kinnitati — прошедший безличный; ühehäälselt — единогласно.",
           "glossary": {},
-          "track": "/audio/tts/tt03/tt03-d2-01.mp3",
+          "track": "/audio/tts/tt03/tt03-bk-d2-01.mp3",
           "start": 0.0,
-          "end": 7.63
+          "end": 9.2
         },
         {
-          "id": "tt03-d2-02",
+          "id": "tt03-bk-d2-02",
+          "speaker": "juri",
+          "emotion": "serious",
+          "et": "Ja vanasõnades ning normides samuti: \"Kingitud hobuse suhu ei vaadata\" ja \"Käsi ei hoita püksitaskus\".",
+          "ru": "И в пословицах и правилах поведения тоже: «Дарёному коню в зубы не смотрят» и «Руки не держат в карманах брюк».",
+          "grammarNote": "ei vaadata, ei hoita — отрицание безличного залога.",
+          "glossary": {},
+          "track": "/audio/tts/tt03/tt03-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 8.62
+        },
+        {
+          "id": "tt03-bk-d2-03",
           "speaker": "player",
           "emotion": "happy",
-          "et": "See teema tuleb kindlasti ka B1- ja B2-eksamil ette, nii et tasub kõik mõisted selgeks õppida.",
-          "ru": "Эта тема наверняка встретится и на экзаменах B1 и B2, так что стоит твёрдо выучить все понятия.",
-          "grammarNote": "ette tulema — встречаться, попадаться.",
+          "et": "Nii et kui tegija pole tähtis, ütleme lihtsalt: \"Koostöölepingule kirjutatakse alla homme.\"",
+          "ru": "Значит, когда исполнитель не важен, мы просто говорим: «Договор о сотрудничестве подпишут завтра».",
+          "grammarNote": "alla kirjutama millele? → kirjutatakse alla.",
           "glossary": {},
-          "track": "/audio/tts/tt03/tt03-d2-02.mp3",
+          "track": "/audio/tts/tt03/tt03-bk-d2-03.mp3",
           "start": 0.0,
-          "end": 7.47
+          "end": 6.03
         }
       ]
     }
@@ -147,42 +172,46 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Безличный залог настоящего времени (-takse / -dakse / -akse)",
-      "summary": "Используется, когда важнее само действие, а не конкретный исполнитель («принимают», «подписывают», «говорят»).",
+      "title": "Безличный залог (Umbisikuline tegumood): образование",
+      "summary": "Используется, когда деятель неизвестен или неважен, а также для норм и пословиц. Наст.: -takse/-dakse/-akse (отр. ei + -ta/-da); Прош.: -ti/-di (отр. ei + -tud/-dud).",
       "examples": [
         {
-          "et": "Seadused võetakse vastu parlamendis.",
-          "ru": "Законы принимаются в парламенте."
+          "et": "kirjutama → kirjutatakse / ei kirjutata / kirjutati / ei kirjutatud",
+          "ru": "пишут / не пишут / писали / не писали"
         },
         {
-          "et": "Eestis räägitakse eesti keelt.",
-          "ru": "В Эстонии говорят по-эстонски."
+          "et": "laulma → lauldakse / ei laulda / lauldi / ei lauldud",
+          "ru": "поют / не поют / пели / не пели"
+        },
+        {
+          "et": "tegema → tehakse / ei tehta / tehti / ei tehtud",
+          "ru": "делают / не делают / делали / не делали"
         }
       ]
     },
     {
       "id": "g2",
-      "title": "Безличный залог прошедшего времени (-ti / -di) и отрицание (ei -tud)",
-      "summary": "В прошедшем времени вместо -takse ставится -ti/-di; в отрицании — ei + причастие на -tud/-dud.",
+      "title": "Неправильные основы безличного залога (Keeletark)",
+      "summary": "Запомните особые основы: minna → minnakse/mindi; tuua → tuuakse/toodi; lüüa → lüüakse/löödi; pidada → peetakse/peeti; ajada → aetakse/aeti; võtta → võetakse/võeti; jätta → jäetakse/jäeti; katta → kaetakse/kaeti; kütta → köetakse/köeti.",
       "examples": [
         {
-          "et": "E-hääletamine võeti kasutusele.",
-          "ru": "Электронное голосование было введено."
+          "et": "Jalanõusid ei jäeta koridori laiali.",
+          "ru": "Обувь не оставляют разбросанной в коридоре."
         },
         {
-          "et": "Seda seadust ei muudetud.",
-          "ru": "Этот закон не изменили."
+          "et": "Parlamendis peeti istungit kuni hommikuni.",
+          "ru": "В парламенте проводили заседание до утра."
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Послелоги järgi, poolt, vastu",
-      "summary": "seaduse järgi (по закону), kellegi poolt hääletama (голосовать за кого-л.), kellegi vastu olema (быть против).",
+      "title": "Политические и правовые словосочетания",
+      "summary": "seadust vastu võtma (принимать закон), eelnõu hääletusele panema (ставить законопроект на голосование), umbusaldust avaldama (выражать недоверие), eelarvet kinnitama (утверждать бюджет), poolt/vastu hääletama (голосовать за/против), erapooletuks jääma (воздержаться).",
       "examples": [
         {
-          "et": "Ma hääletasin selle ettepaneku poolt.",
-          "ru": "Я проголосовал за это предложение."
+          "et": "Ettepanek võeti vastu ja eelarve kinnitati ühehäälselt.",
+          "ru": "Предложение приняли, и бюджет утвердили единогласно."
         }
       ]
     }
@@ -191,56 +220,104 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Поставь в безличный залог (наст. вр.): Dokumente ___ digitaalselt.",
+      "prompt": "Аудирование (Vox populi): Какое утверждение из 5 в учебнике верно (jah) по мнению выступающей о квотах?",
       "options": [
-        "allkirjastatakse",
-        "allkirjastati",
-        "allkirjastab",
-        "allkirjastatud"
+        "Kvootide kehtestamine ei tooks rohkem naisi poliitikasse",
+        "Naised esindavad naiste huvisid alati paremini kui mehed",
+        "Parlamendis peab seadusega olema 50% naisi",
+        "Naised muudavad ühiskonna alati pehmemaks"
       ],
-      "answer": "allkirjastatakse"
+      "answer": "Kvootide kehtestamine ei tooks rohkem naisi poliitikasse",
+      "hint": "Официальный ключ учебника (Unit 9, ex 1): 1-ei, 2-ei, 3-ei, 4-ei, 5-jah."
     },
     {
       "id": "ex2",
       "kind": "choice",
-      "prompt": "Отрицание в прошедшем времени (безличный залог): Seda otsust ___ .",
+      "prompt": "Преобразование в безличный залог (ключ Unit 9): «Parlament pidas istungit» →",
       "options": [
-        "ei kinnitatud",
-        "ei kinnitati",
-        "ei kinnitatakse",
-        "ei kinnitanud"
+        "Istungit peeti",
+        "Istungit pidati",
+        "Istungit peetakse",
+        "Istungit peetud"
       ],
-      "answer": "ei kinnitatud"
+      "answer": "Istungit peeti",
+      "hint": "pidama → прош. безличный peeti."
     },
     {
       "id": "ex3",
-      "kind": "type",
-      "prompt": "Переведи «конституция» на эстонский:",
-      "answer": "põhiseadus"
+      "kind": "choice",
+      "prompt": "Преобразование в безличный залог: «Kohus kuulutas välja firma pankroti» →",
+      "options": [
+        "Firma pankrot kuulutati välja",
+        "Firma pankrot kuulutatakse välja",
+        "Firma pankrot kuulutas välja",
+        "Firma pankrot kuulutatud välja"
+      ],
+      "answer": "Firma pankrot kuulutati välja",
+      "hint": "kuulutama → прош. безличный kuulutati."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Выбери послелог: Põhiseaduse ___ on kõik seaduse ees võrdsed.",
+      "prompt": "Преобразование в безличный залог: «Skaudid heiskasid lipu» →",
       "options": [
-        "järgi",
-        "vastu",
-        "juurde",
-        "peale"
+        "Lipp heisati",
+        "Lipp heiskati",
+        "Lippu heisatakse",
+        "Lipp heisanud"
       ],
-      "answer": "järgi"
+      "answer": "Lipp heisati",
+      "hint": "heiskama → heisata → heisati (ключ: «lipp heisati»)."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Как сказать «голосовать на выборах»?",
+      "prompt": "Пословица (Keeletark): «Kingitud hobuse suhu ei ___.»",
       "options": [
-        "valimistel hääletama",
-        "valimistest hääletama",
-        "valimistega hääletama",
-        "valimised hääletama"
+        "vaadata",
+        "vaata",
+        "vaadatakse",
+        "vaadatud"
       ],
-      "answer": "valimistel hääletama"
+      "answer": "vaadata",
+      "hint": "Отрицание настоящего безличного: ei + vaadata."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Словосочетание (Unit 9): Как сказать «воздержаться при голосовании»?",
+      "options": [
+        "erapooletuks jääma",
+        "umbusaldust avaldama",
+        "päevakorda võtma",
+        "aru pärima"
+      ],
+      "answer": "erapooletuks jääma",
+      "hint": "erapooletu = нейтральный/беспристрастный."
+    },
+    {
+      "id": "ex7",
+      "kind": "choice",
+      "prompt": "Словосочетание (Unit 9): «Opositsioon otsustas ministrile ___ avaldada.»",
+      "options": [
+        "umbusaldust",
+        "põhiseadust",
+        "koosseisu",
+        "eelarvet"
+      ],
+      "answer": "umbusaldust",
+      "hint": "umbusaldust avaldama = выражать вотум недоверия."
+    },
+    {
+      "id": "ex8",
+      "kind": "fill_gap",
+      "prompt": "Вставь форму безличного залога: Dokumendid ___ seadustega. (kooskõlastama, наст.)",
+      "etTemplate": "Dokumendid ___ seadustega.",
+      "answer": "kooskõlastatakse",
+      "accepted": [
+        "kooskõlastatakse"
+      ],
+      "hint": "kooskõlastama → kooskõlastatakse."
     }
   ],
   "boss": {
@@ -251,46 +328,51 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Безличный залог от tegema (наст. вр.): Siin ___ head tööd.",
+        "prompt": "Босс-раунд 1: «Taanlased vallutasid Tallinna 1219. a.» → безличный залог:",
         "options": [
-          "tehakse",
-          "tehti",
-          "teeb",
-          "tehtud"
+          "Tallinn vallutati 1219. a.",
+          "Tallinn vallutatakse 1219. a.",
+          "Tallinn vallutanud 1219. a.",
+          "Tallinna vallutati 1219. a."
         ],
-        "answer": "tehakse"
+        "answer": "Tallinn vallutati 1219. a."
       },
       {
         "id": "b2",
         "kind": "choice",
-        "prompt": "Безличный залог от tegema (прош. вр.): Eile ___ tähtis otsus.",
+        "prompt": "Босс-раунд 2: «Käsi ei ___ püksitaskus.» (hoidma, отр. безл.)",
         "options": [
-          "tehti",
-          "tehakse",
-          "tegi",
-          "tehtud"
+          "hoita",
+          "hoida",
+          "hoitakse",
+          "hoitud"
         ],
-        "answer": "tehti"
+        "answer": "hoita"
       },
       {
         "id": "b3",
-        "kind": "type",
-        "prompt": "Напиши по-эстонски «гражданин»:",
-        "answer": "kodanik"
+        "kind": "choice",
+        "prompt": "Босс-раунд 3: «Ettepanek lükati ___ ja võeti vastu uus eelnõu.»",
+        "options": [
+          "tagasi",
+          "alla",
+          "ette",
+          "üle"
+        ],
+        "answer": "tagasi"
       },
       {
         "id": "b4",
-        "kind": "choice",
-        "prompt": "Что означает «sõnavabadus»?",
-        "options": [
-          "Свобода слова",
-          "Свобода передвижения",
-          "Выбор профессии",
-          "Право на отдых"
-        ],
-        "answer": "Свобода слова"
+        "kind": "fill_gap",
+        "prompt": "Босс-раунд 4: «Eelarve ___ ühehäälselt.» (kinnitama, прош. безл.)",
+        "etTemplate": "Eelarve ___ ühehäälselt.",
+        "answer": "kinnitati",
+        "accepted": [
+          "kinnitati"
+        ]
       }
-    ]
+    ],
+    "hp": 4
   },
   "vocab": [
     {
@@ -454,6 +536,51 @@
       "ru": "равный",
       "en": "equal",
       "pos": "adj"
+    },
+    {
+      "id": "tt03-v19",
+      "lesson": 3,
+      "et": "eelnõu",
+      "forms": "eelnõu · eelnõu · eelnõu",
+      "ru": "законопроект",
+      "en": "draft bill",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v20",
+      "lesson": 3,
+      "et": "umbusaldus",
+      "forms": "umbusaldus · umbusalduse · umbusaldust",
+      "ru": "недоверие (вотум)",
+      "en": "no confidence",
+      "pos": "noun"
+    },
+    {
+      "id": "tt03-v21",
+      "lesson": 3,
+      "et": "ühehäälselt",
+      "forms": "ühehäälselt",
+      "ru": "единогласно",
+      "en": "unanimously",
+      "pos": "adv"
+    },
+    {
+      "id": "tt03-v22",
+      "lesson": 3,
+      "et": "erapooletu",
+      "forms": "erapooletu · erapooletu · erapooletut",
+      "ru": "нейтральный, воздержавшийся",
+      "en": "neutral / abstaining",
+      "pos": "adj"
+    },
+    {
+      "id": "tt03-v23",
+      "lesson": 3,
+      "et": "ellu viima",
+      "forms": "ellu viima · viia · viib ellu",
+      "ru": "воплощать в жизнь",
+      "en": "to implement",
+      "pos": "verb"
     }
   ]
 }

@@ -1,34 +1,34 @@
 {
-  "version": 1,
+  "version": 2,
   "exams": [
     {
       "id": "exam-a2",
       "level": "A2",
       "title": "Экзамен уровня A2 · Элементарное владение",
-      "subtitle": "4 реальные аудиодорожки аудирования + 12 заданий по чтению, грамматике и бытовой лексике",
+      "subtitle": "Реальные экзаменационные задания A2: 4 аудиотрека (Osa 1–4) + чтение и ключи",
       "passPct": 60,
       "listeningTracks": [
         {
           "id": "a2-1",
-          "title": "Osa 1 · Короткие объявления и диалоги",
+          "title": "Osa 1 · Короткие объявления и ситуации (вопросы 1–3)",
           "path": "/audio/exams/a2_osa1.mp3",
           "duration": 110.9
         },
         {
           "id": "a2-2",
-          "title": "Osa 2 · Повседневные ситуации в городе",
+          "title": "Osa 2 · Интервью с учителем математики Heiki Mets (вопросы 4–9)",
           "path": "/audio/exams/a2_osa2.mp3",
           "duration": 118.9
         },
         {
           "id": "a2-3",
-          "title": "Osa 3 · Информация и расписание",
+          "title": "Osa 3 · Голосовое сообщение от Mari (вопросы 10–15)",
           "path": "/audio/exams/a2_osa3.mp3",
           "duration": 59.3
         },
         {
           "id": "a2-4",
-          "title": "Osa 4 · Телефонные сообщения",
+          "title": "Osa 4 · Диалог дома: где лежат вещи (вопросы 16–19)",
           "path": "/audio/exams/a2_osa4.mp3",
           "duration": 90.0
         }
@@ -36,159 +36,338 @@
       "questions": [
         {
           "id": "a2-q1",
-          "section": "Грамматика",
-          "prompt": "Ma elan ___ ja töötan kesklinnas.",
+          "trackId": "a2-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Mis kell hakkab sõitma Tallinna–Moskva rong?",
           "options": [
-            "Tallinnas",
-            "Tallinnasse",
-            "Tallinnast",
-            "Tallinnal"
+            "18.05",
+            "18.15",
+            "18.25"
           ],
-          "answer": "Tallinnas",
-          "explain": "Где? (Kus?) — внутренний падеж seesütlev (-s)."
+          "answer": "18.15",
+          "explain": "Из объявления: «Tallinna–Moskva rong väljub viiendalt perroonilt kell 18.15» (18.25 — прибытие поезда Тарту–Таллинн)."
         },
         {
           "id": "a2-q2",
-          "section": "Грамматика",
-          "prompt": "Suvel sõidame perega ___ puhkama.",
+          "trackId": "a2-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Mida Tiina õhtul teeb?",
           "options": [
-            "Saaremaale",
-            "Saaremaasse",
-            "Saaremaal",
-            "Saaremaast"
+            "Läheb restorani sööma",
+            "Teeb kodus süüa",
+            "Läheb kaubamajja"
           ],
-          "answer": "Saaremaale",
-          "explain": "Острова и названия на -maa используют внешние падежи (-le/-l/-lt)."
+          "answer": "Läheb restorani sööma",
+          "explain": "Из текста: «Tiina otsustab minna restorani sööma. Ta ei jõua täna kodus süüa valmistada.»"
         },
         {
           "id": "a2-q3",
-          "section": "Грамматика",
-          "prompt": "Eile ma ___ huvitavat filmi.",
+          "trackId": "a2-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Mida unustas Tarmo poest osta?",
           "options": [
-            "vaatasin",
-            "vaatan",
-            "vaadata",
-            "vaatama"
+            "Seepi",
+            "Hambaharja",
+            "Šampooni"
           ],
-          "answer": "vaatasin",
-          "explain": "Простое прошедшее время (lihtminevik) для 1 л. ед. ч.: -sin."
+          "answer": "Seepi",
+          "explain": "Из текста: «Saatsin Tarmo kauplusesse seepi ostma... Ta ostis mulle hoopis šampooni!»"
         },
         {
           "id": "a2-q4",
-          "section": "Грамматика",
-          "prompt": "Kahjuks ma ei ___ eile kontserdil.",
+          "trackId": "a2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Õpetaja Heiki Mets: «Heiki elas lapsena Tartus.»",
           "options": [
-            "käinud",
-            "käisin",
-            "käi",
-            "käin"
+            "Õige",
+            "Vale"
           ],
-          "answer": "käinud",
-          "explain": "Отрицание в прошедшем времени всегда: ei + -nud."
+          "answer": "Vale",
+          "explain": "Он жил в деревне Puhja рядом с Тарту («elasime perega Puhjas, see on väike maakoht Tartu lähedal»)."
         },
         {
           "id": "a2-q5",
-          "section": "Грамматика",
-          "prompt": "Ma tahan ___ uut eesti keele kursust.",
+          "trackId": "a2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Õpetaja Heiki Mets: «Heikil on kaks õde.»",
           "options": [
-            "alustada",
-            "alustama",
-            "alustan",
-            "alustas"
+            "Õige",
+            "Vale"
           ],
-          "answer": "alustada",
-          "explain": "После tahtma всегда идёт -da инфинитив."
+          "answer": "Vale",
+          "explain": "У него сестра и брат («mul on veel õde ja vend»)."
         },
         {
           "id": "a2-q6",
-          "section": "Грамматика",
-          "prompt": "Kell seitse hommikul ma pean ___ .",
+          "trackId": "a2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Õpetaja Heiki Mets: «Heiki hakkas koolis käima 5-aastaselt.»",
           "options": [
-            "tõusma",
-            "tõusta",
-            "tõusen",
-            "tõusin"
+            "Õige",
+            "Vale"
           ],
-          "answer": "tõusma",
-          "explain": "После pidama (быть должным) всегда идёт -ma инфинитив."
+          "answer": "Vale",
+          "explain": "В 5 лет он просто однажды сам пришёл с книгами в школу, но официально учиться начал позже."
         },
         {
           "id": "a2-q7",
-          "section": "Чтение",
-          "prompt": "Объявление: «Kauplus on avatud E–R 9–19, L 10–16, P suletud.» Когда магазин закрыт?",
+          "trackId": "a2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Õpetaja Heiki Mets: «Heiki vanaisa oli õpetaja.»",
           "options": [
-            "В воскресенье",
-            "В субботу",
-            "В пятницу",
-            "В понедельник"
+            "Õige",
+            "Vale"
           ],
-          "answer": "В воскресенье",
-          "explain": "P = pühapäev (воскресенье), suletud = закрыт."
+          "answer": "Õige",
+          "explain": "Дедушка работал учителем в Тырва («Ta töötas Tõrvas õpetajana»)."
         },
         {
           "id": "a2-q8",
-          "section": "Чтение",
-          "prompt": "Письмо: «Tulen sinu juurde kell pool kuus.» Во сколько придёт друг?",
+          "trackId": "a2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Õpetaja Heiki Mets: «Heiki unustas ükskord kingad koju.»",
           "options": [
-            "17:30",
-            "18:30",
-            "16:30",
-            "17:00"
+            "Õige",
+            "Vale"
           ],
-          "answer": "17:30",
-          "explain": "pool kuus = половина шестого = 5:30 / 17:30."
+          "answer": "Õige",
+          "explain": "«Ühel hommikul unustasin kingad kooli kaasa võtta. Siis pani õpetaja mind nurka seisma.»"
         },
         {
           "id": "a2-q9",
-          "section": "Лексика",
-          "prompt": "Какой вопрос задаст кассир: «Kas maksate ___ või sularahas?»",
+          "trackId": "a2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Õpetaja Heiki Mets: «Heiki õppis alguses geograafiat.»",
           "options": [
-            "kaardiga",
-            "kaardile",
-            "kaardist",
-            "kaardita"
+            "Õige",
+            "Vale"
           ],
-          "answer": "kaardiga",
-          "explain": "Чем? (Millega?) — совместный падеж kaasaütlev (-ga)."
+          "answer": "Õige",
+          "explain": "Сначала он год учил географию в университете, а затем перешёл на математику."
         },
         {
           "id": "a2-q10",
-          "section": "Лексика",
-          "prompt": "Kuidas öelda «без сахара»?",
+          "trackId": "a2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Mari juhised: Bussipeatus on ___ ees.",
           "options": [
-            "ilma suhkruta",
-            "ilma suhkruga",
-            "suhkrust",
-            "suhkrusse"
+            "uue kino",
+            "kaubamaja",
+            "rongijaama",
+            "raamatukogu"
           ],
-          "answer": "ilma suhkruta",
-          "explain": "ilma + ilmaütlev (-ta)."
+          "answer": "uue kino",
+          "explain": "«Sa ju tead, kus on uus kino. Selle ees on bussipeatus. Buss väljub kino eest.»"
         },
         {
           "id": "a2-q11",
-          "section": "Чтение",
-          "prompt": "Вывеска: «Sissepääs hoovi poolt.» Где находится вход?",
+          "trackId": "a2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Mari juhised: Bussiliini number on ___.",
           "options": [
-            "Со стороны двора",
-            "Со стороны улицы",
-            "На втором этаже",
-            "Вход закрыт"
+            "40",
+            "14",
+            "19",
+            "7"
           ],
-          "answer": "Со стороны двора",
-          "explain": "sissepääs = вход, hoov = двор, poolt = со стороны."
+          "answer": "40",
+          "explain": "«Minu juurde saab sõita number 40 bussiga.»"
         },
         {
           "id": "a2-q12",
-          "section": "Грамматика",
-          "prompt": "Mul ei ole ___ . (У меня нет времени)",
+          "trackId": "a2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Mari juhised: Buss sõidab umbes ___ minutit.",
           "options": [
-            "aega",
-            "aeg",
-            "aja",
-            "ajast"
+            "7",
+            "17",
+            "19",
+            "40"
           ],
-          "answer": "aega",
-          "explain": "При отрицании обладания (ei ole) существительное стоит в osastav (aega)."
+          "answer": "7",
+          "explain": "«Buss sõidab umbes 7 minutit. Saare peatuses tuled maha.»"
+        },
+        {
+          "id": "a2-q13",
+          "trackId": "a2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Mari juhised: Mari elab ___ majas.",
+          "options": [
+            "kollases",
+            "valges",
+            "punases",
+            "rohelises"
+          ],
+          "answer": "kollases",
+          "explain": "«Ma elan bussipeatuse taga kollases majas.»"
+        },
+        {
+          "id": "a2-q14",
+          "trackId": "a2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Mari juhised: Mari täpne aadress on ___.",
+          "options": [
+            "Jaama 19",
+            "Saare 19",
+            "Jaama 40",
+            "Kino 7"
+          ],
+          "answer": "Jaama 19",
+          "explain": "«Ütlen sulle oma täpse aadressi. See on Jaama 19.»"
+        },
+        {
+          "id": "a2-q15",
+          "trackId": "a2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Mari juhised: Pean Mari juures olema õhtul kell ___.",
+          "options": [
+            "18.00 (kuus)",
+            "17.00 (viis)",
+            "19.00 (seitse)",
+            "16.00 (neli)"
+          ],
+          "answer": "18.00 (kuus)",
+          "explain": "«Hea, kui saad tulla õhtul kell kuus.»"
+        },
+        {
+          "id": "a2-q16",
+          "trackId": "a2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Kus on šokolaad?",
+          "options": [
+            "Laua peal",
+            "Kotis",
+            "Autos",
+            "Garaažis"
+          ],
+          "answer": "Laua peal",
+          "explain": "Mees: «Ei söönud. See on ju siinsamas laua peal.»"
+        },
+        {
+          "id": "a2-q17",
+          "trackId": "a2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Kus on apelsinid?",
+          "options": [
+            "Autos",
+            "Koridoris",
+            "Diivani ees",
+            "Laua peal"
+          ],
+          "answer": "Autos",
+          "explain": "Mees: «Siis ma jätsin apelsinid autosse. Üks kott jäi maha.»"
+        },
+        {
+          "id": "a2-q18",
+          "trackId": "a2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Kust leiab mees oma mütsi?",
+          "options": [
+            "Diivani eest",
+            "Kotist",
+            "Koridorist",
+            "Autost"
+          ],
+          "answer": "Diivani eest",
+          "explain": "Mees: «Sul on õigus. Ongi diivani ees.»"
+        },
+        {
+          "id": "a2-q19",
+          "trackId": "a2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Kus on tühjad pudelid, mis tuleb ära viia?",
+          "options": [
+            "Garaažis",
+            "Koridoris",
+            "Autos",
+            "Kotis"
+          ],
+          "answer": "Garaažis",
+          "explain": "Naine: «Täna peaksid sa pudelid ka ära viima. Terve garaaž on neid täis.»"
+        },
+        {
+          "id": "a2-q20",
+          "section": "Чтение · Osa 1",
+          "prompt": "Vali sobiv vastus: «Pole ammu näinud! Kuidas läheb?»",
+          "options": [
+            "Päris hästi.",
+            "Olgu nii.",
+            "Miks mitte."
+          ],
+          "answer": "Päris hästi.",
+          "explain": "Естественный ответ на «Как дела?» — «Päris hästi» (Вполне хорошо)."
+        },
+        {
+          "id": "a2-q21",
+          "section": "Чтение · Osa 1",
+          "prompt": "Vali sobiv vastus: «Millal ma võin sulle kohvi pakkuda?»",
+          "options": [
+            "Varsti.",
+            "Hiljuti.",
+            "Ammu."
+          ],
+          "answer": "Varsti.",
+          "explain": "«Когда я могу угостить тебя кофе?» — «Varsti» (Скоро); hiljuti/ammu относятся к прошлому."
+        },
+        {
+          "id": "a2-q22",
+          "section": "Чтение · Osa 1",
+          "prompt": "Vali sobiv vastus: «Vabandust, et ma hiljaks jäin.»",
+          "options": [
+            "Pole midagi.",
+            "Pole vaja.",
+            "Pole nõus."
+          ],
+          "answer": "Pole midagi.",
+          "explain": "Вежливый ответ на извинение — «Pole midagi» (Ничего страшного)."
+        },
+        {
+          "id": "a2-q23",
+          "section": "Чтение · Osa 1",
+          "prompt": "Vali sobiv vastus: «Meie sõbral sündis eile poeg.»",
+          "options": [
+            "Rõõm kuulda!",
+            "Suur tänu!",
+            "Hea meelega!"
+          ],
+          "answer": "Rõõm kuulda!",
+          "explain": "Реакция на радостную новость — «Rõõm kuulda!» (Рад слышать!)."
+        },
+        {
+          "id": "a2-q24",
+          "section": "Чтение · Osa 1",
+          "prompt": "Vali sobiv vastus: «Kas ma võin sisse tulla?»",
+          "options": [
+            "Astu edasi!",
+            "Võta kaasa!",
+            "Mine järele!"
+          ],
+          "answer": "Astu edasi!",
+          "explain": "«Можно войти?» — «Astu edasi!» (Проходи!)."
+        },
+        {
+          "id": "a2-q25",
+          "section": "Чтение · Osa 3",
+          "prompt": "Mida tähendab silt «Lastele on keelatud»?",
+          "options": [
+            "Lubatud ainult täiskasvanutele.",
+            "Ei tohi kõvasti rääkida.",
+            "Nädalavahetusel on suletud."
+          ],
+          "answer": "Lubatud ainult täiskasvanutele.",
+          "explain": "«Детям запрещено» = «Разрешено только взрослым»."
+        },
+        {
+          "id": "a2-q26",
+          "section": "Чтение · Osa 3",
+          "prompt": "Mida tähendab silt «Jalanõude suurmüük»?",
+          "options": [
+            "Müügil lai valik kingi ja saapaid.",
+            "Parandame jalanõusid.",
+            "Tuleb minna ringiga."
+          ],
+          "answer": "Müügil lai valik kingi ja saapaid.",
+          "explain": "suurmüük = распродажа/большая продажа, jalanõud = обувь (kingad ja saapad)."
         }
       ]
     },
@@ -196,30 +375,30 @@
       "id": "exam-b1",
       "level": "B1",
       "title": "Экзамен уровня B1 · Пороговый уровень",
-      "subtitle": "4 реальные аудиодорожки аудирования + 12 заданий по падежам, управлению глаголов и чтению",
+      "subtitle": "Реальные экзаменационные задания B1 по всем 4 аудиотрекам (Osa 1–4) + грамматика и чтение",
       "passPct": 60,
       "listeningTracks": [
         {
           "id": "b1-1",
-          "title": "Osa 1 · Радионовости и объявления",
+          "title": "Osa 1 · Короткие диалоги и объявления (вопросы 1–3)",
           "path": "/audio/exams/b1_osa1.mp3",
           "duration": 140.1
         },
         {
           "id": "b1-2",
-          "title": "Osa 2 · Интервью и мнения",
+          "title": "Osa 2 · Новые паромы на Сааремаа и Хийумаа (вопросы 4–8)",
           "path": "/audio/exams/b1_osa2.mp3",
           "duration": 205.8
         },
         {
           "id": "b1-3",
-          "title": "Osa 3 · Диалог в учреждении",
+          "title": "Osa 3 · Интервью с Джоэлом из Австралии (вопросы 9–13)",
           "path": "/audio/exams/b1_osa3.mp3",
           "duration": 180.3
         },
         {
           "id": "b1-4",
-          "title": "Osa 4 · Развёрнутое сообщение",
+          "title": "Osa 4 · Интервью: Eesti Terviserajad (вопросы 14–18)",
           "path": "/audio/exams/b1_osa4.mp3",
           "duration": 192.8
         }
@@ -227,6 +406,240 @@
       "questions": [
         {
           "id": "b1-q1",
+          "trackId": "b1-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Kuidas Tõnu suvilasse sõitis?",
+          "options": [
+            "Jalgrattaga",
+            "Autoga",
+            "Bussiga"
+          ],
+          "answer": "Jalgrattaga",
+          "explain": "Машина сломалась и в ремонте, последний автобус ушёл, поэтому он приехал на велосипеде («Tulin eile õhtul jalgrattaga»)."
+        },
+        {
+          "id": "b1-q2",
+          "trackId": "b1-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Mida saab Selveri lastekaupade osakonnas täna soodsalt osta?",
+          "options": [
+            "Kaks lauamängu ühe hinnaga",
+            "Kõik puuviljad 50% odavamalt",
+            "Serviisid poole hinnaga"
+          ],
+          "answer": "Kaks lauamängu ühe hinnaga",
+          "explain": "Из объявления: «Lastekaupade osakonnas saab täna osta kaks lauamängu ühe hinnaga» (сервизы дешевле на 20%, а выбор фруктов вырос на 50%)."
+        },
+        {
+          "id": "b1-q3",
+          "trackId": "b1-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Miks mees täna korvpallitrenni ei läinud?",
+          "options": [
+            "Ta unustas jooksukingad koju",
+            "Ta jäi haigeks",
+            "Ta unustas dressid koju"
+          ],
+          "answer": "Ta unustas jooksukingad koju",
+          "explain": "Форма и вещи были с собой, но он забыл кроссовки: «Paljajalu ju korvpalli mängida ei saa.»"
+        },
+        {
+          "id": "b1-q4",
+          "trackId": "b1-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Miks sõidetakse Saaremaale ja Hiiumaale tavaliselt laevaga?",
+          "options": [
+            "Laevapilet on lennukipiletist mitu korda odavam",
+            "Lennukid saartele ei lenda",
+            "Laevaga saab kiiremini kohale"
+          ],
+          "answer": "Laevapilet on lennukipiletist mitu korda odavam",
+          "explain": "«Tavaliselt sõidetakse saartele laevaga, sest laevapilet on mitu korda odavam kui lennukipilet.»"
+        },
+        {
+          "id": "b1-q5",
+          "trackId": "b1-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Kui kaua kestab sõit Saaremaale uue laevaga?",
+          "options": [
+            "20 minutit",
+            "30 minutit",
+            "1 tund ja 5 minutit"
+          ],
+          "answer": "20 minutit",
+          "explain": "«Saaremaale sõit uue laevaga kestab kõigest 20 minutit» (на Хийумаа — 1 час 5 минут)."
+        },
+        {
+          "id": "b1-q6",
+          "trackId": "b1-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Kus uued laevad disainitakse ja ehitatakse?",
+          "options": [
+            "Norras",
+            "Eestis",
+            "Soomes"
+          ],
+          "answer": "Norras",
+          "explain": "«Laev disainitakse ja ehitatakse Norras.»"
+        },
+        {
+          "id": "b1-q7",
+          "trackId": "b1-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Kui palju sõiduautosid mahub uuele laevale?",
+          "options": [
+            "166 autot",
+            "46 autot",
+            "80 autot"
+          ],
+          "answer": "166 autot",
+          "explain": "«Sõiduautosid mahub laevale 166. Seega võtab uus laev peale kaks korda rohkem autosid kui vanad laevad.»"
+        },
+        {
+          "id": "b1-q8",
+          "trackId": "b1-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Kui vana on praegu kõige vanem liinil sõitev laev?",
+          "options": [
+            "Üle 40 aasta",
+            "Umbes 10 aastat",
+            "Umbes 20 aastat"
+          ],
+          "answer": "Üle 40 aasta",
+          "explain": "«Kõige vanemal laeval on vanust üle 40 aasta.»"
+        },
+        {
+          "id": "b1-q9",
+          "trackId": "b1-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Kellelt Joel eesti keelt õppis?",
+          "options": [
+            "Oma emalt",
+            "Oma isalt",
+            "Ülikoolis kursustel"
+          ],
+          "answer": "Oma emalt",
+          "explain": "«Minu ema õpetas mind. Rääkisime kodus emaga omavahel eesti keeles.»"
+        },
+        {
+          "id": "b1-q10",
+          "trackId": "b1-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Mis keel oli Joeli pere kodune keel?",
+          "options": [
+            "Inglise keel",
+            "Eesti keel",
+            "Saksa keel"
+          ],
+          "answer": "Inglise keel",
+          "explain": "«Kuna minu isa on austraallane, siis koduseks keeleks on mul inglise keel.»"
+        },
+        {
+          "id": "b1-q11",
+          "trackId": "b1-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Miks tekkis Joelil soov oma silmaga Eestit näha?",
+          "options": [
+            "Vanaema rääkis Eestist ja oma noorusest väga põnevalt",
+            "Ta sai tööpakkumise Tallinnast",
+            "Sõbrad kutsusid teda suveks külla"
+          ],
+          "answer": "Vanaema rääkis Eestist ja oma noorusest väga põnevalt",
+          "explain": "Бабушка родилась и училась в Эстонии и так увлекательно рассказывала о ней, что он захотел увидеть страну своими глазами."
+        },
+        {
+          "id": "b1-q12",
+          "trackId": "b1-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Kellena Joel Austraalias töötas?",
+          "options": [
+            "Ajakirjanikuna",
+            "Õpetajana",
+            "Arhitektina"
+          ],
+          "answer": "Ajakirjanikuna",
+          "explain": "«Töötasin ajakirjanikuna. Elasin väikeses majas mere ääres.»"
+        },
+        {
+          "id": "b1-q13",
+          "trackId": "b1-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Miks otsustas Joel Austraaliast ära kolida?",
+          "options": [
+            "Elu tundus liiga ühesugune ja igav",
+            "Ta kaotas töö",
+            "Kliima oli liiga külm"
+          ],
+          "answer": "Elu tundus liiga ühesugune ja igav",
+          "explain": "«Kõik päevad olid ühesugused. Tundsin, et ei jõua enam sellist igavat elu elada.»"
+        },
+        {
+          "id": "b1-q14",
+          "trackId": "b1-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Millal alustati uute terviseradade ehitamisega?",
+          "options": [
+            "Kaks aastat tagasi",
+            "Kümme aastat tagasi",
+            "Sel suvel"
+          ],
+          "answer": "Kaks aastat tagasi",
+          "explain": "«Terviseradade ehitamisega alustasime kaks aastat tagasi.»"
+        },
+        {
+          "id": "b1-q15",
+          "trackId": "b1-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Kui palju raha on terviseradade ehitamiseks juba kulutatud?",
+          "options": [
+            "Üle 16 miljoni krooni",
+            "Umbes 4 miljonit krooni",
+            "Täpselt 12 miljonit krooni"
+          ],
+          "answer": "Üle 16 miljoni krooni",
+          "explain": "«Tänaseks oleme kulutanud juba rohkem kui 16 miljonit krooni.»"
+        },
+        {
+          "id": "b1-q16",
+          "trackId": "b1-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Mitu terviserada sai valmis juba eelmiseks talveks?",
+          "options": [
+            "Neli",
+            "Kaks",
+            "Kaksteist"
+          ],
+          "answer": "Neli",
+          "explain": "«Juba eelmiseks talveks saime valmis neli terviserada» (Pirita, Nõmme, Tartu, Jõulumäe)."
+        },
+        {
+          "id": "b1-q17",
+          "trackId": "b1-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Kuidas inimesed uusi terviseradu kasutavad?",
+          "options": [
+            "Rahvast on väga palju, eriti nädalavahetustel",
+            "Kasutajaid on vähe",
+            "Radu kasutatakse ainult talvel"
+          ],
+          "answer": "Rahvast on väga palju, eriti nädalavahetustel",
+          "explain": "«Kasutajate puuduse all ei kannata — pigem vastupidi, rahvast käib palju, eriti nädalalõppudel.»"
+        },
+        {
+          "id": "b1-q18",
+          "trackId": "b1-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Mida saab terviseradadel teha?",
+          "options": [
+            "Talvel suusatada, suvel joosta või jalutada",
+            "Ainult jalgrattaga sõita",
+            "Ainult talvel uisutada"
+          ],
+          "answer": "Talvel suusatada, suvel joosta või jalutada",
+          "explain": "«Nendel radadel saab talvel suusatada, suvel jooksmas käia või lihtsalt jalutada.»"
+        },
+        {
+          "id": "b1-q19",
           "section": "Грамматика",
           "prompt": "Eestis ___ uued seadused vastu Riigikogus.",
           "options": [
@@ -239,33 +652,7 @@
           "explain": "Безличный залог настоящего времени: vastu võtma → võetakse vastu."
         },
         {
-          "id": "b1-q2",
-          "section": "Грамматика",
-          "prompt": "Kui mul ___ rohkem aega, õpiksin ka soome keelt.",
-          "options": [
-            "oleks",
-            "on",
-            "oli",
-            "olevat"
-          ],
-          "answer": "oleks",
-          "explain": "Условное наклонение (tingiv kõneviis) в придаточном условия."
-        },
-        {
-          "id": "b1-q3",
-          "section": "Грамматика",
-          "prompt": "Ma olen juba mitu korda Tartus ___ .",
-          "options": [
-            "käinud",
-            "käisin",
-            "käin",
-            "käies"
-          ],
-          "answer": "käinud",
-          "explain": "Полное прошедшее время (täisminevik): olen + -nud."
-        },
-        {
-          "id": "b1-q4",
+          "id": "b1-q20",
           "section": "Управление",
           "prompt": "Kas see korter vastab teie ___ ?",
           "options": [
@@ -278,72 +665,7 @@
           "explain": "vastama millele? — соответствовать чему-л. (аллатив)."
         },
         {
-          "id": "b1-q5",
-          "section": "Управление",
-          "prompt": "Me jäime reisiga väga ___ .",
-          "options": [
-            "rahule",
-            "rahul",
-            "rahust",
-            "rahusse"
-          ],
-          "answer": "rahule",
-          "explain": "jääma rahule (остаться довольным), olema rahul (быть довольным)."
-        },
-        {
-          "id": "b1-q6",
-          "section": "Грамматика",
-          "prompt": "Enne lepingu ___ kontrolli kõik tingimused üle.",
-          "options": [
-            "allkirjastamist",
-            "allkirjastamine",
-            "allkirjastada",
-            "allkirjastades"
-          ],
-          "answer": "allkirjastamist",
-          "explain": "enne + отглагольное существительное в osastav (-mist)."
-        },
-        {
-          "id": "b1-q7",
-          "section": "Чтение",
-          "prompt": "Текст: «Koolitus toimub veebis ning osalejatele väljastatakse digitaalne tunnistus.» Что получат участники?",
-          "options": [
-            "Цифровой сертификат",
-            "Бумажный учебник",
-            "Скидку на проезд",
-            "Направление к врачу"
-          ],
-          "answer": "Цифровой сертификат",
-          "explain": "tunnistus = сертификат/свидетельство, väljastama = выдавать."
-        },
-        {
-          "id": "b1-q8",
-          "section": "Грамматика",
-          "prompt": "Seda raamatut ___ eesti keelde eelmisel aastal.",
-          "options": [
-            "tõlgiti",
-            "tõlgitakse",
-            "tõlkis",
-            "tõlkinud"
-          ],
-          "answer": "tõlgiti",
-          "explain": "Безличный залог прошедшего времени (eelmisel aastal): tõlgiti."
-        },
-        {
-          "id": "b1-q9",
-          "section": "Лексика",
-          "prompt": "Выбери синоним к «kaugtöö»:",
-          "options": [
-            "töö kodukontorist",
-            "öövahetus",
-            "osaline tööaeg",
-            "praktika"
-          ],
-          "answer": "töö kodukontorist",
-          "explain": "kaugtöö = удалённая работа."
-        },
-        {
-          "id": "b1-q10",
+          "id": "b1-q21",
           "section": "Грамматика",
           "prompt": "Halvast ilmast ___ läksime matkale.",
           "options": [
@@ -354,32 +676,6 @@
           ],
           "answer": "hoolimata",
           "explain": "hoolimata + -st = несмотря на."
-        },
-        {
-          "id": "b1-q11",
-          "section": "Чтение",
-          "prompt": "Объявление: «Remonditööde tõttu on veevarustus katkestatud kell 10–14.» Что произойдёт с 10 до 14?",
-          "options": [
-            "Отключат воду из-за ремонта",
-            "Отключат электричество",
-            "Закроют дорогу",
-            "Будет бесплатный вход"
-          ],
-          "answer": "Отключат воду из-за ремонта",
-          "explain": "veevarustus = водоснабжение, katkestatud = прервано, tõttu = из-за."
-        },
-        {
-          "id": "b1-q12",
-          "section": "Грамматика",
-          "prompt": "Muusikat ___ läheb töö kiiremini.",
-          "options": [
-            "kuulates",
-            "kuulanud",
-            "kuulatud",
-            "kuulama"
-          ],
-          "answer": "kuulates",
-          "explain": "Деепричастие на -des/-tes: kuulata → kuulates (слушая)."
         }
       ]
     },
@@ -387,30 +683,30 @@
       "id": "exam-b2",
       "level": "B2",
       "title": "Экзамен уровня B2 · Свободное владение",
-      "subtitle": "4 реальные аудиодорожки аудирования + 12 заданий по стилю, косвенному наклонению и фразеологии",
+      "subtitle": "Реальные экзаменационные задания B2: 4 аудиотрека (Osa 1–4) + официальные ключи из бланка",
       "passPct": 60,
       "listeningTracks": [
         {
           "id": "b2-1",
-          "title": "Osa 1 · Аналитический репортаж",
+          "title": "Osa 1 · 5 коротких фрагментов интервью и новостей (вопросы 1–5)",
           "path": "/audio/exams/b2_osa1.mp3",
           "duration": 244.2
         },
         {
           "id": "b2-2",
-          "title": "Osa 2 · Дискуссия экспертов",
+          "title": "Osa 2 · Интервью «Naised poliitikas — Siiri Oviir» (вопросы 6–10)",
           "path": "/audio/exams/b2_osa2.mp3",
           "duration": 214.0
         },
         {
           "id": "b2-3",
-          "title": "Osa 3 · Интервью в прямом эфире",
+          "title": "Osa 3 · Монолог «Kass — tuntud ja tundmatu» (вопросы 11–16)",
           "path": "/audio/exams/b2_osa3.mp3",
           "duration": 219.1
         },
         {
           "id": "b2-4",
-          "title": "Osa 4 · Тематический доклад",
+          "title": "Osa 4 · Радиопередача «Matkad kodus ja võõrsil» (вопросы 17–22)",
           "path": "/audio/exams/b2_osa4.mp3",
           "duration": 292.9
         }
@@ -418,6 +714,290 @@
       "questions": [
         {
           "id": "b2-q1",
+          "trackId": "b2-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Lõik intervjuust vallavanemaga. Mis tunde tekitab temas lasteaia sulgemine?",
+          "options": [
+            "Ta on rahul.",
+            "Ta on üllatunud.",
+            "Ta on pahane."
+          ],
+          "answer": "Ta on pahane.",
+          "explain": "Ключ экзамена: C. Староста недоволен инспектором tervisekaitse, с которым у учреждений постоянные проблемы."
+        },
+        {
+          "id": "b2-q2",
+          "trackId": "b2-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Lõik uudistesaatest. Kes räägib prügiveo hinnast?",
+          "options": [
+            "Prügiveofirma töötaja.",
+            "Linnavalitsuse ametnik.",
+            "Majaomanike esindaja."
+          ],
+          "answer": "Linnavalitsuse ametnik.",
+          "explain": "Ключ экзамена: B — чиновник городской управы."
+        },
+        {
+          "id": "b2-q3",
+          "trackId": "b2-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Lõik auhindade jagamise tseremooniast. Mida võistlusel hinnati?",
+          "options": [
+            "Eramajade aiakujundust.",
+            "Puude-põõsaste pügamist.",
+            "Kortermajade ümbrust."
+          ],
+          "answer": "Kortermajade ümbrust.",
+          "explain": "Оценивалось благоустройство территории вокруг многоквартирных домов (kortermajade ümbrus)."
+        },
+        {
+          "id": "b2-q4",
+          "trackId": "b2-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Katkend koolidirektori kõnest. Kellelt küsiti arvamust kooli kohta?",
+          "options": [
+            "Lapsevanematelt.",
+            "Kooliõpilastelt.",
+            "Pedagoogidelt."
+          ],
+          "answer": "Lapsevanematelt.",
+          "explain": "Ключ экзамена: A. «Enamik küsitletutest olid oma lapse kooli ja pedagoogidega rahul.»"
+        },
+        {
+          "id": "b2-q5",
+          "trackId": "b2-1",
+          "section": "Аудирование · Osa 1",
+          "prompt": "Lõik arutelust uue terviseraja teemal. Mida mees teeb?",
+          "options": [
+            "Teatab raja avamisest.",
+            "Kritiseerib raja ehitajaid.",
+            "Soovitab rada kõigile."
+          ],
+          "answer": "Kritiseerib raja ehitajaid.",
+          "explain": "Ключ экзамена: B. «Mul on planeerijatele ja ehitajatele siiski mõningad etteheited — plaan panna asfalt oli halb mõte.»"
+        },
+        {
+          "id": "b2-q6",
+          "trackId": "b2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Naised poliitikas: Mida Siiri Oviir pühapäeviti teeb?",
+          "options": [
+            "Lõpetab mõne poolelioleva töö.",
+            "Püüab peamiselt puhata.",
+            "Paneb oma mõtteid paberile."
+          ],
+          "answer": "Püüab peamiselt puhata.",
+          "explain": "По воскресеньям она старается прежде всего отдыхать."
+        },
+        {
+          "id": "b2-q7",
+          "trackId": "b2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Kuidas Siiri mehi ja naisi poliitikas võrdleb?",
+          "options": [
+            "Naistele andestatakse eksimused kergemini.",
+            "Meeste vigadesse suhtutakse mõistvamalt.",
+            "Mehed on võrreldes naistega tublimad."
+          ],
+          "answer": "Meeste vigadesse suhtutakse mõistvamalt.",
+          "explain": "Ключ экзамена: B — к ошибкам мужчин относятся с большим пониманием."
+        },
+        {
+          "id": "b2-q8",
+          "trackId": "b2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Milliseid eesmärke Siiri endale seab?",
+          "options": [
+            "Liikuda järjekindlalt valitud teel.",
+            "Teha kõik tööd õigeks ajaks valmis.",
+            "Muutuda palju enesekindlamaks."
+          ],
+          "answer": "Liikuda järjekindlalt valitud teel.",
+          "explain": "Ключ экзамена: A — последовательно двигаться по выбранному пути."
+        },
+        {
+          "id": "b2-q9",
+          "trackId": "b2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Milline on Siiri enesekindluse retsept?",
+          "options": [
+            "Ta püüab stressist kiiresti vabaneda.",
+            "Ta püstitab väga kõrged eesmärgid.",
+            "Ta arvestab alati oma võimetega."
+          ],
+          "answer": "Ta arvestab alati oma võimetega.",
+          "explain": "Ключ экзамена: C. «Sa pead teadma, mida sa suudad. Ära võta omale kõrgemaid sihte.»"
+        },
+        {
+          "id": "b2-q10",
+          "trackId": "b2-2",
+          "section": "Аудирование · Osa 2",
+          "prompt": "Mida räägib Siiri Oviir enda karjäärist?",
+          "options": [
+            "Ta tegeles poliitikaga juba nooruses.",
+            "Ta on alati soovinud saada ministriks.",
+            "Ta kujunes poliitikuks oma tööd tehes."
+          ],
+          "answer": "Ta kujunes poliitikuks oma tööd tehes.",
+          "explain": "«Ma ei ole kunagi võtnud eesmärgiks saada poliitikuks ega unistanud saada ministriks» — она пришла к этому через работу."
+        },
+        {
+          "id": "b2-q11",
+          "trackId": "b2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Kass: Pole selge, kas kass oli algul inimesele kasulik loom või ___.",
+          "options": [
+            "lemmikloom",
+            "jahiloom",
+            "tööloom",
+            "karjaloom"
+          ],
+          "answer": "lemmikloom",
+          "explain": "Ключ экзамена (11): lemmik / lemmikloom (домашний питомец)."
+        },
+        {
+          "id": "b2-q12",
+          "trackId": "b2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Kass: Arvatakse, et koos inimesega maetud kass oli kindlasti ___.",
+          "options": [
+            "kodustatud kass",
+            "metskass",
+            "jahikass",
+            "püha loom"
+          ],
+          "answer": "kodustatud kass",
+          "explain": "Ключ экзамена (13): kodukass / kodustatud kass."
+        },
+        {
+          "id": "b2-q13",
+          "trackId": "b2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Kass: Esimesed teadaolevad kodukassid elasid Eestis ___ aastat tagasi.",
+          "options": [
+            "1500",
+            "500",
+            "5000",
+            "2500"
+          ],
+          "answer": "1500",
+          "explain": "Ключ экзамена (15): 1500 / tuhat viissada aastat tagasi."
+        },
+        {
+          "id": "b2-q14",
+          "trackId": "b2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Kass: Egiptuses hakati kodukasse pidama umbes ___ aastat tagasi.",
+          "options": [
+            "5000",
+            "1500",
+            "3000",
+            "8000"
+          ],
+          "answer": "5000",
+          "explain": "Ключ экзамена (16): 5000 / viis tuhat aastat tagasi."
+        },
+        {
+          "id": "b2-q15",
+          "trackId": "b2-3",
+          "section": "Аудирование · Osa 3",
+          "prompt": "Kass: Kodukassi esivanem Liibüa kass on hallide vöötidega ja ___ värvi karvaga.",
+          "options": [
+            "kollakat",
+            "valget",
+            "musta",
+            "punakat"
+          ],
+          "answer": "kollakat",
+          "explain": "Ключ экзамена (20): kollast / kollakat. «Ta on hallide vöötidega ja kollakat värvi kass.»"
+        },
+        {
+          "id": "b2-q16",
+          "trackId": "b2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Matkajad: «Naine usaldas ühel mägimatkal teeviitasid ja kõndis seetõttu vales suunas.»",
+          "options": [
+            "Õige",
+            "Vale"
+          ],
+          "answer": "Õige",
+          "explain": "В Румынии указатели показывали вверх, а наверху выяснилось, что надо было идти вниз."
+        },
+        {
+          "id": "b2-q17",
+          "trackId": "b2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Matkajad: «Mees eksis Itaalia-matkal mägedes ära, kuid teised leidsid ta kiiresti üles.»",
+          "options": [
+            "Õige",
+            "Vale"
+          ],
+          "answer": "Vale",
+          "explain": "Ключ экзамена (23): B (Vale)."
+        },
+        {
+          "id": "b2-q18",
+          "trackId": "b2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Matkajad: «Naine on jõudnud suurema osa Eestimaa paikadest läbi rännata.»",
+          "options": [
+            "Õige",
+            "Vale"
+          ],
+          "answer": "Vale",
+          "explain": "Ключ экзамена (25): B (Vale)."
+        },
+        {
+          "id": "b2-q19",
+          "trackId": "b2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Matkajad: «Naine tahtis matkama hakata seetõttu, et oli tüdinenud tavalistest reisidest.»",
+          "options": [
+            "Õige",
+            "Vale"
+          ],
+          "answer": "Õige",
+          "explain": "Ключ экзамена (28): A (Õige)."
+        },
+        {
+          "id": "b2-q20",
+          "trackId": "b2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Matkajad: «Mehe sõnul oli klubi liikmetel ükskõik, kas neil on matkakogemusi.»",
+          "options": [
+            "Õige",
+            "Vale"
+          ],
+          "answer": "Vale",
+          "explain": "Ключ экзамена (30): B (Vale). В клубе сразу спросили: «Oled sa üldse jala käinud või oled sa ainult unistaja?»"
+        },
+        {
+          "id": "b2-q21",
+          "trackId": "b2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Matkajad: «Mees võttis oma esimesele välismaa-matkale kaasa liiga suure seljakoti.»",
+          "options": [
+            "Õige",
+            "Vale"
+          ],
+          "answer": "Vale",
+          "explain": "Ключ экзамена (31): B (Vale). Наоборот, его 60-литровый рюкзак показался остальным маленьким."
+        },
+        {
+          "id": "b2-q22",
+          "trackId": "b2-4",
+          "section": "Аудирование · Osa 4",
+          "prompt": "Matkajad: «Naise sõnul esitasid matkaklubi liikmed neile varustuse osas nõudmisi.»",
+          "options": [
+            "Õige",
+            "Vale"
+          ],
+          "answer": "Vale",
+          "explain": "Ключ экзамена (32): B (Vale). «Ega keegi ei ütle, et sul peab olema niisugune seljakott... öeldi, et igasuguse asjaga saab hakkama.»"
+        },
+        {
+          "id": "b2-q23",
           "section": "Грамматика",
           "prompt": "Косвенное наклонение (чужие слова): Kuuldavasti ___ uus rongiliin juba sügisel.",
           "options": [
@@ -430,9 +1010,9 @@
           "explain": "Безличное косвенное наклонение: avama → avatavat (якобы откроют)."
         },
         {
-          "id": "b2-q2",
+          "id": "b2-q24",
           "section": "Синтаксис",
-          "prompt": "Выбери точную связку: Ta ei vastanud kirjale ___ helistanud tagasi.",
+          "prompt": "Ta ei vastanud kirjale ___ helistanud tagasi.",
           "options": [
             "ega",
             "ja ei",
@@ -441,135 +1021,6 @@
           ],
           "answer": "ega",
           "explain": "Союз ega соединяет однородные отрицательные сказуемые без повторного ei."
-        },
-        {
-          "id": "b2-q3",
-          "section": "Фразеология",
-          "prompt": "Mida tähendab «arvesse võtma»?",
-          "options": [
-            "Принимать во внимание",
-            "Выписывать счёт",
-            "Брать в долг",
-            "Отменять заказ"
-          ],
-          "answer": "Принимать во внимание",
-          "explain": "Устойчивый выразительный глагол деловой речи."
-        },
-        {
-          "id": "b2-q4",
-          "section": "Грамматика",
-          "prompt": "Страдательное причастие настоящего времени («подлежащий обсуждению вопрос»): ___ küsimus.",
-          "options": [
-            "arutatav",
-            "arutanud",
-            "arutades",
-            "arutav"
-          ],
-          "answer": "arutatav",
-          "explain": "Причастие на -tav/-dav обозначает пассивное действие в настоящем/будущем."
-        },
-        {
-          "id": "b2-q5",
-          "section": "Управление",
-          "prompt": "Komisjon pööras tähelepanu ohutuse ___ .",
-          "options": [
-            "tagamisele",
-            "tagamisest",
-            "tagamisega",
-            "tagamise"
-          ],
-          "answer": "tagamisele",
-          "explain": "tähelepanu pöörama millele? — обращать внимание на что-л. (-le)."
-        },
-        {
-          "id": "b2-q6",
-          "section": "Чтение",
-          "prompt": "Цитата: «Ehkki projekt tundus algul kulukas, tasus investeering end kahe aastaga ära.» Каков итог проекта?",
-          "options": [
-            "Инвестиция окупилась за два года",
-            "Проект закрыли из-за нехватки денег",
-            "Проект ещё не начался",
-            "Затраты выросли вдвое"
-          ],
-          "answer": "Инвестиция окупилась за два года",
-          "explain": "ehkki = хотя, kulukas = затратный, end ära tasuma = окупаться."
-        },
-        {
-          "id": "b2-q7",
-          "section": "Фразеология",
-          "prompt": "Выбери фразовый глагол («справляться с нагрузкой»): Ta tuleb suure koormusega hästi ___ .",
-          "options": [
-            "toime",
-            "läbi",
-            "välja",
-            "kokku"
-          ],
-          "answer": "toime",
-          "explain": "toime tulema millega = справляться с чем-либо."
-        },
-        {
-          "id": "b2-q8",
-          "section": "Грамматика",
-          "prompt": "Падеж состояния (olev -na): Ta töötab meie ettevõttes ___ .",
-          "options": [
-            "arendajana",
-            "arendajaks",
-            "arendajal",
-            "arendajast"
-          ],
-          "answer": "arendajana",
-          "explain": "töötama kellena? — работать кем / в качестве кого (-na)."
-        },
-        {
-          "id": "b2-q9",
-          "section": "Синтаксис",
-          "prompt": "Дополни сложное предложение: ___ eksperdid prognoosisid langust, kasvas majandus 2%.",
-          "options": [
-            "Kuigi",
-            "Kuna",
-            "Selleks et",
-            "Niipea kui"
-          ],
-          "answer": "Kuigi",
-          "explain": "Противопоставление: kuigi = хотя."
-        },
-        {
-          "id": "b2-q10",
-          "section": "Лексика",
-          "prompt": "Что означает «järjekindel»?",
-          "options": [
-            "Последовательный, настойчивый",
-            "Случайный",
-            "Кратковременный",
-            "Поверхностный"
-          ],
-          "answer": "Последовательный, настойчивый"
-        },
-        {
-          "id": "b2-q11",
-          "section": "Чтение",
-          "prompt": "Фрагмент: «Avalik arutelu tõi esile mitu seni tähelepanuta jäänud kitsaskohta.» Что выявило обсуждение?",
-          "options": [
-            "Несколько ранее не замеченных слабых мест",
-            "Полное согласие всех сторон",
-            "Необходимость перенести сроки на год",
-            "Ошибку в переводе документа"
-          ],
-          "answer": "Несколько ранее не замеченных слабых мест",
-          "explain": "esile tooma = выявлять, kitsaskoht = узкое/слабое место."
-        },
-        {
-          "id": "b2-q12",
-          "section": "Грамматика",
-          "prompt": "Предпрошедшее время (enneminevik): Kui ma kohale jõudsin, ___ koosolek juba alanud.",
-          "options": [
-            "oli",
-            "on",
-            "oleks",
-            "olevat"
-          ],
-          "answer": "oli",
-          "explain": "enneminevik = oli + -nud (действие завершилось до другого события в прошлом)."
         }
       ]
     }

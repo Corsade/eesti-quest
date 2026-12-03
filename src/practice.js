@@ -242,10 +242,19 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
           </div>
           <h2 class="practice-prompt">${esc(item.prompt)}</h2>
           ${bodyHtml}
-          ${!isBoss && item.hint && !solved ? `
+          ${!isBoss && !solved ? `
             <div class="hint-area">
-              <button type="button" class="btn-link" data-act="hint">${showHint ? 'Скрыть подсказку' : 'Показать подсказку'}</button>
-              ${showHint ? `<p class="hint-text">${esc(item.hint)}</p>` : ''}
+              ${item.hint ? `<button type="button" class="btn-link" data-act="hint">${showHint ? 'Скрыть подсказку' : 'Показать подсказку'}</button>` : ''}
+              ${showHint && item.hint ? `<p class="hint-text">${esc(item.hint)}</p>` : ''}
+              <details style="margin-top:8px;background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:8px;font-size:0.84rem">
+                <summary style="cursor:pointer;font-weight:600">📊 Грамматическая шпаргалка (падежи · глаголы · -ma/-da)</summary>
+                <div style="margin-top:8px;display:grid;gap:6px">
+                  <div><strong>Местные падежи:</strong> куда? <code>-sse</code> (внутрь) / <code>-le</code> (на) · где? <code>-s</code> / <code>-l</code> · откуда? <code>-st</code> / <code>-lt</code></div>
+                  <div><strong>Прочие падежи:</strong> <code>-ks</code> (кем/чем стать), <code>-ni</code> (до), <code>-na</code> (в качестве), <code>-ta</code> (без), <code>-ga</code> (с/чем)</div>
+                  <div><strong>Глагол:</strong> наст. <code>-n/-d/-b/-me/-te/-vad</code> (отр. <code>ei + основа</code>) · прош. <code>-sin/-sid/-s</code> (отр. <code>ei + -nud</code>)</div>
+                  <div><strong>Инфинитивы:</strong> <code>-ma</code> (движение/начало/долг: <em>pidama, hakkama, minema</em>) · <code>-da</code> (желание/умение: <em>tahtma, saama, oskama, võima</em>)</div>
+                </div>
+              </details>
             </div>
           ` : ''}
           ${feedback ? `<div class="feedback ${feedback.ok ? 'is-ok' : 'is-bad'}">${esc(feedback.text)}</div>` : ''}

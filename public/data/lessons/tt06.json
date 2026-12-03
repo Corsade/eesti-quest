@@ -4,7 +4,7 @@
   "sourceBook": "course-b2",
   "lessonNumber": 6,
   "title": "Keha ja vaim",
-  "subtitle": "Акт VI · Глава VI (B1/B2): здоровье, выгорание, сон, привычки и повелительное наклонение",
+  "subtitle": "Акт VI · Глава VI (B1/B2): санаторий и восстановление, фразеологизмы с частями тела и повелительное наклонение (Käsud, palved, keelud)",
   "location": "Таллин · Спортивный клуб и клиника в центре",
   "season": null,
   "assets": {
@@ -63,83 +63,108 @@
     }
   },
   "audio": {
-    "track": "",
-    "duration": 0
+    "track": "/audio/lessons/tt_track_13.mp3",
+    "duration": 200.9,
+    "title": "Радиопередача «Nipernaadid»: Санаторий Тойла, соляная камера и здоровье"
   },
   "scenes": [
     {
       "id": "d1",
-      "title": "Läbipõlemise ennetamine · Профилактика выгорания",
-      "setting": "Разговор с Mare о балансе работы и отдыха, качестве сна и отказе от вредных привычек.",
+      "title": "Toila sanatoorium ja soolakamber · Отдых и здоровье",
+      "setting": "Оздоровительный центр у моря. Mare и Kati обсуждают радиорепортаж о процедурах в санатории Тойла.",
       "background": "/assets/bg/tallinn_clinic_pharmacy.png",
       "lines": [
         {
-          "id": "tt06-d1-01",
-          "speaker": "mare",
-          "emotion": "serious",
-          "et": "Kuula oma keha! Kui uni on katkendlik ja keskendumine kaob, on see selge märk ülekoormusest.",
-          "ru": "Слушай своё тело! Если сон прерывистый и концентрация пропадает, это явный признак перегрузки.",
-          "grammarNote": "kuula! — повелительное наклонение 2 л. ед. ч. (основа настоящего времени без -b).",
-          "glossary": {},
-          "track": "/audio/tts/tt06/tt06-d1-01.mp3",
-          "start": 0.0,
-          "end": 7.21
-        },
-        {
-          "id": "tt06-d1-02",
-          "speaker": "player",
-          "emotion": "neutral",
-          "et": "Olen märganud, et hilisõhtune ekraaniaeg ja kofeiin rikuvad mu unekvaliteedi täiesti ära.",
-          "ru": "Я заметил, что экранное время поздно вечером и кофеин полностью портят качество моего сна.",
-          "grammarNote": "ära rikkuma — испортить (составной глагол).",
-          "glossary": {},
-          "track": "/audio/tts/tt06/tt06-d1-02.mp3",
-          "start": 0.0,
-          "end": 6.01
-        },
-        {
-          "id": "tt06-d1-03",
+          "id": "tt06-bk-d1-01",
           "speaker": "mare",
           "emotion": "happy",
-          "et": "Tee endale lihtne reegel: pane telefon tund enne magamaminekut käest ja mine värske õhu kätte jalutama.",
-          "ru": "Сделай себе простое правило: отложи телефон за час до сна и выйди прогуляться на свежий воздух.",
-          "grammarNote": "tee! / pane! / mine! — цепочка советов в повелительном наклонении.",
+          "et": "Kuulasin saadet Toila sanatooriumist: seal pakutakse massaaži kaheteistkümnes eri kabinetis!",
+          "ru": "Я слушала передачу о санатории Тойла: там предлагают массаж в двенадцати разных кабинетах!",
+          "grammarNote": "kaheteistkümnes kabinetis — seesütlev (-s) от 12 кабинетов.",
           "glossary": {},
-          "track": "/audio/tts/tt06/tt06-d1-03.mp3",
+          "track": "/audio/tts/tt06/tt06-bk-d1-01.mp3",
           "start": 0.0,
-          "end": 6.61
+          "end": 6.69
+        },
+        {
+          "id": "tt06-bk-d1-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Ja unepuuduse all kannatajad saavad elektrilist uneravi, soolakambris aga ravitakse hingamisteede haigusi.",
+          "ru": "А страдающие от бессонницы получают электросон, а в соляной камере лечат болезни дыхательных путей.",
+          "grammarNote": "unepuudus (бессонница), hingamisteede haigused (болезни дыхательных путей).",
+          "glossary": {},
+          "track": "/audio/tts/tt06/tt06-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.92
+        },
+        {
+          "id": "tt06-bk-d1-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Kui kaua soolakambri protseduur kestab? Ja millest selle seinad koosnevad?",
+          "ru": "Сколько длится процедура в соляной камере? И из чего состоят её стены?",
+          "grammarNote": "koosnema millest? (состоять из чего-либо).",
+          "glossary": {},
+          "track": "/audio/tts/tt06/tt06-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 5.77
+        },
+        {
+          "id": "tt06-bk-d1-04",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Protseduur kestab pool tundi, seinad koosnevad soolaplokkidest ja idee on tulnud soolakaevandusest. Lõõgastuge ja maandage stressi!",
+          "ru": "Процедура длится полчаса, стены состоят из соляных блоков, а идея пришла из соляной шахты. Расслабьтесь и снимите стресс!",
+          "grammarNote": "lõõgastuge, maandage — повелительное наклонение мн. ч. (-ge).",
+          "glossary": {},
+          "track": "/audio/tts/tt06/tt06-bk-d1-04.mp3",
+          "start": 0.0,
+          "end": 8.93
         }
       ]
     },
     {
       "id": "d2",
-      "title": "Tervislikud harjumused · Полезные привычки",
-      "setting": "Jüri делится опытом, как удерживать энергию в тёмную эстонскую зиму.",
+      "title": "Käsud ja kehakeele väljendid · Повелительное наклонение и идиомы",
+      "setting": "В кафе Martin тестирует тебя на знание повелительного наклонения и эстонских идиом с частями тела.",
       "background": "/assets/bg/tallinn_clinic_pharmacy.png",
       "lines": [
         {
-          "id": "tt06-d2-01",
-          "speaker": "juri",
-          "emotion": "neutral",
-          "et": "Ärge unustage talvel D-vitamiini võtta ja korrapäraselt liikuda — see hoiab vaimu erksana.",
-          "ru": "Не забывайте зимой принимать витамин D и регулярно двигаться — это держит ум бодрым.",
-          "grammarNote": "ärge unustage! — отрицательный императив мн. ч. / вежливое «вы».",
+          "id": "tt06-bk-d2-01",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Head põrumist eksamil! Ma hoian sulle pöialt — ära lase nina norgu, igast olukorrast on väljapääs!",
+          "ru": "Ни пуха ни пера на экзамене! Я держу за тебя кулаки — не вешай нос, из любой ситуации есть выход!",
+          "grammarNote": "pöialt hoidma (держать кулаки / желать удачи); nina norgu laskma (вешать нос).",
           "glossary": {},
-          "track": "/audio/tts/tt06/tt06-d2-01.mp3",
+          "track": "/audio/tts/tt06/tt06-bk-d2-01.mp3",
           "start": 0.0,
-          "end": 6.74
+          "end": 7.58
         },
         {
-          "id": "tt06-d2-02",
+          "id": "tt06-bk-d2-02",
           "speaker": "player",
-          "emotion": "happy",
-          "et": "Jätan meelde! Väikesed igapäevased sammud toimivad palju paremini kui järsud keelud.",
-          "ru": "Запомню! Маленькие ежедневные шаги работают намного лучше, чем резкие запреты.",
-          "grammarNote": "meelde jätma — запоминать.",
+          "emotion": "neutral",
+          "et": "Aitäh! Pea reeglitest kinni: kui -da infinitiiv lõpeb -ta, siis lisame -ke: hüpata - hüpake, võtta - võtke!",
+          "ru": "Спасибо! Держись правила: если -da инфинитив оканчивается на -ta, добавляем -ke: hüpata → hüpake, võtta → võtke!",
+          "grammarNote": "Keeletark p.122: -ta → -ke/-ku; -da → -ge/-gu.",
           "glossary": {},
-          "track": "/audio/tts/tt06/tt06-d2-02.mp3",
+          "track": "/audio/tts/tt06/tt06-bk-d2-02.mp3",
           "start": 0.0,
-          "end": 6.56
+          "end": 8.52
+        },
+        {
+          "id": "tt06-bk-d2-03",
+          "speaker": "martin",
+          "emotion": "serious",
+          "et": "Täpselt! Ja ära usu, kui keegi sulle kärbseid pähe ajab — muidu jääd pika ninaga!",
+          "ru": "Точно! И не верь, если кто-то вешает тебе лапшу на уши — иначе останешься с носом!",
+          "grammarNote": "kärbseid pähe ajama (врать / вешать лапшу); pika ninaga jääma (остаться ни с чем).",
+          "glossary": {},
+          "track": "/audio/tts/tt06/tt06-bk-d2-03.mp3",
+          "start": 0.0,
+          "end": 6.87
         }
       ]
     }
@@ -147,38 +172,38 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Повелительное наклонение (käskiv kõneviis)",
-      "summary": "Ты: основа без -b (kuula!, tee!, mine!). Вы: da-основа + -ge/-ke (kuulake!, tehke!, minge!). Отрицание: ära + основа (ära unusta!), ärge + -ge/-ke (ärge unustage!).",
+      "title": "Повелительное наклонение (Käsud, palved, keelud)",
+      "summary": "2-е лицо ед. ч. = основа 1-го лица наст. вр. без -n (loen → loe!, tulen → tule!). Мн. ч. (-ge/-ke) и 3-е лицо (-gu/-ku) от -da инфинитива: -ta → -ke/-ku (hüpata → hüpake); -da → -ge/-gu (lugeda → lugege); -a после l,n,r → -ge/-gu (tulla → tulge); -a после k,p,t → -ke/-ku (võtta → võtke).",
       "examples": [
         {
-          "et": "Puhka korralikult!",
-          "ru": "Отдохни как следует!"
+          "et": "Ärge andke nii kergesti alla! Kanna alati helkurit!",
+          "ru": "Не сдавайтесь так легко! Всегда носи светоотражатель!"
         },
         {
-          "et": "Ärge töötage öösel!",
-          "ru": "Не работайте ночью!"
+          "et": "Heitke kušetile pikali ja lõõgastuge!",
+          "ru": "Ложитесь на кушетку и расслабьтесь!"
         }
       ]
     },
     {
       "id": "g2",
-      "title": "Превратительный падеж -ks и состояние -na (olev)",
-      "summary": "Окончание -na обозначает состояние («в качестве / будучи»): hoiab vaimu erksana (держит ум бодрым).",
+      "title": "Фразеологизмы с частями тела (Unit 13)",
+      "summary": "pöialt hoidma (желать удачи), nina püsti ajama (задирать нос / важничать), nina norgu laskma (грустить / вешать нос), pika ninaga jääma (остаться ни с чем), jalga laskma (сбежать), kärbseid pähe ajama (врать), kopsu üle maksa ajama (вывести из себя), kahe silma vahele jääma (остаться незамеченным).",
       "examples": [
         {
-          "et": "Tahan püsida tervena.",
-          "ru": "Я хочу оставаться здоровым."
+          "et": "Ta ajas mulle kopsu üle maksa, aga ma hoidsin end vaos.",
+          "ru": "Он вывел меня из себя, но я сдержался."
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Конструкции совета: soovitan + -da / tasub + -da / tuleks + -da",
-      "summary": "Мягкие советы на B1/B2 вместо прямых приказов.",
+      "title": "Лексика здоровья и восстановления (Unit 13 Sõnavara)",
+      "summary": "taastusravikeskus (реабилитационный центр), stressi maandama (снимать стресс), mürkained (токсины), ainevahetus (обмен веществ), vereringe (кровообращение), valu leevendama (облегчать боль), lõõgastuma (расслабляться).",
       "examples": [
         {
-          "et": "Sul tuleks rohkem magada.",
-          "ru": "Тебе следовало бы больше спать."
+          "et": "Liikumine parandab vereringet ja kiirendab ainevahetust.",
+          "ru": "Движение улучшает кровообращение и ускоряет обмен веществ."
         }
       ]
     }
@@ -187,56 +212,105 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Вежливый запрет («Не забывайте!»): ___ D-vitamiini võtta!",
+      "prompt": "Аудирование (Toila sanatoorium, ключ p.226): Какие болезни лечат в соляной камере (soolakamber)?",
       "options": [
-        "Ärge unustage",
-        "Ära unusta",
-        "Ei unustage",
-        "Ärge unusta"
+        "Hingamisteede haigusi",
+        "Luumurdusid",
+        "Silmahaigusi",
+        "Hambavalu"
       ],
-      "answer": "Ärge unustage"
+      "answer": "Hingamisteede haigusi",
+      "hint": "Ключ Unit 13 ex 1: «3. hingamisteede haigusi»."
     },
     {
       "id": "ex2",
-      "kind": "type",
-      "prompt": "Переведи «выгорание» на эстонский:",
-      "answer": "läbipõlemine"
+      "kind": "choice",
+      "prompt": "Аудирование (Toila sanatoorium): Сколько длится процедура в соляной камере?",
+      "options": [
+        "Pool tundi",
+        "Viis minutit",
+        "Kaks tundi",
+        "Terve päev"
+      ],
+      "answer": "Pool tundi",
+      "hint": "Ключ Unit 13 ex 1: «4. pool tundi»."
     },
     {
       "id": "ex3",
       "kind": "choice",
-      "prompt": "Выбери падеж состояния (-na): Liikumine hoiab vaimu ___ .",
+      "prompt": "Аудирование (Toila sanatoorium): Откуда пришла идея соляной камеры?",
       "options": [
-        "erksana",
-        "erksaks",
-        "erksas",
-        "erksat"
+        "Soolakaevandusest",
+        "Mererannast",
+        "Kõrbest",
+        "Teaduslaborist"
       ],
-      "answer": "erksana"
+      "answer": "Soolakaevandusest",
+      "hint": "Ключ Unit 13 ex 1: «6. soolakaevandusest» (из соляной шахты)."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Что означает «meelde jätma»?",
+      "prompt": "Идиомы (Unit 13 ex 3): Что означает «kärbseid pähe ajama»?",
       "options": [
-        "Запомнить",
-        "Забыть",
-        "Подумать",
-        "Напомнить"
+        "valetama",
+        "head soovima",
+        "kurvastama",
+        "ära minema"
       ],
-      "answer": "Запомнить"
+      "answer": "valetama",
+      "hint": "Буквально «нагонять мух в голову» = врать."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Образуй форму «Вы» (käskiv) от minema (minna):",
+      "prompt": "Идиомы (Unit 13 ex 3): Что означает «pika ninaga jääma»?",
       "options": [
-        "Minge!",
-        "Minege!",
-        "Mina!",
-        "Minna!"
+        "ilma jääma",
+        "uhkeks minema",
+        "vihale ajama",
+        "veenma"
       ],
-      "answer": "Minge!"
+      "answer": "ilma jääma",
+      "hint": "Остаться с длинным носом = остаться ни с чем."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Keeletark (повелительное): «Ärge ___ üle tee!» (jooksma, мн. ч.)",
+      "options": [
+        "jookske",
+        "jooksge",
+        "jooske",
+        "jooksege"
+      ],
+      "answer": "jookske",
+      "hint": "jooksma → joosta (-ta) → jookske! (Keeletark p.122)."
+    },
+    {
+      "id": "ex7",
+      "kind": "choice",
+      "prompt": "Keeletark (повелительное): «___ kušetile pikali!» (heitma, мн. ч.)",
+      "options": [
+        "Heitke",
+        "Heitage",
+        "Heidege",
+        "Heida"
+      ],
+      "answer": "Heitke",
+      "hint": "heitma → heita → heitke!"
+    },
+    {
+      "id": "ex8",
+      "kind": "fill_gap",
+      "prompt": "Вставь повелительную форму мн. ч. от lõõgastuma (расслабляться): ___ ja nautige puhkust!",
+      "etTemplate": "___ ja nautige puhkust!",
+      "answer": "Lõõgastuge",
+      "accepted": [
+        "Lõõgastuge",
+        "lõõgastuge"
+      ],
+      "hint": "lõõgastuda (-da) → lõõgastuge."
     }
   ],
   "boss": {
@@ -247,46 +321,51 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Форма «Вы» от tegema (teha): ___ iga päev väike paus!",
+        "prompt": "Босс-раунд 1: Что означает идиома «jalga laskma»?",
         "options": [
-          "Tehke",
-          "Tegege",
-          "Tee",
-          "Tegema"
+          "ära minema / põgenema",
+          "head soovima",
+          "kurvastama",
+          "märkamata jääma"
         ],
-        "answer": "Tehke"
+        "answer": "ära minema / põgenema"
       },
       {
         "id": "b2",
         "kind": "choice",
-        "prompt": "Мягкий совет: Sul ___ õhtul rahuneda.",
+        "prompt": "Босс-раунд 2: Повелительное мн. ч. от tegema: «___ oma tuba korda!»",
         "options": [
-          "tuleks",
-          "tuleb",
-          "tuli",
-          "tulnud"
+          "Tehke",
+          "Teege",
+          "Tegege",
+          "Tehege"
         ],
-        "answer": "tuleks"
+        "answer": "Tehke"
       },
       {
         "id": "b3",
-        "kind": "type",
-        "prompt": "Напиши по-эстонски «привычка»:",
-        "answer": "harjumus"
+        "kind": "choice",
+        "prompt": "Босс-раунд 3: «Ärge ___ midagi!» (kartma, мн. ч.)",
+        "options": [
+          "kartke",
+          "kardage",
+          "kardke",
+          "kartage"
+        ],
+        "answer": "kartke"
       },
       {
         "id": "b4",
-        "kind": "choice",
-        "prompt": "Переведи «ülekoormus»:",
-        "options": [
-          "Перегрузка",
-          "Простуда",
-          "Отдых",
-          "Прививка"
-        ],
-        "answer": "Перегрузка"
+        "kind": "fill_gap",
+        "prompt": "Босс-раунд 4: «Ma hoian sulle ___!» (держу за тебя кулаки):",
+        "etTemplate": "Ma hoian sulle ___!",
+        "answer": "pöialt",
+        "accepted": [
+          "pöialt"
+        ]
       }
-    ]
+    ],
+    "hp": 4
   },
   "vocab": [
     {
@@ -450,6 +529,60 @@
       "ru": "действовать, работать",
       "en": "to work / function",
       "pos": "verb"
+    },
+    {
+      "id": "tt06-v19",
+      "lesson": 6,
+      "et": "soolakamber",
+      "forms": "soolakamber · soolakambri · soolakambrit",
+      "ru": "соляная камера",
+      "en": "salt chamber",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v20",
+      "lesson": 6,
+      "et": "unepuudus",
+      "forms": "unepuudus · unepuuduse · unepuudust",
+      "ru": "бессонница, недосып",
+      "en": "insomnia / sleep deprivation",
+      "pos": "noun"
+    },
+    {
+      "id": "tt06-v21",
+      "lesson": 6,
+      "et": "lõõgastuma",
+      "forms": "lõõgastuma · lõõgastuda · lõõgastub",
+      "ru": "расслабляться",
+      "en": "to relax",
+      "pos": "verb"
+    },
+    {
+      "id": "tt06-v22",
+      "lesson": 6,
+      "et": "maandama",
+      "forms": "maandama · maandada · maandab",
+      "ru": "снимать (стресс), заземлять",
+      "en": "to relieve (stress)",
+      "pos": "verb"
+    },
+    {
+      "id": "tt06-v23",
+      "lesson": 6,
+      "et": "leevendama",
+      "forms": "leevendama · leevendada · leevendab",
+      "ru": "облегчать (боль/симптомы)",
+      "en": "to alleviate / soothe",
+      "pos": "verb"
+    },
+    {
+      "id": "tt06-v24",
+      "lesson": 6,
+      "et": "ainevahetus",
+      "forms": "ainevahetus · ainevahetuse · ainevahetust",
+      "ru": "обмен веществ",
+      "en": "metabolism",
+      "pos": "noun"
     }
   ]
 }

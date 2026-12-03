@@ -4,7 +4,7 @@
   "sourceBook": "course-b2",
   "lessonNumber": 2,
   "title": "Raha ja rikkus",
-  "subtitle": "Акт VI · Глава II (B1/B2): личный бюджет, налоги EMTA, инвестиции и глаголы финансов",
+  "subtitle": "Акт VI · Глава II (B1/B2): деньги и ценности, диалог о 100 000 долларах и трудные глаголы (andma, võtma, jõudma, pühkima)",
   "location": "Таллин · Финансовый центр Торнимяэ",
   "season": null,
   "assets": {
@@ -63,95 +63,108 @@
     }
   },
   "audio": {
-    "track": "",
-    "duration": 0
+    "track": "/audio/lessons/tt_track_08.mp3",
+    "duration": 370.1,
+    "title": "Диалог из пьесы «Ristumine peateega»: Освальд, Роланд и 100 000 долларов"
   },
   "scenes": [
     {
       "id": "d1",
-      "title": "Tuludeklaratsioon ja eelarve · Налоги и бюджет",
-      "setting": "Вечер в офисе на Торнимяэ. Kati объясняет, как в Эстонии подают налоговую декларацию и планируют сбережения.",
+      "title": "Sada tuhat dollarit · Разговор о деньгах",
+      "setting": "Вечернее кафе в Старом городе. Martin и Kati обсуждают знаменитый эстонский спектакль о том, можно ли за деньги купить всё.",
       "background": "/assets/bg/tallinn_classroom_office.png",
       "lines": [
         {
-          "id": "tt02-d1-01",
-          "speaker": "kati",
-          "emotion": "neutral",
-          "et": "Kas sa oled oma tuludeklaratsiooni juba esitanud? E-MTAs võtab see tavaliselt vaid viis minutit.",
-          "ru": "Ты уже подал свою налоговую декларацию? В e-MTA это обычно занимает всего пять минут.",
-          "grammarNote": "esitama — подавать (заявление, декларацию).",
-          "glossary": {},
-          "track": "/audio/tts/tt02/tt02-d1-01.mp3",
-          "start": 0.0,
-          "end": 6.56
-        },
-        {
-          "id": "tt02-d1-02",
-          "speaker": "player",
-          "emotion": "neutral",
-          "et": "Veel mitte, aga kontrollisin juba üle, kui palju tulumaksu mulle tagasi makstakse.",
-          "ru": "Ещё нет, но я уже проверил, сколько подоходного налога мне вернут.",
-          "grammarNote": "makstakse — безличная форма настоящего времени (umbisikuline tegumood).",
-          "glossary": {},
-          "track": "/audio/tts/tt02/tt02-d1-02.mp3",
-          "start": 0.0,
-          "end": 4.86
-        },
-        {
-          "id": "tt02-d1-03",
-          "speaker": "kati",
-          "emotion": "happy",
-          "et": "Suurepärane! Kui sa igal kuul kasvõi kümnendiku sissetulekust kõrvale paned, tekib kiiresti meelerahufond.",
-          "ru": "Отлично! Если каждый месяц откладывать хотя бы десятую часть дохода, быстро появится подушка безопасности.",
-          "grammarNote": "kõrvale panema — откладывать (деньги).",
-          "glossary": {},
-          "track": "/audio/tts/tt02/tt02-d1-03.mp3",
-          "start": 0.0,
-          "end": 7.81
-        },
-        {
-          "id": "tt02-d1-04",
+          "id": "tt02-bk-d1-01",
           "speaker": "martin",
           "emotion": "serious",
-          "et": "Ära unusta ka inflatsiooni: arvelduskontol seisev raha kaotab aastaga ostujõudu.",
-          "ru": "Не забывай и про инфляцию: деньги, лежащие на расчётном счёте, за год теряют покупательную способность.",
-          "grammarNote": "seisev — действительное причастие настоящего времени на -v («стоящий/лежащий»).",
+          "et": "Kas sa kuulsid seda stseeni? Osvald hoiab taskus sada tuhat dollarit ja teeb Rolandile hullumeelse pakkumise.",
+          "ru": "Ты слышал эту сцену? Освальд держит в кармане сто тысяч долларов и делает Роланду безумное предложение.",
+          "grammarNote": "hoidma — hoida — hoiab; pakkumine — предложение.",
           "glossary": {},
-          "track": "/audio/tts/tt02/tt02-d1-04.mp3",
+          "track": "/audio/tts/tt02/tt02-bk-d1-01.mp3",
           "start": 0.0,
-          "end": 5.8
+          "end": 8.05
+        },
+        {
+          "id": "tt02-bk-d1-02",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Jaa, Roland vastab alguses, et ta ei taha mingit pakkumist, aga siis küsib: kes ütles, et ei taha, kõik tahavad raha!",
+          "ru": "Да, Роланд сначала отвечает, что не хочет никакого предложения, а потом говорит: кто сказал, что не хочет, все хотят денег!",
+          "grammarNote": "mingit pakkumist — партитив при отрицании.",
+          "glossary": {},
+          "track": "/audio/tts/tt02/tt02-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.99
+        },
+        {
+          "id": "tt02-bk-d1-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Kui palju raha inimesel tegelikult vaja on, et õnnelik olla? Säästud saavad ju kiiresti otsa, kui asjatult raisata.",
+          "ru": "Сколько денег человеку на самом деле нужно, чтобы быть счастливым? Ведь сбережения быстро кончаются, если тратить впустую.",
+          "grammarNote": "säästud (сбережения); otsa saama (заканчиваться); asjatult raiskama (тратить впустую).",
+          "glossary": {},
+          "track": "/audio/tts/tt02/tt02-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 7.73
+        },
+        {
+          "id": "tt02-bk-d1-04",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Tõsi! Enne suuri oste peame raha üle lugema ja mõtlema, kuhu summa investeerida või kõrvale panna.",
+          "ru": "Верно! Перед крупными покупками нужно пересчитать деньги и подумать, куда вложить или отложить сумму.",
+          "grammarNote": "üle lugema (пересчитывать); kõrvale panema (откладывать).",
+          "glossary": {},
+          "track": "/audio/tts/tt02/tt02-bk-d1-04.mp3",
+          "start": 0.0,
+          "end": 6.82
         }
       ]
     },
     {
       "id": "d2",
-      "title": "Laen ja intress · Кредит и проценты",
-      "setting": "Разговор о банковском кредите, Euribor и разумном риске.",
+      "title": "Laen ja säästud · Кредиты и трудные глаголы",
+      "setting": "В офисе Jüri разбирает финансовые глаголы и их формы в прошедшем и безличном времени.",
       "background": "/assets/bg/tallinn_classroom_office.png",
       "lines": [
         {
-          "id": "tt02-d2-01",
-          "speaker": "martin",
+          "id": "tt02-bk-d2-01",
+          "speaker": "juri",
           "emotion": "neutral",
-          "et": "Enne kodulaenu võtmist võrdle kindlasti intressimäärasid ja lepingutasusid mitmes pangas.",
-          "ru": "Перед тем как брать ипотеку, обязательно сравни процентные ставки и комиссии за договор в нескольких банках.",
-          "grammarNote": "enne + -mist (перед тем как сделать что-то).",
+          "et": "Kas firma võtab sel aastal uusi inimesi tööle või võetakse ainult katseajaga?",
+          "ru": "Фирма берёт в этом году новых людей на работу или берут только с испытательным сроком?",
+          "grammarNote": "võtma — võtta — võtab — võttis — võetakse — võeti.",
           "glossary": {},
-          "track": "/audio/tts/tt02/tt02-d2-01.mp3",
+          "track": "/audio/tts/tt02/tt02-bk-d2-01.mp3",
           "start": 0.0,
-          "end": 6.19
+          "end": 5.8
         },
         {
-          "id": "tt02-d2-02",
-          "speaker": "kati",
-          "emotion": "thinking",
-          "et": "Just, ja investeerida tasub ainult seda raha, mille kaotamine ei riku sinu igapäevast elu.",
-          "ru": "Именно, а инвестировать стоит только те деньги, потеря которых не испортит твою повседневную жизнь.",
-          "grammarNote": "tasub + -da (стоит сделать что-то).",
+          "id": "tt02-bk-d2-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kas sulle anti panga poolt toetust või laenu? Pea meeles: ära anna alla ja võta aeg maha!",
+          "ru": "Тебе выдали от банка поддержку или кредит? Помни: не сдавайся и сделай паузу!",
+          "grammarNote": "andma — anda — annab — andis — antakse — anti.",
           "glossary": {},
-          "track": "/audio/tts/tt02/tt02-d2-02.mp3",
+          "track": "/audio/tts/tt02/tt02-bk-d2-02.mp3",
           "start": 0.0,
-          "end": 6.92
+          "end": 6.61
+        },
+        {
+          "id": "tt02-bk-d2-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Ma jõuan kogu aruande täna valmis, nii et homseks jõutakse eelarve kinnitada.",
+          "ru": "Я успею закончить весь отчёт сегодня, так что к завтрашнему дню успеют утвердить бюджет.",
+          "grammarNote": "jõudma — jõuda — jõuab — jõudis — jõutakse — jõuti.",
+          "glossary": {},
+          "track": "/audio/tts/tt02/tt02-bk-d2-03.mp3",
+          "start": 0.0,
+          "end": 5.33
         }
       ]
     }
@@ -159,42 +172,46 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Конструкция enne + -mist и pärast + -mist",
-      "summary": "Чтобы сказать «до/после какого-либо действия», используется отглагольное существительное на -mine в osastav (-mist).",
+      "title": "Опасные глаголы 2: andma, võtma, jõudma, pühkima",
+      "summary": "Ключевые глаголы с чередованием ступеней: andma–anda–annab (andis, antakse, anti), võtma–võtta–võtab (võttis, võetakse, võeti), jõudma–jõuda–jõuab (jõudis, jõutakse, jõuti), pühkima–pühkida–pühib (pühkis, pühitakse, pühiti).",
       "examples": [
         {
-          "et": "Enne lepingu allkirjastamist loe see läbi.",
-          "ru": "Перед подписанием договора прочитай его."
+          "et": "Kas neile anti toetust? Andke jalakäijatele teed!",
+          "ru": "Им выдали поддержку? Уступайте дорогу пешеходам!"
         },
         {
-          "et": "Pärast maksmist saad kviitungi.",
-          "ru": "После оплаты получишь квитанцию."
+          "et": "Kas ta võttis laenu? Võtke aeg maha!",
+          "ru": "Он взял кредит? Сделайте перерыв!"
+        },
+        {
+          "et": "Kas homseks jõutakse see töö valmis?",
+          "ru": "Успеют ли к завтрашнему дню закончить эту работу?"
         }
       ]
     },
     {
       "id": "g2",
-      "title": "Причастие на -v (seisev, kasvav)",
-      "summary": "От основы глагола образуется определение «делающий»: kasvama → kasvav (растущий), seisma → seisev (стоящий).",
+      "title": "Группы чередования: kandma/tundma, jätma/katma, uskuma/kõndima",
+      "summary": "nd→nn: kandma–kannab, tundma–tunneb, sündima–sünnib, kõndima–kõnnib, vanduma–vannub. Безличная основа на -e-: jätma–jäetakse, katma–kaetakse, kütma–köetakse, petma–petetakse.",
       "examples": [
         {
-          "et": "kasvav tulu",
-          "ru": "растущий доход"
+          "et": "Korterit köetakse elektriga ja laud kaetakse õhtuks.",
+          "ru": "Квартира отапливается электричеством, а стол накрывают к вечеру."
         },
         {
-          "et": "kontol seisev raha",
-          "ru": "деньги, лежащие на счёте"
+          "et": "Kas sa usud seda pakkumist? Ta kõnnib mööda tänavat.",
+          "ru": "Ты веришь этому предложению? Он идёт по улице."
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Финансовое управление глаголов",
-      "summary": "säästma milleks (копить на что), investeerima millesse (инвестировать во что), maksma millega (платить чем).",
+      "title": "Глаголы операций с деньгами",
+      "summary": "Точные глаголы для финансов: raha teenima (зарабатывать), raha üle lugema (пересчитывать), sääste ära kulutama (потратить сбережения), raha koguma (копить), raha raiskama (тратить впустую), raha investeerima (инвестировать), võlgu jääma (остаться должным).",
       "examples": [
         {
-          "et": "Ma investeerin indeksifondidesse.",
-          "ru": "Я инвестирую в индексные фонды."
+          "et": "Pere hakkas juba talvel raha koguma, et sügisel reisile minna.",
+          "ru": "Семья начала копить деньги уже зимой, чтобы осенью поехать в путешествие."
         }
       ]
     }
@@ -203,59 +220,104 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Дополни фразу: Ma investeerin ___ .",
+      "prompt": "Аудирование (Ristumine peateega): Какую сумму Освальд держит в кармане?",
       "options": [
-        "aktsiatesse",
-        "aktsiatest",
-        "aktsiatega",
-        "aktsiate"
+        "Sada tuhat dollarit",
+        "Kümme tuhat eurot",
+        "Miljon krooni",
+        "Viis tuhat dollarit"
       ],
-      "answer": "aktsiatesse",
-      "hint": "investeerima + sisseütlev (-sse)."
+      "answer": "Sada tuhat dollarit",
+      "hint": "Из диалога: «Sa hoiad taskus sada tuhat dollarit?!»"
     },
     {
       "id": "ex2",
-      "kind": "type",
-      "prompt": "Переведи «подоходный налог»:",
-      "answer": "tulumaks",
-      "hint": "tulu + maks"
+      "kind": "choice",
+      "prompt": "Аудирование: О какой главной теме рассуждает пьеса «Ristumine peateega»?",
+      "options": [
+        "Kas raha eest saab kõike osta",
+        "Kuidas ehitada maanteed",
+        "Kuidas leida uut töökohta",
+        "Kuidas säästa elektrit"
+      ],
+      "answer": "Kas raha eest saab kõike osta",
+      "hint": "«Näidend räägib rahast. Sellest, kas raha eest saab kõike osta.»"
     },
     {
       "id": "ex3",
       "kind": "choice",
-      "prompt": "Что означает «kõrvale panema» в финансовом контексте?",
+      "prompt": "Финансы: «Peame raha üle ___, siis selgub, kas sellest jätkub.»",
       "options": [
-        "Откладывать деньги",
-        "Тратить всё сразу",
-        "Брать в долг",
-        "Менять валюту"
+        "lugema",
+        "andma",
+        "jõudma",
+        "pühkima"
       ],
-      "answer": "Откладывать деньги"
+      "answer": "lugema",
+      "hint": "raha üle lugema = пересчитать деньги."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Выбери правильную форму: Enne laenu ___ võrdle panku.",
+      "prompt": "Финансы: «Pere hakkas juba talvel raha ___, et sügisel reisile minna.»",
       "options": [
-        "võtmist",
-        "võtmine",
-        "võtta",
-        "võttes"
+        "koguma",
+        "raiskama",
+        "kaotama",
+        "laenama"
       ],
-      "answer": "võtmist",
-      "hint": "enne + osastav (-mist)."
+      "answer": "koguma",
+      "hint": "raha koguma = копить деньги."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Как по-эстонски «покупательная способность»?",
+      "prompt": "Keeletark (võtma): «Millal ___ tööle uus sekretär?» (наст. безличный)",
       "options": [
-        "ostujõud",
-        "ostukorv",
-        "ostutšekk",
-        "ostuhind"
+        "võetakse",
+        "võtakse",
+        "võeti",
+        "võtma"
       ],
-      "answer": "ostujõud"
+      "answer": "võetakse",
+      "hint": "võtma → võetakse (наст. безличный) / võeti (прош.)."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Keeletark (andma): «Kas neile ___ toetust?» (прош. безличный)",
+      "options": [
+        "anti",
+        "andti",
+        "antakse",
+        "andis"
+      ],
+      "answer": "anti",
+      "hint": "andma → antakse (наст.) / anti (прош.) / ei antud."
+    },
+    {
+      "id": "ex7",
+      "kind": "choice",
+      "prompt": "Keeletark (kütma): «Millega seda maja ___?» (наст. безличный)",
+      "options": [
+        "köetakse",
+        "kütakse",
+        "küetakse",
+        "köeti"
+      ],
+      "answer": "köetakse",
+      "hint": "kütma → köetakse (чередование ü → öe!)."
+    },
+    {
+      "id": "ex8",
+      "kind": "fill_gap",
+      "prompt": "Вставь форму глагола jõudma (прош. безличный): Kas see töö ___ eile valmis?",
+      "etTemplate": "Kas see töö ___ eile valmis?",
+      "answer": "jõuti",
+      "accepted": [
+        "jõuti"
+      ],
+      "hint": "jõudma → jõutakse (наст.) / jõuti (прош.)."
     }
   ],
   "boss": {
@@ -266,46 +328,51 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Как сказать «подать декларацию»?",
+        "prompt": "Босс-раунд 1: «Ärge ___ asjatult raha!»",
         "options": [
-          "deklaratsiooni esitama",
-          "deklaratsiooni küsima",
-          "deklaratsiooni ostma",
-          "deklaratsiooni jätma"
+          "raisake",
+          "koguge",
+          "teenige",
+          "lugege"
         ],
-        "answer": "deklaratsiooni esitama"
+        "answer": "raisake"
       },
       {
         "id": "b2",
-        "kind": "type",
-        "prompt": "Напиши по-эстонски «процентная ставка»:",
-        "answer": "intressimäär"
+        "kind": "choice",
+        "prompt": "Босс-раунд 2: «Ära ___ seda südamesse!» (повелительное от võtma)",
+        "options": [
+          "võta",
+          "võtta",
+          "võtma",
+          "võtke"
+        ],
+        "answer": "võta"
       },
       {
         "id": "b3",
         "kind": "choice",
-        "prompt": "Выбери причастие «растущая прибыль»:",
+        "prompt": "Босс-раунд 3: «Nad on juba kõik säästud ära ___.»",
         "options": [
-          "kasvav kasum",
-          "kasvanud kasum",
-          "kasvatud kasum",
-          "kasvada kasum"
+          "kulutanud",
+          "kulutatud",
+          "kulutasid",
+          "kulutamas"
         ],
-        "answer": "kasvav kasum"
+        "answer": "kulutanud"
       },
       {
         "id": "b4",
-        "kind": "choice",
-        "prompt": "Что такое «meelerahufond»?",
-        "options": [
-          "Финансовая подушка безопасности",
-          "Пенсионный налог",
-          "Штраф за просрочку",
-          "Кредитная карта"
-        ],
-        "answer": "Финансовая подушка безопасности"
+        "kind": "fill_gap",
+        "prompt": "Босс-раунд 4: Напиши форму 3-го лица ед. ч. наст. вр. от murdma (ломать):",
+        "etTemplate": "Tuul ___ oksa.",
+        "answer": "murrab",
+        "accepted": [
+          "murrab"
+        ]
       }
-    ]
+    ],
+    "hp": 4
   },
   "vocab": [
     {
@@ -469,6 +536,60 @@
       "ru": "квитанция, чек",
       "en": "receipt",
       "pos": "noun"
+    },
+    {
+      "id": "tt02-v19",
+      "lesson": 2,
+      "et": "säästud",
+      "forms": "sääst · säästu · säästu; säästud",
+      "ru": "сбережения",
+      "en": "savings",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v20",
+      "lesson": 2,
+      "et": "raiskama",
+      "forms": "raiskama · raisata · raiskab",
+      "ru": "тратить впустую, транжирить",
+      "en": "to waste",
+      "pos": "verb"
+    },
+    {
+      "id": "tt02-v21",
+      "lesson": 2,
+      "et": "üle lugema",
+      "forms": "üle lugema · lugeda · loeb üle",
+      "ru": "пересчитывать",
+      "en": "to count over",
+      "pos": "verb"
+    },
+    {
+      "id": "tt02-v22",
+      "lesson": 2,
+      "et": "toetus",
+      "forms": "toetus · toetuse · toetust",
+      "ru": "поддержка, пособие, субсидия",
+      "en": "support / grant",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v23",
+      "lesson": 2,
+      "et": "pakkumine",
+      "forms": "pakkumine · pakkumise · pakkumist",
+      "ru": "предложение",
+      "en": "offer",
+      "pos": "noun"
+    },
+    {
+      "id": "tt02-v24",
+      "lesson": 2,
+      "et": "aega maha võtma",
+      "forms": "aega maha võtma · võtta · võtab",
+      "ru": "сделать паузу, передохнуть",
+      "en": "to take time off",
+      "pos": "verb"
     }
   ]
 }

@@ -90,6 +90,12 @@ export function renderVisualNovel(root, { lesson, state, onHeaderUpdate, onGoPra
 
     root.innerHTML = `
       <section class="vn-shell">
+        ${lesson.audio?.track && lesson.audio?.title ? `
+          <div class="panel" style="padding:10px 14px;margin-bottom:10px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between">
+            <div style="font-size:0.88rem"><strong>🎧 Аудиозапись главы:</strong> ${esc(lesson.audio.title)}</div>
+            <audio controls preload="none" src="${esc(lesson.audio.track)}" style="height:32px;max-width:340px;width:100%"></audio>
+          </div>
+        ` : ''}
         <div class="vn-scene-tabs" role="tablist">
           ${lesson.scenes.map((sc, i) => {
             const done = !!state.scenesDone[`${lesson.id}:${sc.id}`];

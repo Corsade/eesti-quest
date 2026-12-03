@@ -4,7 +4,7 @@
   "sourceBook": "course-b2",
   "lessonNumber": 8,
   "title": "Mina ja teised",
-  "subtitle": "Акт VI · Глава VIII (B1/B2): дискуссия, аргументация, вежливое несогласие и косвенное наклонение (-vat)",
+  "subtitle": "Акт VI · Глава VIII (B1/B2): дружба и эмоции (Ma olen vs Mul on), все 4 наклонения глагола (Kõneviisid: kindel, tingiv, käskiv, kaudne)",
   "location": "Таллин · Культурный центр Теллискиви",
   "season": null,
   "assets": {
@@ -63,71 +63,108 @@
     }
   },
   "audio": {
-    "track": "",
-    "duration": 0
+    "track": "/audio/lessons/tt_track_16.mp3",
+    "duration": 168.6,
+    "title": "Песня и история создания «Sõprade laul nr 2» (остров Вильсанди)"
   },
   "scenes": [
     {
       "id": "d1",
-      "title": "Arutelu Telliskivis · Дебаты в Теллискиви",
-      "setting": "Лофт-кафе в Теллискиви. Martin, Kati и игрок спорят о роли ИИ в повседневной работе.",
+      "title": "Sõprade laul Vilsandil · Дружба и эмоции",
+      "setting": "Уютный вечер в Кадриорге. Mare и Kati обсуждают историю песни о друзьях, написанной осенью на острове Вильсанди.",
       "background": "/assets/bg/tallinn_cafe.png",
       "lines": [
         {
-          "id": "tt08-d1-01",
-          "speaker": "martin",
-          "emotion": "neutral",
-          "et": "Kuuldavasti hakkavat enamik ettevõtteid juba sel aastal tehisintellekti igapäevaselt kasutama.",
-          "ru": "По слухам, большинство компаний якобы уже в этом году начнут ежедневно использовать ИИ.",
-          "grammarNote": "hakkavat — косвенное наклонение (kaudne kõneviis, -vat): передача чужих слов или слухов.",
+          "id": "tt08-bk-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kas tead, kuidas \"Sõprade laul nr 2\" sündis? Autor ootas Vilsandi saarel sõpru külla, aga nad jäid saabumata.",
+          "ru": "Знаешь, как родилась «Песня друзей № 2»? Автор ждал друзей в гости на острове Вильсанди, но они не смогли приехать.",
+          "grammarNote": "jäid saabumata — остались неприбывшими (-mata).",
           "glossary": {},
-          "track": "/audio/tts/tt08/tt08-d1-01.mp3",
+          "track": "/audio/tts/tt08/tt08-bk-d1-01.mp3",
           "start": 0.0,
-          "end": 6.3
+          "end": 8.1
         },
         {
-          "id": "tt08-d1-02",
+          "id": "tt08-bk-d1-02",
           "speaker": "kati",
-          "emotion": "thinking",
-          "et": "Ühelt poolt kiirendab see rutiinset tööd, kuid teiselt poolt peame vastutuse ja privaatsuse selgelt paika panema.",
-          "ru": "С одной стороны, это ускоряет рутинную работу, но с другой стороны, мы должны чётко определить ответственность и приватность.",
-          "grammarNote": "ühelt poolt ... teiselt poolt — классическая связка для аргументации на B2.",
+          "emotion": "neutral",
+          "et": "Suurest kurvastusest läks ta mere äärde võrke kontrollima ja tagasi koju minnes oli laul juba kindlalt tema sees valmis.",
+          "ru": "От сильной грусти он пошёл к морю проверять сети, и по дороге домой песня уже прочно сложилась у него внутри.",
+          "grammarNote": "minnes (-des деепричастие); tema sees (внутри него).",
           "glossary": {},
-          "track": "/audio/tts/tt08/tt08-d1-02.mp3",
+          "track": "/audio/tts/tt08/tt08-bk-d1-02.mp3",
           "start": 0.0,
-          "end": 7.5
+          "end": 8.1
         },
         {
-          "id": "tt08-d1-03",
+          "id": "tt08-bk-d1-03",
           "speaker": "player",
           "emotion": "happy",
-          "et": "Olen sinuga põhimõtteliselt nõus, kuid minu arvates jääb kriitiline mõtlemine alati inimese ülesandeks.",
-          "ru": "Я с тобой в принципе согласен, но, по-моему, критическое мышление всегда останется задачей человека.",
-          "grammarNote": "põhimõtteliselt nõus / minu arvates — вежливые маркеры дискуссии.",
+          "et": "Ja kui järgmisel päeval naabritüdruk külla tuli, laulis ta kohe teist häält kaasa, sest oli akna taga laulu sündi jälginud!",
+          "ru": "А когда на следующий день пришла в гости соседская девочка, она сразу подпела вторым голосом, потому что за окном следила за рождением песни!",
+          "grammarNote": "oli jälginud — давн.-прош. (enneminevik).",
           "glossary": {},
-          "track": "/audio/tts/tt08/tt08-d1-03.mp3",
+          "track": "/audio/tts/tt08/tt08-bk-d1-03.mp3",
           "start": 0.0,
-          "end": 7.37
+          "end": 7.99
+        },
+        {
+          "id": "tt08-bk-d1-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Nii soe lugu! Kui mul on hea meel ja toredad sõbrad, siis pole kunagi igav ega kurb meel.",
+          "ru": "Такая тёплая история! Когда у меня на душе радостно и есть замечательные друзья, никогда не бывает скучно или грустно.",
+          "grammarNote": "Mul on hea meel / igav / kurb meel vs Ma olen rõõmus / kurb.",
+          "glossary": {},
+          "track": "/audio/tts/tt08/tt08-bk-d1-04.mp3",
+          "start": 0.0,
+          "end": 6.45
         }
       ]
     },
     {
       "id": "d2",
-      "title": "Kompromissi leidmine · Поиск компромисса",
-      "setting": "Mare подводит итог спору.",
+      "title": "Neli kõneviisi · Все 4 наклонения эстонского глагола",
+      "setting": "Martin рисует на доске сводную таблицу наклонений из Keeletark p.158.",
       "background": "/assets/bg/tallinn_cafe.png",
       "lines": [
         {
-          "id": "tt08-d2-01",
-          "speaker": "mare",
-          "emotion": "happy",
-          "et": "Mulle meeldib, kuidas te oskate erimeelsustest hoolimata rahulikult argumenteerida ja ühise lahenduseni jõuda.",
-          "ru": "Мне нравится, как вы умеете, несмотря на разногласия, спокойно аргументировать и приходить к общему решению.",
-          "grammarNote": "hoolimata + seestütlev (-st): erimeelsustest hoolimata (несмотря на разногласия).",
+          "id": "tt08-bk-d2-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Vaata nelja kõneviisi ühe pilguga: kindel \"ta loeb\", tingiv \"ta loeks\", käskiv \"loe / lugegu\" ja kaudne \"ta lugevat\".",
+          "ru": "Посмотри на четыре наклонения одним взглядом: изъявительное «ta loeb», условное «ta loeks», повелительное «loe / lugegu» и косвенное «ta lugevat».",
+          "grammarNote": "Kõneviisid: kindel, tingiv, käskiv, kaudne.",
           "glossary": {},
-          "track": "/audio/tts/tt08/tt08-d2-01.mp3",
+          "track": "/audio/tts/tt08/tt08-bk-d2-01.mp3",
           "start": 0.0,
-          "end": 7.5
+          "end": 10.4
+        },
+        {
+          "id": "tt08-bk-d2-02",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Kaudset kõneviisi kasutame kuuldud info puhul: \"Tiina olevat mehele läinud\" ja \"Nad tegelevat nüüd suure äriga\".",
+          "ru": "Косвенное наклонение используем для информации с чужих слов: «Говорят, Тийна вышла замуж» и «Якобы они теперь занимаются большим бизнесом».",
+          "grammarNote": "olevat läinud — прошедшее косвенное; tegelevat — настоящее косвенное.",
+          "glossary": {},
+          "track": "/audio/tts/tt08/tt08-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 7.34
+        },
+        {
+          "id": "tt08-bk-d2-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Ja kaudne käsk on \"Homseks olgu need sõnad õpitud!\" või viisakas tingiv: \"Kas te võiksite talle teate edasi anda?\"",
+          "ru": "А косвенный приказ — «Пусть к завтрашнему дню эти слова будут выучены!» или вежливое условное: «Не могли бы вы передать ему сообщение?»",
+          "grammarNote": "olgu õpitud (косвенный приказ); võiksite (вежливая просьба).",
+          "glossary": {},
+          "track": "/audio/tts/tt08/tt08-bk-d2-03.mp3",
+          "start": 0.0,
+          "end": 8.05
         }
       ]
     }
@@ -135,38 +172,42 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Косвенное наклонение (kaudne kõneviis, -vat)",
-      "summary": "Используется в новостях и пересказе чужих слов («говорят, что он якобы делает...»): olema → olevat, tulema → tulevat, tegema → tegevat.",
+      "title": "Четыре наклонения глагола (Kõneviisid, Keeletark p.158)",
+      "summary": "1) Kindel (факт): loeb / luges / on lugenud. 2) Tingiv (условие, вежливость, желание): loeks(in) / oleks(in) lugenud. 3) Käskiv (прямой и косвенный приказ): sa loe, te lugege, ta lugegu / olgu loetud. 4) Kaudne (чужие слова, -vat): lugevat / olevat lugenud.",
       "examples": [
         {
-          "et": "Ta olevat väga kogenud spetsialist.",
-          "ru": "Говорят, он очень опытный специалист."
+          "et": "Kui oleksin teadnud, oleksin teid hoiatanud.",
+          "ru": "Если бы я знал, я бы вас предупредил."
         },
         {
-          "et": "Homme tulevat soe ilm.",
-          "ru": "Обещают, что завтра будет тёплая погода."
+          "et": "Tiina olevat mehele läinud. Peep tegelevat suure äriga.",
+          "ru": "Говорят, Тийна вышла замуж. Пеэп якобы занимается большим бизнесом."
+        },
+        {
+          "et": "Homseks olgu need sõnad õpitud!",
+          "ru": "Чтобы к завтрашнему дню эти слова были выучены!"
         }
       ]
     },
     {
       "id": "g2",
-      "title": "Связки для эссе и дебатов уровня B2",
-      "summary": "ühelt poolt ... teiselt poolt (с одной стороны ... с другой), lisaks sellele (кроме того), kokkuvõttes (в итоге), hoolimata sellest (несмотря на это).",
+      "title": "Эмоции и состояния: Ma olen... vs Mul on... (Unit 16 Sõnavara 3)",
+      "summary": "С «Ma olen» идут прилагательные/причастия: rahul, kade, ärritunud, rõõmus, närvis, armunud, unine, väsinud, solvunud, tüdinud. С «Mul on» идут существительные/состояния: kõht tühi, igav, ebamugav, palav, häbi, peavalu, paha tuju, stress, janu, kiire, hirm, hea meel, kahju, hing täis.",
       "examples": [
         {
-          "et": "Raskustest hoolimata jõudsime sihile.",
-          "ru": "Несмотря на трудности, мы достигли цели."
+          "et": "Ma olen natuke väsinud, aga mul on siiski hea meel.",
+          "ru": "Я немного устал, но мне всё равно приятно/радостно."
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Вежливое несогласие",
-      "summary": "Ma saan su mõttest aru, aga... (Я понимаю твою мысль, но...), Ma ei ole selles päris kindel (Я в этом не совсем уверен).",
+      "title": "Гнёзда слов: suhe (отношения) и lugu pidama (уважать)",
+      "summary": "suhe → suhteid (отношения), suhelda (общаться), suhtuma kellesse/millesse (относиться), suhtumine (отношение), suhteline (относительный). lugu pidama kellest (уважать), lugupeetud (уважаемый), lugupidamine (уважение), lugupidavalt (с уважением).",
       "examples": [
         {
-          "et": "Minu arvates tuleks seda veel kaaluda.",
-          "ru": "По-моему, это следовало бы ещё обдумать."
+          "et": "Temast peetakse väga lugu. Lugupeetud kolleegid!",
+          "ru": "Его очень уважают. Уважаемые коллеги!"
         }
       ]
     }
@@ -175,57 +216,104 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Поставь глагол olema в косвенное наклонение (-vat): See film ___ väga põnev.",
+      "prompt": "Чтение/Аудирование (Sõprade laul nr 2): На каком острове автор ждал друзей, когда родилась песня?",
       "options": [
-        "olevat",
-        "oleks",
-        "oli",
-        "on"
+        "Vilsandi saarel",
+        "Saaremaal",
+        "Hiiumaal",
+        "Kihnu saarel"
       ],
-      "answer": "olevat"
+      "answer": "Vilsandi saarel",
+      "hint": "Из текста p.159: «Oli sügis ja ootasin Vilsandi saarel novembripühade ajal külla paari sõpra.»"
     },
     {
       "id": "ex2",
       "kind": "choice",
-      "prompt": "Какой падеж требует hoolimata? ___ hoolimata läksime välja.",
+      "prompt": "Чтение (Sõprade laul nr 2): Откуда соседская девочка уже знала слова новой песни?",
       "options": [
-        "Vihmast",
-        "Vihmale",
-        "Vihmaga",
-        "Vihmas"
+        "Ta oli eelmise õhtu akna taga istunud ja kuulanud",
+        "Ta kuulis seda raadiost",
+        "Autor saatis talle noodid",
+        "Ta õppis seda koolis"
       ],
-      "answer": "Vihmast",
-      "hint": "hoolimata + seestütlev (-st)."
+      "answer": "Ta oli eelmise õhtu akna taga istunud ja kuulanud",
+      "hint": "«Selgus, et ta oli terve eelmise õhtu minu akna taga istunud.»"
     },
     {
       "id": "ex3",
-      "kind": "type",
-      "prompt": "Переведи «разногласие» на эстонский:",
-      "answer": "erimeelsus"
+      "kind": "choice",
+      "prompt": "Keeletark (kaudne kõneviis): «Kuuldavasti ___ Peep nüüd suure äriga.» (tegelema)",
+      "options": [
+        "tegelevat",
+        "tegeleks",
+        "tegelegu",
+        "tegeleb"
+      ],
+      "answer": "tegelevat",
+      "hint": "Косвенное наклонение (чужие слова): основа -ma инфинитива + -vat."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Как сказать «с одной стороны»?",
+      "prompt": "Keeletark (kaudne kõneviis, прош.): «Tiina ___ mehele läinud.»",
       "options": [
-        "ühelt poolt",
-        "ühest poolest",
-        "ühe poolega",
-        "ühel poolel"
+        "olevat",
+        "oleks",
+        "olgu",
+        "on"
       ],
-      "answer": "ühelt poolt"
+      "answer": "olevat",
+      "hint": "Прошедшее косвенное: olevat + -nud."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Что означает «kuuldavasti»?",
+      "prompt": "Keeletark (kaudne käsk): «Homseks ___ need sõnad õpitud!»",
       "options": [
-        "По слухам / как слышно",
-        "Точно известно",
-        "Недавно",
-        "Наоборот"
+        "olgu",
+        "olevat",
+        "oleks",
+        "on"
       ],
-      "answer": "По слухам / как слышно"
+      "answer": "olgu",
+      "hint": "Косвенный приказ (3-е лицо повелительного): olema → olgu."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Эмоции (ключ Unit 16 Sõnavara 3): Выбери правильную конструкцию для «Мне стыдно / у меня плохое настроение»:",
+      "options": [
+        "Mul on häbi ja paha tuju.",
+        "Ma olen häbi ja paha tuju.",
+        "Ma olen paha tuju.",
+        "Mul on solvunud."
+      ],
+      "answer": "Mul on häbi ja paha tuju.",
+      "hint": "Mul on häbi / paha tuju / kiire / janu; но Ma olen solvunud / väsinud."
+    },
+    {
+      "id": "ex7",
+      "kind": "choice",
+      "prompt": "Словообразование (Unit 16): «Kuidas sa sellesse plaani ___?» (относишься)",
+      "options": [
+        "suhtud",
+        "suhtled",
+        "suhted",
+        "suhteline"
+      ],
+      "answer": "suhtud",
+      "hint": "suhtuma millesse = относиться к чему-либо; suhtlema = общаться."
+    },
+    {
+      "id": "ex8",
+      "kind": "fill_gap",
+      "prompt": "Вставь форму условного наклонения (tingiv): Kui ___ teadnud, oleksin teid hoiatanud.",
+      "etTemplate": "Kui ___ teadnud, oleksin teid hoiatanud.",
+      "answer": "oleksin",
+      "accepted": [
+        "oleksin"
+      ],
+      "hint": "olema → oleksin (1-е лицо ед. ч. tingiv)."
     }
   ],
   "boss": {
@@ -236,46 +324,51 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Косвенное наклонение от elama: Ta ___ praegu Tartus.",
+        "prompt": "Босс-раунд 1: «___ keegi mulle jaama vastu!» (пусть кто-нибудь встретит, от tulema)",
         "options": [
-          "elavat",
-          "elaks",
-          "elas",
-          "elades"
+          "Tulgu",
+          "Tulge",
+          "Tulevat",
+          "Tuleks"
         ],
-        "answer": "elavat"
+        "answer": "Tulgu"
       },
       {
         "id": "b2",
         "kind": "choice",
-        "prompt": "Переведи «в принципе согласен»:",
+        "prompt": "Босс-раунд 2: «Temast ___ väga lugu.» (его очень уважают)",
         "options": [
-          "põhimõtteliselt nõus",
-          "täiesti vastu",
-          "ilmselt vale",
-          "kindlasti mitte"
+          "peetakse",
+          "pidas",
+          "pidavat",
+          "peeti"
         ],
-        "answer": "põhimõtteliselt nõus"
+        "answer": "peetakse"
       },
       {
         "id": "b3",
-        "kind": "type",
-        "prompt": "Напиши по-эстонски «искусственный интеллект»:",
-        "answer": "tehisintellekt"
+        "kind": "choice",
+        "prompt": "Босс-раунд 3: Какое слово идёт с «Ma olen», а НЕ с «Mul on»?",
+        "options": [
+          "solvunud",
+          "janu",
+          "kiire",
+          "hing täis"
+        ],
+        "answer": "solvunud"
       },
       {
         "id": "b4",
-        "kind": "choice",
-        "prompt": "Выбери верную пару: Ühelt poolt on see mugav, ___ kallis.",
-        "options": [
-          "teiselt poolt",
-          "teisel pool",
-          "teisele poole",
-          "teisest poolest"
-        ],
-        "answer": "teiselt poolt"
+        "kind": "fill_gap",
+        "prompt": "Босс-раунд 4: Косвенное наклонение от lugema (якобы читает):",
+        "etTemplate": "Ta ___ palju raamatuid.",
+        "answer": "lugevat",
+        "accepted": [
+          "lugevat"
+        ]
       }
-    ]
+    ],
+    "hp": 4
   },
   "vocab": [
     {
@@ -439,6 +532,60 @@
       "ru": "с одной стороны",
       "en": "on the one hand",
       "pos": "adv"
+    },
+    {
+      "id": "tt08-v19",
+      "lesson": 8,
+      "et": "lugupidamine",
+      "forms": "lugupidamine · lugupidamise · lugupidamist",
+      "ru": "уважение",
+      "en": "respect",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v20",
+      "lesson": 8,
+      "et": "suhtumine",
+      "forms": "suhtumine · suhtumise · suhtumist",
+      "ru": "отношение (позиция)",
+      "en": "attitude",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v21",
+      "lesson": 8,
+      "et": "solvunud",
+      "forms": "solvunud",
+      "ru": "обиженный",
+      "en": "offended",
+      "pos": "adj"
+    },
+    {
+      "id": "tt08-v22",
+      "lesson": 8,
+      "et": "hing täis",
+      "forms": "mul on hing täis",
+      "ru": "душа кипит (разозлился)",
+      "en": "fed up / angry",
+      "pos": "phrase"
+    },
+    {
+      "id": "tt08-v23",
+      "lesson": 8,
+      "et": "meelelahutus",
+      "forms": "meelelahutus · meelelahutuse · meelelahutust",
+      "ru": "развлечение",
+      "en": "entertainment",
+      "pos": "noun"
+    },
+    {
+      "id": "tt08-v24",
+      "lesson": 8,
+      "et": "tüdinud",
+      "forms": "tüdinud",
+      "ru": "уставший от чего-л., пресытившийся",
+      "en": "tired of / fed up",
+      "pos": "adj"
     }
   ]
 }

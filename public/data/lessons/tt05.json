@@ -4,7 +4,7 @@
   "sourceBook": "course-b2",
   "lessonNumber": 5,
   "title": "Võit ja kaotus",
-  "subtitle": "Акт VI · Глава V (B1/B2): спорт, марафон, мотивация и причастия/деепричастия (-des, -nud, -tud)",
+  "subtitle": "Акт VI · Глава V (B1/B2): спорт, гроссинг, Георг Лурих и неличные формы глагола (-mas/-mast, -mata, -des, -v, -tav, -nud/-tud)",
   "location": "Таллин · Стадион Кадриорг и набережная Пирита",
   "season": null,
   "assets": {
@@ -63,83 +63,108 @@
     }
   },
   "audio": {
-    "track": "",
-    "duration": 0
+    "track": "/audio/lessons/tt_track_12.mp3",
+    "duration": 270.8,
+    "title": "Интервью с Тийной Гросс о гроссинге и реабилитации детей (Grossing)"
   },
   "scenes": [
     {
       "id": "d1",
-      "title": "Pirita rannas enne jooksu · Перед забегом в Пирита",
-      "setting": "Утренняя набережная Пирита. Kati и игрок разминаются перед полумарафоном.",
+      "title": "Grossing ja Georg Lurich · Сила и дух",
+      "setting": "Спортивный комплекс у Певческого поля. Mare и Martin обсуждают интервью о гроссинге и легендарного борца Георга Луриха.",
       "background": "/assets/bg/season_spring_kadriorg.png",
       "lines": [
         {
-          "id": "tt05-d1-01",
-          "speaker": "kati",
+          "id": "tt05-bk-d1-01",
+          "speaker": "mare",
           "emotion": "happy",
-          "et": "Kuulates merekohinat ja joostes mööda Pirita teed, ununevad kõik töömured hetkega!",
-          "ru": "Слушая шум моря и бежа по дороге Пирита, все рабочие заботы мгновенно забываются!",
-          "grammarNote": "kuulates / joostes — деепричастие на -des/-tes («делая что-то»).",
+          "et": "Kas teadsid, et Georg Lurich oli kümneaastasena nõrkade kopsude tõttu võimlemistundidest vabastatud?",
+          "ru": "Знал ли ты, что Георг Лурих в десять лет был освобождён от уроков гимнастики из-за слабых лёгких?",
+          "grammarNote": "vabastatud — страдательное причастие прош. вр. (-tud).",
           "glossary": {},
-          "track": "/audio/tts/tt05/tt05-d1-01.mp3",
+          "track": "/audio/tts/tt05/tt05-bk-d1-01.mp3",
           "start": 0.0,
-          "end": 6.43
+          "end": 6.84
         },
         {
-          "id": "tt05-d1-02",
+          "id": "tt05-bk-d1-02",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Uskumatu! Ja ometi tuli ta 25-aastaselt maailmameistriks, kogus 3000 võitu, 20 maailmarekordit ning valdas kümmet keelt!",
+          "ru": "Невероятно! И тем не менее в 25 лет он стал чемпионом мира, собрал 3000 побед, 20 мировых рекордов и владел десятью языками!",
+          "grammarNote": "valdama (владеть языком); maailmameister (чемпион мира).",
+          "glossary": {},
+          "track": "/audio/tts/tt05/tt05-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 11.1
+        },
+        {
+          "id": "tt05-bk-d1-03",
           "speaker": "player",
           "emotion": "neutral",
-          "et": "Olen kolm kuud järjekindlalt treeninud, nii et täna tahan kindlasti oma isikliku rekordi purustada.",
-          "ru": "Я три месяца последовательно тренировался, так что сегодня точно хочу побить свой личный рекорд.",
-          "grammarNote": "olen treeninud — полное прошедшее время (täisminevik).",
+          "et": "Ja intervjuus rääkis treener grossingust: nad on välja töötanud peene metoodika liikumispuuetega lastele juba paariaastasest peale.",
+          "ru": "А в интервью тренер рассказывала о гроссинге: они разработали тонкую методику для детей с нарушениями опорно-двигательного аппарата уже с двухлетнего возраста.",
+          "grammarNote": "välja töötama (разрабатывать); liikumispuudega laps (ребёнок с нарушением моторики).",
           "glossary": {},
-          "track": "/audio/tts/tt05/tt05-d1-02.mp3",
+          "track": "/audio/tts/tt05/tt05-bk-d1-03.mp3",
           "start": 0.0,
-          "end": 6.09
+          "end": 9.01
         },
         {
-          "id": "tt05-d1-03",
-          "speaker": "kati",
-          "emotion": "thinking",
-          "et": "Isegi kaotades õpib inimene midagi väärtuslikku, kui ta analüüsib oma vigu rahulikult.",
-          "ru": "Даже проигрывая, человек учится чему-то ценному, если спокойно анализирует свои ошибки.",
-          "grammarNote": "kaotades — проигрывая (-des форма).",
+          "id": "tt05-bk-d1-04",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Just: harjutamata ei saa meistriks ja võimeid arendades saavutame üllatavaid tulemusi!",
+          "ru": "Точно: без тренировок не станешь мастером, а развивая способности, мы достигаем удивительных результатов!",
+          "grammarNote": "harjutamata (-mata, без действия); arendades (-des, деепричастие); üllatavaid (-v причастие).",
           "glossary": {},
-          "track": "/audio/tts/tt05/tt05-d1-03.mp3",
+          "track": "/audio/tts/tt05/tt05-bk-d1-04.mp3",
           "start": 0.0,
-          "end": 5.85
+          "end": 6.27
         }
       ]
     },
     {
       "id": "d2",
-      "title": "Finišijoonel · На финише",
-      "setting": "После финиша Jüri поздравляет команду с результатом.",
+      "title": "Tegusõna käändelised vormid · Причастия и деепричастия",
+      "setting": "На стадионе Кадриорг Kati объясняет систему причастий из Keeletark.",
       "background": "/assets/bg/season_spring_kadriorg.png",
       "lines": [
         {
-          "id": "tt05-d2-01",
-          "speaker": "juri",
-          "emotion": "happy",
-          "et": "Suurepärane saavutus! Hästi planeeritud treeningud ja tugev tahtejõud tõid teile edu.",
-          "ru": "Отличное достижение! Хорошо спланированные тренировки и сильная воля принесли вам успех.",
-          "grammarNote": "planeeritud — страдательное причастие прошедшего времени (-tud).",
+          "id": "tt05-bk-d2-01",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Vaata kolmikut: ma lähen ujuma, ma käisin ujumas, ma tulin ujumast — kõik väljendavad kohta!",
+          "ru": "Посмотри на тройку: я иду плавать, я ходил плавать, я пришёл с плавания — все выражают направление/место!",
+          "grammarNote": "-ma (куда), -mas (где/в процессе), -mast (откуда).",
           "glossary": {},
-          "track": "/audio/tts/tt05/tt05-d2-01.mp3",
+          "track": "/audio/tts/tt05/tt05-bk-d2-01.mp3",
           "start": 0.0,
-          "end": 7.16
+          "end": 7.73
         },
         {
-          "id": "tt05-d2-02",
+          "id": "tt05-bk-d2-02",
           "speaker": "player",
-          "emotion": "happy",
-          "et": "Aitäh! Väsinud jalad annavad küll tunda, aga enesetunne on võrratu.",
-          "ru": "Спасибо! Уставшие ноги дают о себе знать, но самочувствие потрясающее.",
-          "grammarNote": "väsinud — действительное причастие прошедшего времени (-nud).",
+          "emotion": "neutral",
+          "et": "Ja omadust väljendavad -v, -tav, -nud ja -tud: võitnud meeskond, liikuvalt rongilt, kokkupandav jalgratas.",
+          "ru": "А признак выражают -v, -tav, -nud и -tud: победившая команда, с движущегося поезда, складной велосипед.",
+          "grammarNote": "võitnud (победивший), liikuv (движущийся), kokkupandav (складной).",
           "glossary": {},
-          "track": "/audio/tts/tt05/tt05-d2-02.mp3",
+          "track": "/audio/tts/tt05/tt05-bk-d2-02.mp3",
           "start": 0.0,
-          "end": 5.41
+          "end": 9.53
+        },
+        {
+          "id": "tt05-bk-d2-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Õige! Ja hoia meeles: joostes ärge üle pingutage, muidu võib sportlane end vigastada.",
+          "ru": "Верно! И помни: во время бега не перенапрягайтесь, иначе спортсмен может получить травму.",
+          "grammarNote": "joostes (-tes деепричастие); üle pingutama (перенапрягаться).",
+          "glossary": {},
+          "track": "/audio/tts/tt05/tt05-bk-d2-03.mp3",
+          "start": 0.0,
+          "end": 6.58
         }
       ]
     }
@@ -147,42 +172,42 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Деепричастие на -des / -tes (des-vorm)",
-      "summary": "Образуется от da-инфинитива и означает одновременное действие («делая»): kuulata → kuulates, joosta → joostes, lugeda → lugedes.",
+      "title": "Неличные формы места и способа: -ma/-mas/-mast, -mata, -des/-tes",
+      "summary": "Место: -ma (куда: lähen ratsutama), -mas (в процессе: käisin ratsutamas), -mast (откуда: tulin ratsutamast). Способ/время: -mata (не делая: harjutamata ei saa meistriks), -des/-tes (делая: kiirustades, joostes, tehes, süües).",
       "examples": [
         {
-          "et": "Muusikat kuulates läheb aeg kiiresti.",
-          "ru": "Слушая музыку, время летит быстро."
+          "et": "Vaeva nägemata ei saavutata midagi.",
+          "ru": "Не прикладывая усилий, ничего не добьёшься."
         },
         {
-          "et": "Vigu analüüsides areneme.",
-          "ru": "Анализируя ошибки, мы развиваемся."
+          "et": "Võisteldes võib sportlane end ka vigastada.",
+          "ru": "Соревнуясь, спортсмен может и травмироваться."
         }
       ]
     },
     {
       "id": "g2",
-      "title": "Причастия -nud (активное) vs -tud (пассивное)",
-      "summary": "väsinud sportlane (уставший спортсмен — сам устал) vs planeeritud treening (спланированная тренировка — её спланировали).",
+      "title": "Причастия на -v, -tav/-dav, -nud, -tud/-dud (Keeletark)",
+      "summary": "Активное наст. -v (liikuv rong, üllatav tulemus); пассивное наст. -tav/-dav (söödav, õpitav, võrreldav, kokkupandav); активное прош. -nud (võitnud meeskond, tekkinud olukord); пассивное прош. -tud/-dud (eile toodud mööbel, koondatud töötajad).",
       "examples": [
         {
-          "et": "võitnud meeskond",
-          "ru": "победившая команда"
+          "et": "Võitnud meeskonda autasustati karikaga.",
+          "ru": "Победившую команду наградили кубком."
         },
         {
-          "et": "saavutatud tulemus",
-          "ru": "достигнутый результат"
+          "et": "Kodus ootas palju tegemata töid.",
+          "ru": "Дома ждало много несделанных дел."
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Устойчивые выражения мотивации",
-      "summary": "isiklikku rekordit purustama (бить личный рекорд), tunda andma (давать о себе знать), alla andma (сдаваться).",
+      "title": "Спортивные коллокации (Unit 12)",
+      "summary": "väravat lööma (забивать гол), viiki mängima (сыграть вничью), võitu saavutama (одержать победу), võitjaid autasustama (награждать победителей), üle pingutama (перенапрячься), tõsiselt võtma (воспринимать всерьёз).",
       "examples": [
         {
-          "et": "Ära anna kunagi alla!",
-          "ru": "Никогда не сдавайся!"
+          "et": "Mäng oli tasavägine ja lõppes viigiga.",
+          "ru": "Игра была равной и закончилась вничью."
         }
       ]
     }
@@ -191,56 +216,104 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Образуй деепричастие от lugema (lugeda): Raamatut ___ õpin uusi sõnu.",
+      "prompt": "Аудирование (Grossing): С какого возраста тренеры начинают занятия по методике гроссинга для детей с нарушениями моторики?",
       "options": [
-        "lugedes",
-        "lugenud",
-        "loetud",
-        "lugev"
+        "Juba paariaastastest lastest",
+        "Alates 14. eluaastast",
+        "Ainult täiskasvanutega",
+        "Alates koolieast (7-aastaselt)"
       ],
-      "answer": "lugedes"
+      "answer": "Juba paariaastastest lastest",
+      "hint": "Из интервью с Тийной Гросс: «Jah, paariaastastest lastest.»"
     },
     {
       "id": "ex2",
       "kind": "choice",
-      "prompt": "Выбери страдательное причастие («выигранный матч»): ___ mäng.",
+      "prompt": "Чтение (Georg Lurich): Почему 10-летний Георг Лурих был освобождён от уроков гимнастики?",
       "options": [
-        "võidetud",
-        "võitnud",
-        "võites",
-        "võitev"
+        "Nõrkade kopsude tõttu",
+        "Jalamurru tõttu",
+        "Halva nägemise tõttu",
+        "Ajapuuduse tõttu"
       ],
-      "answer": "võidetud"
+      "answer": "Nõrkade kopsude tõttu",
+      "hint": "Из текста p.115: «oli 10-aastasena nõrkade kopsude tõttu võimlemistundidest vabastatud»."
     },
     {
       "id": "ex3",
-      "kind": "type",
-      "prompt": "Переведи «сила воли» на эстонский:",
-      "answer": "tahtejõud"
+      "kind": "choice",
+      "prompt": "Keeletark (-mata): «___ ei saa meistriks.»",
+      "options": [
+        "Harjutamata",
+        "Harjutades",
+        "Harjutamas",
+        "Harjutanud"
+      ],
+      "answer": "Harjutamata",
+      "hint": "-mata = не делая чего-либо (без тренировок)."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Что означает «alla andma»?",
+      "prompt": "Keeletark (-des/-tes): Выбери правильное деепричастие от jooksma (бежать):",
       "options": [
-        "Сдаваться",
-        "Побеждать",
-        "Начинать заново",
-        "Поддерживать"
+        "joostes",
+        "jooksdes",
+        "jookstes",
+        "joosdes"
       ],
-      "answer": "Сдаваться"
+      "answer": "joostes",
+      "hint": "joosta → joostes (как и teha → tehes, süüa → süües)."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Выбери деепричастие от jooksma (joosta):",
+      "prompt": "Keeletark (-tav/-dav): «Kõik saavutused ei ole ___.» (сравнимы, от võrdlema)",
       "options": [
-        "joostes",
-        "jooksnud",
-        "jooksev",
-        "jooksma"
+        "võrreldavad",
+        "võrdlevad",
+        "võrrelnud",
+        "võrdlemata"
       ],
-      "answer": "joostes"
+      "answer": "võrreldavad",
+      "hint": "võrdlema → võrreldud → võrreldav (ключ Unit 12, ex 8)."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Keeletark (-nud): «___ olukord oli kõigile ootamatu.» (возникшая, от tekkima)",
+      "options": [
+        "Tekkinud",
+        "Tekkiv",
+        "Tekitatud",
+        "Tekkimata"
+      ],
+      "answer": "Tekkinud",
+      "hint": "Ключ Unit 12: «Tekkinud olukord». "
+    },
+    {
+      "id": "ex7",
+      "kind": "choice",
+      "prompt": "Спорт (Unit 12): Как сказать «сыграть вничью»?",
+      "options": [
+        "viiki mängima",
+        "väravat lööma",
+        "üle pingutama",
+        "kõrgusi ründama"
+      ],
+      "answer": "viiki mängima",
+      "hint": "viik = ничья."
+    },
+    {
+      "id": "ex8",
+      "kind": "fill_gap",
+      "prompt": "Вставь форму -mast (пришёл с плавания): Ta tuli ___.",
+      "etTemplate": "Ta tuli ___.",
+      "answer": "ujumast",
+      "accepted": [
+        "ujumast"
+      ],
+      "hint": "ujuma → ujumas → ujumast."
     }
   ],
   "boss": {
@@ -251,46 +324,51 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Деепричастие от tegema (teha): Sporti ___ püsid terve.",
+        "prompt": "Босс-раунд 1: «___ meeskonda autasustati karikaga.» (победившая)",
         "options": [
-          "tehes",
-          "teinud",
-          "tehtud",
-          "tegev"
+          "Võitnud",
+          "Võitev",
+          "Võidetud",
+          "Võitmata"
         ],
-        "answer": "tehes"
+        "answer": "Võitnud"
       },
       {
         "id": "b2",
         "kind": "choice",
-        "prompt": "Активное причастие («уставший бегун»): ___ jooksja.",
+        "prompt": "Босс-раунд 2: «Kodus ootas palju ___ töid.» (несделанных)",
         "options": [
-          "väsinud",
-          "väsitud",
-          "väsides",
-          "väsima"
+          "tegemata",
+          "tehtud",
+          "tehes",
+          "tegev"
         ],
-        "answer": "väsinud"
+        "answer": "tegemata"
       },
       {
         "id": "b3",
-        "kind": "type",
-        "prompt": "Напиши по-эстонски «достижение»:",
-        "answer": "saavutus"
+        "kind": "choice",
+        "prompt": "Босс-раунд 3: «___ rongilt ei tohi maha hüpata.» (с движущегося)",
+        "options": [
+          "Liikuvalt",
+          "Liikunud",
+          "Liigutud",
+          "Liikudes"
+        ],
+        "answer": "Liikuvalt"
       },
       {
         "id": "b4",
-        "kind": "choice",
-        "prompt": "Как сказать «последовательно»?",
-        "options": [
-          "järjekindlalt",
-          "juhuslikult",
-          "aeglaselt",
-          "harva"
-        ],
-        "answer": "järjekindlalt"
+        "kind": "fill_gap",
+        "prompt": "Босс-раунд 4: Напиши деепричастие от tegema (делая):",
+        "etTemplate": "Tööd ___ õpib inimene.",
+        "answer": "tehes",
+        "accepted": [
+          "tehes"
+        ]
       }
-    ]
+    ],
+    "hp": 4
   },
   "vocab": [
     {
@@ -454,6 +532,51 @@
       "ru": "давать о себе знать",
       "en": "to make itself felt",
       "pos": "verb"
+    },
+    {
+      "id": "tt05-v19",
+      "lesson": 5,
+      "et": "autasustama",
+      "forms": "autasustama · autasustada · autasustab",
+      "ru": "награждать",
+      "en": "to award",
+      "pos": "verb"
+    },
+    {
+      "id": "tt05-v20",
+      "lesson": 5,
+      "et": "üle pingutama",
+      "forms": "üle pingutama · pingutada · pingutab",
+      "ru": "перенапрягаться",
+      "en": "to overexert",
+      "pos": "verb"
+    },
+    {
+      "id": "tt05-v21",
+      "lesson": 5,
+      "et": "tasavägine",
+      "forms": "tasavägine · tasavägise · tasavägist",
+      "ru": "равный (по силам)",
+      "en": "evenly matched",
+      "pos": "adj"
+    },
+    {
+      "id": "tt05-v22",
+      "lesson": 5,
+      "et": "viik",
+      "forms": "viik · viigi · viiki",
+      "ru": "ничья",
+      "en": "draw / tie",
+      "pos": "noun"
+    },
+    {
+      "id": "tt05-v23",
+      "lesson": 5,
+      "et": "kokkupandav",
+      "forms": "kokkupandav · kokkupandava · kokkupandavat",
+      "ru": "складной",
+      "en": "foldable",
+      "pos": "adj"
     }
   ]
 }

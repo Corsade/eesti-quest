@@ -4,7 +4,7 @@
   "sourceBook": "course-b2",
   "lessonNumber": 1,
   "title": "Töö ja palk",
-  "subtitle": "Акт VI · Глава I (B1/B2): карьера в IT, собеседование, налоги и трудные глаголы (uskuma, otsima, vastama)",
+  "subtitle": "Акт VI · Глава I (B1/B2): испытательный срок, трудовой договор, деловые документы и трудные глаголы (tooma, tulema, pidama, sõitma)",
   "location": "Таллин · Бизнес-квартал Ülemiste City",
   "season": null,
   "assets": {
@@ -63,107 +63,108 @@
     }
   },
   "audio": {
-    "track": "",
-    "duration": 0
+    "track": "/audio/lessons/tt_track_07.mp3",
+    "duration": 156.6,
+    "title": "Радиоинтервью: Испытательный срок на новой работе (Katseaeg uuel töökohal)"
   },
   "scenes": [
     {
       "id": "d1",
-      "title": "Tööintervjuu Ülemiste Citys · Собеседование",
-      "setting": "Стеклянный офис в квартале Ülemiste City. Jüri проводит собеседование на позицию инженера.",
+      "title": "Katseaeg uuel töökohal · Испытательный срок",
+      "setting": "Бизнес-квартал Ülemiste City. Mare и Jüri разбирают реальный случай с расторжением договора в последний день испытательного срока.",
       "background": "/assets/bg/tallinn_classroom_office.png",
       "lines": [
         {
-          "id": "tt01-d1-01",
-          "speaker": "juri",
-          "emotion": "neutral",
-          "et": "Tere tulemast vestlusele! Olen teie elulookirjelduse läbi lugenud ja mulle avaldas muljet teie kogemus.",
-          "ru": "Добро пожаловать на собеседование! Я прочитал ваше резюме, и ваш опыт произвёл на меня впечатление.",
-          "grammarNote": "avaldas muljet — произвёл впечатление (устойчивое выражение + аллатив mulle).",
-          "glossary": {},
-          "track": "/audio/tts/tt01/tt01-d1-01.mp3",
-          "start": 0.0,
-          "end": 7.76
-        },
-        {
-          "id": "tt01-d1-02",
-          "speaker": "player",
-          "emotion": "neutral",
-          "et": "Aitäh! Otsin praegu uut väljakutset, kus saaksin nii süsteeme arendada kui ka eesti keelt iga päev kasutada.",
-          "ru": "Спасибо! Сейчас я ищу новый вызов, где смог бы и развивать системы, и каждый день использовать эстонский.",
-          "grammarNote": "saaksin — условное наклонение (tingiv kõneviis) от saama.",
-          "glossary": {},
-          "track": "/audio/tts/tt01/tt01-d1-02.mp3",
-          "start": 0.0,
-          "end": 7.21
-        },
-        {
-          "id": "tt01-d1-03",
-          "speaker": "juri",
+          "id": "tt01-bk-d1-01",
+          "speaker": "mare",
           "emotion": "serious",
-          "et": "Meie tiimis vastutab iga insener oma teenuste töökindluse eest. Millist palka te ootate?",
-          "ru": "В нашей команде каждый инженер отвечает за надёжность своих сервисов. Какую зарплату вы ожидаете?",
-          "grammarNote": "vastutama mille eest? — отвечать за что-либо (omastav + eest).",
+          "et": "Kas teadsid, et katseaega on võimalik lõpetada ka enne nelja kuu möödumist ja mõlema poole algatusel?",
+          "ru": "Знал ли ты, что испытательный срок можно прекратить и до истечения четырёх месяцев, причём по инициативе любой из сторон?",
+          "grammarNote": "katseaeg (испытательный срок); enne + omastav (до чего-либо).",
           "glossary": {},
-          "track": "/audio/tts/tt01/tt01-d1-03.mp3",
+          "track": "/audio/tts/tt01/tt01-bk-d1-01.mp3",
           "start": 0.0,
-          "end": 6.84
+          "end": 6.53
         },
         {
-          "id": "tt01-d1-04",
-          "speaker": "player",
-          "emotion": "happy",
-          "et": "Loodan, et katseaja järel vastab brutopalk turu keskmisele ning pakute ka koolitusvõimalusi.",
-          "ru": "Надеюсь, что после испытательного срока брутто-зарплата будет соответствовать средней по рынку, и вы предлагаете обучение.",
-          "grammarNote": "vastama millele? — соответствовать чему-либо (аллатив keskmisele).",
+          "id": "tt01-bk-d1-02",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Just! Üks töötaja oli valitud isegi juhatuse liikmeks ja sai viimase tööpäeva hommikul palju uusi tööülesandeid.",
+          "ru": "Именно! Одного сотрудника даже выбрали членом правления, и утром последнего рабочего дня он получил массу новых задач.",
+          "grammarNote": "valitud — страдательное причастие прош. вр. (-tud); juhatuse liige — член правления.",
           "glossary": {},
-          "track": "/audio/tts/tt01/tt01-d1-04.mp3",
+          "track": "/audio/tts/tt01/tt01-bk-d1-02.mp3",
           "start": 0.0,
-          "end": 6.56
+          "end": 8.28
+        },
+        {
+          "id": "tt01-bk-d1-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Ja õhtul teatas tegevjuht, et tööleping lõpetatakse katseaja ebarahuldavate tulemuste tõttu?",
+          "ru": "А вечером исполнительный директор объявил, что трудовой договор расторгается из-за неудовлетворительных результатов испытательного срока?",
+          "grammarNote": "lõpetatakse — безличный залог настоящего времени; tõttu — из-за (+ omastav).",
+          "glossary": {},
+          "track": "/audio/tts/tt01/tt01-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 6.64
+        },
+        {
+          "id": "tt01-bk-d1-04",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Jah, ja kui töötaja küsis põhjust, ei osanud juht talle mitte midagi öelda. Seepärast peab lepingust ja reeglitest alati täpselt kinni pidama.",
+          "ru": "Да, и когда сотрудник спросил причину, руководитель не смог ничего ответить. Поэтому нужно всегда точно соблюдать договор и правила.",
+          "grammarNote": "pidama — pidada — peab (неправильный глагол из Keeletark); kinni pidama millest — соблюдать.",
+          "glossary": {},
+          "track": "/audio/tts/tt01/tt01-bk-d1-04.mp3",
+          "start": 0.0,
+          "end": 9.35
         }
       ]
     },
     {
       "id": "d2",
-      "title": "Lepingu arutelu · Обсуждение контракта",
-      "setting": "После интервью Mare и Martin обсуждают условия трудового договора в кафе на первом этаже.",
+      "title": "Töösisekorraeeskirjad · Рабочие документы и правила",
+      "setting": "В офисе Martin объясняет правила внутреннего распорядка и виды официальных документов.",
       "background": "/assets/bg/tallinn_classroom_office.png",
       "lines": [
         {
-          "id": "tt01-d2-01",
-          "speaker": "mare",
-          "emotion": "happy",
-          "et": "Noh, kuidas läks? Kas nad lubasid sulle kaugtööd ja paindlikku tööaega?",
-          "ru": "Ну, как прошло? Они пообещали тебе удалённую работу и гибкий график?",
-          "grammarNote": "lubama kellele mida — обещать кому-то что-то.",
-          "glossary": {},
-          "track": "/audio/tts/tt01/tt01-d2-01.mp3",
-          "start": 0.0,
-          "end": 6.16
-        },
-        {
-          "id": "tt01-d2-02",
+          "id": "tt01-bk-d2-01",
           "speaker": "martin",
           "emotion": "neutral",
-          "et": "Kindlasti loe tööleping hoolikalt läbi: vaata üle puhkusepäevad, katseaeg ja konfidentsiaalsusklausel.",
-          "ru": "Обязательно внимательно прочитай трудовой договор: проверь дни отпуска, испытательный срок и пункт о конфиденциальности.",
-          "grammarNote": "läbi lugema / üle vaatama — составные глаголы (ühendtegusõnad).",
+          "et": "Kõik töötajad peavad tööle ilmuma õigel ajal ja kandma alati oma töötõendit.",
+          "ru": "Все сотрудники должны приходить на работу вовремя и всегда носить свой рабочий пропуск.",
+          "grammarNote": "tööle ilmuma — являться на работу; pidama + -ma инфинитив.",
           "glossary": {},
-          "track": "/audio/tts/tt01/tt01-d2-02.mp3",
+          "track": "/audio/tts/tt01/tt01-bk-d2-01.mp3",
           "start": 0.0,
-          "end": 7.44
+          "end": 5.38
         },
         {
-          "id": "tt01-d2-03",
-          "speaker": "mare",
-          "emotion": "serious",
-          "et": "Eestis on seadusega ette nähtud vähemalt kakskümmend kaheksa kalendripäeva põhipuhkust aastas.",
-          "ru": "В Эстонии по закону предусмотрено минимум 28 календарных дней основного отпуска в год.",
-          "grammarNote": "on ette nähtud — безличный залог, прошедшее причастие от ette nägema.",
+          "id": "tt01-bk-d2-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Aga kui tekib vaidlusküsimus, tuleb kirjutada avaldus või seletuskiri ning küsida ametlik tõend.",
+          "ru": "А если возникает спорный вопрос, нужно написать заявление или объяснительную и запросить официальную справку.",
+          "grammarNote": "avaldus (заявление), seletuskiri (объяснительная), tõend (справка).",
           "glossary": {},
-          "track": "/audio/tts/tt01/tt01-d2-03.mp3",
+          "track": "/audio/tts/tt01/tt01-bk-d2-02.mp3",
           "start": 0.0,
-          "end": 5.93
+          "end": 6.87
+        },
+        {
+          "id": "tt01-bk-d2-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Selge! Ma toon homseks kõik dokumendid kaasa ja pean kõik tähtajad meeles.",
+          "ru": "Понятно! Я принесу завтра все документы с собой и запомню все сроки.",
+          "grammarNote": "tooma — tuua — toob (tõi / toonud / tuuakse / toodi); meeles pidama — помнить.",
+          "glossary": {},
+          "track": "/audio/tts/tt01/tt01-bk-d2-03.mp3",
+          "start": 0.0,
+          "end": 6.01
         }
       ]
     }
@@ -171,42 +172,46 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Трудные глаголы управления (rektsioon)",
-      "summary": "Глаголы карьеры требуют точных падежей: vastutama mille eest (отвечать за), vastama millele (соответствовать/отвечать на), kandideerima kuhu (подаваться куда), otsima mida (искать что — osastav!).",
+      "title": "Опасные глаголы 1: tooma, tulema, pidama, sõitma",
+      "summary": "Четыре частотных глагола с чередованием основы в прошедшем времени и безличном залоге: tooma–tuua–toob (tõi, tuuakse, toodi), tulema–tulla–tuleb (tuli, tullakse, tuldi), pidama–pidada–peab (pidas, peetakse, peeti), sõitma–sõita–sõidab (sõitis, sõidetakse, sõideti).",
       "examples": [
         {
-          "et": "Ma kandideerin uuele ametikohale.",
-          "ru": "Я подаюсь на новую должность."
+          "et": "Kas postiljon juba tõi ajalehed? Mis kell posti tuuakse?",
+          "ru": "Почтальон уже принёс газеты? Во сколько приносят почту?"
         },
         {
-          "et": "Ta vastutab serverite eest.",
-          "ru": "Он отвечает за серверы."
+          "et": "Kas kõik autod peeti kinni? Pidage siin nurgal kinni!",
+          "ru": "Все машины остановили? Остановитесь на этом углу!"
+        },
+        {
+          "et": "President peab kõnet. Ta peab selgelt rääkima.",
+          "ru": "Президент произносит речь. Он должен говорить чётко."
         }
       ]
     },
     {
       "id": "g2",
-      "title": "Условное наклонение в вежливых переговорах (-ks-)",
-      "summary": "На собеседовании и в деловой речи форма -ksin / -ksid / -ks смягчает просьбы и ожидания.",
+      "title": "Глаголы по моделям: sööma/jooma/looma и lugema/vedama/kaduma",
+      "summary": "По образцу tooma спрягаются sööma–süüa, jooma–juua, lööma–lüüa, looma–luua. По образцу pidama (чередование d→∅/j): vedama–veab, siduma–seob, kaduma–kaob, lugema–loeb, sadama–sajab.",
       "examples": [
         {
-          "et": "Sooviksin teada täpsemat infot.",
-          "ru": "Я хотел бы узнать более точную информацию."
+          "et": "Ta loeb lepingut ja seob tingimused palgaga.",
+          "ru": "Он читает договор и связывает условия с зарплатой."
         },
         {
-          "et": "Kas saaksime kohtuda homme?",
-          "ru": "Могли бы мы встретиться завтра?"
+          "et": "Võimalus kaob, kui dokumente õigel ajal ei esitata.",
+          "ru": "Возможность исчезает, если документы не подать вовремя."
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Брутто, нетто и трудовой договор",
-      "summary": "Ключевые термины эстонского рынка труда: brutopalk, netopalk, katseaeg (4 месяца), tähtajatu tööleping (бессрочный договор).",
+      "title": "Деловые документы и термины трудового права",
+      "summary": "Различайте официальные бумаги: elulookirjeldus (резюме), avaldus (заявление), seletuskiri (объяснительная), tõend (справка), tunnistus (свидетельство), protokoll (протокол), blankett (бланк), kaebus (жалоба).",
       "examples": [
         {
-          "et": "Katseaeg kestab neli kuud.",
-          "ru": "Испытательный срок длится четыре месяца."
+          "et": "Esitage töötõend ja täitke avalduse blankett.",
+          "ru": "Предъявите рабочий пропуск и заполните бланк заявления."
         }
       ]
     }
@@ -215,61 +220,104 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Выбери правильный падеж: Insener vastutab süsteemi ___ .",
+      "prompt": "Аудирование (Katseaeg): Почему с сотрудником расторгли трудовой договор в последний день?",
       "options": [
-        "töökindluse eest",
-        "töökindlusest",
-        "töökindlusega",
-        "töökindlusele"
+        "Katseaja ebarahuldavate tulemuste tõttu",
+        "Ettevõtte pankroti tõttu",
+        "Töötaja enda soovil",
+        "Puhkusele hilinemise tõttu"
       ],
-      "answer": "töökindluse eest",
-      "hint": "vastutama + omastav + eest."
+      "answer": "Katseaja ebarahuldavate tulemuste tõttu",
+      "hint": "Послушай аудиозапись главы: «lõpetatakse tööleping katseaja ebarahuldavate tulemuste tõttu»."
     },
     {
       "id": "ex2",
       "kind": "choice",
-      "prompt": "Как сказать «Я подаюсь на новую должность»?",
+      "prompt": "Аудирование (Katseaeg): Что получил сотрудник утром последнего рабочего дня?",
       "options": [
-        "Ma kandideerin uuele ametikohale.",
-        "Ma kandideerin uue ametikoha.",
-        "Ma kandideerin uuest ametikohast.",
-        "Ma kandideerin uut ametikohta."
+        "Palju uusi tööülesandeid",
+        "Palgalisa ja preemia",
+        "Pika puhkuse",
+        "Uue ametiauto"
       ],
-      "answer": "Ma kandideerin uuele ametikohale.",
-      "hint": "kandideerima + alaleütlev (-le)."
+      "answer": "Palju uusi tööülesandeid",
+      "hint": "Утром всё казалось успешным — ему выдали много новых рабочих заданий."
     },
     {
       "id": "ex3",
-      "kind": "type",
-      "prompt": "Переведи на эстонский: «испытательный срок»",
-      "answer": "katseaeg",
-      "hint": "katse + aeg"
+      "kind": "choice",
+      "prompt": "Аудирование (Katseaeg): Как ответил руководитель, когда сотрудник спросил причину увольнения?",
+      "options": [
+        "Ta ei osanud talle mitte midagi öelda",
+        "Ta näitas kirjalikku protokolli",
+        "Ta pakkus uut osakonda",
+        "Ta lubas palga kahekordistada"
+      ],
+      "answer": "Ta ei osanud talle mitte midagi öelda",
+      "hint": "Руководитель не смог назвать никакой конкретной причины."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Какой падеж требует глагол otsima (искать)? Otsin ___ .",
+      "prompt": "Keeletark (tooma): Выбери правильную форму безличного залога: «Mis kell posti ___?»",
       "options": [
-        "uut tööd",
-        "uus töö",
-        "uue töö",
-        "uuele tööle"
+        "tuuakse",
+        "toodakse",
+        "tuuakset",
+        "tootakse"
       ],
-      "answer": "uut tööd",
-      "hint": "otsima всегда требует osastav (кого? что?)."
+      "answer": "tuuakse",
+      "hint": "tooma → tuua → tuuakse (наст. безличный), ei tooda."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Что означает «tähtajatu tööleping»?",
+      "prompt": "Keeletark (pidama): «Kas kõik autod ___ kinni?» (прош. безличный)",
       "options": [
-        "Бессрочный трудовой договор",
-        "Срочный контракт на месяц",
-        "Договор аренды",
-        "Заявление об увольнении"
+        "peeti",
+        "pidati",
+        "peetakse",
+        "pidasid"
       ],
-      "answer": "Бессрочный трудовой договор",
-      "hint": "tähtaeg = срок, -tu = без."
+      "answer": "peeti",
+      "hint": "pidama → peetakse (наст.) / peeti (прош.) / ei peetud."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Keeletark (tulema): «Kas politseist juba ___?» (прош. безличный)",
+      "options": [
+        "tuldi",
+        "tullakse",
+        "tuleti",
+        "tulnud"
+      ],
+      "answer": "tuldi",
+      "hint": "tulema → tullakse (наст.) / tuldi (прош.) / ei tuldud."
+    },
+    {
+      "id": "ex7",
+      "kind": "choice",
+      "prompt": "Документы: Какое слово означает «объяснительная записка»?",
+      "options": [
+        "seletuskiri",
+        "töötõend",
+        "protokoll",
+        "blankett"
+      ],
+      "answer": "seletuskiri",
+      "hint": "seletama (объяснять) + kiri (письмо)."
+    },
+    {
+      "id": "ex8",
+      "kind": "fill_gap",
+      "prompt": "Вставь форму глагола pidama в настоящем времени (3-е лицо ед. ч.): President ___ kõnet.",
+      "etTemplate": "President ___ kõnet.",
+      "answer": "peab",
+      "accepted": [
+        "peab"
+      ],
+      "hint": "pidama → mina pean, tema peab."
     }
   ],
   "boss": {
@@ -280,46 +328,51 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Оффер соответствует ожиданиям: Pakkumine vastab minu ___ .",
+        "prompt": "Босс-раунд 1: «Enne kahte posti ei ___.» (отр. безличный от tooma)",
         "options": [
-          "ootustele",
-          "ootustest",
-          "ootustega",
-          "ootuste eest"
+          "tooda",
+          "tuua",
+          "toodud",
+          "too"
         ],
-        "answer": "ootustele"
+        "answer": "tooda"
       },
       {
         "id": "b2",
-        "kind": "type",
-        "prompt": "Напиши по-эстонски «удалённая работа»:",
-        "answer": "kaugtöö"
+        "kind": "choice",
+        "prompt": "Босс-раунд 2: «Kõik töötajad peavad tööle ___ õigel ajal.»",
+        "options": [
+          "ilmuma",
+          "ilmuda",
+          "ilmusid",
+          "ilmutakse"
+        ],
+        "answer": "ilmuma"
       },
       {
         "id": "b3",
         "kind": "choice",
-        "prompt": "Вежливо спроси о гибком графике:",
+        "prompt": "Босс-раунд 3: «Ajakirjanik tuleb ___ kõigi oma ülesannetega.»",
         "options": [
-          "Kas teil on paindlik tööaeg?",
-          "Kas te olete paindlik tööaeg?",
-          "Millal on paindlik tööaeg?",
-          "Kus on paindlik tööaeg?"
+          "toime",
+          "tõttu",
+          "kaasa",
+          "kinni"
         ],
-        "answer": "Kas teil on paindlik tööaeg?"
+        "answer": "toime"
       },
       {
         "id": "b4",
-        "kind": "choice",
-        "prompt": "Выбери верный перевод «повышение зарплаты»:",
-        "options": [
-          "palgatõus",
-          "palgapäev",
-          "palgaleht",
-          "palgalõhe"
-        ],
-        "answer": "palgatõus"
+        "kind": "fill_gap",
+        "prompt": "Босс-раунд 4: Напиши форму 3-го лица ед. ч. наст. вр. от lugema (читать):",
+        "etTemplate": "Ta ___ lepingut.",
+        "answer": "loeb",
+        "accepted": [
+          "loeb"
+        ]
       }
-    ]
+    ],
+    "hp": 4
   },
   "vocab": [
     {
@@ -483,6 +536,42 @@
       "ru": "должность",
       "en": "position / role",
       "pos": "noun"
+    },
+    {
+      "id": "tt01-v19",
+      "lesson": 1,
+      "et": "juhatuse liige",
+      "forms": "juhatuse liige · liikme · liiget",
+      "ru": "член правления",
+      "en": "board member",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v20",
+      "lesson": 1,
+      "et": "seletuskiri",
+      "forms": "seletuskiri · seletuskirja · seletuskirja",
+      "ru": "объяснительная записка",
+      "en": "written explanation",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v21",
+      "lesson": 1,
+      "et": "töötõend",
+      "forms": "töötõend · töötõendi · töötõendit",
+      "ru": "рабочее удостоверение / пропуск",
+      "en": "work ID badge",
+      "pos": "noun"
+    },
+    {
+      "id": "tt01-v22",
+      "lesson": 1,
+      "et": "toime tulema",
+      "forms": "toime tulema · tulla · tuleb",
+      "ru": "справляться (с задачами)",
+      "en": "to cope / manage",
+      "pos": "verb"
     }
   ]
 }

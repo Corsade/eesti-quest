@@ -4,7 +4,7 @@
   "sourceBook": "course-b2",
   "lessonNumber": 7,
   "title": "Häda ja abi",
-  "subtitle": "Акт VI · Глава VII (B1/B2): экстренные ситуации, 112, страховка, предлоги и послелоги",
+  "subtitle": "Акт VI · Глава VII (B1/B2): экстренные ситуации, курьёзные случаи, предлоги и послелоги (Eessõnad ja tagasõnad)",
   "location": "Таллин · Узел Хобуяама и центр помощи",
   "season": null,
   "assets": {
@@ -63,83 +63,108 @@
     }
   },
   "audio": {
-    "track": "",
-    "duration": 0
+    "track": "/audio/lessons/tt_track_15.mp3",
+    "duration": 101.4,
+    "title": "Аудиоистории: Анекдоты или реальные случаи? (Häda ja abi)"
   },
   "scenes": [
     {
       "id": "d1",
-      "title": "Kõne häirekeskusesse 112 · Звонок в 112",
-      "setting": "На перекрёстке у Хобуяама велосипедист упал на мокрых рельсах. Игрок и Mare вызывают помощь.",
+      "title": "Hädaolukord ja abistamine · Помощь и происшествия",
+      "setting": "Улица в центре Таллина. Jüri и Mare разбирают экстренные выражения и курьёзные истории из аудиозаписи.",
       "background": "/assets/bg/tallinn_tram_station.png",
       "lines": [
         {
-          "id": "tt07-d1-01",
-          "speaker": "player",
-          "emotion": "serious",
-          "et": "Tere, helistan Hobujaama peatuse juurest. Üks jalgrattur kukkus trammirööbaste vahel ja vigastas jalga.",
-          "ru": "Здравствуйте, звоню от остановки Хобуяама. Один велосипедист упал между трамвайными рельсами и повредил ногу.",
-          "grammarNote": "peatuse juurest (от остановки) / rööbaste vahel (между рельсами) — послелоги с omastav.",
-          "glossary": {},
-          "track": "/audio/tts/tt07/tt07-d1-01.mp3",
-          "start": 0.0,
-          "end": 7.05
-        },
-        {
-          "id": "tt07-d1-02",
-          "speaker": "mare",
-          "emotion": "serious",
-          "et": "Ta on teadvusel ja hingab rahulikult, aga ei saa püsti tõusta. Palun saatke kiirabi nii kiiresti kui võimalik.",
-          "ru": "Он в сознании и спокойно дышит, но не может встать. Пожалуйста, пришлите скорую как можно быстрее.",
-          "grammarNote": "teadvusel — в сознании (alalütlev).",
-          "glossary": {},
-          "track": "/audio/tts/tt07/tt07-d1-02.mp3",
-          "start": 0.0,
-          "end": 7.76
-        },
-        {
-          "id": "tt07-d1-03",
+          "id": "tt07-bk-d1-01",
           "speaker": "juri",
-          "emotion": "neutral",
-          "et": "Õnneks on mul telefonis täpne asukoht näha. Jääme temaga koos kiirabi saabumiseni.",
-          "ru": "К счастью, в телефоне видно точное местоположение. Останемся с ним до прибытия скорой.",
-          "grammarNote": "saabumiseni — до прибытия (rajav -ni).",
+          "emotion": "serious",
+          "et": "Hädaolukorras ei tohi pead kaotada: kõigepealt tuleb haav kinni siduda ja kiirabi kohale kutsuda.",
+          "ru": "В экстренной ситуации нельзя терять голову: сначала нужно перевязать рану и вызвать скорую на место.",
+          "grammarNote": "pead kaotama (терять голову); haava kinni siduma (перевязать рану).",
           "glossary": {},
-          "track": "/audio/tts/tt07/tt07-d1-03.mp3",
+          "track": "/audio/tts/tt07/tt07-bk-d1-01.mp3",
           "start": 0.0,
-          "end": 5.9
+          "end": 7.03
+        },
+        {
+          "id": "tt07-bk-d1-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kui keegi kukub ja murrab käeluu, pannakse käsi kipsi; tulekahju korral aga tuleb elekter välja lülitada.",
+          "ru": "Если кто-то падает и ломает руку, накладывают гипс; а в случае пожара нужно отключить электричество.",
+          "grammarNote": "korral (в случае + omastav); kätt kipsi panema (наложить гипс).",
+          "glossary": {},
+          "track": "/audio/tts/tt07/tt07-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.16
+        },
+        {
+          "id": "tt07-bk-d1-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Aga selles kuulamistekstis oli ka naljakas lugu daamist, kes läks Tartus silmaarsti juurde ja unustas mantli alla seeliku panemata!",
+          "ru": "А в том аудиотреке была и смешная история про даму, которая пошла в Тарту к окулисту и забыла надеть юбку под пальто!",
+          "grammarNote": "silmaarsti juurde (к окулисту); -mata (не надев).",
+          "glossary": {},
+          "track": "/audio/tts/tt07/tt07-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 8.88
+        },
+        {
+          "id": "tt07-bk-d1-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Jaa, sellises olukorras tahaks küll häbi pärast maa alla vajuda! Hea, et lõpuks kõik hästi lahenes.",
+          "ru": "Да, в такой ситуации точно хочется провалиться сквозь землю от стыда! Хорошо, что в итоге всё благополучно разрешилось.",
+          "grammarNote": "häbi pärast maa alla vajuma — провалиться сквозь землю от стыда.",
+          "glossary": {},
+          "track": "/audio/tts/tt07/tt07-bk-d1-04.mp3",
+          "start": 0.0,
+          "end": 7.03
         }
       ]
     },
     {
       "id": "d2",
-      "title": "Kindlustus ja avaldus · Страховка и заявление",
-      "setting": "Kati напоминает, какие предлоги и послелоги нужны в официальных обращениях.",
+      "title": "Eessõnad ja tagasõnad · Послелоги в действии",
+      "setting": "В кафе Kati показывает тонкую разницу между послелогами järgi, järel, järele и käes/käest/kätte.",
       "background": "/assets/bg/tallinn_tram_station.png",
       "lines": [
         {
-          "id": "tt07-d2-01",
+          "id": "tt07-bk-d2-01",
           "speaker": "kati",
           "emotion": "neutral",
-          "et": "Kui juhtub õnnetus või kaotad dokumendid, teavita kohe politseid ja esita kahjuavaldus kindlustusele.",
-          "ru": "Если случится происшествие или потеряешь документы, сразу уведоми полицию и подай заявление об ущербе в страховую.",
-          "grammarNote": "teavitama keda? — уведомлять кого-л. (osastav).",
+          "et": "Ära otsusta inimese sõnade, vaid tegude järgi! Ja vaata erinevust: sekretär läks posti järele, aga meeskond sai ungarlaste järel teise koha.",
+          "ru": "Не суди по словам человека, а по делам! И смотри разницу: секретарь пошёл за почтой (järele), а команда заняла второе место вслед за венграми (järel).",
+          "grammarNote": "järgi (согласно/по), järele (за чем-то пойти), järel (вслед за/после).",
           "glossary": {},
-          "track": "/audio/tts/tt07/tt07-d2-01.mp3",
+          "track": "/audio/tts/tt07/tt07-bk-d2-01.mp3",
           "start": 0.0,
-          "end": 7.08
+          "end": 9.56
         },
         {
-          "id": "tt07-d2-02",
+          "id": "tt07-bk-d2-02",
           "speaker": "player",
-          "emotion": "happy",
-          "et": "Hea teada! Tänu selgetele fraasidele ei satu ma hädaolukorras paanikasse.",
-          "ru": "Хорошо знать! Благодаря чётким фразам я не впаду в панику в экстренной ситуации.",
-          "grammarNote": "tänu millele? — благодаря чему-л. (предлог + аллатив -le).",
+          "emotion": "neutral",
+          "et": "Sama lugu käes, käest ja kätte: minu käes seda paberit pole, küsisin vanemate käest luba ja andsin kirja juhi kätte.",
+          "ru": "Та же история с käes, käest и kätte: у меня этой бумаги нет, я спросил разрешения у родителей и передал письмо в руки руководителю.",
+          "grammarNote": "käes (в руках/у кого), käest (из рук/от кого), kätte (в руки/кому).",
           "glossary": {},
-          "track": "/audio/tts/tt07/tt07-d2-02.mp3",
+          "track": "/audio/tts/tt07/tt07-bk-d2-02.mp3",
           "start": 0.0,
-          "end": 6.06
+          "end": 8.39
+        },
+        {
+          "id": "tt07-bk-d2-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Suurepärane! Ja selle asemel et viriseda, võiksite parem tegutseda — nii ütleb ka õpikunäide!",
+          "ru": "Прекрасно! И вместо того чтобы ныть, лучше бы действовали — так гласит и пример из грамматики!",
+          "grammarNote": "selle asemel et (вместо того чтобы).",
+          "glossary": {},
+          "track": "/audio/tts/tt07/tt07-bk-d2-03.mp3",
+          "start": 0.0,
+          "end": 7.29
         }
       ]
     }
@@ -147,42 +172,42 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Послелоги (tagasõnad) с родительным падежом (omastav)",
-      "summary": "Большинство пространственных слов в эстонском стоят ПОСЛЕ существительного в omastav: peatuse juures (у остановки), rööbaste vahel (между рельсами), maja taga (за домом).",
+      "title": "Послелоги с omastav: järgi / järel / järele и käes / käest / kätte",
+      "summary": "järgi = по, согласно (tegude järgi); järel = вслед за, после (ungarlaste järel); järele = за чем-либо (läks posti järele). käes = у кого-то (minu käes), käest = у/от кого-то (vanemate käest küsima), kätte = кому-то в руки (kelle kätte andsid?).",
       "examples": [
         {
-          "et": "Kohtume jaama ees.",
-          "ru": "Встретимся перед вокзалом."
+          "et": "Ära otsusta tema sõnade, vaid tegude järgi.",
+          "ru": "Не суди по его словам, а по делам."
         },
         {
-          "et": "Võtmed on laua peal.",
-          "ru": "Ключи на столе."
+          "et": "Lapsed peavad vanemate käest luba küsima.",
+          "ru": "Дети должны спрашивать разрешения у родителей."
         }
       ]
     },
     {
       "id": "g2",
-      "title": "Предлоги (eessõnad): enne, pärast, ilma, tänu, mööda",
-      "summary": "Предлоги стоят ПЕРЕД словом и требуют свой падеж: enne/pärast/mööda + osastav; ilma + ilmaütlev (-ta); tänu + alaleütlev (-le).",
+      "title": "Ключевые послелоги Keeletark (Unit 15)",
+      "summary": "abil (= -ga, при помощи), ajal (= -s, во время), asemel (вместо), eest (за/о ком-то: hoolitsema kasside eest), hulgas (= seas, среди), jaoks (для), jooksul (в течение), kaudu (через), kohta (о/насчёт), korral (в случае), meelest (= arvates, по мнению), puhul (по случаю), põhjal (на основании).",
       "examples": [
         {
-          "et": "Tänu kiirele abile sai kõik korda.",
-          "ru": "Благодаря быстрой помощи всё наладилось."
+          "et": "Halva ilma korral jääb etendus ära.",
+          "ru": "В случае плохой погоды спектакль отменяется."
         },
         {
-          "et": "Ilma dokumendita ei saa reisida.",
-          "ru": "Без документа нельзя путешествовать."
+          "et": "Õnnitleme sind suure võidu puhul!",
+          "ru": "Поздравляем тебя по случаю большой победы!"
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Предельный падеж -ni (rajav)",
-      "summary": "Показывает предел во времени или пространстве: saabumiseni (до прибытия), kella viieni (до пяти часов).",
+      "title": "Устойчивые выражения происшествий и помощи (Unit 15)",
+      "summary": "kiirabi kohale kutsuma (вызвать скорую), haava kinni siduma (перевязать рану), kätt kipsi panema (наложить гипс), veest välja tõmbama (вытащить из воды), elektrit välja lülitama (отключить электричество), otse teolt tabama (поймать с поличным), üle kallaste tõusma (выйти из берегов).",
       "examples": [
         {
-          "et": "Ootame abi saabumiseni.",
-          "ru": "Ждём до прибытия помощи."
+          "et": "Politsei tabas varga otse teolt.",
+          "ru": "Полиция поймала вора с поличным."
         }
       ]
     }
@@ -191,56 +216,104 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Выбери правильный падеж после tänu: Tänu ___ jõudsime õigeks ajaks.",
+      "prompt": "Аудирование (Unit 15): Куда пошла знакомая дама в первой истории в Тарту?",
       "options": [
-        "sinu abile",
-        "sinu abi",
-        "sinu abist",
-        "sinu abiga"
+        "Silmaarsti juurde",
+        "Hambaarsti juurde",
+        "Politseijaoskonda",
+        "Panka"
       ],
-      "answer": "sinu abile"
+      "answer": "Silmaarsti juurde",
+      "hint": "Из транскрипта Tund 15: «Minu tuttav keskealine daam läks kord Tartus silmaarsti juurde.»"
     },
     {
       "id": "ex2",
       "kind": "choice",
-      "prompt": "Выбери послелог «между рельсами»: trammirööbaste ___ .",
+      "prompt": "Keeletark (послелоги): «Ära otsusta tema sõnade, vaid tegude ___.»",
       "options": [
-        "vahel",
-        "ees",
-        "peale",
-        "kõrvalt"
+        "järgi",
+        "järele",
+        "järel",
+        "kaudu"
       ],
-      "answer": "vahel"
+      "answer": "järgi",
+      "hint": "järgi = по, согласно чему-либо."
     },
     {
       "id": "ex3",
-      "kind": "type",
-      "prompt": "Переведи «скорая помощь» на эстонский:",
-      "answer": "kiirabi"
+      "kind": "choice",
+      "prompt": "Keeletark (послелоги): «Sekretär juba läks posti ___.»",
+      "options": [
+        "järele",
+        "järgi",
+        "järel",
+        "kohta"
+      ],
+      "answer": "järele",
+      "hint": "minema millegi järele = пойти за чем-либо."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Дополни форму -ni: Jääme siia kiirabi ___ .",
+      "prompt": "Keeletark (послелоги): «Halva ilma ___ jääb etendus ära.»",
       "options": [
-        "saabumiseni",
-        "saabumisest",
-        "saabumisele",
-        "saabumisega"
+        "korral",
+        "puhul",
+        "põhjal",
+        "hulgas"
       ],
-      "answer": "saabumiseni"
+      "answer": "korral",
+      "hint": "korral = в случае (+ omastav)."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Какой падеж требует ilma? Ilma ___ .",
+      "prompt": "Keeletark (послелоги): «Kelle ___ sa selle tähtsa kirja andsid?»",
       "options": [
-        "kindlustuseta",
-        "kindlustusega",
-        "kindlustusele",
-        "kindlustuses"
+        "kätte",
+        "käes",
+        "käest",
+        "eest"
       ],
-      "answer": "kindlustuseta"
+      "answer": "kätte",
+      "hint": "kelle kätte? = кому в руки?"
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Происшествия (ключ Unit 15): «Kevadel tõusis jõgi üle ___.»",
+      "options": [
+        "kallaste",
+        "teolt",
+        "kipsi",
+        "maa alla"
+      ],
+      "answer": "kallaste",
+      "hint": "üle kallaste tõusma = выйти из берегов."
+    },
+    {
+      "id": "ex7",
+      "kind": "choice",
+      "prompt": "Происшествия (ключ Unit 15): «Päästjad tõmbasid mehe veest ___.»",
+      "options": [
+        "välja",
+        "kinni",
+        "maha",
+        "kohale"
+      ],
+      "answer": "välja",
+      "hint": "veest välja tõmbama = вытащить из воды."
+    },
+    {
+      "id": "ex8",
+      "kind": "fill_gap",
+      "prompt": "Вставь послелог «в течение»: Helista mulle homse päeva ___.",
+      "etTemplate": "Helista mulle homse päeva ___.",
+      "answer": "jooksul",
+      "accepted": [
+        "jooksul"
+      ],
+      "hint": "päeva jooksul = в течение дня."
     }
   ],
   "boss": {
@@ -251,46 +324,51 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Как сказать «он в сознании»?",
+        "prompt": "Босс-раунд 1: «Referaat tehke kõigi nende artiklite ___.» (на основании)",
         "options": [
-          "Ta on teadvusel.",
-          "Ta on teadvusesse.",
-          "Ta on teadvuseta.",
-          "Ta on teadvusest."
+          "põhjal",
+          "puhul",
+          "korral",
+          "asemel"
         ],
-        "answer": "Ta on teadvusel."
+        "answer": "põhjal"
       },
       {
         "id": "b2",
-        "kind": "type",
-        "prompt": "Напиши по-эстонски «страховка»:",
-        "answer": "kindlustus"
+        "kind": "choice",
+        "prompt": "Босс-раунд 2: «Kas sa hoolitseksid minu kasside ___?»",
+        "options": [
+          "eest",
+          "jaoks",
+          "kohta",
+          "abil"
+        ],
+        "answer": "eest"
       },
       {
         "id": "b3",
         "kind": "choice",
-        "prompt": "Выбери верный падеж: Jalutasin mööda ___ .",
+        "prompt": "Босс-раунд 3: «Häbi pärast tahtsin ___ vajuda.»",
         "options": [
-          "tänavat",
-          "tänava",
-          "tänaval",
-          "tänavast"
+          "maa alla",
+          "üle kallaste",
+          "otse teolt",
+          "käest ära"
         ],
-        "answer": "tänavat"
+        "answer": "maa alla"
       },
       {
         "id": "b4",
-        "kind": "choice",
-        "prompt": "Что означает «hädaolukord»?",
-        "options": [
-          "Чрезвычайная ситуация",
-          "Обычный день",
-          "Расписание",
-          "Скидка"
-        ],
-        "answer": "Чрезвычайная ситуация"
+        "kind": "fill_gap",
+        "prompt": "Босс-раунд 4: «Sõitke parem Stockholmi ___, see on odavam.» (через)",
+        "etTemplate": "Sõitke parem Stockholmi ___, see on odavam.",
+        "answer": "kaudu",
+        "accepted": [
+          "kaudu"
+        ]
       }
-    ]
+    ],
+    "hp": 4
   },
   "vocab": [
     {
@@ -454,6 +532,60 @@
       "ru": "возможный",
       "en": "possible",
       "pos": "adj"
+    },
+    {
+      "id": "tt07-v19",
+      "lesson": 7,
+      "et": "korral",
+      "forms": "korral (+ omastav)",
+      "ru": "в случае (чего-л.)",
+      "en": "in case of",
+      "pos": "postp"
+    },
+    {
+      "id": "tt07-v20",
+      "lesson": 7,
+      "et": "põhjal",
+      "forms": "põhjal (+ omastav)",
+      "ru": "на основании",
+      "en": "based on",
+      "pos": "postp"
+    },
+    {
+      "id": "tt07-v21",
+      "lesson": 7,
+      "et": "asemel",
+      "forms": "asemel (+ omastav)",
+      "ru": "вместо",
+      "en": "instead of",
+      "pos": "postp"
+    },
+    {
+      "id": "tt07-v22",
+      "lesson": 7,
+      "et": "otse teolt tabama",
+      "forms": "otse teolt tabama · tabada · tabab",
+      "ru": "поймать с поличным",
+      "en": "to catch red-handed",
+      "pos": "verb"
+    },
+    {
+      "id": "tt07-v23",
+      "lesson": 7,
+      "et": "päästeametnik",
+      "forms": "päästeametnik · päästeametniku · päästeametnikku",
+      "ru": "спасатель",
+      "en": "rescue officer",
+      "pos": "noun"
+    },
+    {
+      "id": "tt07-v24",
+      "lesson": 7,
+      "et": "arestimaja",
+      "forms": "arestimaja · arestimaja · arestimaja",
+      "ru": "изолятор, отделение полиции",
+      "en": "detention house",
+      "pos": "noun"
     }
   ]
 }

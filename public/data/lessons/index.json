@@ -568,7 +568,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Töö ja palk",
-      "subtitle": "Акт VI · Глава I (B1/B2): карьера в IT, собеседование, налоги и трудные глаголы (uskuma, otsima, vastama)",
+      "subtitle": "Акт VI · Глава I (B1/B2): испытательный срок, трудовой договор, деловые документы и трудные глаголы (tooma, tulema, pidama, sõitma)",
       "location": "Таллин · Бизнес-квартал Ülemiste City",
       "cover": "/assets/ui/covers/tt01.png",
       "dataPath": "/data/lessons/tt01.json"
@@ -581,7 +581,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Raha ja rikkus",
-      "subtitle": "Акт VI · Глава II (B1/B2): личный бюджет, налоги EMTA, инвестиции и глаголы финансов",
+      "subtitle": "Акт VI · Глава II (B1/B2): деньги и ценности, диалог о 100 000 долларах и трудные глаголы (andma, võtma, jõudma, pühkima)",
       "location": "Таллин · Финансовый центр Торнимяэ",
       "cover": "/assets/ui/covers/tt02.png",
       "dataPath": "/data/lessons/tt02.json"
@@ -594,7 +594,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Võim ja vägi",
-      "subtitle": "Акт VI · Глава III (B1/B2): Тоомпеа, государство, выборы, e-riik и безличный залог (umbisikuline)",
+      "subtitle": "Акт VI · Глава III (B1/B2): парламент, законопроекты, радиодебаты о квотах и безличный залог (Umbisikuline tegumood)",
       "location": "Таллин · Холм Тоомпеа и замок Рийгикогу",
       "cover": "/assets/ui/covers/tt03.png",
       "dataPath": "/data/lessons/tt03.json"
@@ -607,7 +607,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Info ja levi",
-      "subtitle": "Акт VI · Глава IV (B1/B2): новости, медиаграмотность, кибербезопасность и косвенные вопросы",
+      "subtitle": "Акт VI · Глава IV (B1/B2): киберугрозы, nuhkvara, безопасная сеть и трудные глаголы (hakkama, vaatama, tõmbama, jooksma)",
       "location": "Таллин · Медиа-квартал и радиодом ERR",
       "cover": "/assets/ui/covers/tt04.png",
       "dataPath": "/data/lessons/tt04.json"
@@ -620,7 +620,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Võit ja kaotus",
-      "subtitle": "Акт VI · Глава V (B1/B2): спорт, марафон, мотивация и причастия/деепричастия (-des, -nud, -tud)",
+      "subtitle": "Акт VI · Глава V (B1/B2): спорт, гроссинг, Георг Лурих и неличные формы глагола (-mas/-mast, -mata, -des, -v, -tav, -nud/-tud)",
       "location": "Таллин · Стадион Кадриорг и набережная Пирита",
       "cover": "/assets/ui/covers/tt05.png",
       "dataPath": "/data/lessons/tt05.json"
@@ -633,7 +633,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Keha ja vaim",
-      "subtitle": "Акт VI · Глава VI (B1/B2): здоровье, выгорание, сон, привычки и повелительное наклонение",
+      "subtitle": "Акт VI · Глава VI (B1/B2): санаторий и восстановление, фразеологизмы с частями тела и повелительное наклонение (Käsud, palved, keelud)",
       "location": "Таллин · Спортивный клуб и клиника в центре",
       "cover": "/assets/ui/covers/tt06.png",
       "dataPath": "/data/lessons/tt06.json"
@@ -646,7 +646,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Häda ja abi",
-      "subtitle": "Акт VI · Глава VII (B1/B2): экстренные ситуации, 112, страховка, предлоги и послелоги",
+      "subtitle": "Акт VI · Глава VII (B1/B2): экстренные ситуации, курьёзные случаи, предлоги и послелоги (Eessõnad ja tagasõnad)",
       "location": "Таллин · Узел Хобуяама и центр помощи",
       "cover": "/assets/ui/covers/tt07.png",
       "dataPath": "/data/lessons/tt07.json"
@@ -659,7 +659,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Mina ja teised",
-      "subtitle": "Акт VI · Глава VIII (B1/B2): дискуссия, аргументация, вежливое несогласие и косвенное наклонение (-vat)",
+      "subtitle": "Акт VI · Глава VIII (B1/B2): дружба и эмоции (Ma olen vs Mul on), все 4 наклонения глагола (Kõneviisid: kindel, tingiv, käskiv, kaudne)",
       "location": "Таллин · Культурный центр Теллискиви",
       "cover": "/assets/ui/covers/tt08.png",
       "dataPath": "/data/lessons/tt08.json"
@@ -672,7 +672,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Loodus ja varad",
-      "subtitle": "Акт VI · Глава IX (B1/B2): болота Лахемаа, энергетика, экология и фразовые глаголы (ühendtegusõnad)",
+      "subtitle": "Акт VI · Глава IX (B1/B2): зелёная энергетика, сортировка отходов и фразовые глаголы с pidama и saama (Ühend- ja väljendtegusõnad 2)",
       "location": "Лахемаа · Болото Виру и побережье Балтики",
       "cover": "/assets/ui/covers/tt09.png",
       "dataPath": "/data/lessons/tt09.json"
@@ -685,7 +685,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Eesti ja eestlased",
-      "subtitle": "Акт VI · Финал (B2): Певческий праздник, эстонский менталитет, сложные союзы и финальный босс",
+      "subtitle": "Акт VI · Финал (B2): символы Эстонии, Лидия Койдула, путаемые глаголы и составные глаголы (Ühendtegusõnad 3)",
       "location": "Таллин · Певческое поле (Lauluväljak)",
       "cover": "/assets/ui/covers/tt10.png",
       "dataPath": "/data/lessons/tt10.json"

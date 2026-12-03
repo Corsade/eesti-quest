@@ -4,7 +4,7 @@
   "sourceBook": "course-b2",
   "lessonNumber": 4,
   "title": "Info ja levi",
-  "subtitle": "Акт VI · Глава IV (B1/B2): новости, медиаграмотность, кибербезопасность и косвенные вопросы",
+  "subtitle": "Акт VI · Глава IV (B1/B2): киберугрозы, nuhkvara, безопасная сеть и трудные глаголы (hakkama, vaatama, tõmbama, jooksma)",
   "location": "Таллин · Медиа-квартал и радиодом ERR",
   "season": null,
   "assets": {
@@ -63,83 +63,108 @@
     }
   },
   "audio": {
-    "track": "",
-    "duration": 0
+    "track": "/audio/lessons/tt_track_10.mp3",
+    "duration": 339.0,
+    "title": "Радиопередача «Majandusruum»: Кибербезопасность, шпионское ПО и защита банков"
   },
   "scenes": [
     {
       "id": "d1",
-      "title": "Uudised ja allikakriitika · Новости и проверка источников",
-      "setting": "Вечер в кафе рядом с радиодомом. Martin и Mare обсуждают свежие новости и фейки в соцсетях.",
+      "title": "Nuhkvara ja küberkaitse · Шпионское ПО и банки",
+      "setting": "Офис кибербезопасности в Таллине. Martin и Jüri обсуждают радиоинтервью с экспертами по инфобезопасности о шпионских программах.",
       "background": "/assets/bg/tallinn_cafe_evening.png",
       "lines": [
         {
-          "id": "tt04-d1-01",
+          "id": "tt04-bk-d1-01",
           "speaker": "martin",
           "emotion": "serious",
-          "et": "Kas sa nägid seda pealkirja sotsiaalmeedias? Enne jagamist tasub alati algallikat kontrollida.",
-          "ru": "Ты видел этот заголовок в соцсетях? Перед тем как делиться, всегда стоит проверить первоисточник.",
-          "grammarNote": "algallikas — первоисточник; jagama — делиться.",
+          "et": "Kuula seda lugu raadiost: jututubade ja mängude kaudu võivad ründajad sokutada arvutisse nuhkvara.",
+          "ru": "Послушай эту историю по радио: через чаты и игры злоумышленники могут подсунуть на компьютер шпионское ПО.",
+          "grammarNote": "nuhkvara (шпионское ПО / spyware); kaudu (через, посредством).",
           "glossary": {},
-          "track": "/audio/tts/tt04/tt04-d1-01.mp3",
+          "track": "/audio/tts/tt04/tt04-bk-d1-01.mp3",
           "start": 0.0,
-          "end": 6.92
+          "end": 6.97
         },
         {
-          "id": "tt04-d1-02",
-          "speaker": "mare",
+          "id": "tt04-bk-d1-02",
+          "speaker": "juri",
           "emotion": "neutral",
-          "et": "Täpselt! Mina jälgin hommikuti ERR-i uudiseid ja kuulan päeval eestikeelseid taskuhäälinguid.",
-          "ru": "Точно! Я по утрам слежу за новостями ERR и днём слушаю подкасты на эстонском.",
-          "grammarNote": "taskuhääling — подкаст (дословно «карманное вещание»).",
+          "et": "Jah, üks noormees Abja-Paluojast saatis teistele faile, aga samal ajal ka programmi, mis korjas kasutajate arvutitest pangasalasõnu.",
+          "ru": "Да, один парень из Абья-Палуоя рассылал другим файлы, но одновременно и программу, которая собирала пароли банков с компьютеров пользователей.",
+          "grammarNote": "korjama (собирать); ründama (атаковать).",
           "glossary": {},
-          "track": "/audio/tts/tt04/tt04-d1-02.mp3",
+          "track": "/audio/tts/tt04/tt04-bk-d1-02.mp3",
           "start": 0.0,
-          "end": 7.58
+          "end": 9.56
         },
         {
-          "id": "tt04-d1-03",
+          "id": "tt04-bk-d1-03",
           "speaker": "player",
-          "emotion": "happy",
-          "et": "Mulle meeldib, et artiklites on sageli selge kokkuvõte, mis aitab kiiresti peamise mõtte kätte saada.",
-          "ru": "Мне нравится, что в статьях часто есть чёткое резюме, которое помогает быстро уловить главную мысль.",
-          "grammarNote": "kätte saama — получить / уловить.",
+          "emotion": "serious",
+          "et": "Kas internetiteenuse pakkujad suudavad üldse arvutikurjategijatest ees olla?",
+          "ru": "Способны ли вообще интернет-провайдеры опережать киберпреступников?",
+          "grammarNote": "ees olema kellest? (опережать кого-либо, -st).",
           "glossary": {},
-          "track": "/audio/tts/tt04/tt04-d1-03.mp3",
+          "track": "/audio/tts/tt04/tt04-bk-d1-03.mp3",
           "start": 0.0,
-          "end": 6.3
+          "end": 5.59
+        },
+        {
+          "id": "tt04-bk-d1-04",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Nagu ekspert ütles: turvalisus ei ole lõpptulemus, vaid tee, mida me käime ja mis ei saa kunagi otsa.",
+          "ru": "Как сказал эксперт: безопасность — это не конечный результат, а путь, по которому мы идём и который никогда не заканчивается.",
+          "grammarNote": "lõpptulemus (конечный результат); otsa saama (заканчиваться).",
+          "glossary": {},
+          "track": "/audio/tts/tt04/tt04-bk-d1-04.mp3",
+          "start": 0.0,
+          "end": 7.94
         }
       ]
     },
     {
       "id": "d2",
-      "title": "Küberturvalisus · Цифровая гигиена",
-      "setting": "Обсуждение двухфакторной аутентификации и защиты от фишинга.",
+      "title": "Veaohtlikud tegusõnad 3 · Глаголы hakkama, vaatama, tõmbama",
+      "setting": "После обсуждения Mare помогает закрепить третью группу трудных глаголов.",
       "background": "/assets/bg/tallinn_cafe_evening.png",
       "lines": [
         {
-          "id": "tt04-d2-01",
-          "speaker": "martin",
+          "id": "tt04-bk-d2-01",
+          "speaker": "mare",
           "emotion": "neutral",
-          "et": "Kui saad kahtlase sõnumi panga nimel, ära kunagi vajuta tundmatule lingile ega sisesta PIN-koodi.",
-          "ru": "Если получишь подозрительное сообщение от имени банка, никогда не нажимай на неизвестную ссылку и не вводи PIN-код.",
-          "grammarNote": "ega — «и не» в отрицательном предложении.",
+          "et": "Pane tähele: hakkama — hakata — hakkab! \"Millal siin uut süsteemi ehitama hakatakse? Vist ei hakatagi.\"",
+          "ru": "Обрати внимание: hakkama — hakata — hakkab! «Когда здесь начнут строить новую систему? Похоже, вообще не начнут.»",
+          "grammarNote": "hakkama → hakatakse (безл. наст.) / hakati (прош.) / ärge hakake!",
           "glossary": {},
-          "track": "/audio/tts/tt04/tt04-d2-01.mp3",
+          "track": "/audio/tts/tt04/tt04-bk-d2-01.mp3",
           "start": 0.0,
-          "end": 7.05
+          "end": 8.2
         },
         {
-          "id": "tt04-d2-02",
-          "speaker": "mare",
+          "id": "tt04-bk-d2-02",
+          "speaker": "martin",
           "emotion": "happy",
-          "et": "Kaheastmeline autentimine ja tugev parool päästavad enamikust õngitsuskatsetest.",
-          "ru": "Двухфакторная аутентификация и надёжный пароль спасают от большинства попыток фишинга.",
-          "grammarNote": "õngitsus — фишинг (от õng = удочка).",
+          "et": "Ja tõmbama — tõmmata — tõmbab: \"Tõmba failid alla, aga ära kahtlasi linke vaata!\"",
+          "ru": "И tõmbama — tõmmata — tõmbab: «Скачай файлы, но не открывай подозрительные ссылки!»",
+          "grammarNote": "tõmbama (тянуть / скачивать) → tõmmata → tõmmatakse.",
           "glossary": {},
-          "track": "/audio/tts/tt04/tt04-d2-02.mp3",
+          "track": "/audio/tts/tt04/tt04-bk-d2-02.mp3",
           "start": 0.0,
-          "end": 5.62
+          "end": 6.37
+        },
+        {
+          "id": "tt04-bk-d2-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Selge! Ma oskan nüüd ka kaebama — kaevata ja puhkama — puhata õigesti pöörata.",
+          "ru": "Понятно! Теперь я умею правильно спрягать и kaebama — kaevata, и puhkama — puhata.",
+          "grammarNote": "Чередование b→v (kaebama–kaevata) и k→∅ (puhkama–puhata).",
+          "glossary": {},
+          "track": "/audio/tts/tt04/tt04-bk-d2-03.mp3",
+          "start": 0.0,
+          "end": 6.56
         }
       ]
     }
@@ -147,38 +172,38 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Союз ega («и не / ни»)",
-      "summary": "В отрицательных предложениях вместо ja ei используется ega, причём глагол остаётся без повторного ei.",
+      "title": "Опасные глаголы 3: hakkama, vaatama, tõmbama, jooksma",
+      "summary": "Сильно-слабое чередование в -da инфинитиве и безличном залоге: hakkama–hakata–hakkab (hakatakse, hakati); vaatama–vaadata–vaatab (vaadatakse, vaadati); tõmbama–tõmmata–tõmbab (tõmmatakse, tõmmati); jooksma–joosta–jookseb (jooksis, joostakse).",
       "examples": [
         {
-          "et": "Ära ava kirja ega vajuta lingile.",
-          "ru": "Не открывай письмо и не нажимай на ссылку."
+          "et": "Hakka õppima! Ärge hakake vaidlema!",
+          "ru": "Начинай учиться! Не начинайте спорить!"
         },
         {
-          "et": "Mul pole aega ega tahtmist.",
-          "ru": "У меня нет ни времени, ни желания."
+          "et": "Kas see auto tõmmatakse välja? Ei tõmmatud.",
+          "ru": "Эту машину вытянут? Не вытянули."
         }
       ]
     },
     {
       "id": "g2",
-      "title": "Глаголы медиа: jälgima, jagama, levima, väitma",
-      "summary": "jälgima mida (следить за чем — osastav), jagama mida kellega (делиться), väitma et (утверждать, что).",
+      "title": "Пары с чередованием в -da инфинитиве (Keeletark)",
+      "summary": "aitama–aidata, näitama–näidata, ärkama–ärgata, palkama–palgata, lõikama–lõigata, hindama–hinnata, viskama–visata, oskama–osata, puhkama–puhata, kõlbama–kõlvata, kaebama–kaevata, lendama–lennata.",
       "examples": [
         {
-          "et": "Artikkel väidab, et hind langeb.",
-          "ru": "В статье утверждается, что цена падает."
+          "et": "Ta oskab süsteemi kaitsta ja kliente aidata.",
+          "ru": "Он умеет защитить систему и помочь клиентам."
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Словообразование IT и медиа в эстонском",
-      "summary": "Эстонский активно создаёт родные термины: taskuhääling (подкаст), õngitsuskiri (фишинговое письмо), veebileht (веб-страница).",
+      "title": "Партитив ед. и мн. числа прилагательное + существительное (Unit 10)",
+      "summary": "В сочетании прилагательное + существительное оба слова стоят в osastav: ohtlikku viirust → ohtlikke viirusi; ootamatut sõnumit → ootamatuid sõnumeid; tundmatut märki → tundmatuid märke; head näidet → häid näiteid.",
       "examples": [
         {
-          "et": "Kuulan huvitavat taskuhäälingut.",
-          "ru": "Я слушаю интересный подкаст."
+          "et": "Antiviirus leidis ühe ohtliku viiruse ja mitu ohtlikku viirust / ohtlikke viirusi.",
+          "ru": "Антивирус нашёл один опасный вирус и много опасных вирусов."
         }
       ]
     }
@@ -187,57 +212,104 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Выбери правильный союз: Ma ei loe kuulujutte ___ jaga neid edasi.",
+      "prompt": "Аудирование (Majandusruum): Через что злоумышленники подбрасывают nuhkvara (шпионское ПО)?",
       "options": [
-        "ega",
-        "ja",
-        "või",
-        "aga"
+        "Mängude ja tšättide (jututubade) kaudu",
+        "Ainult paberkirjade kaudu",
+        "Raadiosaadete kaudu",
+        "Ainult raamatukogus"
       ],
-      "answer": "ega"
+      "answer": "Mängude ja tšättide (jututubade) kaudu",
+      "hint": "Из транскрипта: «mängud, tšätid on allikateks, kus võivad ründajad sokutada nuhkvara»."
     },
     {
       "id": "ex2",
-      "kind": "type",
-      "prompt": "Как по-эстонски «подкаст»?",
-      "answer": "taskuhääling"
+      "kind": "choice",
+      "prompt": "Аудирование (Majandusruum): Как эксперт по безопасности определяет понятие «turvalisus»?",
+      "options": [
+        "See ei ole lõpptulemus, vaid tee, mis ei saa kunagi otsa",
+        "See on ühekordne programm, mille ostad poest",
+        "See sõltub ainult arvuti hinnast",
+        "See on võimatu eesmärk"
+      ],
+      "answer": "See ei ole lõpptulemus, vaid tee, mis ei saa kunagi otsa",
+      "hint": "«Turvalisus ei ole kunagi lõpptulemus, ta on pigem tee, mida me käime.»"
     },
     {
       "id": "ex3",
       "kind": "choice",
-      "prompt": "Что означает «algallikas»?",
+      "prompt": "Партитив мн. ч. (ключ Unit 10): ohtlikku viirust → во мн. ч.:",
       "options": [
-        "Первоисточник",
-        "Заголовок",
-        "Комментарий",
-        "Пароль"
+        "ohtlikke viirusi",
+        "ohtlikuid viiruseid",
+        "ohtlikke viiruseid",
+        "ohtlikud viirused"
       ],
-      "answer": "Первоисточник"
+      "answer": "ohtlikke viirusi",
+      "hint": "Ключ учебника (p.224): ohtlikku viirust; ohtlikke viirusi."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Дополни фразу: Ära vajuta ___ lingile!",
+      "prompt": "Партитив мн. ч. (ключ Unit 10): ootamatut sõnumit → во мн. ч.:",
       "options": [
-        "tundmatule",
-        "tundmatu",
-        "tundmatust",
-        "tundmatuga"
+        "ootamatuid sõnumeid",
+        "ootamatuid sõnumi",
+        "ootamatut sõnumeid",
+        "ootamatud sõnumid"
       ],
-      "answer": "tundmatule",
-      "hint": "vajutama millele? (-le)."
+      "answer": "ootamatuid sõnumeid",
+      "hint": "Ключ учебника (p.224): ootamatut sõnumit; ootamatuid sõnumeid."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Что такое «õngitsuskiri»?",
+      "prompt": "Keeletark (tõmbama): Выбери правильный -da инфинитив от tõmbama:",
       "options": [
-        "Фишинговое письмо",
-        "Деловое письмо",
-        "Приглашение",
-        "Открытка"
+        "tõmmata",
+        "tõmbada",
+        "tõmmada",
+        "tõmbata"
       ],
-      "answer": "Фишинговое письмо"
+      "answer": "tõmmata",
+      "hint": "tõmbama — tõmmata — tõmbab."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Keeletark (kaebama): Выбери правильный -da инфинитив от kaebama (жаловаться):",
+      "options": [
+        "kaevata",
+        "kaebada",
+        "kaebata",
+        "kaevada"
+      ],
+      "answer": "kaevata",
+      "hint": "Чередование b→v: kaebama — kaevata."
+    },
+    {
+      "id": "ex7",
+      "kind": "choice",
+      "prompt": "Keeletark (hakkama): «Ärge ___ vaidlema!» (повелительное мн. ч.)",
+      "options": [
+        "hakake",
+        "hakkake",
+        "hakage",
+        "hakkage"
+      ],
+      "answer": "hakake",
+      "hint": "hakkama → hakata → hakake!"
+    },
+    {
+      "id": "ex8",
+      "kind": "fill_gap",
+      "prompt": "Вставь -da инфинитив от palkama (нанимать): Firma tahab uut spetsialisti ___.",
+      "etTemplate": "Firma tahab uut spetsialisti ___.",
+      "answer": "palgata",
+      "accepted": [
+        "palgata"
+      ],
+      "hint": "palkama → palgata (k→g)."
     }
   ],
   "boss": {
@@ -248,46 +320,51 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Отрицание с ega: Ta ei helistanud ___ saatnud sõnumit.",
+        "prompt": "Босс-раунд 1: «Kas vanasti ___ rohkem telekat?» (vaatama, прош. безл.)",
         "options": [
-          "ega",
-          "ja ei",
-          "ning",
-          "kuid"
+          "vaadati",
+          "vaatati",
+          "vaadatakse",
+          "vaadatud"
         ],
-        "answer": "ega"
+        "answer": "vaadati"
       },
       {
         "id": "b2",
-        "kind": "type",
-        "prompt": "Напиши по-эстонски «заголовок»:",
-        "answer": "pealkiri"
+        "kind": "choice",
+        "prompt": "Босс-раунд 2: Партитив мн. ч. от «head näidet»:",
+        "options": [
+          "häid näiteid",
+          "head näiteid",
+          "häid näideid",
+          "heasid näiteid"
+        ],
+        "answer": "häid näiteid"
       },
       {
         "id": "b3",
         "kind": "choice",
-        "prompt": "Как перевести «jälgin uudiseid»?",
+        "prompt": "Босс-раунд 3: «Ta ei oska ___» (выбери верный -da инфинитив от hindama):",
         "options": [
-          "Я слежу за новостями",
-          "Я пишу новости",
-          "Я удаляю новости",
-          "Я забываю новости"
+          "hinnata",
+          "hindada",
+          "hindata",
+          "hinnada"
         ],
-        "answer": "Я слежу за новостями"
+        "answer": "hinnata"
       },
       {
         "id": "b4",
-        "kind": "choice",
-        "prompt": "Выбери верный перевод «двухфакторная аутентификация»:",
-        "options": [
-          "kaheastmeline autentimine",
-          "kahekordne parool",
-          "kaks kontot",
-          "kiire sisselogimine"
-        ],
-        "answer": "kaheastmeline autentimine"
+        "kind": "fill_gap",
+        "prompt": "Босс-раунд 4: Напиши -da инфинитив от lendama (летать):",
+        "etTemplate": "Linnud oskavad ___.",
+        "answer": "lennata",
+        "accepted": [
+          "lennata"
+        ]
       }
-    ]
+    ],
+    "hp": 4
   },
   "vocab": [
     {
@@ -450,6 +527,60 @@
       "forms": "päästma · päästa · päästab",
       "ru": "спасать",
       "en": "to save / rescue",
+      "pos": "verb"
+    },
+    {
+      "id": "tt04-v19",
+      "lesson": 4,
+      "et": "nuhkvara",
+      "forms": "nuhkvara · nuhkvara · nuhkvara",
+      "ru": "шпионское ПО (spyware)",
+      "en": "spyware",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v20",
+      "lesson": 4,
+      "et": "arvutikuritegu",
+      "forms": "arvutikuritegu · kuriteo · kuritegu",
+      "ru": "киберпреступление",
+      "en": "cybercrime",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v21",
+      "lesson": 4,
+      "et": "turvasüsteem",
+      "forms": "turvasüsteem · turvasüsteemi · turvasüsteemi",
+      "ru": "система безопасности",
+      "en": "security system",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v22",
+      "lesson": 4,
+      "et": "jututuba",
+      "forms": "jututuba · jututoa · jututuba",
+      "ru": "чат, комната общения",
+      "en": "chat room",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v23",
+      "lesson": 4,
+      "et": "lõpptulemus",
+      "forms": "lõpptulemus · lõpptulemuse · lõpptulemust",
+      "ru": "конечный результат",
+      "en": "final result",
+      "pos": "noun"
+    },
+    {
+      "id": "tt04-v24",
+      "lesson": 4,
+      "et": "kuritarvitama",
+      "forms": "kuritarvitama · kuritarvitada · kuritarvitab",
+      "ru": "злоупотреблять",
+      "en": "to abuse / misuse",
       "pos": "verb"
     }
   ]

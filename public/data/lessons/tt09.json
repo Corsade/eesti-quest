@@ -4,7 +4,7 @@
   "sourceBook": "course-b2",
   "lessonNumber": 9,
   "title": "Loodus ja varad",
-  "subtitle": "Акт VI · Глава IX (B1/B2): болота Лахемаа, энергетика, экология и фразовые глаголы (ühendtegusõnad)",
+  "subtitle": "Акт VI · Глава IX (B1/B2): зелёная энергетика, сортировка отходов и фразовые глаголы с pidama и saama (Ühend- ja väljendtegusõnad 2)",
   "location": "Лахемаа · Болото Виру и побережье Балтики",
   "season": null,
   "assets": {
@@ -63,71 +63,108 @@
     }
   },
   "audio": {
-    "track": "",
-    "duration": 0
+    "track": "/audio/lessons/tt_track_18.mp3",
+    "duration": 279.0,
+    "title": "Радиопередача «Roheline värav»: Экологичное отопление и солнечные панели в Эстонии"
   },
   "scenes": [
     {
       "id": "d1",
-      "title": "Viru raba laudteel · На деревянном настиле болота Виру",
-      "setting": "Осень в Лахемаа. Mare и игрок идут по тропе через болото Виру, обсуждая природу и зелёную энергетику.",
+      "title": "Roheline energia Eestis · Солнечное отопление и экология",
+      "setting": "Экопарк на краю болота Лахемаа. Martin и Mare обсуждают радиопередачу об экологичных системах отопления в Тарту, Рыуге и Палдиски.",
       "background": "/assets/bg/season_autumn_lahemaa.png",
       "lines": [
         {
-          "id": "tt09-d1-01",
-          "speaker": "mare",
+          "id": "tt09-bk-d1-01",
+          "speaker": "martin",
           "emotion": "happy",
-          "et": "Vaata, kui selgelt peegeldub taevas rabalaugastes! Eesti metsad ja rabad on meie suurim loodusvara.",
-          "ru": "Посмотри, как чётко отражается небо в болотных озёрцах! Эстонские леса и болота — наше главное природное богатство.",
-          "grammarNote": "loodusvara — природный ресурс / богатство.",
+          "et": "Kas sa kuulsid saadet \"Roheline värav\"? Inimesed vahel küsivad naerumuigega, kas Eestis tõesti saab päiksega kütta!",
+          "ru": "Ты слышала передачу «Зелёные ворота»? Люди иногда с усмешкой спрашивают, неужели в Эстонии действительно можно отапливать солнцем!",
+          "grammarNote": "päiksega kütma (отапливать солнцем); naerumuige (усмешка).",
           "glossary": {},
-          "track": "/audio/tts/tt09/tt09-d1-01.mp3",
+          "track": "/audio/tts/tt09/tt09-bk-d1-01.mp3",
           "start": 0.0,
-          "end": 7.16
+          "end": 8.18
         },
         {
-          "id": "tt09-d1-02",
+          "id": "tt09-bk-d1-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Saab küll! Kevadel, kui päike välja tuli, oli paneelitemperatuur 83 kraadi ja sellest piisab põrandakütte ning tarbevee jaoks.",
+          "ru": "Ещё как можно! Весной, когда вышло солнце, температура панели была 83 градуса, и этого хватает для тёплого пола и бытовой воды.",
+          "grammarNote": "põrandaküte (тёплый пол); piisama millest (хватать чего-л.).",
+          "glossary": {},
+          "track": "/audio/tts/tt09/tt09-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 9.69
+        },
+        {
+          "id": "tt09-bk-d1-03",
           "speaker": "player",
           "emotion": "neutral",
-          "et": "Samas arutatakse palju selle üle, kuidas tasakaalustada metsaraie, taastuvenergia ja looduskaitse.",
-          "ru": "При этом много обсуждают, как сбалансировать вырубку леса, возобновляемую энергетику и охрану природы.",
-          "grammarNote": "arutatakse mille üle — обсуждают что-то (безличный залог).",
+          "et": "Samuti räägiti keskkonnateadlikkusest: olmejäätmeid tuleb sorteerida ümbertöötlemiseks ja eelistada korduvkasutusega pakendeid.",
+          "ru": "Также говорили об экологической осознанности: бытовые отходы нужно сортировать для переработки и предпочитать многоразовую упаковку.",
+          "grammarNote": "olmejäätmed (бытовые отходы), ümbertöötlemine (переработка), korduvkasutusega (многоразовый).",
           "glossary": {},
-          "track": "/audio/tts/tt09/tt09-d1-02.mp3",
+          "track": "/audio/tts/tt09/tt09-bk-d1-03.mp3",
           "start": 0.0,
-          "end": 6.61
+          "end": 9.3
         },
         {
-          "id": "tt09-d1-03",
-          "speaker": "martin",
-          "emotion": "neutral",
-          "et": "Tuulepargid ja päikesepaneelid aitavad elektritootmist mitmekesistada, kuid võrgu stabiilsus nõuab ka salvestust.",
-          "ru": "Ветропарки и солнечные панели помогают диверсифицировать производство энергии, но стабильность сети требует и накопителей.",
-          "grammarNote": "salvestus — накопление / хранение (энергии).",
+          "id": "tt09-bk-d1-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Just! Kui me peame kokkulepetest kinni ja säästame vett ning energiat, saame kõigega suurepäraselt hakkama.",
+          "ru": "Точно! Если мы соблюдаем договорённости и бережём воду и энергию, мы со всем отлично справимся.",
+          "grammarNote": "kinni pidama (соблюдать); hakkama saama millega (справляться).",
           "glossary": {},
-          "track": "/audio/tts/tt09/tt09-d1-03.mp3",
+          "track": "/audio/tts/tt09/tt09-bk-d1-04.mp3",
           "start": 0.0,
-          "end": 8.33
+          "end": 7.58
         }
       ]
     },
     {
       "id": "d2",
-      "title": "Kestlik eluviis · Осознанное потребление",
-      "setting": "Разговор о сортировке отходов и бережном отношении к природе.",
+      "title": "Pidama ja saama väljendid · Фразовые глаголы 2",
+      "setting": "Jüri разбирает две самые продуктивные семьи фразовых глаголов из Keeletark p.174.",
       "background": "/assets/bg/season_autumn_lahemaa.png",
       "lines": [
         {
-          "id": "tt09-d2-01",
-          "speaker": "mare",
-          "emotion": "serious",
-          "et": "Looduses kehtib lihtne põhimõte: kõik, mille metsa kaasa võtad, too ka tagasi ja vii sorteerimispunkti.",
-          "ru": "На природе действует простой принцип: всё, что берёшь с собой в лес, забери обратно и отнеси в пункт сортировки.",
-          "grammarNote": "kaasa võtma / tagasi tooma — фразовые глаголы направления.",
+          "id": "tt09-bk-d2-01",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Vaata, kui palju tähendusi on tegusõnal pidama: aru pidama, nõu pidama, lugu pidama, meeles pidama, silmas pidama ja vastu pidama!",
+          "ru": "Смотри, сколько значений у глагола pidama: совещаться (aru/nõu pidama), уважать (lugu pidama), помнить (meeles pidama), иметь в виду (silmas pidama) и выдерживать (vastu pidama)!",
+          "grammarNote": "Каждый фразовый глагол требует своего падежа!",
           "glossary": {},
-          "track": "/audio/tts/tt09/tt09-d2-01.mp3",
+          "track": "/audio/tts/tt09/tt09-bk-d2-01.mp3",
           "start": 0.0,
-          "end": 6.87
+          "end": 11.1
+        },
+        {
+          "id": "tt09-bk-d2-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Ja tegusõnal saama samuti: aru saama, hakkama saama, kasu saama, kokku saama, läbi saama, otsa saama ja üle saama.",
+          "ru": "И у глагола saama так же: понимать, справляться, получать пользу, встречаться, ладить/проходить, заканчиваться и преодолевать.",
+          "grammarNote": "läbi saama kellega (ладить) / kus (сдать экзамен) / milleta (обходиться без).",
+          "glossary": {},
+          "track": "/audio/tts/tt09/tt09-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 8.62
+        },
+        {
+          "id": "tt09-bk-d2-03",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Õige! Näiteks: \"Ei kujuta ette, et saaksin enam ilma mobiilita läbi\" või \"Need hooned on ajale hästi vastu pidanud\".",
+          "ru": "Верно! Например: «Не представляю, чтобы я смог обойтись без мобильного» или «Эти здания хорошо выдержали испытание временем».",
+          "grammarNote": "ajale vastu pidama — выдержать испытание временем.",
+          "glossary": {},
+          "track": "/audio/tts/tt09/tt09-bk-d2-03.mp3",
+          "start": 0.0,
+          "end": 9.72
         }
       ]
     }
@@ -135,38 +172,42 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Фразовые глаголы (ühendtegusõnad) в эстонском",
-      "summary": "Глагол + наречие меняют смысл и разделяются в главном предложении: kaasa võtma → ma võtan kaasa; välja lülitama → ma lülitan välja; läbi saama → me saame hästi läbi.",
+      "title": "Выражения с pidama (Keeletark p.174)",
+      "summary": "aru pidama / nõu pidama (совещаться), kinni pidama millest (соблюдать договор), korda pidama (следить за порядком), kõnet pidama (произносить речь), lugu pidama kellest (уважать), meeles pidama (помнить), silmas pidama (иметь в виду), vastu pidama millele (выдерживать), ülal pidama keda (содержать семью).",
       "examples": [
         {
-          "et": "Lülita tuli toast lahkudes välja!",
-          "ru": "Выключи свет, выходя из комнаты!"
+          "et": "Tõnu peab alati kokkulepetest kinni.",
+          "ru": "Тыну всегда соблюдает договорённости."
         },
         {
-          "et": "Võta vihmavari kaasa.",
-          "ru": "Возьми зонт с собой."
+          "et": "Me peame tähtaegu ka silmas pidama.",
+          "ru": "Мы должны также иметь в виду сроки."
         }
       ]
     },
     {
       "id": "g2",
-      "title": "Придаточное с selle üle / sellest",
-      "summary": "arutama selle üle, kuidas... (обсуждать то, как...), muretsema selle pärast, et... (беспокоиться о том, что...).",
+      "title": "Выражения с saama (Keeletark p.174)",
+      "summary": "aru saama millest (понимать), asja saama millest (получиться толку), hakkama saama millega (справляться), kasu saama millest (извлекать пользу), kokku saama kellega (встречаться), läbi saama (ладить / сдать экзамен / обойтись без), otsa saama (закончиться), üle saama millest (преодолеть).",
       "examples": [
         {
-          "et": "Me arutame selle üle, kuidas säästa elektrit.",
-          "ru": "Мы обсуждаем, как экономить электричество."
+          "et": "Kas sellest vanast majast saab veel asja?",
+          "ru": "Из этого старого дома ещё выйдет толк?"
+        },
+        {
+          "et": "Kaspar ei saanud eksamil läbi.",
+          "ru": "Каспар не прошёл на экзамене."
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Сложные слова экологии и энергетики",
-      "summary": "taastuvenergia (возобновляемая энергия), looduskaitse (охрана природы), jäätmete sorteerimine (сортировка отходов).",
+      "title": "Экологическая лексика (Unit 18 Sõnavara)",
+      "summary": "maavarad (полезные ископаемые), õhusaastatus (загрязнение воздуха), heitgaasid (выхлопные газы), olmejäätmed (бытовые отходы), puhastusseadmed (очистные сооружения), prügimägi (свалка), ümbertöötlemine (переработка), õlireostus (нефтяное загрязнение), keskkonnateadlikkus (экосознательность).",
       "examples": [
         {
-          "et": "Eesti arendab taastuvenergiat.",
-          "ru": "Эстония развивает возобновляемую энергетику."
+          "et": "Prügiveofirma sorteerib jäätmed ümbertöötlemiseks.",
+          "ru": "Мусоровывозящая фирма сортирует отходы для переработки."
         }
       ]
     }
@@ -175,56 +216,104 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Дополни фразовый глагол («выключи свет»): Palun lülita tuli ___ !",
+      "prompt": "Аудирование (Roheline värav): Какая система отопления идеально подходит для низкотемпературного солнечного подогрева?",
       "options": [
-        "välja",
-        "sisse",
-        "alla",
-        "ette"
+        "Põrandaküte",
+        "Kivikamin",
+        "Elektriradiaatorid",
+        "Kivisöekatel"
       ],
-      "answer": "välja"
+      "answer": "Põrandaküte",
+      "hint": "Из транскрипта p.245: «Selleks sobib ideaalselt põrandaküte ja tarbevete ette soojendamine.»"
     },
     {
       "id": "ex2",
-      "kind": "type",
-      "prompt": "Переведи «возобновляемая энергия»:",
-      "answer": "taastuvenergia"
+      "kind": "choice",
+      "prompt": "Аудирование (Roheline värav): До какой температуры нагрелась солнечная панель весной, когда вышло солнце?",
+      "options": [
+        "83 kraadi",
+        "26 kraadi",
+        "40 kraadi",
+        "100 kraadi"
+      ],
+      "answer": "83 kraadi",
+      "hint": "Из транскрипта p.245: «83 kraadi oli sooja — paneelitemperatuur.»"
     },
     {
       "id": "ex3",
       "kind": "choice",
-      "prompt": "Что означает «raba» в эстонской географии?",
+      "prompt": "Keeletark (pidama): «Tõnu peab alati kokkulepetest ___.» (соблюдает)",
       "options": [
-        "Верховое болото",
-        "Горный перевал",
-        "Пустыня",
-        "Водопад"
+        "kinni",
+        "vastu",
+        "lugu",
+        "ülal"
       ],
-      "answer": "Верховое болото"
+      "answer": "kinni",
+      "hint": "kokkulepetest kinni pidama = соблюдать договорённости."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Выбери послелог: Eksperdid arutavad ___ , kuidas hinda langetada.",
+      "prompt": "Keeletark (pidama): «Need hooned on ajale hästi ___ pidanud.» (выдержали)",
       "options": [
-        "selle üle",
-        "sellest üle",
-        "sellele üle",
-        "selles üle"
+        "vastu",
+        "silmas",
+        "aru",
+        "meeles"
       ],
-      "answer": "selle üle"
+      "answer": "vastu",
+      "hint": "vastu pidama = выдерживать."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Что означает «hästi läbi saama»?",
+      "prompt": "Keeletark (pidama): «Mees peab kogu perekonda ___.» (содержит)",
       "options": [
-        "Хорошо ладить",
-        "Быстро бегать",
-        "Далеко уехать",
-        "Рано встать"
+        "ülal",
+        "korda",
+        "nõu",
+        "kinni"
       ],
-      "answer": "Хорошо ладить"
+      "answer": "ülal",
+      "hint": "ülal pidama = содержать (финансово)."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Keeletark (saama): «Ei kujuta ette, et saaksin ilma mobiilita ___.» (обходиться без)",
+      "options": [
+        "läbi",
+        "otsa",
+        "üle",
+        "kokku"
+      ],
+      "answer": "läbi",
+      "hint": "milleta läbi saama = обходиться без чего-либо."
+    },
+    {
+      "id": "ex7",
+      "kind": "choice",
+      "prompt": "Экология (ключ Unit 18): Как по-эстонски «очистные сооружения»?",
+      "options": [
+        "puhastusseadmed",
+        "heitgaasid",
+        "olmejäätmed",
+        "maavarad"
+      ],
+      "answer": "puhastusseadmed",
+      "hint": "puhastus (очистка) + seadmed (установки/оборудование)."
+    },
+    {
+      "id": "ex8",
+      "kind": "fill_gap",
+      "prompt": "Вставь слово в выражение «иметь в виду»: Me peame tähtaegu ___ pidama.",
+      "etTemplate": "Me peame tähtaegu ___ pidama.",
+      "answer": "silmas",
+      "accepted": [
+        "silmas"
+      ],
+      "hint": "silmas pidama = иметь в виду."
     }
   ],
   "boss": {
@@ -235,46 +324,51 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Выбери частицу («возьми с собой»): Võta kaart ___ !",
+        "prompt": "Босс-раунд 1: «Isegi piim oli poest ___ saanud.» (закончилось)",
         "options": [
-          "kaasa",
-          "vastu",
-          "läbi",
-          "kinni"
+          "otsa",
+          "asja",
+          "kasu",
+          "läbi"
         ],
-        "answer": "kaasa"
+        "answer": "otsa"
       },
       {
         "id": "b2",
-        "kind": "type",
-        "prompt": "Напиши по-эстонски «охрана природы»:",
-        "answer": "looduskaitse"
+        "kind": "choice",
+        "prompt": "Босс-раунд 2: «Pidasime perega puhkuse üle ___.» (посовещались)",
+        "options": [
+          "nõu",
+          "korda",
+          "kõnet",
+          "pidu"
+        ],
+        "answer": "nõu"
       },
       {
         "id": "b3",
         "kind": "choice",
-        "prompt": "Что означает «tuulepark»?",
+        "prompt": "Босс-раунд 3: «Ülle sai neist raskustest ___.» (преодолела)",
         "options": [
-          "Ветряная электростанция",
-          "Парк аттракционов",
-          "Заповедник",
-          "Парусный клуб"
+          "üle",
+          "otsa",
+          "kokku",
+          "asja"
         ],
-        "answer": "Ветряная электростанция"
+        "answer": "üle"
       },
       {
         "id": "b4",
-        "kind": "choice",
-        "prompt": "Дополни: Me saame kolleegidega suurepäraselt ___ .",
-        "options": [
-          "läbi",
-          "välja",
-          "juurde",
-          "peale"
-        ],
-        "answer": "läbi"
+        "kind": "fill_gap",
+        "prompt": "Босс-раунд 4: «Ta sai kõigega suurepäraselt ___ .» (справился)",
+        "etTemplate": "Ta sai kõigega suurepäraselt ___.",
+        "answer": "hakkama",
+        "accepted": [
+          "hakkama"
+        ]
       }
-    ]
+    ],
+    "hp": 4
   },
   "vocab": [
     {
@@ -438,6 +532,60 @@
       "ru": "принцип",
       "en": "principle",
       "pos": "noun"
+    },
+    {
+      "id": "tt09-v19",
+      "lesson": 9,
+      "et": "põrandaküte",
+      "forms": "põrandaküte · põrandakütte · põrandakütet",
+      "ru": "тёплый пол (отопление)",
+      "en": "underfloor heating",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v20",
+      "lesson": 9,
+      "et": "olmejäätmed",
+      "forms": "olmejäätmed · olmejäätmete · olmejäätmeid",
+      "ru": "бытовые отходы",
+      "en": "household waste",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v21",
+      "lesson": 9,
+      "et": "ümbertöötlemine",
+      "forms": "ümbertöötlemine · ümbertöötlemise · ümbertöötlemist",
+      "ru": "переработка (вторсырья)",
+      "en": "recycling",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v22",
+      "lesson": 9,
+      "et": "puhastusseadmed",
+      "forms": "puhastusseadmed · puhastusseadmete · puhastusseadmeid",
+      "ru": "очистные сооружения",
+      "en": "treatment facilities",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v23",
+      "lesson": 9,
+      "et": "keskkonnateadlikkus",
+      "forms": "keskkonnateadlikkus · teadlikkuse · teadlikkust",
+      "ru": "экологическая осознанность",
+      "en": "environmental awareness",
+      "pos": "noun"
+    },
+    {
+      "id": "tt09-v24",
+      "lesson": 9,
+      "et": "vastu pidama",
+      "forms": "vastu pidama · pidada · peab vastu",
+      "ru": "выдерживать, держаться",
+      "en": "to withstand / endure",
+      "pos": "verb"
     }
   ]
 }

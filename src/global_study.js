@@ -81,6 +81,7 @@ export function renderGlobalStudy(root, { vocabBank, grammarBank, grammarCodex =
             <option value="course-a1" ${bookFilter === 'course-a1' ? 'selected' : ''}>Базовый курс (A1)</option>
             <option value="course-b1" ${bookFilter === 'course-b1' ? 'selected' : ''}>Продвинутый курс (A2/B1)</option>
             <option value="course-b2" ${bookFilter === 'course-b2' ? 'selected' : ''}>Мастерство (B1/B2 · Акт VI)</option>
+            <option value="dict-extra" ${bookFilter === 'dict-extra' ? 'selected' : ''}>Словари и база (A1–B2)</option>
           </select>
           <button type="button" class="btn-primary" data-act="export-all">⬇ Anki (.tsv, ${vRows.length} слов)</button>
         </div>
@@ -174,6 +175,20 @@ export function renderGlobalStudy(root, { vocabBank, grammarBank, grammarCodex =
               <span class="badge">ТЕМА ${t.num ?? t.number ?? ''} · ${esc(t.level || 'A1–B2')}</span>
               <h3 style="margin-top:8px">${esc(t.title)}</h3>
               ${t.summary ? `<p>${esc(t.summary)}</p>` : ''}
+              ${t.audio ? `<div style="margin:8px 0"><div class="muted" style="font-size:0.82rem;margin-bottom:4px">🎧 Аудиоразбор темы${t.audioDuration ? ` (${Math.floor(t.audioDuration / 60)}:${String(t.audioDuration % 60).padStart(2, '0')})` : ''}</div><audio controls preload="none" src="${esc(t.audio)}" style="width:100%;height:34px"></audio></div>` : ''}
+              ${(t.tables || []).map((tb) => `
+                <details style="margin:8px 0;background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:8px">
+                  <summary style="cursor:pointer;font-weight:600">📊 ${esc(tb.title)}</summary>
+                  <div style="overflow-x:auto;margin-top:6px">
+                    <table style="width:100%;border-collapse:collapse;font-size:0.86rem">
+                      ${tb.headers ? `<thead><tr>${tb.headers.map((h) => `<th style="text-align:left;padding:4px 6px;border-bottom:1px solid rgba(255,255,255,0.15)">${esc(h)}</th>`).join('')}</tr></thead>` : ''}
+                      <tbody>
+                        ${(tb.rows || []).map((r) => `<tr>${r.map((c) => `<td style="padding:4px 6px;border-bottom:1px solid rgba(255,255,255,0.07)">${esc(c)}</td>`).join('')}</tr>`).join('')}
+                      </tbody>
+                    </table>
+                  </div>
+                </details>
+              `).join('')}
               <ul class="grammar-examples">
                 ${(t.examples || []).slice(0, 10).map((ex) => `
                   <li>
