@@ -281,7 +281,7 @@
       {
         "id": "b3",
         "kind": "choice",
-        "prompt": "Mitte ainult müürid, ___ ka vanad lood teevad linna eriliseks.",
+        "prompt": "Дополни союзную конструкцию «не только..., но и...»: «Mitte ainult müürid, ___ ka vanad lood teevad linna eriliseks.»",
         "options": [
           "vaid",
           "ega",

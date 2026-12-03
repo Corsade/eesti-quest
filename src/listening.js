@@ -28,8 +28,10 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
   let activeId = tracks[0].id;
   let showRu = true;
   let activeSegIdx = -1;
+  let activeRate = 1;
   const answers = {};
   const submitted = {};
+  const revealedHints = {};
 
   function draw() {
     const filtered = activeCat === 'Все' ? tracks : tracks.filter((t) => t.category === activeCat);
@@ -86,8 +88,11 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
               <audio id="listeningAudio" controls preload="metadata" src="${esc(track.audio)}" style="width:100%;margin-top:12px"></audio>
 
               <div class="row-actions" style="margin-top:10px;justify-content:space-between">
-                <div class="speed-group">
-                  ${[0.75, 0.9, 1, 1.15].map((r) => `<button type="button" class="speed-btn" data-rate="${r}">${r}×</button>`).join('')}
+                <div class="row-actions" style="gap:8px;align-items:center">
+                  <button type="button" class="btn-ghost" data-act="replay-5s" title="Повторить последние 5 секунд">🔁 −5с</button>
+                  <div class="speed-group">
+                    ${[0.75, 0.9, 1, 1.15].map((r) => `<button type="button" class="speed-btn ${activeRate === r ? 'is-on' : ''}" data-rate="${r}">${r}×</button>`).join('')}
+                  </div>
                 </div>
                 <button type="button" class="btn-ghost" data-act="toggle-ru">${showRu ? 'Скрыть перевод' : 'Показать перевод'}</button>
               </div>
@@ -144,6 +149,12 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
                           return `<button type="button" class="${cls}" data-q="${esc(q.id)}" data-opt="${esc(opt)}">${esc(opt)}</button>`;
                         }).join('')}
                       </div>
+                      ${!res ? `
+                        <div style="margin-top:8px">
+                          <button type="button" class="btn-link" data-hint-q="${esc(q.id)}">${revealedHints[`${track.id}:${q.id}`] ? 'Скрыть подсказку' : '💡 Подсказка'}</button>
+                          ${revealedHints[`${track.id}:${q.id}`] ? `<p class="hint-text">${esc(q.hint || 'Переслушай нужную реплику в субтитрах выше — нажми на любую строку, чтобы перемотать к ней.')}</p>` : ''}
+                        </div>
+                      ` : ''}
                       ${res && q.explanation ? `<p class="muted" style="margin:8px 0 0;font-size:0.9rem">💡 ${esc(q.explanation)}</p>` : ''}
                     </article>
                   `;
@@ -181,10 +192,27 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
     root.querySelectorAll('[data-track-id]').forEach((b) => {
       b.onclick = () => { activeId = b.dataset.trackId; activeSegIdx = -1; draw(); };
     });
+    if (audio) audio.playbackRate = activeRate;
+    const rep5 = root.querySelector('[data-act="replay-5s"]');
+    if (rep5) {
+      rep5.onclick = () => {
+        if (!audio) return;
+        audio.currentTime = Math.max(0, audio.currentTime - 5);
+        audio.play().catch(() => {});
+      };
+    }
     root.querySelectorAll('[data-rate]').forEach((b) => {
       b.onclick = () => {
-        if (audio) audio.playbackRate = Number(b.dataset.rate);
+        activeRate = Number(b.dataset.rate);
+        if (audio) audio.playbackRate = activeRate;
         root.querySelectorAll('[data-rate]').forEach((x) => x.classList.toggle('is-on', x === b));
+      };
+    });
+    root.querySelectorAll('[data-hint-q]').forEach((b) => {
+      b.onclick = () => {
+        const k = `${track.id}:${b.dataset.hintQ}`;
+        revealedHints[k] = !revealedHints[k];
+        draw();
       };
     });
     const ruBtn = root.querySelector('[data-act="toggle-ru"]');

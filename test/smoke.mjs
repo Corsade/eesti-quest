@@ -8,7 +8,11 @@ import {
   currentCalendarSeason,
   exportSaveJson,
   importSaveJson,
+  recordMistake,
+  recordDailyRaidWin,
+  computeSocialLinks,
 } from '../src/state.js';
+import { RAID_BOSSES, buildDailyQuestions } from '../src/raids.js';
 
 // 1. Validate core state helpers
 assert.equal(levelForXp(0).level, 1);
@@ -119,4 +123,27 @@ for (const t of rdg.texts) {
   assert.ok((t.questions || []).length >= 3, `${t.id}: too few questions`);
 }
 
-console.log(`SMOKE_TEST_OK: ${idx.lessons.length} chapters, ${totalScenes} scenes, ${totalExercises} exercises, ${gv.vocab.length} vocab, ${gg.grammar.length} grammar, ${codexItems.length} codex topics, ${pb.phrases.length} phrases, ${examTracks} exam tracks/${examQuestions} Qs, ${dlgs.dialogs.length} dialogs, ${lst.tracks.length} listening, ${rdg.texts.length} reading_b2`);
+// 4. Validate Persona Raids, Social Links, Daily Mementos & boss sprites
+assert.ok(RAID_BOSSES.length >= 14, `expected >= 14 raid bosses, got ${RAID_BOSSES.length}`);
+for (const b of RAID_BOSSES) {
+  for (const sp of Object.values(b.sprites || {})) {
+    assert.ok(fs.existsSync(path.join(pub, sp.replace(/^\//, ''))), `raid boss sprite missing: ${b.id} -> ${sp}`);
+  }
+}
+const raidState = { bossesDone: { 'l01-tere': true, 'l02-keel': true }, srs: {}, raidMistakes: [], dailyRaid: { streak: 0, bestStreak: 0, lastDate: null, totalCleared: 0 } };
+recordMistake(raidState, { prompt: 'Test prompt', answer: 'tere', options: ['tere', 'head aega', 'palun', 'aitäh'] });
+assert.equal(raidState.raidMistakes.length, 1);
+const dailyQs = buildDailyQuestions(raidState, gv.vocab, gg.grammar, 8);
+assert.equal(dailyQs.length, 8, 'daily mementos raid should generate 8 questions');
+const d1 = recordDailyRaidWin(raidState, '2026-12-03');
+assert.equal(d1.streak, 1);
+const d2 = recordDailyRaidWin(raidState, '2026-12-04');
+assert.equal(d2.streak, 2);
+const sl = computeSocialLinks(raidState, idx.lessons);
+assert.equal(sl.length, 5, 'expected 5 Social Links');
+assert.ok(sl[0].rank >= 1, 'Mare Social Link should reach rank >= 1 after 2 Act I bosses');
+for (const l of sl) {
+  assert.ok(fs.existsSync(path.join(pub, l.sprite.replace(/^\//, ''))), `social link sprite missing: ${l.id} -> ${l.sprite}`);
+}
+
+console.log(`SMOKE_TEST_OK: ${idx.lessons.length} chapters, ${totalScenes} scenes, ${totalExercises} exercises, ${gv.vocab.length} vocab, ${gg.grammar.length} grammar, ${codexItems.length} codex topics, ${pb.phrases.length} phrases, ${examTracks} exam tracks/${examQuestions} Qs, ${dlgs.dialogs.length} dialogs, ${lst.tracks.length} listening, ${rdg.texts.length} reading_b2, ${RAID_BOSSES.length} raid_bosses, ${sl.length} social_links`);

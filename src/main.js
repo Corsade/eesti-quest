@@ -11,6 +11,7 @@ import { renderGlobalStudy } from './global_study.js';
 import { renderExams } from './exams.js';
 import { renderListening } from './listening.js';
 import { renderReading } from './reading.js';
+import { renderRaids } from './raids.js';
 
 const app = document.querySelector('#app');
 let state = loadState();
@@ -73,6 +74,7 @@ function renderHeader() {
         <button type="button" class="nav-pill ${activeView === 'dialogs' ? 'is-active' : ''}" data-nav="dialogs">🎧 99 диалогов</button>
         <button type="button" class="nav-pill ${activeView === 'listening' ? 'is-active' : ''}" data-nav="listening">📻 Аудирование</button>
         <button type="button" class="nav-pill ${activeView === 'reading' ? 'is-active' : ''}" data-nav="reading">📖 Чтение B2</button>
+        <button type="button" class="nav-pill is-boss-pill ${activeView === 'raids' ? 'is-active' : ''}" data-nav="raids">⚔️ Рейды</button>
         <button type="button" class="nav-pill ${activeView === 'exams' ? 'is-active' : ''}" data-nav="exams">🎓 Экзамены</button>
         <button type="button" class="nav-pill ${activeView === 'timemachine' ? 'is-active' : ''}" data-nav="timemachine">📼 90-е</button>
         <button type="button" class="nav-pill ${activeView === 'global' ? 'is-active' : ''}" data-nav="global">📚 Словарь &amp; SRS</button>
@@ -85,6 +87,7 @@ function renderHeader() {
         <div class="xp-bar"><div class="xp-fill" style="width:${lvl.pct}%"></div></div>
         <strong>${state.xp} XP</strong>
       </div>
+      ${(state.dailyRaid?.streak || 0) >= 1 ? `<span class="combo-badge" title="Серия ежедневных рейдов (Mementos)">🔥 ${state.dailyRaid.streak}д</span>` : ''}
       ${state.combo >= 2 ? `<span class="combo-badge">${state.combo}× COMBO</span>` : ''}
       <button type="button" class="btn-icon" data-act="export-save" title="Скачать сохранение">💾</button>
       <label class="btn-icon" title="Загрузить сохранение">
@@ -153,7 +156,8 @@ function renderHub(stage) {
           <h1>Учи эстонский от A1 до B2 в аниме-Таллине</h1>
           <p>${catalog.length} глав кампании (A1 → B2), 99 живых аудиодиалогов, ${listeningBank.length} радио- и аудиосюжетов B1/B2, ${readingBank.length} текстов B2 с кликабельным словарём, экзамены CEFR A2/B1/B2, кодекс грамматики (${grammarCodex.length} тем), разговорник (${phrasebook.length} фраз) и глобальный SRS-словарь на ${vocabBank.length} слов.</p>
           <div class="row-actions">
-            <button type="button" class="btn-primary" data-quick="exams">🎓 Экзамены A2/B1/B2</button>
+            <button type="button" class="btn-primary" data-quick="raids">⚔️ Рейды на боссов &amp; Mementos</button>
+            <button type="button" class="btn-ghost" data-quick="exams">🎓 Экзамены A2/B1/B2</button>
             <button type="button" class="btn-ghost" data-quick="listening">📻 Аудирование B1/B2</button>
             <button type="button" class="btn-ghost" data-quick="reading">📖 Чтение B2</button>
             <button type="button" class="btn-ghost" data-quick="map">🗺 Карта падежей</button>
@@ -237,6 +241,10 @@ function renderCurrentView() {
   }
   if (activeView === 'dialogs') {
     cleanupView = renderDialogs(stage, { dialogs: dialogsBank, state, onHeaderUpdate: renderHeader });
+    return;
+  }
+  if (activeView === 'raids') {
+    cleanupView = renderRaids(stage, { catalog, vocabBank, grammarBank, examsBank, listeningBank, state, onHeaderUpdate: renderHeader });
     return;
   }
   if (activeView === 'exams') {

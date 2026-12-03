@@ -228,13 +228,14 @@
       {
         "id": "ro-b2",
         "kind": "fill_gap",
-        "prompt": "«Я приехал в Таллин на три дня» (kolm -> kolmeks): «Ma tulin Tallinna ___ päevaks.»",
+        "prompt": "Напиши «на три дня» (от kolm, падеж saav -ks): «Ma tulin Tallinna ___ päevaks.»",
         "etTemplate": "Ma tulin Tallinna ___ päevaks.",
         "answer": "kolmeks",
         "accepted": [
           "kolmeks"
         ],
-        "explanation": "Запланированный срок: kolmeks päevaks (урок 18)."
+        "explanation": "Запланированный срок: kolmeks päevaks (урок 18).",
+        "hint": "kolm → основа kolme- + -ks"
       },
       {
         "id": "ro-b3",

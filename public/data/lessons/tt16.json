@@ -211,7 +211,7 @@
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Suunatud tegevus: Kust sa selle kiivri ostsid? — Ostsin selle ___.",
+      "prompt": "Направленный падеж (откуда?) — выбери ответ: «Kust sa selle kiivri ostsid? — Ostsin selle ___.»",
       "options": [
         "spordipoest",
         "spordipoes",

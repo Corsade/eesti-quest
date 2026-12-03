@@ -13,6 +13,11 @@ function defaultState() {
     bossesDone: {},
     examsDone: {},
     dialogsDone: {},
+    listeningDone: {},
+    readingDone: {},
+    raidsDone: {},
+    raidMistakes: [],
+    dailyRaid: { streak: 0, bestStreak: 0, lastDate: null, totalCleared: 0 },
     mapDone: {},
     seasonsDone: {},
     timeMachineDone: {},
@@ -122,4 +127,136 @@ export function normalizeEstonian(str) {
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim()
     .replace(/\s+/g, ' ');
+}
+
+export function localDateKey(date = new Date()) {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+export function recordMistake(state, item) {
+  if (!item || !item.prompt || !item.answer) return;
+  state.raidMistakes ||= [];
+  const key = `${item.prompt}::${item.answer}`;
+  const existing = state.raidMistakes.find((m) => m.key === key);
+  if (existing) {
+    existing.count = (existing.count || 1) + 1;
+    existing.ts = Date.now();
+  } else {
+    state.raidMistakes.unshift({
+      key,
+      prompt: item.prompt,
+      answer: item.answer,
+      options: Array.isArray(item.options) ? item.options.slice(0, 4) : null,
+      hint: item.hint || item.explanation || '',
+      topic: item.topic || 'лексика',
+      count: 1,
+      ts: Date.now(),
+    });
+    if (state.raidMistakes.length > 40) state.raidMistakes.length = 40;
+  }
+  saveState(state);
+}
+
+export function recordDailyRaidWin(state, today = localDateKey()) {
+  const cur = state.dailyRaid || { streak: 0, bestStreak: 0, lastDate: null, totalCleared: 0 };
+  if (cur.lastDate === today) {
+    return { ...cur, alreadyClearedToday: true };
+  }
+  const prevDate = new Date(`${today}T12:00:00`);
+  prevDate.setDate(prevDate.getDate() - 1);
+  const yesterday = localDateKey(prevDate);
+  const nextStreak = cur.lastDate === yesterday ? (cur.streak || 0) + 1 : 1;
+  const next = {
+    streak: nextStreak,
+    bestStreak: Math.max(cur.bestStreak || 0, nextStreak),
+    lastDate: today,
+    totalCleared: (cur.totalCleared || 0) + 1,
+  };
+  state.dailyRaid = next;
+  saveState(state);
+  return { ...next, alreadyClearedToday: false };
+}
+
+export function computeSocialLinks(state, catalog = []) {
+  const bosses = state.bossesDone || {};
+  const scenes = state.scenesDone || {};
+  const exercises = state.exercisesDone || {};
+  const dialogs = state.dialogsDone || {};
+  const exams = state.examsDone || {};
+  const listening = state.listeningDone || {};
+  const reading = state.readingDone || {};
+  const raids = state.raidsDone || {};
+
+  const countActs = (acts) => {
+    const ids = catalog.filter((c) => acts.includes(c.act)).map((c) => c.id);
+    let pts = 0;
+    for (const id of ids) {
+      if (bosses[id]) pts += 2;
+      else if (Object.keys(scenes).some((k) => k.startsWith(`${id}:`))) pts += 1;
+    }
+    return pts;
+  };
+
+  const links = [
+    {
+      id: 'mare',
+      name: 'Маре',
+      arcana: 'Наставница · I–II Акты',
+      sprite: '/assets/sprites/mare_happy.png',
+      points: countActs(['act1', 'act2']) + (raids['act1'] ? 2 : 0) + (raids['act2'] ? 2 : 0),
+      step: 4,
+      bonusKind: 'maxHp',
+      bonusLabel: (r) => (r > 0 ? `+${r * 10} Max HP в рейдах` : 'Пройди главы Актов I–II для +10 HP за ранг'),
+    },
+    {
+      id: 'martin',
+      name: 'Мартин',
+      arcana: 'Хроникёр · Грамматика и Падежи',
+      sprite: '/assets/sprites/martin_neutral.png',
+      points: countActs(['act3', 'act4']) + Object.keys(state.mapDone || {}).length + (raids['topic-cases'] ? 3 : 0),
+      step: 3,
+      bonusKind: 'grammarDmg',
+      bonusLabel: (r) => (r > 0 ? `+${r * 8}% урона по грамматике и падежам` : 'Главы Актов III–IV и Карта падежей усилят урон'),
+    },
+    {
+      id: 'kati',
+      name: 'Кати',
+      arcana: 'Голос Города · Диалоги и Слух',
+      sprite: '/assets/sprites/kati_happy.png',
+      points: countActs(['act5']) + Math.floor(Object.keys(dialogs).length / 3) + Object.keys(listening).length * 2 + (raids['topic-listening'] ? 3 : 0),
+      step: 3,
+      bonusKind: 'freeHint',
+      bonusLabel: (r) => (r >= 3 ? `1 бесплатная подсказка + ${r * 4} стартового SP` : r > 0 ? '1 бесплатная подсказка за рейд' : 'Акт V, диалоги и аудирование откроют бесплатную подсказку'),
+    },
+    {
+      id: 'juri',
+      name: 'Юри',
+      arcana: 'Мастер Практики · Акты VI–VII',
+      sprite: '/assets/sprites/juri_happy.png',
+      points: countActs(['act6', 'act7']) + Math.floor(Object.keys(exercises).length / 8) + (raids['act6'] ? 2 : 0) + (raids['act7'] ? 2 : 0),
+      step: 4,
+      bonusKind: 'vocabDmg',
+      bonusLabel: (r) => (r > 0 ? `+${r * 8}% урона по лексике и All-Out Attack` : 'Главы Актов VI–VII и практика усилят All-Out Attack'),
+    },
+    {
+      id: 'lepp',
+      name: 'Д-р Лепп',
+      arcana: 'Хранитель Экзаменов · B1/B2',
+      sprite: '/assets/sprites/dr_lepp_neutral.png',
+      points: Object.keys(exams).length * 4 + Object.keys(reading).length * 2 + Object.keys(raids).filter((k) => k.startsWith('final-')).length * 3,
+      step: 3,
+      bonusKind: 'xpHeal',
+      bonusLabel: (r) => (r > 0 ? `+${r * 6}% XP за рейды и +${r * 4} HP при All-Out Attack` : 'Экзамены, Чтение B2 и финальные боссы усилят награды'),
+    },
+  ];
+
+  return links.map((l) => {
+    const rank = Math.min(5, Math.floor(l.points / l.step));
+    const nextAt = rank < 5 ? (rank + 1) * l.step : l.step * 5;
+    const pct = rank >= 5 ? 100 : Math.min(100, Math.round(((l.points % l.step) / l.step) * 100));
+    return { ...l, rank, nextAt, pct, bonusText: l.bonusLabel(rank) };
+  });
 }

@@ -294,7 +294,7 @@
     {
       "id": "l18-ex4",
       "kind": "fill_gap",
-      "prompt": "Выбери правильный инфинитив (-ma/-da): «Siiri läheb Saksamaale saksa keelt ___.» (õppima)",
+      "prompt": "Вставь правильный инфинитив от глагола «учиться» (-ma/-da): «Siiri läheb Saksamaale saksa keelt ___.»",
       "etTemplate": "Siiri läheb Saksamaale saksa keelt ___.",
       "answer": "õppima",
       "accepted": [

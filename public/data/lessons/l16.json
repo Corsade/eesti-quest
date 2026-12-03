@@ -266,7 +266,7 @@
     {
       "id": "l16-ex2",
       "kind": "fill_gap",
-      "prompt": "Напиши «на девятом этаже» (9 -> üheksandal): «Me elame ___ korrusel.»",
+      "prompt": "Напиши «на девятом этаже» (порядковое от 9 — alalütlev): «Me elame ___ korrusel.»",
       "etTemplate": "Me elame ___ korrusel.",
       "answer": "üheksandal",
       "accepted": [
@@ -366,13 +366,14 @@
       {
         "id": "l16-b2",
         "kind": "fill_gap",
-        "prompt": "Поставь «в одиннадцатый класс» (11 -> üheteistkümnendasse): «Miina läheb ___ klassi.»",
+        "prompt": "Поставь «в одиннадцатый класс» (порядковое от 11 — sisseütlev): «Miina läheb ___ klassi.»",
         "etTemplate": "Miina läheb ___ klassi.",
         "answer": "üheteistkümnendasse",
         "accepted": [
           "üheteistkümnendasse"
         ],
-        "explanation": "Harjutus 4: mitmendasse klassi?"
+        "explanation": "Harjutus 4: mitmendasse klassi?",
+        "hint": "üheteistkümnes → üheteistkümnendasse"
       },
       {
         "id": "l16-b3",

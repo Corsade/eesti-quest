@@ -1,5 +1,5 @@
-import { playSegment, stopSegment, playSfx, createMicRecorder } from './audio.js';
-import { awardXp, normalizeEstonian, saveState } from './state.js';
+import { playSegment, stopSegment, playSfx, createMicRecorder, setPlaybackRate, getPlaybackRate } from './audio.js';
+import { awardXp, normalizeEstonian, saveState, recordMistake } from './state.js';
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({
@@ -78,6 +78,7 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
     } else {
       playSfx('bad');
       awardXp(state, 0, false);
+      recordMistake(state, { ...item, topic: item.kind === 'listen_build' ? 'аудирование' : 'грамматика' });
       if (isBoss) playerHp = Math.max(0, playerHp - 1);
       onHeaderUpdate();
       feedback = {
@@ -189,9 +190,14 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
         </div>
       `;
     } else if (item.kind === 'listen_build') {
+      const curRate = getPlaybackRate();
       bodyHtml = `
-        <div class="listen-bar">
+        <div class="listen-bar row-actions" style="align-items:center;margin-bottom:10px">
           <button type="button" class="btn-primary" data-act="play-clip">🔊 Прослушать фразу</button>
+          <button type="button" class="btn-ghost" data-act="play-clip-repeat">🔁 Повтор</button>
+          <div class="speed-group">
+            ${[0.75, 1].map((r) => `<button type="button" class="speed-btn ${Math.abs(curRate - r) < 0.05 ? 'is-on' : ''}" data-rate="${r}">${r}×</button>`).join('')}
+          </div>
         </div>
         <div class="token-tray">
           ${builtTokens.length
@@ -289,8 +295,17 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
     const checkBuild = root.querySelector('[data-act="check-build"]');
     if (checkBuild) checkBuild.onclick = () => checkAnswer(builtTokens.map((t) => t.text).join(' '));
 
+    const doPlayClip = () => playSegment(item.audioTrack || lesson.audio?.track, item.audioStart, item.audioEnd, { fallbackText: item.answer });
     const playClip = root.querySelector('[data-act="play-clip"]');
-    if (playClip) playClip.onclick = () => playSegment(item.audioTrack || lesson.audio?.track, item.audioStart, item.audioEnd, { fallbackText: item.answer });
+    if (playClip) playClip.onclick = doPlayClip;
+    const playClipRep = root.querySelector('[data-act="play-clip-repeat"]');
+    if (playClipRep) playClipRep.onclick = doPlayClip;
+    root.querySelectorAll('[data-rate]').forEach((b) => {
+      b.onclick = () => {
+        setPlaybackRate(Number(b.dataset.rate));
+        root.querySelectorAll('[data-rate]').forEach((x) => x.classList.toggle('is-on', x === b));
+      };
+    });
 
     const micBtn = root.querySelector('[data-act="mic"]');
     if (micBtn) micBtn.onclick = async () => {

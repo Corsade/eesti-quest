@@ -242,7 +242,7 @@
     {
       "id": "ex3",
       "kind": "choice",
-      "prompt": "Keeletark (kaudne kõneviis): «Kuuldavasti ___ Peep nüüd suure äriga.» (tegelema)",
+      "prompt": "Косвенное наклонение (kaudne kõneviis) — выбери форму от tegelema: «Kuuldavasti ___ Peep nüüd suure äriga.»",
       "options": [
         "tegelevat",
         "tegeleks",
@@ -268,7 +268,7 @@
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Keeletark (kaudne käsk): «Homseks ___ need sõnad õpitud!»",
+      "prompt": "Косвенное повеление (kaudne käsk) — выбери форму: «Homseks ___ need sõnad õpitud!»",
       "options": [
         "olgu",
         "olevat",

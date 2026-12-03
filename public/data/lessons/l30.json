@@ -265,7 +265,7 @@
     {
       "id": "l30-ex5",
       "kind": "fill_gap",
-      "prompt": "Вставь слово «шутку» (nalja): «Kas sa teed ___ või?!»",
+      "prompt": "Вставь слово «шутку» (partitiiv от nali): «Kas sa teed ___ või?!»",
       "etTemplate": "Kas sa teed ___ või?!",
       "answer": "nalja",
       "accepted": [

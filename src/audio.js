@@ -133,6 +133,34 @@ export function playSfx(kind) {
       gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
       osc.start(now);
       osc.stop(now + 0.29);
+    } else if (kind === 'weak') {
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(587.33, now);
+      osc.frequency.setValueAtTime(880, now + 0.06);
+      osc.frequency.setValueAtTime(1174.66, now + 0.13);
+      gain.gain.setValueAtTime(0.12, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+      osc.start(now);
+      osc.stop(now + 0.34);
+    } else if (kind === 'allout') {
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(440, now);
+      osc.frequency.setValueAtTime(554.37, now + 0.07);
+      osc.frequency.setValueAtTime(659.25, now + 0.14);
+      osc.frequency.setValueAtTime(880, now + 0.21);
+      osc.frequency.setValueAtTime(1108.73, now + 0.29);
+      gain.gain.setValueAtTime(0.14, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.52);
+      osc.start(now);
+      osc.stop(now + 0.54);
+    } else if (kind === 'skill' || kind === 'shield') {
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(kind === 'shield' ? 392 : 660, now);
+      osc.frequency.exponentialRampToValueAtTime(kind === 'shield' ? 784 : 990, now + 0.16);
+      gain.gain.setValueAtTime(0.1, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+      osc.start(now);
+      osc.stop(now + 0.24);
     } else if (kind === 'bad') {
       osc.type = 'sawtooth';
       osc.frequency.setValueAtTime(220, now);

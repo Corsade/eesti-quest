@@ -242,7 +242,7 @@
     {
       "id": "ex3",
       "kind": "choice",
-      "prompt": "Keeletark (-mata): «___ ei saa meistriks.»",
+      "prompt": "Выбери правильную форму на -mata («без тренировок»): «___ ei saa meistriks.»",
       "options": [
         "Harjutamata",
         "Harjutades",
