@@ -1,0 +1,602 @@
+{
+  "texts": [
+    {
+      "id": "rd-tallinn",
+      "title": "Tallinn — tornide linn",
+      "subtitle": "Таллинн — город башен: древние названия, Ганзейский союз и парк Кадриорг",
+      "level": "B2",
+      "topic": "Культура и история",
+      "paragraphs": [
+        {
+          "et": "Tallinn on Eesti Vabariigi pealinn. Ta asub Soome lahe lõunakaldal. Öeldakse, et heal lapsel on mitu nime. Tallinna vanimaks nimeks on Kolõvan, mis on arvatavasti antud muistse eesti rahva kangelase Kalevi järgi. Skandinaavia ürikutes on Tallinn tuntud Lindanise nime all. Kui taanlased XIII sajandi alguses Tallinna vallutasid, hakati kasutama nime Reval — muistse maakonna Rävala järgi. Eestlased ise hakkasid linna kutsuma Tallinnaks («Taani linn»). Esimest korda mainitakse linna olemasolu 1154. aastal.",
+          "ru": "Таллинн — столица Эстонской Республики, расположенная на южном берегу Финского залива. Говорят, у хорошего ребёнка много имён. Древнейшее название — Колывань, вероятно по имени богатыря Калева. В скандинавских хрониках город известен как Линданисе. Когда в начале XIII века город завоевали датчане, его стали называть Ревелем — по древней земле Рявала. Сами эстонцы стали звать его Таллинном («датский город»). Впервые город упоминается в 1154 году."
+        },
+        {
+          "et": "Juba väga ammu tunti Tallinna kui head sadamalinna. Keskajal oli ta tuntud hansalinn. Hoolimata sõdadest ja tulekahjudest on säilinud suur osa keskaegse Tallinna müüridest, tornidest ja ehitistest. Neid muuseume ja vanu maju, mida tasuks vaadata, on rohkem kui turistidel aega. Tallinna silueti moodustavad vanad kirikud: Toomkirik, Oleviste, Niguliste ja Pühavaimu kirik.",
+          "ru": "Издавна Таллинн славился как хороший портовый город, а в Средние века был известным ганзейским городом. Несмотря на войны и пожары, сохранилась большая часть средневековых стен, башен и зданий. Музеев и старинных домов здесь больше, чем времени у туристов. Силуэт Таллинна образуют старинные церкви: Домская, Олевисте, Нигулисте и церковь Святого Духа."
+        },
+        {
+          "et": "Kõik Tallinna külastajad peaksid kõndima mööda Tallinna vanimat tänavat — Pikka jalga — all-linnast üles Toompeale, kust avaneb suurepärane vaade linnale. Kui on aega, võiks minna jalutama Kadrioru parki, mis asub mere ääres. Kadrioru park on tallinlaste lemmikkoht: siin asuvad restaureeritud Kadrioru loss ja Eesti presidendi residents.",
+          "ru": "Каждый гость Таллинна должен пройти по старейшей улице — Пикк-Ялг — из Нижнего города наверх, на Тоомпеа, откуда открывается великолепный вид на город. Если есть время, стоит прогуляться в приморском парке Кадриорг — любимом месте таллиннцев, где находятся дворец Кадриорг и резиденция президента Эстонии."
+        }
+      ],
+      "glossary": {
+        "pealinn": "столица",
+        "lõunakaldal": "на южном берегу",
+        "muistse": "древнего (muistne)",
+        "kangelase": "героя (kangelane)",
+        "ürikutes": "в хрониках, грамотах (ürik)",
+        "vallutasid": "завоевали (vallutama)",
+        "maakonna": "уезда, земли (maakond)",
+        "mainitakse": "упоминается (mainima)",
+        "sadamalinn": "портовый город",
+        "hansalinn": "ганзейский город",
+        "hoolimata": "несмотря на",
+        "tulekahjudest": "от пожаров (tulekahju)",
+        "säilinud": "сохранившийся",
+        "müüridest": "из стен (müür)",
+        "silueti": "силуэт (siluett)",
+        "moodustavad": "образуют",
+        "all-linnast": "из Нижнего города",
+        "suurepärane": "великолепный",
+        "vaade": "вид",
+        "loss": "дворец, замок",
+        "residents": "резиденция"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Millal mainitakse Tallinna olemasolu esimest korda?",
+          "options": [
+            "1154. aastal",
+            "1632. aastal",
+            "1283. aastal",
+            "1869. aastal"
+          ],
+          "answer": "1154. aastal",
+          "explanation": "Первое упоминание Таллинна относится к 1154 году."
+        },
+        {
+          "id": "q2",
+          "prompt": "Milline tänav viib all-linnast üles Toompeale?",
+          "options": [
+            "Pikk jalg",
+            "Viru tänav",
+            "Harju tänav",
+            "Narva maantee"
+          ],
+          "answer": "Pikk jalg",
+          "explanation": "Старейшая улица Pikk jalg (Длинная нога) соединяет Нижний город с Тоомпеа."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mis asuvad Kadrioru pargis?",
+          "options": [
+            "Kadrioru loss ja Eesti presidendi residents",
+            "Toomkirik ja Raekoda",
+            "Tartu Ülikool",
+            "Viljandi orduloss"
+          ],
+          "answer": "Kadrioru loss ja Eesti presidendi residents",
+          "explanation": "В парке Кадриорг расположены дворец Кадриорг и резиденция президента."
+        }
+      ],
+      "wordCount": 169
+    },
+    {
+      "id": "rd-tartu",
+      "title": "Tartu — Emajõe Ateena",
+      "subtitle": "Тарту — Афины на Эмайыги: университет 1632 года, первый Певческий праздник и Тоомемяги",
+      "level": "B2",
+      "topic": "Культура и история",
+      "paragraphs": [
+        {
+          "et": "Tartu on ülikoolilinn. Peale selle on ta laulupeolinn. Aastad 1632 (Tartu Ülikooli asutamine) ja 1869 (Eesti esimene üldlaulupidu) on eesti kultuuri tähtaastad. Palju kuulsust on toonud ka teater «Vanemuine», mis on asutatud 1906. aastal.",
+          "ru": "Тарту — университетский город. Кроме того, это город Певческих праздников. Годы 1632 (основание Тартуского университета) и 1869 (первый Всеэстонский певческий праздник) — вехи эстонской культуры. Большую славу принес и театр «Ванемуйне», основанный в 1906 году."
+        },
+        {
+          "et": "Tartu asub Emajõe ürgorus. Kaugus Tallinnast mööda maanteed on 186 kilomeetrit. Tartu on suuruselt ja tähtsuselt Tallinna järel teine linn, majandus- ja kultuurikeskus ning oluline liiklussõlm.",
+          "ru": "Тарту расположен в древней долине реки Эмайыги. Расстояние от Таллинна по шоссе — 186 километров. Это второй по величине и значению город Эстонии, экономический, культурный и транспортный центр."
+        },
+        {
+          "et": "Tartu on kaunis linn. Toomemäel asuvad kaunid Ingli- ja Kuradisild ning iidse Toomkiriku varemed, kus tegutseb ülikooli muuseum. Tartlaste meelispaiku on Emajõe kaldapuiestikud, ülikooli botaanikaaed ja Toomemägi.",
+          "ru": "Тарту — красивый город. На холме Тоомемяги находятся Ангельский и Чёртов мосты и руины древнего Домского собора, где работает музей университета. Любимые места тартусцев — набережные Эмайыги, ботанический сад и Тоомемяги."
+        }
+      ],
+      "glossary": {
+        "ülikoolilinn": "университетский город",
+        "laulupeolinn": "город певческих праздников",
+        "asutamine": "основание",
+        "üldlaulupidu": "всеобщий певческий праздник",
+        "tähtaastad": "знаменательные годы",
+        "kuulsust": "славу (kuulsus)",
+        "ürgorus": "в древней долине (ürgorg)",
+        "kaugus": "расстояние",
+        "maanteed": "шоссе (maantee)",
+        "liiklussõlm": "транспортный узел",
+        "iidse": "древнего (iidne)",
+        "varemed": "руины",
+        "meelispaiku": "излюбленных мест",
+        "kaldapuiestikud": "аллеи на берегу",
+        "botaanikaaed": "ботанический сад"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Millal asutati Tartu Ülikool?",
+          "options": [
+            "1632. aastal",
+            "1869. aastal",
+            "1906. aastal",
+            "1154. aastal"
+          ],
+          "answer": "1632. aastal",
+          "explanation": "Тартуский университет основан в 1632 году."
+        },
+        {
+          "id": "q2",
+          "prompt": "Mis toimus Tartus 1869. aastal?",
+          "options": [
+            "Eesti esimene üldlaulupidu",
+            "Teatri Vanemuine avamine",
+            "Raekoja ehitamine",
+            "Olümpiamängud"
+          ],
+          "answer": "Eesti esimene üldlaulupidu",
+          "explanation": "В 1869 году в Тарту прошёл первый Всеэстонский певческий праздник."
+        },
+        {
+          "id": "q3",
+          "prompt": "Kus asub Tartu Ülikooli muuseum?",
+          "options": [
+            "Iidse Toomkiriku varemetes Toomemäel",
+            "Botaanikaaias",
+            "Bussijaamas",
+            "Kadriorus"
+          ],
+          "answer": "Iidse Toomkiriku varemetes Toomemäel",
+          "explanation": "Музей университета расположен в руинах Домского собора на Тоомемяги."
+        }
+      ],
+      "wordCount": 87
+    },
+    {
+      "id": "rd-viljandi",
+      "title": "Viljandi — armunud paadimehe linn",
+      "subtitle": "Вильянди — столица Мульгимаа: руины замка, подвесной мост, фольклор и песня о лодочнике",
+      "level": "B2",
+      "topic": "Культура и история",
+      "paragraphs": [
+        {
+          "et": "Viljandi on Mulgimaa keskus ja pealinn. See on Eesti kõige viljakam ja rikkam põllumajanduspiirkond. Viljandi asub Sakala kõrgustikul, sai linnaõiguse 1283. aastal ja kuulus Hansa Liitu.",
+          "ru": "Вильянди — центр и столица Мульгимаа, самого плодородного и богатого сельскохозяйственного региона Эстонии. Город расположен на возвышенности Сакала, получил городские права в 1283 году и входил в Ганзейский союз."
+        },
+        {
+          "et": "Viljandi kauneimaks kohaks on lossimäed rippsillaga ja ordulossi varemetega. Siit avaneb kaunis vaade Viljandi järvele, mille on kuulsaks teinud legend armunud paadimehest. Legendist on sündinud laul «Viljandi paadimees», milles lauldakse paadimehest, kes nooruses armus kaunisse neidu. Nüüd on ta juba hallipäine, aga pole seni seda neidu unustanud.",
+          "ru": "Самое красивое место Вильянди — Замковые холмы с подвесным мостом и руинами орденского замка. Отсюда открывается прекрасный вид на озеро Вильянди, прославленное легендой о влюблённом лодочнике. Из легенды родилась знаменитая песня о лодочнике, который и поседев не забыл прекрасную девушку своей юности."
+        },
+        {
+          "et": "Kui 19. sajandi teisel poolel tekkis Eestis rahvuslik liikumine, sai Viljandist üks selle keskusi. Siin elas ja töötas Carl Robert Jakobson, ärkamisaja suurkuju. Ka tänapäeval on Viljandi tuntud kultuurikeskus: siin töötavad teater «Ugala» ja toimuvad suured pärimusmuusika festivalid.",
+          "ru": "Когда во второй половине XIX века в Эстонии возникло национальное движение, Вильянди стал одним из его центров: здесь жил и работал Карл Роберт Якобсон. И сегодня город известен театром «Угала» и крупнейшим фестивалем фольклорной музыки."
+        }
+      ],
+      "glossary": {
+        "viljakam": "более плодородный",
+        "põllumajanduspiirkond": "сельскохозяйственный регион",
+        "kõrgustikul": "на возвышенности",
+        "linnaõiguse": "городские права",
+        "lossimäed": "Замковые холмы",
+        "rippsillaga": "с подвесным мостом",
+        "ordulossi": "орденского замка",
+        "paadimees": "лодочник",
+        "neidu": "девушку (neid)",
+        "hallipäine": "седовласый",
+        "suurkuju": "выдающийся деятель",
+        "pärimusmuusika": "фольклорная музыка"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Millise piirkonna keskus on Viljandi?",
+          "options": [
+            "Mulgimaa",
+            "Saaremaa",
+            "Virumaa",
+            "Setomaa"
+          ],
+          "answer": "Mulgimaa",
+          "explanation": "Вильянди — столица и центр Мульгимаа."
+        },
+        {
+          "id": "q2",
+          "prompt": "Milline kuulus laul on sündinud Viljandi järve legendist?",
+          "options": [
+            "«Viljandi paadimees»",
+            "«Vana Toomas»",
+            "«Emajõe ööbik»",
+            "«Tallinna tornid»"
+          ],
+          "answer": "«Viljandi paadimees»",
+          "explanation": "Легенда о влюблённом лодочнике породила знаменитую песню «Viljandi paadimees»."
+        },
+        {
+          "id": "q3",
+          "prompt": "Milline tuntud teater töötab Viljandis?",
+          "options": [
+            "Teater «Ugala»",
+            "Teater «Vanemuine»",
+            "Rahvusooper «Estonia»",
+            "Draamateater"
+          ],
+          "answer": "Teater «Ugala»",
+          "explanation": "В Вильянди работает театр «Угала»."
+        }
+      ],
+      "wordCount": 111
+    },
+    {
+      "id": "rd-paevaleht",
+      "title": "Kuidas sünnib päevaleht",
+      "subtitle": "Как рождается ежедневная газета: от утренней планёрки до ночной типографии и смешных опечаток",
+      "level": "B2",
+      "topic": "Медиа и общество",
+      "paragraphs": [
+        {
+          "et": "Tööpäev ajalehetoimetuses algab kella üheksa-kümne paiku hommikul. See on vaiksem aeg, mil loetakse uudisteagentuuride sõnumeid, sirvitakse teisi lehti ja arutletakse omavahel sündmuste üle. Kella 10–11 paiku on toimetuse koosolek: just siin otsustatakse, millised on selle päeva tähtsaimad uudisteemad, millest räägib juhtkiri ja kuhu paigutada reklaam.",
+          "ru": "Рабочий день в редакции газеты начинается около девяти-десяти утра. Это спокойное время: читают ленты информагентств, листают другие газеты и обсуждают события. В 10–11 часов проходит планёрка — здесь решают, какие темы станут главными, о чём будет передовица и где разместить рекламу."
+        },
+        {
+          "et": "Umbes keskpäevast saab infokogumine õige hoo sisse. Kõik ajakirjanikud hakkavad helistama, intervjuusid tegema ja linna mööda jooksma. Ajakirjanik kõneleb iga leheuudise jaoks umbes kuue inimesega, uudises kasutab aga vaid kahe allika sõnu. Vahel soovib infoallikas anonüümseks jääda. Ajakirjaniku tööpäev on piiramatu pikkusega — olulised sündmused võivad venida hilistesse õhtutundidesse.",
+          "ru": "Примерно с полудня сбор информации набирает полный ход: журналисты звонят, берут интервью и бегают по городу. Для одной заметки журналист беседует примерно с шестью людьми, но в тексте использует слова лишь двух источников. Иногда источник просит остаться анонимным. Рабочий день журналиста ненормированный — важные события нередко затягиваются до позднего вечера."
+        },
+        {
+          "et": "Seitsme-kaheksa paiku õhtul hakkab toimetuses kiire aeg. Keeletoimetaja parandab keelevead ja stiilikonarused, seejärel saadetakse lood küljendajale, kes sätib lehekülje arvutis paigale. Valmis lehekülje vaatab läbi korrektor. Vahel muutub lehe plaan ootamatult — näiteks kui Eesti võidab olümpiamedali. Kiirustades ei jõua korrektor alati kõike märgata ja siis juhtuvadki apsud, et «Tallinn» on väikse tähega või presidendi pildi all on vale allkiri. Öösel lähevad maketid trükikotta ja varahommikul veab autojuht ajalehepakid laiali.",
+          "ru": "К семи-восьми вечера в редакции начинается горячая пора. Редактор правит языковые ошибки и шероховатости стиля, затем материалы идут верстальщику, а готовую полосу проверяет корректор. Порой план внезапно меняется — например, если Эстония выигрывает олимпийскую медаль. В спешке случаются ляпы: «Tallinn» с маленькой буквы или нелепая подпись под фото президента. Ночью макеты уходят в типографию, а ранним утром водитель развозит пачки свежих газет."
+        }
+      ],
+      "glossary": {
+        "ajalehetoimetus": "редакция газеты",
+        "sirvitakse": "листают (sirvima)",
+        "juhtkiri": "передовая статья",
+        "infokogumine": "сбор информации",
+        "allika": "источника (allikas)",
+        "piiramatu": "неограниченный",
+        "keeletoimetaja": "литературный редактор",
+        "stiilikonarused": "шероховатости стиля",
+        "küljendaja": "верстальщик",
+        "korrektor": "корректор",
+        "ootamatult": "неожиданно",
+        "apsud": "ляпы, опечатки",
+        "trükikoda": "типография"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Mitu inimest küsitleb ajakirjanik keskmiselt ühe leheuudise jaoks?",
+          "options": [
+            "Umbes kuue inimesega (kasutab aga u kahe allika sõnu)",
+            "Ainult ühe inimesega",
+            "Kahekümne inimesega",
+            "Mitte kellegagi"
+          ],
+          "answer": "Umbes kuue inimesega (kasutab aga u kahe allika sõnu)",
+          "explanation": "Журналист общается примерно с 6 людьми, а цитирует в заметке обычно 2 источника."
+        },
+        {
+          "id": "q2",
+          "prompt": "Kes paneb lood ja pildid arvutis leheküljele paigale?",
+          "options": [
+            "Küljendaja",
+            "Autojuht",
+            "Poliitik",
+            "Uudisteagentuur"
+          ],
+          "answer": "Küljendaja",
+          "explanation": "Вёрсткой полос в программе занимается küljendaja (верстальщик)."
+        },
+        {
+          "id": "q3",
+          "prompt": "Miks juhtuvad lehes vahel naljakad apsud?",
+          "options": [
+            "Kui kõik lood saabuvad korraga ja korrektoril läheb väga kiireks",
+            "Sest korrektor ei oska lugeda",
+            "Sest trükikoda töötab päeval",
+            "Sest lehes pole pilte"
+          ],
+          "answer": "Kui kõik lood saabuvad korraga ja korrektoril läheb väga kiireks",
+          "explanation": "Когда все тексты приходят одновременно, из-за спешки корректор может не успеть выловить ляпы."
+        }
+      ],
+      "wordCount": 164
+    },
+    {
+      "id": "rd-macius",
+      "title": "Kuningas Maciuš ja kohtuminister",
+      "subtitle": "Художественный диалог B2: юный король спорит с министрами о том, кто на самом деле правит страной",
+      "level": "B2",
+      "topic": "Литература и диалог",
+      "paragraphs": [
+        {
+          "et": "«Härra peaminister,» katkestas teda Maciuš, «aitab sellest lobast. Asi ei seisa nõuannetes, vaid selles, et teie tahate valitseda, mina pean olema ainult portselannukk. Sellepärast mina pole nõus!» — «Teie Majesteet...» — «Aitab! Ma ei ole nõus, ja kõik! Olen kuningas — ja kuningaks ma jään.»",
+          "ru": "«Господин премьер-министр, — перебил его Матиуш, — хватит этой болтовни. Дело не в советах, а в том, что править хотите вы, а я должен быть лишь фарфоровой куклой. Поэтому я не согласен!» — «Ваше Величество...» — «Хватит! Я король — и королём останусь.»"
+        },
+        {
+          "et": "«Palun sõna!» hüüdis kohtuminister. — «Olge hea, aga lühidalt.» — «Seaduste ja määruste kogus — XII raamat, 814. köide, lehekülg viis, rida neliteist, paragrahvi 777555 viies lisa — on öeldud: Kui troonipärija ei ole veel kakskümmend aastat täis...» — «Härra kohtuminister, see ei huvita mind kõige vähematki.»",
+          "ru": "«Прошу слова!» — воскликнул министр юстиции. — «Пожалуйста, но коротко.» — «В Своде законов и постановлений — книга XII, том 814, страница пять, строка четырнадцать, пятое приложение к параграфу 777555 — сказано: Если наследнику престола ещё не исполнилось двадцати лет...» — «Господин министр юстиции, это меня нисколько не интересует.»"
+        },
+        {
+          "et": "«Saan aru: Teie Majesteet tahab seadusest üle astuda. Selle kohta käib paragrahv 105486: Kui kuningas ignoreerib paragrahvides sätestatud seadusi...» — «Kas te jätate juba järele, võtaks teid katk!» — «Ka katku kohta on seadus: Katkuepideemia puhkemise korral...» Kannatuse kaotanud Maciuš plaksutas käsi. Saali astusid sõdurid. «Te olete vahistatud!» hüüdis Maciuš. «Viige nad vanglasse!»",
+          "ru": "«Понимаю: Ваше Величество желает преступить закон. На сей счёт есть параграф 105486: Если король игнорирует законы...» — «Да замолчите вы наконец, чума бы вас побрала!» — «И насчёт чумы есть закон: В случае вспышки эпидемии чумы...» Потерявший терпение Матиуш хлопнул в ладоши. В зал вошли солдаты. «Вы арестованы! Уведите их в тюрьму!»"
+        }
+      ],
+      "glossary": {
+        "katkestas": "перебил (katkestama)",
+        "lobast": "болтовни (loba)",
+        "valitseda": "править",
+        "portselannukk": "фарфоровая кукла",
+        "kohtuminister": "министр юстиции",
+        "määruste": "постановлений (määrus)",
+        "troonipärija": "наследник престола",
+        "üle astuda": "переступить, нарушить",
+        "sätestatud": "установленный (законом)",
+        "katk": "чума",
+        "kannatuse": "терпения (kannatus)",
+        "vahistatud": "арестован"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Miks ei ole kuningas Maciuš peaministri plaaniga nõus?",
+          "options": [
+            "Ta ei taha olla ainult portselannukk, vaid ise valitseda",
+            "Ta tahab troonist loobuda",
+            "Ta ei oska lugeda",
+            "Ta tahab reisile minna"
+          ],
+          "answer": "Ta ei taha olla ainult portselannukk, vaid ise valitseda",
+          "explanation": "Матиуш возмущён тем, что министры хотят править сами, оставив ему роль фарфоровой куклы."
+        },
+        {
+          "id": "q2",
+          "prompt": "Kuidas reageerib kohtuminister isegi kuninga vandele «võtaks teid katk»?",
+          "options": [
+            "Ta tsiteerib kohe seadust ka katku kohta",
+            "Ta hakkab nutma",
+            "Ta jookseb saalist välja",
+            "Ta palub vabandust"
+          ],
+          "answer": "Ta tsiteerib kohe seadust ka katku kohta",
+          "explanation": "Бюрократичный министр тут же отвечает: «Ka katku kohta on seadus...»."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mida teeb kannatuse kaotanud Maciuš lõigus lõpus?",
+          "options": [
+            "Kutsub sõdurid ja käsib ministrid vahistada",
+            "Allkirjastab seaduse",
+            "Läheb magama",
+            "Annab ministritele medali"
+          ],
+          "answer": "Kutsub sõdurid ja käsib ministrid vahistada",
+          "explanation": "Он хлопает в ладоши, зовёт солдат и приказывает арестовать министров."
+        }
+      ],
+      "wordCount": 145
+    },
+    {
+      "id": "rd-imeline-oun",
+      "title": "Kolm kingitust ja imeline õun",
+      "subtitle": "Притча B2 о трёх братьях, чудесном яблоке и том, что такое настоящая жертва и справедливость",
+      "level": "B2",
+      "topic": "Литература и диалог",
+      "paragraphs": [
+        {
+          "et": "Ime sündis kohe. Vaevalt olid isa, ema ja noor neiu huultega õuna puudutanud, kui nad kõik üles tõusid ning olid parima tervise juures, nagu poleks neil eales ainsatki tõbe olnud. Nüüd tekkis aga vendade vahel äge vaidlus selle üle, kelle käsi oli olnud kõige rohkem mängus lähedaste surmast päästmisel ja kes oli Simone’ile parima kingituse toonud.",
+          "ru": "Чудо свершилось мгновенно. Едва отец, мать и юная девушка коснулись губами яблока, как все они поднялись совершенно здоровыми, словно никогда и не болели. Но тут между братьями вспыхнул жаркий спор о том, чья заслуга в спасении близких больше и кто принёс Симоне лучший подарок."
+        },
+        {
+          "et": "«Minu prillideta poleks te teada saanud, et nad haiged on,» ütles Jozon. «Minu kalessita poleks te õigeks ajaks kohale jõudnud,» tähendas Hervé. «Minu õunteta oleksid nad aga juba surnuaial,» vastas Stephan. Oli selge, et lugu polnud kerge lahendada.",
+          "ru": "«Без моих очков вы бы не узнали, что они больны», — сказал Жозон. «Без моей кареты вы бы не успели вовремя», — заметил Эрве. «А без моих яблок они были бы уже на кладбище», — ответил Стефан. Было ясно, что рассудить их непросто."
+        },
+        {
+          "et": "Aga isa lahendas asja arukalt ja õiglaselt: «Tänu Jozoni prillidele te nägite, mis toimus, ning tänu Hervé kalessile jõudsite õigeks ajaks koju. Kuid kas teie kumbki jäite selle tõttu vaesemaks? Kas sul on prillid alles? Ja sulle jäi kaless alles? Mida teie ohvriks tõite? Stephanil oli kolm õuna ja ta andis need kõik meile — temal ei ole enam midagi. Ei ole ilus, kui inimene oma hea südame ja omakasupüüdmatuse pärast kannataks. Õiglus nõuab, et Simone’i käe saab tema.»",
+          "ru": "Но отец рассудил мудро и справедливо: «Благодаря очкам Жозона вы увидели беду, благодаря карете Эрве успели домой. Но стал ли кто-то из вас от этого беднее? Очки остались при тебе, карета тоже осталась. Чем вы пожертвовали? А у Стефана было три яблока, и он отдал нам их все — у него не осталось ничего. Несправедливо, чтобы человек страдал из-за доброго сердца и бескорыстия. По справедливости рука Симоны принадлежит ему.»"
+        }
+      ],
+      "glossary": {
+        "vaevalt": "едва",
+        "puudutanud": "коснувшись (puudutama)",
+        "tõbe": "болезни, хвори (tõbi)",
+        "äge": "жаркий, острый",
+        "vaidlus": "спор",
+        "päästmisel": "в спасении",
+        "kalessita": "без кареты",
+        "arukalt": "разумно, мудро",
+        "õiglaselt": "справедливо",
+        "vaesemaks": "беднее",
+        "ohvriks": "в жертву (ohver)",
+        "omakasupüüdmatus": "бескорыстие",
+        "kannataks": "страдал бы"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Mille üle tekkis kolme venna vahel äge vaidlus?",
+          "options": [
+            "Kelle teene oli päästmisel suurim ja kes saab Simone’i käe",
+            "Kellele kuulub maja",
+            "Kes peab reisile minema",
+            "Kui palju maksavad õunad"
+          ],
+          "answer": "Kelle teene oli päästmisel suurim ja kes saab Simone’i käe",
+          "explanation": "Братья спорили, чей дар сыграл решающую роль и кто достоин руки Симоны."
+        },
+        {
+          "id": "q2",
+          "prompt": "Miks otsustas isa, et tasu väärib just Stephan?",
+          "options": [
+            "Ainult Stephan loobus kõigest, mis tal oli (andis kõik kolm õuna ära)",
+            "Stephan oli kõige vanem",
+            "Stephanil oli kõige kiirem kaless",
+            "Stephan oli kõige rikkam"
+          ],
+          "answer": "Ainult Stephan loobus kõigest, mis tal oli (andis kõik kolm õuna ära)",
+          "explanation": "Очки и карета остались у братьев, а Стефан пожертвовал всем, что имел."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mida tähendab eesti sõna «omakasupüüdmatus»?",
+          "options": [
+            "Бескорыстие",
+            "Упрямство",
+            "Богатство",
+            "Любопытство"
+          ],
+          "answer": "Бескорыстие",
+          "explanation": "omakasu (своя выгода) + püüdmatus (отсутствие стремления) = бескорыстие."
+        }
+      ],
+      "wordCount": 173
+    },
+    {
+      "id": "rd-tonu-tallinn",
+      "title": "Tõnu jalutuskäik ja tee Raekoja platsile",
+      "subtitle": "Прогулка по центру Таллинна: Kaubamaja, театр «Эстония», балет и как объяснить дорогу прохожему",
+      "level": "B1/B2",
+      "topic": "Город и общение",
+      "paragraphs": [
+        {
+          "et": "Tõnu käis Kaubamajas saapaid ümber vahetamas. Kõik läks hästi ja tal on hea meel. Tõnu tuleb Kaubamajast välja, pöörab vasakule, läheb rohelise valgusfoori alt üle tänava ja kõnnib mööda Estonia puiesteed otse edasi. Paremal pool on väike park, kus seisab Anton Hansen Tammsaare mälestussammas. Tõnu läheb mälestussambast mööda ja on varsti «Estonia» teatri juures.",
+          "ru": "Тыну ходил в Каубамая обменять сапоги. Всё прошло удачно, и он доволен. Выйдя из Каубамая, Тыну поворачивает налево, переходит улицу на зелёный свет и идёт прямо по бульвару Эстония. Справа небольшой парк с памятником Антону Хансену Таммсааре. Тыну проходит мимо памятника и вскоре оказывается у театра «Эстония»."
+        },
+        {
+          "et": "Tõnul on hea tuju. Ta tahab perele rõõmu valmistada ja ostab laupäeva õhtuks piletid teatrisse — kavas on ballett «Romeo ja Julia». Tõnu ostab neli piletit esimesele rõdule teise ritta. Põrandale ei ole enam häid kohti, ääre peale ja viimasesse ritta ta ei taha, sest sealt ei näe hästi, aga rõdult avaneb lavale suurepärane vaade.",
+          "ru": "У Тыну отличное настроение. Он хочет порадовать семью и покупает билеты на субботний вечер — в программе балет «Ромео и Джульетта». Тыну берёт четыре билета во второй ряд первого балкона: в партере хороших мест уже нет, с краю и в последнем ряду плохо видно, а с балкона сцена видна прекрасно."
+        },
+        {
+          "et": "Kui Tõnu läheb üle tänava, küsib temalt üks möödakäija: «Vabandage, kuidas ma saan Raekoja platsile?» — «Minge otse edasi üle Pärnu maantee, kus sõidavad trammid. Nurga peal paremat kätt on raamatukauplus. Minge sellest mööda, pöörake vasakule ja hoidke kino «Sõprus» juures paremat kätt. Kitsa tänava lõpus pöörake paremale Harju tänavale — sealt otse edasi oletegi varsti Raekoja platsil!»",
+          "ru": "Когда Тыну переходит улицу, прохожий спрашивает его: «Извините, как пройти к Ратушной площади?» — «Идите прямо через Пярнуское шоссе, где ходят трамваи. На углу справа книжный магазин. Пройдите мимо него, поверните налево и у кинотеатра «Сыпрус» держитесь правой стороны. В конце узкой улочки поверните направо на улицу Харью — и прямо по ней вы вскоре выйдете на Ратушную площадь!»"
+        }
+      ],
+      "glossary": {
+        "ümber vahetamas": "обменивать",
+        "valgusfoori": "светофора",
+        "mälestussammas": "памятник",
+        "rõõmu valmistada": "доставить радость",
+        "rõdule": "на балкон (rõdu)",
+        "ritta": "в ряд (rida)",
+        "põrandale": "в партер",
+        "möödakäija": "прохожий",
+        "paremat kätt": "по правую руку",
+        "haljasala": "сквер, зелёная зона",
+        "kitsas": "узкий"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Miks ostis Tõnu piletid esimesele rõdule, mitte põrandale?",
+          "options": [
+            "Põrandal polnud enam häid kohti ja rõdult näeb hästi",
+            "Rõdu piletid olid tasuta",
+            "Ta ei tahtnud balletti vaadata",
+            "Ta hilines etendusele"
+          ],
+          "answer": "Põrandal polnud enam häid kohti ja rõdult näeb hästi",
+          "explanation": "В партере хороших мест не осталось, а с балкона отличный обзор."
+        },
+        {
+          "id": "q2",
+          "prompt": "Kelle mälestussammas asub pargis «Estonia» teatri lähedal?",
+          "options": [
+            "Anton Hansen Tammsaare",
+            "Carl Robert Jakobson",
+            "Lydia Koidula",
+            "Jaan Tätte"
+          ],
+          "answer": "Anton Hansen Tammsaare",
+          "explanation": "В парке у театра «Эстония» стоит памятник классику А. Х. Таммсааре."
+        },
+        {
+          "id": "q3",
+          "prompt": "Millise tänava kaudu jõuab möödakäija lõpuks Raekoja platsile?",
+          "options": [
+            "Harju tänava kaudu",
+            "Narva maantee kaudu",
+            "Kadrioru kaudu",
+            "Pirita tee kaudu"
+          ],
+          "answer": "Harju tänava kaudu",
+          "explanation": "Прямо по улице Харью (Harju tänav) прохожий выходит на Ратушную площадь."
+        }
+      ],
+      "wordCount": 167
+    },
+    {
+      "id": "rd-elu-room",
+      "title": "Ära lükka elu rõõmu homseks",
+      "subtitle": "Короткое эссе B2 о ценности момента, благодарности близким и умении не откладывать важные слова",
+      "level": "B2",
+      "topic": "Психология и размышления",
+      "paragraphs": [
+        {
+          "et": "Kui sageli me mõtleme, et ütleme olulised sõnad «ühel neist päevadest»! Hiljem aga häiriks ja teeks kurvaks, et me ei ole kirjutanud neid kirju, mida tahtsime kirjutada, ega öelnud piisavalt tihti oma vanematele, õdedele-vendadele ja sõpradele, kui väga me neist hoolime.",
+          "ru": "Как часто мы думаем, что скажем важные слова «как-нибудь на днях»! А потом нас тревожит и огорчает, что мы так и не написали те письма, которые хотели, и недостаточно часто говорили родителям, братьям, сёстрам и друзьям, как сильно мы ими дорожим."
+        },
+        {
+          "et": "Paljud usuvad, et õnnelik on inimene, kellel on kõik, mida ta tahab. Tegelikult on õnnelikum hoopis see, kes oskab märgata väikseid rõõme juba täna. Seepärast püüan ma mitte hilineda, tagasi hoida ega edasi lükata midagi, mis suudaks rikastada meie elu rõõmu ja naeruga juba TÄNA.",
+          "ru": "Многие верят, что счастлив тот, у кого есть всё, чего он желает. На деле счастливее тот, кто умеет замечать маленькие радости уже сегодня. Поэтому я стараюсь не опаздывать, не сдерживать и не откладывать ничего, что способно наполнить нашу жизнь радостью и смехом уже СЕГОДНЯ."
+        }
+      ],
+      "glossary": {
+        "häiriks": "тревожило бы (häirima)",
+        "kurvaks": "грустным",
+        "piisavalt": "достаточно",
+        "hoolime": "дорожим, заботимся (hoolima)",
+        "märgata": "замечать",
+        "tagasi hoida": "сдерживать",
+        "edasi lükata": "откладывать",
+        "suudaks": "смогло бы (suutma)",
+        "rikastada": "обогатить"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Mis teeks teksti autorit hiljem kurvaks?",
+          "options": [
+            "Et ta ei ole piisavalt tihti öelnud lähedastele, et hoolib neist",
+            "Et tal pole piisavalt raha",
+            "Et ilm on külm",
+            "Et ta kolis teise linna"
+          ],
+          "answer": "Et ta ei ole piisavalt tihti öelnud lähedastele, et hoolib neist",
+          "explanation": "Автор сожалел бы о ненаписанных письмах и несказанных близким тёплых словах."
+        },
+        {
+          "id": "q2",
+          "prompt": "Mida püüab autor nüüd iga päev teha?",
+          "options": [
+            "Mitte lükata edasi seda, mis toob ellu rõõmu ja naeru juba täna",
+            "Oodata järgmist aastat",
+            "Vältida kirjade kirjutamist",
+            "Töötada ilma puhkuseta"
+          ],
+          "answer": "Mitte lükata edasi seda, mis toob ellu rõõmu ja naeru juba täna",
+          "explanation": "Не откладывать то, что может обогатить жизнь радостью уже сегодня."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mida tähendab eesti ühendtegusõna «edasi lükkama»?",
+          "options": [
+            "Откладывать на потом",
+            "Двигаться вперёд",
+            "Подниматься вверх",
+            "Возвращаться назад"
+          ],
+          "answer": "Откладывать на потом",
+          "explanation": "edasi lükkama = откладывать, переносить на более поздний срок."
+        }
+      ],
+      "wordCount": 86
+    }
+  ]
+}

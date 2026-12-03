@@ -81,6 +81,7 @@ export function renderGlobalStudy(root, { vocabBank, grammarBank, grammarCodex =
             <option value="course-a1" ${bookFilter === 'course-a1' ? 'selected' : ''}>Базовый курс (A1)</option>
             <option value="course-b1" ${bookFilter === 'course-b1' ? 'selected' : ''}>Продвинутый курс (A2/B1)</option>
             <option value="course-b2" ${bookFilter === 'course-b2' ? 'selected' : ''}>Мастерство (B1/B2 · Акт VI)</option>
+            <option value="course-b2-bonus" ${bookFilter === 'course-b2-bonus' ? 'selected' : ''}>Бонус (B1/B2 · Акт VII)</option>
             <option value="dict-extra" ${bookFilter === 'dict-extra' ? 'selected' : ''}>Словари и база (A1–B2)</option>
           </select>
           <button type="button" class="btn-primary" data-act="export-all">⬇ Anki (.tsv, ${vRows.length} слов)</button>

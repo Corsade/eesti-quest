@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 1,
+  "id": "tt11-mina-ja-minu-nimi",
+  "sourceBook": "course-b2-bonus",
+  "lessonNumber": 1,
+  "title": "Mina ja minu nimi",
+  "subtitle": "Акт VII · Глава I (B1/B2): имена, прозвища, классический спор Тоотса и Кийра и склонение личных местоимений (Asesõna 1)",
+  "location": "Paunvere koolimaja · Старая школа",
+  "season": "autumn",
+  "assets": {
+    "background": "/assets/bg/tallinn_cafe.png",
+    "cover": "/assets/ui/covers/tt11.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/tt_track_01.mp3",
+    "duration": 265.1,
+    "title": "Аудирование: Спор о красивом имени для брата (Joosep ja Kiir)"
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Ilus poisslapse nimi · Красивое имя для брата",
+      "setting": "Тёплый осенний вечер в кофейне Старого города. Mare и Jüri обсуждают классический диалог о выборе имени.",
+      "background": "/assets/bg/tallinn_cafe.png",
+      "lines": [
+        {
+          "id": "tt11-bk-d1-01",
+          "speaker": "mare",
+          "mood": "happy",
+          "et": "Kuule, ütle sina mulle üks ilus poisslapse nimi, aga mitte endale, vaid vennale!",
+          "ru": "Слушай, назови-ка мне красивое имя для мальчика — не для себя, а для брата!",
+          "note": "poisslapse nimi — имя для мальчика; endale / vennale — alaleütlev (кому?).",
+          "track": "/audio/tts/tt11/tt11-bk-d1-01.mp3",
+          "start": 0.0,
+          "end": 5.64
+        },
+        {
+          "id": "tt11-bk-d1-02",
+          "speaker": "juri",
+          "mood": "neutral",
+          "et": "Mul on küll üks ilus nimi, aga ega ma seda sulle nii kergesti ei ütle, sest mul läheb seda enesel tarvis.",
+          "ru": "Есть у меня одно красивое имя, но я его тебе так просто не скажу, оно мне самому пригодится.",
+          "note": "enesel / endal tarvis minema — пригодиться самому; ega + отрицание.",
+          "track": "/audio/tts/tt11/tt11-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.26
+        },
+        {
+          "id": "tt11-bk-d1-03",
+          "speaker": "player",
+          "mood": "neutral",
+          "et": "Aga kui see nimi tõesti nii ilus on, siis kutsume sind pidusse, kus sülti, vorsti ja rosinatega saia tehakse!",
+          "ru": "А если это имя и правда так красиво, позовём тебя на праздник, где подают холодец, колбасу и булку с изюмом!",
+          "note": "sült (холодец), rosinatega sai (булка с изюмом); tehakse — безличный залог.",
+          "track": "/audio/tts/tt11/tt11-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 8.46
+        },
+        {
+          "id": "tt11-bk-d1-04",
+          "speaker": "mare",
+          "mood": "happy",
+          "et": "Pane tähele, kuidas asesõnad muutuvad: ma – minu – mind – minusse – minus – minust!",
+          "ru": "Обрати внимание, как меняются местоимения: ma – minu – mind – minusse – minus – minust!",
+          "note": "Личные местоимения имеют полные (mina/minu) и краткие (ma/mu) формы.",
+          "track": "/audio/tts/tt11/tt11-bk-d1-04.mp3",
+          "start": 0.0,
+          "end": 6.19
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Hüüdnimed ja suhtumine · Прозвища и отношение",
+      "setting": "Kati и Martin разбирают падежные формы личных местоимений в живой речи.",
+      "background": "/assets/bg/tallinn_cafe.png",
+      "lines": [
+        {
+          "id": "tt11-bk-d2-01",
+          "speaker": "kati",
+          "mood": "happy",
+          "et": "Mu mobiil on katki, aga sinus võin ma alati kindel olla!",
+          "ru": "Мой телефон сломан, но в тебе я всегда могу быть уверена!",
+          "note": "kindel olema kelles? — быть уверенным в ком-л. (seesütlev: sinus, minus).",
+          "track": "/audio/tts/tt11/tt11-bk-d2-01.mp3",
+          "start": 0.0,
+          "end": 4.65
+        },
+        {
+          "id": "tt11-bk-d2-02",
+          "speaker": "martin",
+          "mood": "neutral",
+          "et": "Kuidas ta temasse suhtub? Ta on temast pikem, aga nad saavad omavahel suurepäraselt läbi.",
+          "ru": "Как он к нему относится? Он выше него, но они прекрасно ладят между собой.",
+          "note": "suhtuma kellesse? (temasse); сравнение: temast pikem (выше него).",
+          "track": "/audio/tts/tt11/tt11-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 6.16
+        },
+        {
+          "id": "tt11-bk-d2-03",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Nüüd saan aru: isikulised asesõnad ja käänded annavad lausele täpse varjundi.",
+          "ru": "Теперь понятно: личные местоимения и падежи придают фразе точный оттенок.",
+          "note": "täpne varjund — точный оттенок.",
+          "track": "/audio/tts/tt11/tt11-bk-d2-03.mp3",
+          "start": 0.0,
+          "end": 5.72
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Личные местоимения (Asesõna 1): основные падежи",
+      "summary": "Полные и краткие формы: mina/ma (кто?), minu/mu (чей?), mind (кого?), minusse (в кого?), minus (в ком?), minust (о ком/чем выше), minule/mulle (мне), minul/mul (у меня), minult/mult (от меня).",
+      "examples": [
+        {
+          "et": "Kas sa usud mind? Ta on sinusse armunud.",
+          "ru": "Ты мне веришь? Он в тебя влюблён."
+        },
+        {
+          "et": "Minus võid kindel olla. Ta on minust pikem.",
+          "ru": "Во мне можешь быть уверен. Он выше меня."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Управление глаголов с местоимениями",
+      "summary": "Запомните связки: armuma kellesse? (sinusse), suhtuma kellesse? (temasse), kindel olema kelles? (minus), rääkima kellest? (neist), hoolima kellest? (teist).",
+      "examples": [
+        {
+          "et": "Kuidas kolleegid temasse suhtuvad?",
+          "ru": "Как коллеги к нему относятся?"
+        },
+        {
+          "et": "Ma ei saa ilma sinuta hakkama.",
+          "ru": "Я не справлюсь без тебя."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Аудирование: Зачем персонаж в диалоге просит красивое имя?",
+      "options": [
+        "Для младшего брата",
+        "Для себя самого",
+        "Для собаки",
+        "Для соседа"
+      ],
+      "answer": "Для младшего брата",
+      "hint": "В записи: «Ega ma endale taha, ma tahan vennale.»"
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Аудирование: Что в итоге просит Joosep за красивое имя?",
+      "options": [
+        "Шесть больших красивых яблок",
+        "Мешок орехов",
+        "Новый велосипед",
+        "Десять крон"
+      ],
+      "answer": "Шесть больших красивых яблок",
+      "hint": "В записи: «kuus õuna ja kõik olgu ilusad ja suured»."
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Asesõna 1: Ta on ___ armunud. (в тебя)",
+      "options": [
+        "sinusse",
+        "sinus",
+        "sinust",
+        "sinule"
+      ],
+      "answer": "sinusse",
+      "hint": "armuma kellesse? — sisseütlev (sinusse)."
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Asesõna 1: ___ võid alati kindel olla. (во мне)",
+      "options": [
+        "Minus",
+        "Mind",
+        "Minust",
+        "Minule"
+      ],
+      "answer": "Minus",
+      "hint": "kindel olema kelles? — seesütlev (minus)."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Asesõna 1: Kuidas ta ___ suhtub? (к нему/ней)",
+      "options": [
+        "temasse",
+        "temas",
+        "temast",
+        "teda"
+      ],
+      "answer": "temasse",
+      "hint": "suhtuma kellesse? — sisseütlev (temasse)."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Asesõna 1: Vend on ___ pikem. (выше меня)",
+      "options": [
+        "minust",
+        "minus",
+        "mind",
+        "minule"
+      ],
+      "answer": "minust",
+      "hint": "Сравнительная степень требует seestütlev: minust pikem."
+    }
+  ],
+  "boss": {
+    "name": "Хранитель Имён",
+    "title": "Мастер местоимений",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Kas sa tõesti usud ___ ? (мне / меня)",
+        "options": [
+          "mind",
+          "minule",
+          "minus",
+          "minust"
+        ],
+        "answer": "mind"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Meil ei ole ___ midagi varjata. (от тебя)",
+        "options": [
+          "sinult",
+          "sinust",
+          "sinusse",
+          "sinuga"
+        ],
+        "answer": "sinust"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Ilma ___ ei tule sellest plaanist midagi välja. (без них)",
+        "options": [
+          "nendeta",
+          "nendega",
+          "nendest",
+          "neile"
+        ],
+        "answer": "nendeta"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt11-v01",
+      "lesson": 1,
+      "et": "hüüdnimi",
+      "forms": "hüüdnimi, -nime, -nime",
+      "ru": "прозвище",
+      "en": "nickname",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt11-v02",
+      "lesson": 1,
+      "et": "suhtuma",
+      "forms": "suhtuma, suhtuda, suhtub",
+      "ru": "относиться (к кому-л.)",
+      "en": "to regard",
+      "pos": "гл."
+    },
+    {
+      "id": "tt11-v03",
+      "lesson": 1,
+      "et": "armunud",
+      "forms": "armunud",
+      "ru": "влюблённый",
+      "en": "in love",
+      "pos": "прил."
+    },
+    {
+      "id": "tt11-v04",
+      "lesson": 1,
+      "et": "tarvis minema",
+      "forms": "tarvis minema",
+      "ru": "понадобиться, пригодиться",
+      "en": "to be needed",
+      "pos": "гл."
+    },
+    {
+      "id": "tt11-v05",
+      "lesson": 1,
+      "et": "rosin",
+      "forms": "rosin, rosina, rosinat",
+      "ru": "изюм",
+      "en": "raisin",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt11-v06",
+      "lesson": 1,
+      "et": "sült",
+      "forms": "sült, süldi, sülti",
+      "ru": "холодец",
+      "en": "aspic",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt11-v07",
+      "lesson": 1,
+      "et": "kiitma",
+      "forms": "kiitma, kiita, kiidab",
+      "ru": "хвалить",
+      "en": "to praise",
+      "pos": "гл."
+    },
+    {
+      "id": "tt11-v08",
+      "lesson": 1,
+      "et": "kõlbama",
+      "forms": "kõlbama, kõlvata, kõlbab",
+      "ru": "годиться, подходить",
+      "en": "to be fit",
+      "pos": "гл."
+    },
+    {
+      "id": "tt11-v09",
+      "lesson": 1,
+      "et": "enesel",
+      "forms": "enesel / endal",
+      "ru": "у самого себя",
+      "en": "on oneself",
+      "pos": "мест."
+    },
+    {
+      "id": "tt11-v10",
+      "lesson": 1,
+      "et": "varjund",
+      "forms": "varjund, varjundi, varjundit",
+      "ru": "оттенок, нюанс",
+      "en": "nuance",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt11-v11",
+      "lesson": 1,
+      "et": "pidu",
+      "forms": "pidu, peo, pidu",
+      "ru": "праздник, пир",
+      "en": "party, feast",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt11-v12",
+      "lesson": 1,
+      "et": "vorst",
+      "forms": "vorst, vorsti, vorsti",
+      "ru": "колбаса",
+      "en": "sausage",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt11-v13",
+      "lesson": 1,
+      "et": "sai",
+      "forms": "sai, saia, saia",
+      "ru": "булка, белый хлеб",
+      "en": "white bread",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt11-v14",
+      "lesson": 1,
+      "et": "kindel",
+      "forms": "kindel, kindla, kindlat",
+      "ru": "уверенный, надёжный",
+      "en": "sure, certain",
+      "pos": "прил."
+    },
+    {
+      "id": "tt11-v15",
+      "lesson": 1,
+      "et": "omavahel",
+      "forms": "omavahel",
+      "ru": "между собой",
+      "en": "among themselves",
+      "pos": "нареч."
+    }
+  ]
+}

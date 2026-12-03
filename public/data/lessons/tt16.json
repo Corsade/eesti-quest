@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "tt16-auto-ja-jalgratas",
+  "sourceBook": "course-b2-bonus",
+  "lessonNumber": 6,
+  "title": "Auto ja jalgratas",
+  "subtitle": "Акт VII · Глава VI (B1/B2): дорожная сводка на Vabaduse pst, ПДД и глаголы направленного движения (Suunatud tegevus)",
+  "location": "Vabaduse puiestee · Перекрёсток",
+  "season": "summer",
+  "assets": {
+    "background": "/assets/bg/tallinn_tram_station.png",
+    "cover": "/assets/ui/covers/tt16.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/tt_track_06.mp3",
+    "duration": 102.9,
+    "title": "Аудирование: Дорожная сводка — ДТП на Vabaduse puiestee (Liiklusõnnetus)"
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Liiklusõnnetus Vabaduse puiesteel · Сводка происшествий",
+      "setting": "Jüri и Martin разбирают реальную дорожную сводку о столкновении мотоцикла и двух машин.",
+      "background": "/assets/bg/tallinn_tram_station.png",
+      "lines": [
+        {
+          "id": "tt16-bk-d1-01",
+          "speaker": "juri",
+          "mood": "serious",
+          "et": "Eile keskpäeva paiku toimus liiklusõnnetus Vabaduse puiesteel, kus mootorratas sõitis vastu valgusfooriposti.",
+          "ru": "Вчера около полудня произошло ДТП на бульваре Вабадузе, где мотоцикл врезался в столб светофора.",
+          "note": "keskpäeva paiku (около полудня), vastu + osastav (во что-л.), valgusfoor (светофор).",
+          "track": "/audio/tts/tt16/tt16-bk-d1-01.mp3",
+          "start": 0.0,
+          "end": 7.86
+        },
+        {
+          "id": "tt16-bk-d1-02",
+          "speaker": "martin",
+          "mood": "serious",
+          "et": "Sealt edasi kaldus sõiduauto vastassuunavööndisse ja põrkas kokku teise autoga. Juht toimetati Ida-Tallinna Keskhaiglasse.",
+          "ru": "Затем легковой автомобиль вынесло на встречную полосу, и он столкнулся с другой машиной. Водителя доставили в Восточно-Таллиннскую центральную больницу.",
+          "note": "vastassuunavöönd (встречная полоса), kokku põrkama kellega/millega (сталкиваться).",
+          "track": "/audio/tts/tt16/tt16-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 8.78
+        },
+        {
+          "id": "tt16-bk-d1-03",
+          "speaker": "player",
+          "mood": "neutral",
+          "et": "Liikluses tuleb olla väga ettevaatlik, eriti ristmikel ja ohutussaarte juures.",
+          "ru": "В дорожном движении нужно быть очень осторожным, особенно на перекрёстках и у островков безопасности.",
+          "note": "ristmik (перекрёсток), ohutussaar (островок безопасности).",
+          "track": "/audio/tts/tt16/tt16-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 6.32
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Suunatud tegevus · Направленное действие (kuhu? vs kus?)",
+      "setting": "Mare напоминает ключевую ловушку эстонского: глаголы jääma, jätma, unustama, ostma, leidma требуют направления!",
+      "background": "/assets/bg/tallinn_tram_station.png",
+      "lines": [
+        {
+          "id": "tt16-bk-d2-01",
+          "speaker": "mare",
+          "mood": "happy",
+          "et": "Eesti keeles ütleme: ma unustasin võtmed koju, jäin haigeks ja jätsin ratta kuuri!",
+          "ru": "По-эстонски мы говорим: я забыл ключи домой (куда!), остался болен и оставил велосипед в сарай!",
+          "note": "unustama kuhu? (koju), jätma kuhu? (lauale), jääma kuhu? (Tallinna).",
+          "track": "/audio/tts/tt16/tt16-bk-d2-01.mp3",
+          "start": 0.0,
+          "end": 5.72
+        },
+        {
+          "id": "tt16-bk-d2-02",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Aga ostma ja leidma vastavad küsimusele KUST? — ostsin poest, leidsin tänavalt!",
+          "ru": "А покупать и находить отвечают на вопрос ОТКУДА? — купил из магазина, нашёл с улицы!",
+          "note": "ostma kust? (poest), leidma kust? (tänavalt), küsima kellelt? (juhilt).",
+          "track": "/audio/tts/tt16/tt16-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 6.43
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Направленное действие (Suunatud tegevus): kuhu? vs kust?",
+      "summary": "Глаголы «куда?» (sisseütlev / alaleütlev): unustama (unustasin koju), jätma (jätsin lauale), jääma (jäin sinna), panema (panin kotti), istuma (istusin toolile). Глаголы «откуда?» (seestütlev / alaltütlev): ostma (ostsin poest), leidma (leidsin taskust), küsima (küsisin sõbralt), lugema (lugesin lehest).",
+      "examples": [
+        {
+          "et": "Ma unustasin juhiloa koju ja leidsin võtmed taskust.",
+          "ru": "Я забыл права дома и нашёл ключи в кармане."
+        },
+        {
+          "et": "Juht toimetati haiglasse.",
+          "ru": "Водителя доставили в больницу."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Дорожная лексика и ПДД",
+      "summary": "liiklusõnnetus (ДТП), valgusfoor (светофор), ristmik (перекрёсток), vastassuunavöönd (встречная полоса), ohutussaar (островок безопасности), kokku põrkama (сталкиваться).",
+      "examples": [
+        {
+          "et": "Auto kaldus vastassuunavööndisse ja põrkas kokku bussiga.",
+          "ru": "Машина выехала на встречную полосу и столкнулась с автобусом."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Аудирование: Во что сначала врезался мотоцикл на Vabaduse puiestee?",
+      "options": [
+        "Vastu valgusfooriposti",
+        "Vastu maja seina",
+        "Vastu bussi",
+        "Vastu puud"
+      ],
+      "answer": "Vastu valgusfooriposti",
+      "hint": "В записи: «sõitis vastu ohutussaarel olevat valgusfooriposti»."
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Аудирование: Куда доставили водителя автомобиля Mercedes?",
+      "options": [
+        "Ida-Tallinna Keskhaiglasse",
+        "Tartu Ülikooli Kliinikumi",
+        "Politseijaoskonda",
+        "Koju"
+      ],
+      "answer": "Ida-Tallinna Keskhaiglasse",
+      "hint": "В записи: «Mercedese juht toimetati Ida-Tallinna Keskhaiglasse»."
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Suunatud tegevus: Ma unustasin rattaluku ___. (дома — по-эстонски «куда?»)",
+      "options": [
+        "koju",
+        "kodus",
+        "kodust",
+        "kodu"
+      ],
+      "answer": "koju",
+      "hint": "unustama kuhu? → koju."
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Suunatud tegevus: Kust sa selle kiivri ostsid? — Ostsin selle ___.",
+      "options": [
+        "spordipoest",
+        "spordipoes",
+        "spordipoodi",
+        "spordipood"
+      ],
+      "answer": "spordipoest",
+      "hint": "ostma kust? → seestütlev (spordipoest)."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Suunatud tegevus: Ma lugesin sellest õnnetusest tänasest ___. (в газете → «из газеты»)",
+      "options": [
+        "ajalehest",
+        "ajalehes",
+        "ajalehte",
+        "ajalehel"
+      ],
+      "answer": "ajalehest",
+      "hint": "lugema kust? → ajalehest."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Suunatud tegevus: Jäta jalgratas ___. (во дворе → «куда?»)",
+      "options": [
+        "hoovi",
+        "hoovis",
+        "hoovist",
+        "hooviga"
+      ],
+      "answer": "hoovi",
+      "hint": "jätma kuhu? → sisseütlev (hoovi)."
+    }
+  ],
+  "boss": {
+    "name": "Инспектор Перекрёстка",
+    "title": "Страж правил движения",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Ta leidis kadunud võtmed ___. (на полу → «откуда?»)",
+        "options": [
+          "põrandalt",
+          "põrandal",
+          "põrandale",
+          "põrandas"
+        ],
+        "answer": "põrandalt"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Mootorratas põrkas kokku ___. (с автомобилем)",
+        "options": [
+          "sõiduautoga",
+          "sõiduautot",
+          "sõiduautost",
+          "sõiduautole"
+        ],
+        "answer": "sõiduautoga"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Palun pane kiiver ___. (на голову → «куда?»)",
+        "options": [
+          "pähe",
+          "peas",
+          "peast",
+          "peal"
+        ],
+        "answer": "pähe"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt16-v01",
+      "lesson": 6,
+      "et": "liiklusõnnetus",
+      "forms": "liiklusõnnetus, -e, -t",
+      "ru": "дорожно-транспортное происшествие",
+      "en": "traffic accident",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt16-v02",
+      "lesson": 6,
+      "et": "valgusfoor",
+      "forms": "valgusfoor, -i, -i",
+      "ru": "светофор",
+      "en": "traffic light",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt16-v03",
+      "lesson": 6,
+      "et": "ristmik",
+      "forms": "ristmik, ristmiku, ristmikku",
+      "ru": "перекрёсток",
+      "en": "intersection",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt16-v04",
+      "lesson": 6,
+      "et": "ohutussaar",
+      "forms": "ohutussaar, -saare, -saart",
+      "ru": "островок безопасности",
+      "en": "traffic island",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt16-v05",
+      "lesson": 6,
+      "et": "vastassuunavöönd",
+      "forms": "vastassuunavöönd, -i, -it",
+      "ru": "встречная полоса",
+      "en": "oncoming lane",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt16-v06",
+      "lesson": 6,
+      "et": "kokku põrkama",
+      "forms": "kokku põrkama, -põrgata, põrkab kokku",
+      "ru": "сталкиваться",
+      "en": "to collide",
+      "pos": "гл."
+    },
+    {
+      "id": "tt16-v07",
+      "lesson": 6,
+      "et": "kalduma",
+      "forms": "kalduma, kalduda, kaldub",
+      "ru": "отклоняться, заносить",
+      "en": "to veer, drift",
+      "pos": "гл."
+    },
+    {
+      "id": "tt16-v08",
+      "lesson": 6,
+      "et": "toimetama",
+      "forms": "toimetama, toimetada, toimetab",
+      "ru": "доставлять",
+      "en": "to deliver, transport",
+      "pos": "гл."
+    },
+    {
+      "id": "tt16-v09",
+      "lesson": 6,
+      "et": "keskpäev",
+      "forms": "keskpäev, -päeva, -päeva",
+      "ru": "полдень",
+      "en": "noon",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt16-v10",
+      "lesson": 6,
+      "et": "ettevaatlik",
+      "forms": "ettevaatlik, -liku, -likku",
+      "ru": "осторожный",
+      "en": "careful",
+      "pos": "прил."
+    },
+    {
+      "id": "tt16-v11",
+      "lesson": 6,
+      "et": "mootorratas",
+      "forms": "mootorratas, -ratta, -ratast",
+      "ru": "мотоцикл",
+      "en": "motorcycle",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt16-v12",
+      "lesson": 6,
+      "et": "sõiduauto",
+      "forms": "sõiduauto, -auto, -autot",
+      "ru": "легковой автомобиль",
+      "en": "passenger car",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt16-v13",
+      "lesson": 6,
+      "et": "kiiver",
+      "forms": "kiiver, kiivri, kiivrit",
+      "ru": "шлем",
+      "en": "helmet",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt16-v14",
+      "lesson": 6,
+      "et": "juhiluba",
+      "forms": "juhiluba, -loa, -luba",
+      "ru": "водительские права",
+      "en": "driver license",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt16-v15",
+      "lesson": 6,
+      "et": "hoov",
+      "forms": "hoov, hoovi, hoovi",
+      "ru": "двор",
+      "en": "courtyard",
+      "pos": "сущ."
+    }
+  ]
+}

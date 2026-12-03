@@ -615,3 +615,26 @@ button:focus-visible, input:focus-visible {
 
 /* Player speaks in first person: partner stays on stage, slightly dimmed while listening */
 .vn-sprite-wrap.is-listening .vn-sprite { filter: brightness(0.72) saturate(0.85); }
+
+/* Stage 2: Advanced Listening & B2 Reading */
+.listening-transcript { margin-top: 14px; display: grid; gap: 8px; }
+.listening-seg { display: grid; grid-template-columns: 48px 1fr; gap: 10px; padding: 10px 12px; border-radius: 10px; background: #0b1120; border: 1px solid var(--border); cursor: pointer; transition: border-color 0.15s, background 0.15s; }
+.listening-seg:hover { border-color: var(--cobalt-bright); }
+.listening-seg.is-active { background: rgba(0, 114, 206, 0.22); border-color: var(--cobalt-bright); }
+.listening-ts { font-family: monospace; font-size: 0.82rem; color: var(--amber); padding-top: 2px; }
+.listening-et { font-size: 0.98rem; line-height: 1.5; }
+.listening-ru { font-size: 0.86rem; margin-top: 4px; }
+
+.glossary-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.gloss-chip { padding: 6px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); color: var(--ink); font-size: 0.84rem; cursor: pointer; }
+.gloss-chip:hover { border-color: var(--cobalt-bright); }
+.gloss-chip.is-saved { border-color: rgba(16, 185, 129, 0.55); background: rgba(16, 185, 129, 0.14); }
+.gloss-chip span { color: var(--amber); font-weight: 700; margin-left: 4px; }
+
+.rd-tooltip { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 12px; padding: 10px 14px; border-radius: 10px; background: rgba(0, 114, 206, 0.18); border: 1px solid var(--cobalt-bright); }
+.rd-article { margin-top: 14px; display: grid; gap: 14px; }
+.rd-para { padding: 12px 14px; border-radius: 10px; background: #0b1120; border: 1px solid var(--border); }
+.rd-et { margin: 0; font-size: 1.03rem; line-height: 1.7; }
+.rd-ru { margin: 8px 0 0; font-size: 0.9rem; line-height: 1.55; border-top: 1px dashed var(--border); padding-top: 8px; }
+.rd-word { display: inline; padding: 1px 4px; border: 0; border-bottom: 1px dashed var(--amber); border-radius: 4px; background: rgba(245, 158, 11, 0.12); color: inherit; font: inherit; cursor: pointer; }
+.rd-word:hover { background: rgba(245, 158, 11, 0.28); }

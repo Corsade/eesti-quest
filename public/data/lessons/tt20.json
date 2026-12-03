@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "tt20-tallinn-ja-aeg",
+  "sourceBook": "course-b2-bonus",
+  "lessonNumber": 10,
+  "title": "Tallinn ja aeg",
+  "subtitle": "Акт VII · Глава X (B1/B2): легенда дома с привидениями на Rataskaevu 16, Старый город и сложные союзы (Sidesõnad)",
+  "location": "Rataskaevu 16 · Старый Таллинн",
+  "season": "winter",
+  "assets": {
+    "background": "/assets/bg/estonia_exam_hall.png",
+    "cover": "/assets/ui/covers/tt20.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/tt_track_19.mp3",
+    "duration": 166.9,
+    "title": "Аудирование: Экскурсия по улице Ратаскаэву и легенда дома № 16 (Rataskaevu kummitustemaja)"
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Rataskaevu 16 kummitustemaja · Дом с привидениями",
+      "setting": "Mare ведёт ночную экскурсию по улице Ратаскаэву и рассказывает старинную таллиннскую легенду.",
+      "background": "/assets/bg/estonia_exam_hall.png",
+      "lines": [
+        {
+          "id": "tt20-bk-d1-01",
+          "speaker": "mare",
+          "mood": "serious",
+          "et": "Oleme jõudnud Rataskaevu tänavale. Vaadake üles: Rataskaevu 16 kuulsal kummitustemajal on ülemisel korrusel üks maalitud aken!",
+          "ru": "Мы дошли до улицы Ратаскаэву. Посмотрите наверх: на знаменитом доме с привидениями Ратаскаэву 16 на верхнем этаже есть нарисованное окно!",
+          "note": "ratas (колесо) + kaev (колодец); kummitustemaja (дом с привидениями); maalitud (нарисованный).",
+          "track": "/audio/tts/tt20/tt20-bk-d1-01.mp3",
+          "start": 0.0,
+          "end": 10.08
+        },
+        {
+          "id": "tt20-bk-d1-02",
+          "speaker": "juri",
+          "mood": "neutral",
+          "et": "Legend räägib, et selle akna taga pidas vanapagan ise oma pulmapidu ning aeg-ajalt kostab sealt öösiti klaasikõlinat ja tantsumuusikat.",
+          "ru": "Легенда гласит, что за этим окном сам чёрт справлял свою свадьбу, и время от времени оттуда по ночам доносится звон бокалов и танцевальная музыка.",
+          "note": "pulmapidu (свадебный пир), kostma (доноситься/слышаться), aeg-ajalt (время от времени).",
+          "track": "/audio/tts/tt20/tt20-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 8.86
+        },
+        {
+          "id": "tt20-bk-d1-03",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Nii et vana Tallinn on tuntud nii oma keskaegsete müüride kui ka müstiliste legendide poolest!",
+          "ru": "Значит, Старый Таллинн знаменит как своими средневековыми стенами, так и мистическими легендами!",
+          "note": "nii ... kui ka ... — как ..., так и ... (соединительный союз).",
+          "track": "/audio/tts/tt20/tt20-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 6.35
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Sidesõnad · Союзы в сложном предложении B2",
+      "setting": "Kati и Martin закрепляют союзы: ja/ning, ei...ega, ehk, nii...kui ka, või, aga/kuid, kuigi, sest.",
+      "background": "/assets/bg/estonia_exam_hall.png",
+      "lines": [
+        {
+          "id": "tt20-bk-d2-01",
+          "speaker": "kati",
+          "mood": "happy",
+          "et": "Hea stiil B2-tasemel: kasuta kahekordseid sidesõnu — \"Ta ei öelnud musta ega valget\" ning \"Võistlesid nii mehed kui ka naised\"!",
+          "ru": "Хороший стиль на уровне B2: используй парные союзы — ei ... ega (ни ... ни) и nii ... kui ka (как ... так и)!",
+          "note": "Перед ega и kui ka в эстонском запятая обычно НЕ ставится!",
+          "track": "/audio/tts/tt20/tt20-bk-d2-01.mp3",
+          "start": 0.0,
+          "end": 8.88
+        },
+        {
+          "id": "tt20-bk-d2-02",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Ja \"ehk\" tähendab tihti \"teisisõnu\": maateadus ehk geograafia! Kõik 20 tundi on nüüd vallutatud!",
+          "ru": "А «ehk» часто значит «то есть»: maateadus ehk geograafia! Все 20 глав теперь пройдены!",
+          "note": "ehk = то есть / или (синоним); või = или (выбор).",
+          "track": "/audio/tts/tt20/tt20-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 8.1
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Союзы уровня B2 (Sidesõnad)",
+      "summary": "Соединительные: ja, ning (и), ei ... ega (ни ... ни), nii ... kui ka (как ... так и), ehk (то есть, синоним). Разделительные: või (или — выбор), kas ... või (то ли ... то ли). Противительные: aga, kuid, ent (но, однако), vaid (а, напротив — после отрицания).",
+      "examples": [
+        {
+          "et": "Ta ei öelnud musta ega valget.",
+          "ru": "Он не сказал ни слова (букв. ни чёрного, ни белого)."
+        },
+        {
+          "et": "Kontrolli passi kehtivust ning maksa arved.",
+          "ru": "Проверь срок действия паспорта и оплати счета."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Разница между või и ehk, aga и vaid",
+      "summary": "või = альтернатива (tee või kohv?), ehk = пояснение/синоним (maateadus ehk geograafia). vaid ставится ТОЛЬКО после отрицания (mitte täna, vaid homme).",
+      "examples": [
+        {
+          "et": "See ei ole päris aken, vaid maalitud aken.",
+          "ru": "Это не настоящее окно, а нарисованное."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Аудирование: Что необычного можно увидеть наверху на доме Rataskaevu 16?",
+      "options": [
+        "Maalitud aken, mille taga tuba ei ole",
+        "Kuldne kellatorn",
+        "Suur rõdu purskkaevuga",
+        "Klaasist lift"
+      ],
+      "answer": "Maalitud aken, mille taga tuba ei ole",
+      "hint": "В записи: «see ei ole päris aken... see on maalitud sinna, sest selle akna taga tegelikult ühtegi ruumi ei ole»."
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Аудирование: Что, по легенде, иногда слышно по ночам в этом доме?",
+      "options": [
+        "Samme treppidel, klaasikõlistamist ja tantsumuusikat",
+        "Mere kohinat",
+        "Kirikukelli",
+        "Rongi vilet"
+      ],
+      "answer": "Samme treppidel, klaasikõlistamist ja tantsumuusikat",
+      "hint": "В записи: «öösiti kostavad sammud treppidel, kostab väikest klaasikõlistamist, tantsumuusikat»."
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Sidesõnad: Ta ei öelnud musta ___ valget. (ни ... ни)",
+      "options": [
+        "ega",
+        "ja",
+        "või",
+        "vaid"
+      ],
+      "answer": "ega",
+      "hint": "После отрицания вместо ja используется ega."
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Sidesõnad: See ei ole päris aken, ___ maalitud aken. (а — после отрицания)",
+      "options": [
+        "vaid",
+        "aga",
+        "ehk",
+        "ning"
+      ],
+      "answer": "vaid",
+      "hint": "Противопоставление после отрицания → vaid."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Sidesõnad: Koolis meeldis mulle maateadus ___ geograafia. (то есть)",
+      "options": [
+        "ehk",
+        "või",
+        "ega",
+        "kuid"
+      ],
+      "answer": "ehk",
+      "hint": "Для синонима/пояснения используется ehk."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Sidesõnad: Võistlesid ___ mehed kui ka naised. (как ... так и)",
+      "options": [
+        "nii",
+        "kas",
+        "ei",
+        "ehk"
+      ],
+      "answer": "nii",
+      "hint": "Парный союз: nii ... kui ka ... ."
+    }
+  ],
+  "boss": {
+    "name": "Тень Ратаскаэву",
+    "title": "Финальный страж Акта VII",
+    "sprite": "/assets/sprites/boss_chancellor.png",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Kas mehed värvivad põrandat ___ panevad tapeeti? (или — выбор)",
+        "options": [
+          "või",
+          "ehk",
+          "ega",
+          "vaid"
+        ],
+        "answer": "või"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Vana Tallinn on tuntud oma legendide ___. (благодаря/по)",
+        "options": [
+          "poolest",
+          "pärast",
+          "peale",
+          "kõrval"
+        ],
+        "answer": "poolest"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Mitte ainult müürid, ___ ka vanad lood teevad linna eriliseks.",
+        "options": [
+          "vaid",
+          "ega",
+          "ehk",
+          "või"
+        ],
+        "answer": "vaid"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt20-v01",
+      "lesson": 10,
+      "et": "kummitustemaja",
+      "forms": "kummitustemaja, -maja, -maja",
+      "ru": "дом с привидениями",
+      "en": "haunted house",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt20-v02",
+      "lesson": 10,
+      "et": "kaev",
+      "forms": "kaev, kaevu, kaevu",
+      "ru": "колодец",
+      "en": "well",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt20-v03",
+      "lesson": 10,
+      "et": "keskaegne",
+      "forms": "keskaegne, -se, -set",
+      "ru": "средневековый",
+      "en": "medieval",
+      "pos": "прил."
+    },
+    {
+      "id": "tt20-v04",
+      "lesson": 10,
+      "et": "pulmapidu",
+      "forms": "pulmapidu, -peo, -pidu",
+      "ru": "свадебный пир",
+      "en": "wedding feast",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt20-v05",
+      "lesson": 10,
+      "et": "kostma",
+      "forms": "kostma, kosta, kostab",
+      "ru": "доноситься, слышаться",
+      "en": "to be heard, resound",
+      "pos": "гл."
+    },
+    {
+      "id": "tt20-v06",
+      "lesson": 10,
+      "et": "maalitud",
+      "forms": "maalitud",
+      "ru": "нарисованный, расписанный",
+      "en": "painted",
+      "pos": "прил."
+    },
+    {
+      "id": "tt20-v07",
+      "lesson": 10,
+      "et": "aeg-ajalt",
+      "forms": "aeg-ajalt",
+      "ru": "время от времени",
+      "en": "from time to time",
+      "pos": "нареч."
+    },
+    {
+      "id": "tt20-v08",
+      "lesson": 10,
+      "et": "kehtivus",
+      "forms": "kehtivus, kehtivuse, kehtivust",
+      "ru": "срок действия",
+      "en": "validity",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt20-v09",
+      "lesson": 10,
+      "et": "sidesõna",
+      "forms": "sidesõna, -sõna, -sõna",
+      "ru": "союз (часть речи)",
+      "en": "conjunction",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt20-v10",
+      "lesson": 10,
+      "et": "müüt",
+      "forms": "müüt, müüdi, müüti",
+      "ru": "миф, легенда",
+      "en": "myth",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt20-v11",
+      "lesson": 10,
+      "et": "ekskursioon",
+      "forms": "ekskursioon, -i, -i",
+      "ru": "экскурсия",
+      "en": "excursion",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt20-v12",
+      "lesson": 10,
+      "et": "müür",
+      "forms": "müür, müüri, müüri",
+      "ru": "стена (крепостная)",
+      "en": "wall",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt20-v13",
+      "lesson": 10,
+      "et": "aken",
+      "forms": "aken, akna, akent",
+      "ru": "окно",
+      "en": "window",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt20-v14",
+      "lesson": 10,
+      "et": "trepp",
+      "forms": "trepp, trepi, treppi",
+      "ru": "лестница",
+      "en": "stairs",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt20-v15",
+      "lesson": 10,
+      "et": "eriline",
+      "forms": "eriline, erilise, erilist",
+      "ru": "особенный",
+      "en": "special",
+      "pos": "прил."
+    }
+  ]
+}

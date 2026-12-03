@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "tt18-kand-ja-varvas",
+  "sourceBook": "course-b2-bonus",
+  "lessonNumber": 8,
+  "title": "Kand ja varvas",
+  "subtitle": "Акт VII · Глава VIII (B1/B2): поход по Причудью, тропа Jänese matkarada в Тарту и краткий sisseütlev (Kuhu?)",
+  "location": "Jänese matkarada · Берег Эмайыги",
+  "season": "summer",
+  "assets": {
+    "background": "/assets/bg/tallinn_hotel_lobby.png",
+    "cover": "/assets/ui/covers/tt18.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/tt_track_14.mp3",
+    "duration": 211.4,
+    "title": "Аудирование: Путешествие по Причудью и тропа Jänese matkarada в Тарту (Matkarajad)"
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Jänese matkarada Tartus · Тропа вдоль Эмайыги",
+      "setting": "Mare и Jüri обсуждают летний поход по Причудью и необычную 5-километровую тропу Jänese matkarada в Тарту.",
+      "background": "/assets/bg/tallinn_hotel_lobby.png",
+      "lines": [
+        {
+          "id": "tt18-bk-d1-01",
+          "speaker": "mare",
+          "mood": "happy",
+          "et": "Tartus algab Emajõe ujumisrannast viiekilomeetrine Jänese matkarada, mis viib Vorbusele!",
+          "ru": "В Тарту от пляжа Эмайыги начинается пятикилометровая туристическая тропа Янезе, которая ведёт в Ворбузе!",
+          "note": "matkarada (походная тропа), ujumisrand (пляж), viima kuhu (вести куда).",
+          "track": "/audio/tts/tt18/tt18-bk-d1-01.mp3",
+          "start": 0.0,
+          "end": 6.69
+        },
+        {
+          "id": "tt18-bk-d1-02",
+          "speaker": "juri",
+          "mood": "happy",
+          "et": "Raja peal on lahedad puuskulptuurid — Piinatud geenius, Emajõe ööbik, Kalevipoja varbad ja Printskonn — ning isegi suitsetamise mahajätmise koht!",
+          "ru": "На тропе стоят классные деревянные скульптуры — «Измученный гений», «Соловей Эмайыги», «Пальцы Калевипоэга» и «Принц-лягушка» — и даже место, где бросают курить!",
+          "note": "puuskulptuur (деревянная скульптура), maha jätma (бросать привычку).",
+          "track": "/audio/tts/tt18/tt18-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 11.55
+        },
+        {
+          "id": "tt18-bk-d1-03",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Sinna tahaks kindlasti minna! Sõidan nädalavahetusel Tartusse, sealt edasi Võrru või Kuressaarde!",
+          "ru": "Туда точно хочется поехать! Поеду на выходных в Тарту, а оттуда дальше в Выру или Курессааре!",
+          "note": "Краткие формы направления: Võrru, Kuressaarde, Kadriorgu, Riiga, Berliini!",
+          "track": "/audio/tts/tt18/tt18-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 7.81
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Kuhu? · Краткий sisseütlev и послелоги направления",
+      "setting": "Kati проверяет самые коварные географические названия и сочетания с kuhu?.",
+      "background": "/assets/bg/tallinn_hotel_lobby.png",
+      "lines": [
+        {
+          "id": "tt18-bk-d2-01",
+          "speaker": "kati",
+          "mood": "neutral",
+          "et": "Mõned kohad kasutavad lühikest sisseütlevat: sõidan Riiga, Berliini, Kuressaarde, Kadriorgu, Jõhvi, Kihnu, Leetu.",
+          "ru": "Некоторые места используют краткую форму «куда?»: Riiga, Berliini, Kuressaarde, Kadriorgu, Jõhvi, Kihnu, Leetu.",
+          "note": "В топонимах краткая форма часто обязательна (Riiga, не *Riigasse).",
+          "track": "/audio/tts/tt18/tt18-bk-d2-01.mp3",
+          "start": 0.0,
+          "end": 8.39
+        },
+        {
+          "id": "tt18-bk-d2-02",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Ja tagasõnadega: maja taha, kuuri ette, jõe äärde, silla alla, mäe peale!",
+          "ru": "А с послелогами: за дом (maja taha), перед сараем (kuuri ette), к реке (jõe äärde), под мост (silla alla), на гору (mäe peale)!",
+          "note": "Послелоги направления отвечают на вопрос kuhu?.",
+          "track": "/audio/tts/tt18/tt18-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 5.67
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Вопрос Kuhu? — краткий sisseütlev (топонимы и места)",
+      "summary": "Запомните частые краткие формы: Riiga (в Ригу), Berliini (в Берлин), Leetu (в Литву), Jõhvi (в Йыхви), Kadriorgu (в Кадриорг), Kuressaarde (в Курессааре), Haapsallu (в Хаапсалу), Võrru (в Выру), turismitallu (на туристический хутор), botaanikaaeda (в ботанический сад), lastetuppa (в детскую).",
+      "examples": [
+        {
+          "et": "Suvel sõidame Riiga, Leetu ja Kuressaarde.",
+          "ru": "Летом мы поедем в Ригу, Литву и Курессааре."
+        },
+        {
+          "et": "Läheme õhtul Kadriorgu ja botaanikaaeda.",
+          "ru": "Вечером пойдём в Кадриорг и ботанический сад."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Послелоги направления (kuhu?)",
+      "summary": "maja taha (за дом), kuuri ette (перед сараем), jõe äärde (к реке), silla alla (под мост), mäe peale (на гору), metsa sisse (в лес). Существительное перед послелогом стоит в omastav!",
+      "examples": [
+        {
+          "et": "Matkarada viib jõe äärde ja silla alla.",
+          "ru": "Тропа ведёт к реке и под мост."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Аудирование: Какова длина туристической тропы Jänese matkarada в Тарту?",
+      "options": [
+        "Viis kilomeetrit",
+        "Kakskümmend kilomeetrit",
+        "Üks kilomeeter",
+        "Viisteist kilomeetrit"
+      ],
+      "answer": "Viis kilomeetrit",
+      "hint": "В записи: «See algab Tartu servast, Emajõe ujumisrannast ja ta on viis kilomeetrit»."
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Аудирование: Какие необычные объекты стоят вдоль тропы Jänese matkarada?",
+      "options": [
+        "Puuskulptuurid ja suitsetamise mahajätmise koht",
+        "Ainult poed ja kohvikud",
+        "Suur lõbustuspark",
+        "Raadiojaam"
+      ],
+      "answer": "Puuskulptuurid ja suitsetamise mahajätmise koht",
+      "hint": "В записи: «igatsorti huvitavad puuskulptuurid... Samuti on seal suitsetamise mahajätmise koht»."
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Kuhu?: Homme sõidame bussiga ___. (в Ригу)",
+      "options": [
+        "Riiga",
+        "Riigasse",
+        "Riigas",
+        "Riiast"
+      ],
+      "answer": "Riiga",
+      "hint": "Краткий sisseütlev от Riia → Riiga."
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Kuhu?: Nädalavahetusel läheme Saaremaale ___. (в Курессааре)",
+      "options": [
+        "Kuressaarde",
+        "Kuressaares",
+        "Kuressaarest",
+        "Kuressaare"
+      ],
+      "answer": "Kuressaarde",
+      "hint": "Kuressaare → Kuressaarde (краткий sisseütlev)."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Kuhu?: Lapsed jooksid ___. (в детскую комнату)",
+      "options": [
+        "lastetuppa",
+        "lastetoas",
+        "lastetoast",
+        "lastetuba"
+      ],
+      "answer": "lastetuppa",
+      "hint": "tuba → tuppa (lastetuppa)."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Послелоги направления: Me jalutasime koos ___. (к реке)",
+      "options": [
+        "jõe äärde",
+        "jõe ääres",
+        "jõe äärest",
+        "jõgi äärde"
+      ],
+      "answer": "jõe äärde",
+      "hint": "Куда? → omastav + äärde (jõe äärde)."
+    }
+  ],
+  "boss": {
+    "name": "Лесной Следопыт",
+    "title": "Хранитель троп и направлений",
+    "sprite": "/assets/sprites/boss_chancellor.png",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Suvel läheme kenasse ___. (на туристический хутор)",
+        "options": [
+          "turismitallu",
+          "turismitalus",
+          "turismitalust",
+          "turismitalu"
+        ],
+        "answer": "turismitallu"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Pühapäeval jalutame ___. (в Кадриорг)",
+        "options": [
+          "Kadriorgu",
+          "Kadriorus",
+          "Kadriorust",
+          "Kadriorg"
+        ],
+        "answer": "Kadriorgu"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Rada läheb otse ___ alla. (под мост)",
+        "options": [
+          "silla",
+          "sild",
+          "silda",
+          "sillal"
+        ],
+        "answer": "silla"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt18-v01",
+      "lesson": 8,
+      "et": "matkarada",
+      "forms": "matkarada, -raja, -rada",
+      "ru": "туристическая тропа",
+      "en": "hiking trail",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v02",
+      "lesson": 8,
+      "et": "kallas",
+      "forms": "kallas, kalda, kallast",
+      "ru": "берег",
+      "en": "bank, shore",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v03",
+      "lesson": 8,
+      "et": "skulptuur",
+      "forms": "skulptuur, -i, -i",
+      "ru": "скульптура",
+      "en": "sculpture",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v04",
+      "lesson": 8,
+      "et": "ööbik",
+      "forms": "ööbik, ööbiku, ööbikut",
+      "ru": "соловей",
+      "en": "nightingale",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v05",
+      "lesson": 8,
+      "et": "varvas",
+      "forms": "varvas, varba, varvast",
+      "ru": "палец ноги",
+      "en": "toe",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v06",
+      "lesson": 8,
+      "et": "kand",
+      "forms": "kand, kanna, kanda",
+      "ru": "пятка",
+      "en": "heel",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v07",
+      "lesson": 8,
+      "et": "turismitalu",
+      "forms": "turismitalu, -talu, -talu",
+      "ru": "туристический хутор",
+      "en": "tourist farm",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v08",
+      "lesson": 8,
+      "et": "maha jätma",
+      "forms": "maha jätma, -jätta, jätab maha",
+      "ru": "бросать (привычку)",
+      "en": "to quit",
+      "pos": "гл."
+    },
+    {
+      "id": "tt18-v09",
+      "lesson": 8,
+      "et": "rändama",
+      "forms": "rändama, rännata, rändab",
+      "ru": "путешествовать, странствовать",
+      "en": "to wander, travel",
+      "pos": "гл."
+    },
+    {
+      "id": "tt18-v10",
+      "lesson": 8,
+      "et": "serv",
+      "forms": "serv, serva, serva",
+      "ru": "край, окраина",
+      "en": "edge, outskirts",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v11",
+      "lesson": 8,
+      "et": "ujumisrand",
+      "forms": "ujumisrand, -ranna, -randa",
+      "ru": "пляж",
+      "en": "beach",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v12",
+      "lesson": 8,
+      "et": "sild",
+      "forms": "sild, silla, silda",
+      "ru": "мост",
+      "en": "bridge",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v13",
+      "lesson": 8,
+      "et": "botaanikaaed",
+      "forms": "botaanikaaed, -aia, -aeda",
+      "ru": "ботанический сад",
+      "en": "botanical garden",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v14",
+      "lesson": 8,
+      "et": "lastetuba",
+      "forms": "lastetuba, -toa, -tuba",
+      "ru": "детская комната",
+      "en": "nursery",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt18-v15",
+      "lesson": 8,
+      "et": "nädalavahetus",
+      "forms": "nädalavahetus, -e, -t",
+      "ru": "выходные",
+      "en": "weekend",
+      "pos": "сущ."
+    }
+  ]
+}

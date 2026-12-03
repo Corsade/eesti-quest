@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "tt19-mehed-ja-naised",
+  "sourceBook": "course-b2-bonus",
+  "lessonNumber": 9,
+  "title": "Mehed ja naised",
+  "subtitle": "Акт VII · Глава IX (B1/B2): дневник о знакомстве с Фернандо, отношения и фразовые глаголы с olema (Ühend- ja väljendtegusõnad 1)",
+  "location": "Tallinna kohvik · Вечерняя терраса",
+  "season": "autumn",
+  "assets": {
+    "background": "/assets/bg/tallinn_cafe_evening.png",
+    "cover": "/assets/ui/covers/tt19.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/tt_track_17.mp3",
+    "duration": 268.3,
+    "title": "Аудирование: Страницы дневника — знакомство по переписке и поездка в Барселону (Päevik)"
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Päevik: kiri Barcelonast · Дневник и письмо из Барселоны",
+      "setting": "Kati и Mare обсуждают ироничный дневник женщины, которая познакомилась по интернету с эмоциональным Фернандо из Барселоны.",
+      "background": "/assets/bg/tallinn_cafe_evening.png",
+      "lines": [
+        {
+          "id": "tt19-bk-d1-01",
+          "speaker": "kati",
+          "mood": "neutral",
+          "et": "Autor kirjutas päevikusse, et käis psühholoogi juures ja sai seejärel kirja Barcelonast mehelt nimega Fernando.",
+          "ru": "Автор написала в дневнике, что ходила к психологу, а затем получила письмо из Барселоны от мужчины по имени Фернандо.",
+          "note": "päevik (дневник), tutvumismäng (игра/сайт знакомств), keelepraktikaks (для языковой практики).",
+          "track": "/audio/tts/tt19/tt19-bk-d1-01.mp3",
+          "start": 0.0,
+          "end": 7.84
+        },
+        {
+          "id": "tt19-bk-d1-02",
+          "speaker": "mare",
+          "mood": "serious",
+          "et": "Algul oli ta liigutatud, aga nelja nädalaga muutus kohmetuks: igal hommikul kell pool kuus pidi ta Fernandoga kohvi jooma ja mees ei lasknud isegi kahelda, kas abiellumine on asjakohane.",
+          "ru": "Сначала она была тронута, но за четыре недели смутилась: каждое утро в полшестого ей приходилось пить с Фернандо кофе, и он даже не давал обсудить, уместна ли свадьба.",
+          "note": "liigutatud (тронута), kohmetu (смущённый), asjakohane (уместный).",
+          "track": "/audio/tts/tt19/tt19-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 11.94
+        },
+        {
+          "id": "tt19-bk-d1-03",
+          "speaker": "player",
+          "mood": "neutral",
+          "et": "Tõesti — ei tasu milleski liiga kindel olla enne, kui oled kõigega päriselt kursis!",
+          "ru": "Точно — не стоит быть в чём-то слишком уверенным, пока по-настоящему не в курсе всего!",
+          "note": "kindel olema milles; kursis olema millega!",
+          "track": "/audio/tts/tt19/tt19-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 5.22
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Ühend- ja väljendtegusõnad 1 · Выражения с olema",
+      "setting": "Martin объясняет устойчивые связки с olema из раздела грамматики.",
+      "background": "/assets/bg/tallinn_cafe_evening.png",
+      "lines": [
+        {
+          "id": "tt19-bk-d2-01",
+          "speaker": "martin",
+          "mood": "happy",
+          "et": "Vaata neid igapäevaseid väljendeid: mul ei ole täna midagi ees, ma olen sellega kursis, ära ole selles nii kindel!",
+          "ru": "Посмотри на эти живые выражения: ees olema, kursis olema, kindel olema!",
+          "note": "ees olema kellel? (быть запланированным); eesotsas olema mille? (быть во главе).",
+          "track": "/audio/tts/tt19/tt19-bk-d2-01.mp3",
+          "start": 0.0,
+          "end": 7.71
+        },
+        {
+          "id": "tt19-bk-d2-02",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Ja veel: kelle poolt sa oled? ning temal on kõigega asja!",
+          "ru": "И ещё: за кого ты (poolt olema) и ему до всего есть дело (asja olema)!",
+          "note": "poolt olema kelle/mille?; asja olema kellel millega?.",
+          "track": "/audio/tts/tt19/tt19-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 4.41
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Устойчивые выражения с глаголом olema (Ühend- ja väljendtegusõnad 1)",
+      "summary": "asja olema kellel? millega? (иметь дело до чего-л.), ees olema kellel? millal? (быть запланированным), eesotsas olema mille? (возглавлять), kindel olema milles? (быть уверенным в), kursis olema millega? (быть в курсе), poolt / vastu olema kelle/mille? (быть за / против).",
+      "examples": [
+        {
+          "et": "Mul ei ole täna õhtul midagi ees.",
+          "ru": "У меня на сегодня вечер ничего не запланировано."
+        },
+        {
+          "et": "Kas sa oled selle muudatusega kursis?",
+          "ru": "Ты в курсе этого изменения?"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Глагол muutuma + -ks (становиться каким-л.)",
+      "summary": "Для передачи перемены состояния используется saav (-ks): Nelja nädalaga muutusin kohmetuks, seejärel tuimaks (За четыре недели я стала смущённой, затем бесчувственной).",
+      "examples": [
+        {
+          "et": "Ilm muutus ootamatult külmaks.",
+          "ru": "Погода неожиданно стала холодной."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Аудирование: Откуда пришёл ответ на интернет-знакомство героини дневника?",
+      "options": [
+        "Hispaaniast, Barcelonast",
+        "Itaaliast, Roomast",
+        "Soomest, Helsingist",
+        "Prantsusmaalt, Pariisist"
+      ],
+      "answer": "Hispaaniast, Barcelonast",
+      "hint": "В записи: «sain kirja Hispaaniast, Barcelonast, mehelt nimega Fernando»."
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Аудирование: Во сколько героине приходилось каждое утро пить кофе с Фернандо?",
+      "options": [
+        "Kell pool kuus (5.30)",
+        "Kell üheksa (9.00)",
+        "Kell kaheksa (8.00)",
+        "Keskpäeval (12.00)"
+      ],
+      "answer": "Kell pool kuus (5.30)",
+      "hint": "В записи: «Igal hommikul pean Fernandoga kohvi jooma kell pool kuus, kui ta tööle minema hakkab»."
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Väljendtegusõnad: Kas sa oled selle ___ kursis? (в курсе этого изменения)",
+      "options": [
+        "muudatusega",
+        "muudatuses",
+        "muudatusest",
+        "muudatusele"
+      ],
+      "answer": "muudatusega",
+      "hint": "kursis olema millega? → kaasaütlev (-ga)."
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Väljendtegusõnad: Ära ole ___ nii kindel! (в этом)",
+      "options": [
+        "selles",
+        "sellega",
+        "sellest",
+        "sellele"
+      ],
+      "answer": "selles",
+      "hint": "kindel olema milles? → seesütlev (selles)."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Väljendtegusõnad: Mul ei ole täna õhtul midagi ___. (запланировано)",
+      "options": [
+        "ees",
+        "taga",
+        "peal",
+        "sees"
+      ],
+      "answer": "ees",
+      "hint": "ees olema = быть запланированным / предстоять."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Saav (-ks): Nelja nädalaga muutusin ___. (смущённой)",
+      "options": [
+        "kohmetuks",
+        "kohmetu",
+        "kohmetut",
+        "kohmetus"
+      ],
+      "answer": "kohmetuks",
+      "hint": "muutuma milleks/milliseks? → saav (-ks)."
+    }
+  ],
+  "boss": {
+    "name": "Хранитель Дневников",
+    "title": "Мастер фразовых глаголов",
+    "sprite": "/assets/sprites/boss_chancellor.png",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Partei ___ olid kogenud poliitikud. (во главе)",
+        "options": [
+          "eesotsas",
+          "ees",
+          "kursis",
+          "poolt"
+        ],
+        "answer": "eesotsas"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Temal on alati ___ asja! (до всего)",
+        "options": [
+          "kõigega",
+          "kõiges",
+          "kõigest",
+          "kõike"
+        ],
+        "answer": "kõigega"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Kelle ___ sa selles vaidluses oled? (за кого)",
+        "options": [
+          "poolt",
+          "poole",
+          "poolest",
+          "pealt"
+        ],
+        "answer": "poolt"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt19-v01",
+      "lesson": 9,
+      "et": "päevik",
+      "forms": "päevik, päeviku, päevikut",
+      "ru": "дневник",
+      "en": "diary",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt19-v02",
+      "lesson": 9,
+      "et": "asjakohane",
+      "forms": "asjakohane, -se, -st",
+      "ru": "уместный, подходящий",
+      "en": "appropriate",
+      "pos": "прил."
+    },
+    {
+      "id": "tt19-v03",
+      "lesson": 9,
+      "et": "liigutatud",
+      "forms": "liigutatud",
+      "ru": "тронутый (эмоционально)",
+      "en": "moved, touched",
+      "pos": "прил."
+    },
+    {
+      "id": "tt19-v04",
+      "lesson": 9,
+      "et": "kohmetu",
+      "forms": "kohmetu, kohmetu, kohmetut",
+      "ru": "смущённый, неловкий",
+      "en": "awkward",
+      "pos": "прил."
+    },
+    {
+      "id": "tt19-v05",
+      "lesson": 9,
+      "et": "kursis olema",
+      "forms": "kursis olema",
+      "ru": "быть в курсе",
+      "en": "to be up to date",
+      "pos": "гл."
+    },
+    {
+      "id": "tt19-v06",
+      "lesson": 9,
+      "et": "eesotsas",
+      "forms": "eesotsas",
+      "ru": "во главе",
+      "en": "at the head of",
+      "pos": "послелог"
+    },
+    {
+      "id": "tt19-v07",
+      "lesson": 9,
+      "et": "kurnatud",
+      "forms": "kurnatud",
+      "ru": "измотанный, уставший",
+      "en": "exhausted",
+      "pos": "прил."
+    },
+    {
+      "id": "tt19-v08",
+      "lesson": 9,
+      "et": "ajaviide",
+      "forms": "ajaviide, -viite, -viidet",
+      "ru": "времяпрепровождение",
+      "en": "pastime",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt19-v09",
+      "lesson": 9,
+      "et": "kahtlema",
+      "forms": "kahtlema, kahelda, kahtleb",
+      "ru": "сомневаться",
+      "en": "to doubt",
+      "pos": "гл."
+    },
+    {
+      "id": "tt19-v10",
+      "lesson": 9,
+      "et": "muudatus",
+      "forms": "muudatus, muudatuse, muudatust",
+      "ru": "изменение",
+      "en": "change",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt19-v11",
+      "lesson": 9,
+      "et": "psühholoog",
+      "forms": "psühholoog, -i, -i",
+      "ru": "психолог",
+      "en": "psychologist",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt19-v12",
+      "lesson": 9,
+      "et": "abiellumine",
+      "forms": "abiellumine, -mise, -mist",
+      "ru": "женитьба, брак",
+      "en": "marriage",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt19-v13",
+      "lesson": 9,
+      "et": "vaidlus",
+      "forms": "vaidlus, vaidluse, vaidlust",
+      "ru": "спор, дискуссия",
+      "en": "argument, debate",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt19-v14",
+      "lesson": 9,
+      "et": "ootamatult",
+      "forms": "ootamatult",
+      "ru": "неожиданно",
+      "en": "unexpectedly",
+      "pos": "нареч."
+    },
+    {
+      "id": "tt19-v15",
+      "lesson": 9,
+      "et": "kogenud",
+      "forms": "kogenud",
+      "ru": "опытный",
+      "en": "experienced",
+      "pos": "прил."
+    }
+  ]
+}

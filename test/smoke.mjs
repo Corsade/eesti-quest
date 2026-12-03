@@ -30,7 +30,7 @@ assert.equal(imported.xp, 140);
 // 2. Validate catalog, every lesson JSON, and every referenced asset/audio file
 const pub = path.resolve(import.meta.dirname, '../public');
 const idx = JSON.parse(fs.readFileSync(path.join(pub, 'data/lessons/index.json'), 'utf8'));
-assert.ok(idx.lessons.length >= 53, `expected >= 53 chapters (30 A1 + 3 reviews + 10 A2/B1 + 10 B1/B2), got ${idx.lessons.length}`);
+assert.ok(idx.lessons.length >= 63, `expected >= 63 chapters (30 A1 + 3 reviews + 10 A2/B1 + 10 B1/B2 + 10 Bonus B1/B2), got ${idx.lessons.length}`);
 
 let totalVocab = 0;
 let totalExercises = 0;
@@ -104,4 +104,19 @@ for (const ex of exams.exams) {
   examQuestions += ex.questions.length;
 }
 
-console.log(`SMOKE_TEST_OK: ${idx.lessons.length} chapters, ${totalScenes} scenes, ${totalExercises} exercises, ${gv.vocab.length} vocab, ${gg.grammar.length} grammar, ${codexItems.length} codex topics, ${pb.phrases.length} phrases, ${examTracks} exam tracks/${examQuestions} Qs, ${dlgs.dialogs.length} dialogs`);
+const lst = JSON.parse(fs.readFileSync(path.join(pub, 'data/listening.json'), 'utf8'));
+assert.ok(lst.tracks.length >= 10, `listening tracks too few: ${lst.tracks.length}`);
+for (const tr of lst.tracks) {
+  assert.ok(fs.existsSync(path.join(pub, tr.audio.replace(/^\//, '').replace(/\?.*$/, ''))), `missing listening audio: ${tr.audio}`);
+  assert.ok((tr.segments || []).length >= 3, `${tr.id}: too few segments`);
+  assert.ok((tr.questions || []).length >= 3, `${tr.id}: too few questions`);
+}
+const rdg = JSON.parse(fs.readFileSync(path.join(pub, 'data/reading_b2.json'), 'utf8'));
+assert.ok(rdg.texts.length >= 8, `reading_b2 texts too few: ${rdg.texts.length}`);
+for (const t of rdg.texts) {
+  assert.ok((t.paragraphs || []).length >= 2, `${t.id}: too few paragraphs`);
+  assert.ok(Object.keys(t.glossary || {}).length >= 8, `${t.id}: glossary too small`);
+  assert.ok((t.questions || []).length >= 3, `${t.id}: too few questions`);
+}
+
+console.log(`SMOKE_TEST_OK: ${idx.lessons.length} chapters, ${totalScenes} scenes, ${totalExercises} exercises, ${gv.vocab.length} vocab, ${gg.grammar.length} grammar, ${codexItems.length} codex topics, ${pb.phrases.length} phrases, ${examTracks} exam tracks/${examQuestions} Qs, ${dlgs.dialogs.length} dialogs, ${lst.tracks.length} listening, ${rdg.texts.length} reading_b2`);

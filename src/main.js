@@ -9,6 +9,8 @@ import { renderTimeMachine } from './timemachine.js';
 import { renderDialogs } from './dialogs.js';
 import { renderGlobalStudy } from './global_study.js';
 import { renderExams } from './exams.js';
+import { renderListening } from './listening.js';
+import { renderReading } from './reading.js';
 
 const app = document.querySelector('#app');
 let state = loadState();
@@ -20,8 +22,10 @@ let grammarCodex = [];
 let phrasebook = [];
 let phraseTopics = [];
 let examsBank = [];
+let listeningBank = [];
+let readingBank = [];
 let activeLesson = null;
-let activeView = 'hub'; // 'hub' | 'vn' | 'exercises' | 'boss' | 'vocab' | 'map' | 'seasons' | 'dialogs' | 'timemachine' | 'exams' | 'global'
+let activeView = 'hub'; // 'hub' | 'vn' | 'exercises' | 'boss' | 'vocab' | 'map' | 'seasons' | 'dialogs' | 'timemachine' | 'exams' | 'listening' | 'reading' | 'global'
 let activeAct = 'all';
 let cleanupView = null;
 
@@ -33,6 +37,7 @@ const ACTS = [
   { id: 'act4', label: 'Акт IV · Сезоны (26–30)' },
   { id: 'act5', label: 'Акт V · Продвинутый (A2/B1)' },
   { id: 'act6', label: 'Акт VI · Мастерство (B1/B2)' },
+  { id: 'act7', label: 'Акт VII · Бонус B1/B2 (11–20)' },
 ];
 
 function esc(s) {
@@ -66,6 +71,8 @@ function renderHeader() {
         <button type="button" class="nav-pill ${activeView === 'map' ? 'is-active' : ''}" data-nav="map">🗺 Карта</button>
         <button type="button" class="nav-pill ${activeView === 'seasons' ? 'is-active' : ''}" data-nav="seasons">🌿 Сезоны</button>
         <button type="button" class="nav-pill ${activeView === 'dialogs' ? 'is-active' : ''}" data-nav="dialogs">🎧 99 диалогов</button>
+        <button type="button" class="nav-pill ${activeView === 'listening' ? 'is-active' : ''}" data-nav="listening">📻 Аудирование</button>
+        <button type="button" class="nav-pill ${activeView === 'reading' ? 'is-active' : ''}" data-nav="reading">📖 Чтение B2</button>
         <button type="button" class="nav-pill ${activeView === 'exams' ? 'is-active' : ''}" data-nav="exams">🎓 Экзамены</button>
         <button type="button" class="nav-pill ${activeView === 'timemachine' ? 'is-active' : ''}" data-nav="timemachine">📼 90-е</button>
         <button type="button" class="nav-pill ${activeView === 'global' ? 'is-active' : ''}" data-nav="global">📚 Словарь &amp; SRS</button>
@@ -144,9 +151,11 @@ function renderHub(stage) {
         <div class="hub-copy">
           <span class="badge">EESTI-QUEST ANIME RPG · ПОЛНАЯ КАМПАНИЯ (${cleared}/${catalog.length} ГЛАВ)</span>
           <h1>Учи эстонский от A1 до B2 в аниме-Таллине</h1>
-          <p>${catalog.length} глав кампании (A1 → B2), 99 живых аудиодиалогов, экзамены CEFR A2/B1/B2 с аудированием, кодекс грамматики (${grammarCodex.length} тем), разговорник (${phrasebook.length} фраз) и глобальный SRS-словарь на ${vocabBank.length} слов.</p>
+          <p>${catalog.length} глав кампании (A1 → B2), 99 живых аудиодиалогов, ${listeningBank.length} радио- и аудиосюжетов B1/B2, ${readingBank.length} текстов B2 с кликабельным словарём, экзамены CEFR A2/B1/B2, кодекс грамматики (${grammarCodex.length} тем), разговорник (${phrasebook.length} фраз) и глобальный SRS-словарь на ${vocabBank.length} слов.</p>
           <div class="row-actions">
             <button type="button" class="btn-primary" data-quick="exams">🎓 Экзамены A2/B1/B2</button>
+            <button type="button" class="btn-ghost" data-quick="listening">📻 Аудирование B1/B2</button>
+            <button type="button" class="btn-ghost" data-quick="reading">📖 Чтение B2</button>
             <button type="button" class="btn-ghost" data-quick="map">🗺 Карта падежей</button>
             <button type="button" class="btn-ghost" data-quick="seasons">🌿 Сезоны</button>
             <button type="button" class="btn-ghost" data-quick="dialogs">🎧 99 диалогов</button>
@@ -167,11 +176,13 @@ function renderHub(stage) {
           const bossWon = !!state.bossesDone[item.id];
           const label = item.kind === 'review'
             ? 'ЭКЗАМЕН'
-            : item.sourceBook === 'course-b2'
-              ? `Акт VI · Глава ${item.lessonNumber}`
-              : item.sourceBook === 'course-b1'
-                ? `Акт V · Глава ${item.lessonNumber}`
-                : `Урок ${item.lessonNumber}`;
+            : item.sourceBook === 'course-b2-bonus'
+              ? `Акт VII · Глава ${item.lessonNumber}`
+              : item.sourceBook === 'course-b2'
+                ? `Акт VI · Глава ${item.lessonNumber}`
+                : item.sourceBook === 'course-b1'
+                  ? `Акт V · Глава ${item.lessonNumber}`
+                  : `Урок ${item.lessonNumber}`;
           return `
             <article class="chapter-card ${item.kind === 'review' ? 'is-exam-card' : ''}">
               <div class="chapter-cover" style="background-image:url('${esc(item.cover)}')">
@@ -232,6 +243,14 @@ function renderCurrentView() {
     cleanupView = renderExams(stage, { examsBank, state, onHeaderUpdate: renderHeader });
     return;
   }
+  if (activeView === 'listening') {
+    cleanupView = renderListening(stage, { listeningBank, state, onHeaderUpdate: renderHeader });
+    return;
+  }
+  if (activeView === 'reading') {
+    cleanupView = renderReading(stage, { readingBank, state, onHeaderUpdate: renderHeader });
+    return;
+  }
   if (activeView === 'global') {
     cleanupView = renderGlobalStudy(stage, { vocabBank, grammarBank, grammarCodex, phrasebook, phraseTopics, state, onHeaderUpdate: renderHeader });
     return;
@@ -270,7 +289,7 @@ async function boot() {
     <header class="top-hud" id="topHud"></header>
     <main class="stage" id="stage"><div class="panel">Загрузка кампании Eesti-Quest...</div></main>
   `;
-  const [idxRes, dlgRes, vocRes, gramRes, codexRes, pbRes, examRes] = await Promise.all([
+  const [idxRes, dlgRes, vocRes, gramRes, codexRes, pbRes, examRes, lstRes, rdRes] = await Promise.all([
     fetch('/data/lessons/index.json'),
     fetch('/data/dialogs.json').catch(() => null),
     fetch('/data/global_vocab.json').catch(() => null),
@@ -278,6 +297,8 @@ async function boot() {
     fetch('/data/grammar_codex.json').catch(() => null),
     fetch('/data/phrasebook.json').catch(() => null),
     fetch('/data/exams.json').catch(() => null),
+    fetch('/data/listening.json').catch(() => null),
+    fetch('/data/reading_b2.json').catch(() => null),
   ]);
   const idxData = await idxRes.json();
   catalog = idxData.lessons || [];
@@ -294,6 +315,8 @@ async function boot() {
     phraseTopics = pbJson.topics || [];
   }
   if (examRes?.ok) examsBank = (await examRes.json()).exams || [];
+  if (lstRes?.ok) listeningBank = (await lstRes.json()).tracks || [];
+  if (rdRes?.ok) readingBank = (await rdRes.json()).texts || [];
   renderHeader();
   renderCurrentView();
 }

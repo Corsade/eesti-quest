@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 133,
+  "count": 153,
   "grammar": [
     {
       "id": "l01-tere-g-olema",
@@ -2125,6 +2125,330 @@
         {
           "et": "Ta on tasakaalukas, aus ja töökas inimene.",
           "ru": "Он уравновешенный, честный и трудолюбивый человек."
+        }
+      ]
+    },
+    {
+      "id": "tt11-mina-ja-minu-nimi-g1",
+      "lessonId": "tt11-mina-ja-minu-nimi",
+      "lessonLabel": "Акт VII · Глава 1 · Mina ja minu nimi",
+      "sourceBook": "course-b2-bonus",
+      "title": "Личные местоимения (Asesõna 1): основные падежи",
+      "summary": "Полные и краткие формы: mina/ma (кто?), minu/mu (чей?), mind (кого?), minusse (в кого?), minus (в ком?), minust (о ком/чем выше), minule/mulle (мне), minul/mul (у меня), minult/mult (от меня).",
+      "examples": [
+        {
+          "et": "Kas sa usud mind? Ta on sinusse armunud.",
+          "ru": "Ты мне веришь? Он в тебя влюблён."
+        },
+        {
+          "et": "Minus võid kindel olla. Ta on minust pikem.",
+          "ru": "Во мне можешь быть уверен. Он выше меня."
+        }
+      ]
+    },
+    {
+      "id": "tt11-mina-ja-minu-nimi-g2",
+      "lessonId": "tt11-mina-ja-minu-nimi",
+      "lessonLabel": "Акт VII · Глава 1 · Mina ja minu nimi",
+      "sourceBook": "course-b2-bonus",
+      "title": "Управление глаголов с местоимениями",
+      "summary": "Запомните связки: armuma kellesse? (sinusse), suhtuma kellesse? (temasse), kindel olema kelles? (minus), rääkima kellest? (neist), hoolima kellest? (teist).",
+      "examples": [
+        {
+          "et": "Kuidas kolleegid temasse suhtuvad?",
+          "ru": "Как коллеги к нему относятся?"
+        },
+        {
+          "et": "Ma ei saa ilma sinuta hakkama.",
+          "ru": "Я не справлюсь без тебя."
+        }
+      ]
+    },
+    {
+      "id": "tt12-mina-ja-numbrid-g1",
+      "lessonId": "tt12-mina-ja-numbrid",
+      "lessonLabel": "Акт VII · Глава 2 · Mina ja numbrid",
+      "sourceBook": "course-b2-bonus",
+      "title": "Порядковые числительные и даты (Mitmes? Mitmendal?)",
+      "summary": "Сколько-то числа: esimene → esimesel, teine → teisel, kolmas → kolmandal, neljas → neljandal, viies → viiendal, kuues → kuuendal. Во всех косвенных падежах порядок склонения: -nda- + падежное окончание.",
+      "examples": [
+        {
+          "et": "Koosolek toimus kolmandal mail.",
+          "ru": "Собрание состоялось третьего мая."
+        },
+        {
+          "et": "Täna on kahekümne teine november.",
+          "ru": "Сегодня двадцать второе ноября."
+        }
+      ]
+    },
+    {
+      "id": "tt12-mina-ja-numbrid-g2",
+      "lessonId": "tt12-mina-ja-numbrid",
+      "lessonLabel": "Акт VII · Глава 2 · Mina ja numbrid",
+      "sourceBook": "course-b2-bonus",
+      "title": "Числа в статистике: проценты и динамика",
+      "summary": "Используйте предлоги и падежи: 46% võrra (на 46%), 23 000 inimese asemel (вместо 23 000 человек), aastaks 2050 (к 2050 году), 2000 inimeseni aastas (до 2000 человек в год).",
+      "examples": [
+        {
+          "et": "Hinnad tõusid viie protsendi võrra.",
+          "ru": "Цены выросли на пять процентов."
+        }
+      ]
+    },
+    {
+      "id": "tt13-mina-ja-kool-g1",
+      "lessonId": "tt13-mina-ja-kool",
+      "lessonLabel": "Акт VII · Глава 3 · Mina ja kool",
+      "sourceBook": "course-b2-bonus",
+      "title": "Выражение времени (Kellaaeg)",
+      "summary": "Ровно: kell kaheksa (8:00). Четверть: veerand üheksa (8:15). Половина: pool üheksa (8:30). Без четверти: kolmveerand üheksa (8:45). Минуты после часа: kümme minutit kaheksa läbi (8:10). Минуты до часа: viie minuti pärast üheksa (8:55).",
+      "examples": [
+        {
+          "et": "Tund algab kell kolmveerand kümme (9.45).",
+          "ru": "Урок начинается в без четверти десять (9:45)."
+        },
+        {
+          "et": "Kell on viis minutit pool kolm läbi (14.35).",
+          "ru": "Сейчас пять минут четвёртого (14:35)."
+        }
+      ]
+    },
+    {
+      "id": "tt13-mina-ja-kool-g2",
+      "lessonId": "tt13-mina-ja-kool",
+      "lessonLabel": "Акт VII · Глава 3 · Mina ja kool",
+      "sourceBook": "course-b2-bonus",
+      "title": "Школьные глаголы и управление",
+      "summary": "läbi saama kellega (ладить с кем), ära leppima kellega (мириться с кем), aitama keda (помогать кому — osastav!), oskama + -da (уметь делать).",
+      "examples": [
+        {
+          "et": "Ma aitan sõpra kodutööga ja pärast me lepime ära.",
+          "ru": "Я помогаю другу с домашней работой, а потом мы миримся."
+        }
+      ]
+    },
+    {
+      "id": "tt14-mina-ja-kodu-g1",
+      "lessonId": "tt14-mina-ja-kodu",
+      "lessonLabel": "Акт VII · Глава 4 · Mina ja kodu",
+      "sourceBook": "course-b2-bonus",
+      "title": "Неопределённые местоимения keegi / miski (Asesõna 2)",
+      "summary": "Частица -gi/-ki всегда ставится в самом конце слова ПОСЛЕ падежного окончания: keegi (кто-то) → kellegi (чей-то) → kedagi (кого-то) → kellelegi (кому-то) → kellelgi (у кого-то). Аналогично: miski → millegi → midagi → millelegi → millelgi.",
+      "examples": [
+        {
+          "et": "Ära seda kellelegi ütle! Kellelgi ei olnud aega.",
+          "ru": "Никому этого не говори! Ни у кого не было времени."
+        },
+        {
+          "et": "Meil pole millegi üle kaevata.",
+          "ru": "Нам не на что жаловаться."
+        }
+      ]
+    },
+    {
+      "id": "tt14-mina-ja-kodu-g2",
+      "lessonId": "tt14-mina-ja-kodu",
+      "lessonLabel": "Акт VII · Глава 4 · Mina ja kodu",
+      "sourceBook": "course-b2-bonus",
+      "title": "Лексика недвижимости и аренды",
+      "summary": "korteriturg (рынок квартир), arendaja (застройщик), üürima (снимать/сдавать), planeering (планировка), nõudlus mille järele (спрос на что), välja müüdud (распродано).",
+      "examples": [
+        {
+          "et": "Head korterid kesklinnas on juba välja müüdud.",
+          "ru": "Хорошие квартиры в центре уже распроданы."
+        }
+      ]
+    },
+    {
+      "id": "tt15-mina-ja-asjad-g1",
+      "lessonId": "tt15-mina-ja-asjad",
+      "lessonLabel": "Акт VII · Глава 5 · Mina ja asjad",
+      "sourceBook": "course-b2-bonus",
+      "title": "Местоимения milline / missugune / selline (Asesõna 3)",
+      "summary": "Образуют основу на -se- (omastav) и -st (osastav): milline – millise – millist – millisesse – millises – millisest. Аналогично: selline – sellise – sellist. В падежах -ni, -na, -ta, -ga определение стоит в omastav: sellise autoga (не *sellisega autoga!).",
+      "examples": [
+        {
+          "et": "Millise variandi sa lõpuks valisid?",
+          "ru": "Какой вариант ты в итоге выбрал?"
+        },
+        {
+          "et": "Sellise autoga pole võimalik sõita.",
+          "ru": "На такой машине невозможно ездить."
+        }
+      ]
+    },
+    {
+      "id": "tt15-mina-ja-asjad-g2",
+      "lessonId": "tt15-mina-ja-asjad",
+      "lessonLabel": "Акт VII · Глава 5 · Mina ja asjad",
+      "sourceBook": "course-b2-bonus",
+      "title": "Лексика покупок и погоды",
+      "summary": "allahindlus (скидка), kauplus (магазин), suvehooaeg (летний сезон), puhkusekraam (вещи для отпуска), ilmateade (прогноз погоды), tuisk (метель).",
+      "examples": [
+        {
+          "et": "Kauplused alustavad kevadisi allahindlusi.",
+          "ru": "Магазины начинают весенние распродажи."
+        }
+      ]
+    },
+    {
+      "id": "tt16-auto-ja-jalgratas-g1",
+      "lessonId": "tt16-auto-ja-jalgratas",
+      "lessonLabel": "Акт VII · Глава 6 · Auto ja jalgratas",
+      "sourceBook": "course-b2-bonus",
+      "title": "Направленное действие (Suunatud tegevus): kuhu? vs kust?",
+      "summary": "Глаголы «куда?» (sisseütlev / alaleütlev): unustama (unustasin koju), jätma (jätsin lauale), jääma (jäin sinna), panema (panin kotti), istuma (istusin toolile). Глаголы «откуда?» (seestütlev / alaltütlev): ostma (ostsin poest), leidma (leidsin taskust), küsima (küsisin sõbralt), lugema (lugesin lehest).",
+      "examples": [
+        {
+          "et": "Ma unustasin juhiloa koju ja leidsin võtmed taskust.",
+          "ru": "Я забыл права дома и нашёл ключи в кармане."
+        },
+        {
+          "et": "Juht toimetati haiglasse.",
+          "ru": "Водителя доставили в больницу."
+        }
+      ]
+    },
+    {
+      "id": "tt16-auto-ja-jalgratas-g2",
+      "lessonId": "tt16-auto-ja-jalgratas",
+      "lessonLabel": "Акт VII · Глава 6 · Auto ja jalgratas",
+      "sourceBook": "course-b2-bonus",
+      "title": "Дорожная лексика и ПДД",
+      "summary": "liiklusõnnetus (ДТП), valgusfoor (светофор), ristmik (перекрёсток), vastassuunavöönd (встречная полоса), ohutussaar (островок безопасности), kokku põrkama (сталкиваться).",
+      "examples": [
+        {
+          "et": "Auto kaldus vastassuunavööndisse ja põrkas kokku bussiga.",
+          "ru": "Машина выехала на встречную полосу и столкнулась с автобусом."
+        }
+      ]
+    },
+    {
+      "id": "tt17-kuulus-ja-kummaline-g1",
+      "lessonId": "tt17-kuulus-ja-kummaline",
+      "lessonLabel": "Акт VII · Глава 7 · Kuulus ja kummaline",
+      "sourceBook": "course-b2-bonus",
+      "title": "Глагол + -ma инфинитив (Tegusõna + tegusõna)",
+      "summary": "С -ma используются: asuma (asub õppima), hakkama (hakkab sadama), kutsuma (kutsun sööma), minema (mine magama), pidama (peab olema), saatma (saatis tooma), tulema (tule vaatama), viima (viis ujuma), õppima (õpib sõitma), jääma (jäi ootama).",
+      "examples": [
+        {
+          "et": "Me peame varsti minema hakkama.",
+          "ru": "Нам скоро нужно начинать уходить."
+        },
+        {
+          "et": "Ema saatis mind poodi saia tooma.",
+          "ru": "Мама послала меня в магазин за булкой."
+        }
+      ]
+    },
+    {
+      "id": "tt17-kuulus-ja-kummaline-g2",
+      "lessonId": "tt17-kuulus-ja-kummaline",
+      "lessonLabel": "Акт VII · Глава 7 · Kuulus ja kummaline",
+      "sourceBook": "course-b2-bonus",
+      "title": "Глагол + -mas и Глагол + -da",
+      "summary": "käima + -mas (Eile käisin teatris etendust vaatamas). С -da используются модальные и оценочные глаголы: tahtma, soovima, oskama, saama, võima, tohtima, suutma, julgema, meeldima, armastama, kavatsema, lubama, proovima.",
+      "examples": [
+        {
+          "et": "Kas sa julged suurel laval laulda?",
+          "ru": "Ты осмелишься петь на большой сцене?"
+        }
+      ]
+    },
+    {
+      "id": "tt18-kand-ja-varvas-g1",
+      "lessonId": "tt18-kand-ja-varvas",
+      "lessonLabel": "Акт VII · Глава 8 · Kand ja varvas",
+      "sourceBook": "course-b2-bonus",
+      "title": "Вопрос Kuhu? — краткий sisseütlev (топонимы и места)",
+      "summary": "Запомните частые краткие формы: Riiga (в Ригу), Berliini (в Берлин), Leetu (в Литву), Jõhvi (в Йыхви), Kadriorgu (в Кадриорг), Kuressaarde (в Курессааре), Haapsallu (в Хаапсалу), Võrru (в Выру), turismitallu (на туристический хутор), botaanikaaeda (в ботанический сад), lastetuppa (в детскую).",
+      "examples": [
+        {
+          "et": "Suvel sõidame Riiga, Leetu ja Kuressaarde.",
+          "ru": "Летом мы поедем в Ригу, Литву и Курессааре."
+        },
+        {
+          "et": "Läheme õhtul Kadriorgu ja botaanikaaeda.",
+          "ru": "Вечером пойдём в Кадриорг и ботанический сад."
+        }
+      ]
+    },
+    {
+      "id": "tt18-kand-ja-varvas-g2",
+      "lessonId": "tt18-kand-ja-varvas",
+      "lessonLabel": "Акт VII · Глава 8 · Kand ja varvas",
+      "sourceBook": "course-b2-bonus",
+      "title": "Послелоги направления (kuhu?)",
+      "summary": "maja taha (за дом), kuuri ette (перед сараем), jõe äärde (к реке), silla alla (под мост), mäe peale (на гору), metsa sisse (в лес). Существительное перед послелогом стоит в omastav!",
+      "examples": [
+        {
+          "et": "Matkarada viib jõe äärde ja silla alla.",
+          "ru": "Тропа ведёт к реке и под мост."
+        }
+      ]
+    },
+    {
+      "id": "tt19-mehed-ja-naised-g1",
+      "lessonId": "tt19-mehed-ja-naised",
+      "lessonLabel": "Акт VII · Глава 9 · Mehed ja naised",
+      "sourceBook": "course-b2-bonus",
+      "title": "Устойчивые выражения с глаголом olema (Ühend- ja väljendtegusõnad 1)",
+      "summary": "asja olema kellel? millega? (иметь дело до чего-л.), ees olema kellel? millal? (быть запланированным), eesotsas olema mille? (возглавлять), kindel olema milles? (быть уверенным в), kursis olema millega? (быть в курсе), poolt / vastu olema kelle/mille? (быть за / против).",
+      "examples": [
+        {
+          "et": "Mul ei ole täna õhtul midagi ees.",
+          "ru": "У меня на сегодня вечер ничего не запланировано."
+        },
+        {
+          "et": "Kas sa oled selle muudatusega kursis?",
+          "ru": "Ты в курсе этого изменения?"
+        }
+      ]
+    },
+    {
+      "id": "tt19-mehed-ja-naised-g2",
+      "lessonId": "tt19-mehed-ja-naised",
+      "lessonLabel": "Акт VII · Глава 9 · Mehed ja naised",
+      "sourceBook": "course-b2-bonus",
+      "title": "Глагол muutuma + -ks (становиться каким-л.)",
+      "summary": "Для передачи перемены состояния используется saav (-ks): Nelja nädalaga muutusin kohmetuks, seejärel tuimaks (За четыре недели я стала смущённой, затем бесчувственной).",
+      "examples": [
+        {
+          "et": "Ilm muutus ootamatult külmaks.",
+          "ru": "Погода неожиданно стала холодной."
+        }
+      ]
+    },
+    {
+      "id": "tt20-tallinn-ja-aeg-g1",
+      "lessonId": "tt20-tallinn-ja-aeg",
+      "lessonLabel": "Акт VII · Глава 10 · Tallinn ja aeg",
+      "sourceBook": "course-b2-bonus",
+      "title": "Союзы уровня B2 (Sidesõnad)",
+      "summary": "Соединительные: ja, ning (и), ei ... ega (ни ... ни), nii ... kui ka (как ... так и), ehk (то есть, синоним). Разделительные: või (или — выбор), kas ... või (то ли ... то ли). Противительные: aga, kuid, ent (но, однако), vaid (а, напротив — после отрицания).",
+      "examples": [
+        {
+          "et": "Ta ei öelnud musta ega valget.",
+          "ru": "Он не сказал ни слова (букв. ни чёрного, ни белого)."
+        },
+        {
+          "et": "Kontrolli passi kehtivust ning maksa arved.",
+          "ru": "Проверь срок действия паспорта и оплати счета."
+        }
+      ]
+    },
+    {
+      "id": "tt20-tallinn-ja-aeg-g2",
+      "lessonId": "tt20-tallinn-ja-aeg",
+      "lessonLabel": "Акт VII · Глава 10 · Tallinn ja aeg",
+      "sourceBook": "course-b2-bonus",
+      "title": "Разница между või и ehk, aga и vaid",
+      "summary": "või = альтернатива (tee või kohv?), ehk = пояснение/синоним (maateadus ehk geograafia). vaid ставится ТОЛЬКО после отрицания (mitte täna, vaid homme).",
+      "examples": [
+        {
+          "et": "See ei ole päris aken, vaid maalitud aken.",
+          "ru": "Это не настоящее окно, а нарисованное."
         }
       ]
     }

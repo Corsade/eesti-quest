@@ -1,0 +1,886 @@
+{
+  "tracks": [
+    {
+      "id": "kr-01-toomas",
+      "title": "Vana Toomas — Tallinna kaitsja",
+      "subtitle": "Легенда о Старом Тоомасе: как мальчик с луком стал символом Таллиннской Ратуши",
+      "category": "Легенды Таллинна",
+      "level": "B1",
+      "audio": "/audio/listening/kr_01_toomas.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 14.0,
+          "et": "Vana Toomas... Jaa, jaa, ma olen seesama tuulelipp Tallinna raekoja torni tipus, mis pöörleb ühest suunast teise ja näeb kõike kaugele-kaugele.",
+          "ru": "Старый Тоомас... Да, да, я тот самый флюгер на шпиле Таллиннской ратуши, который вертится из стороны в сторону и видит всё далеко-предалеко."
+        },
+        {
+          "start": 22.0,
+          "end": 33.5,
+          "et": "Ausalt öelda ei mäleta praegu enam keegi, ja ma olen ise ka unustanud, millal mind tehti ja Raekoja otsa püsti pandi.",
+          "ru": "Честно говоря, сейчас уже никто не помнит, да я и сам запамятовал, когда меня сделали и водрузили на Ратушу."
+        },
+        {
+          "start": 34.0,
+          "end": 45.0,
+          "et": "See juhtus ammu-ammu. Mere kaldal elas kalurinaine koos oma poja Toomaga. Poiss armastas väga vibupüssi lasta.",
+          "ru": "Это случилось давным-давно. На берегу моря жила рыбачка со своим сыном Тоомасом. Мальчик очень любил стрелять из лука."
+        },
+        {
+          "start": 45.0,
+          "end": 54.5,
+          "et": "Aga Tallinnas, Mere väravate juures Papagoiaias korraldati igal aastal maikuus lõbus võistlus.",
+          "ru": "А в Таллинне в мае каждого года возле Морских ворот в Попугаевом саду устраивались весёлые состязания."
+        },
+        {
+          "start": 55.0,
+          "end": 68.0,
+          "et": "Pika ridva otsa kinnitati eredalt värvitud puust papagoikuju. Ja see õnneseen, kellel läks korda oma vibupüssist märklauale pihta saada, sai auhinna.",
+          "ru": "На высоком шесте крепили ярко раскрашенную деревянную фигуру попугая. И тот счастливчик, которому удавалось попасть в мишень, получал награду."
+        },
+        {
+          "start": 68.0,
+          "end": 84.5,
+          "et": "Ükskord, veel enne võistluste algust, ilmus sellesama kalurinaise poeg Toomas Papagoiaeda. Õnnestunud vibupüssilasuga pühkis ta puust papagoi kohalt minema.",
+          "ru": "Однажды, ещё до начала соревнований, сын той самой рыбачки Тоомас появился в Попугаевом саду и удачным выстрелом сбил деревянного попугая."
+        }
+      ],
+      "glossary": {
+        "tuulelipp": "флюгер",
+        "raekoda": "ратуша",
+        "torn": "башня",
+        "tipp": "вершина, шпиль",
+        "pöörleb": "вращается (pöörlema)",
+        "kalurinaine": "рыбачка",
+        "vibupüss": "лук/арбалет",
+        "võistlus": "соревнование",
+        "ritv": "шест",
+        "märklaud": "мишень",
+        "õnneseen": "счастливчик",
+        "auhind": "награда",
+        "pühkis": "смёл, сбил (pühkima)",
+        "kinnitati": "прикрепляли"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Kus asub Vana Toomas?",
+          "options": [
+            "Tallinna raekoja torni tipus",
+            "Kadrioru pargis",
+            "Pika Hermanni keldris",
+            "Pirita rannas"
+          ],
+          "answer": "Tallinna raekoja torni tipus",
+          "explanation": "Старый Тоомас — флюгер на шпиле башни Таллиннской ратуши (Tallinna raekoja torni tipus)."
+        },
+        {
+          "id": "q2",
+          "prompt": "Millal korraldati Papagoiaias vibulaskmise võistlus?",
+          "options": [
+            "Igal aastal maikuus",
+            "Jõulude ajal",
+            "Septembri alguses",
+            "Ainult kord kümne aasta jooksul"
+          ],
+          "answer": "Igal aastal maikuus",
+          "explanation": "В рассказе: «igal aastal maikuus»."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mida pidid võistlejad vibupüssist tabama?",
+          "options": [
+            "Puust papagoikuju pika ridva otsas",
+            "Kuldset rõngast",
+            "Kivitorni akent",
+            "Paberist laeva"
+          ],
+          "answer": "Puust papagoikuju pika ridva otsas",
+          "explanation": "Мишенью была ярко раскрашенная деревянная фигура попугая на шесте."
+        }
+      ],
+      "duration": 85.1
+    },
+    {
+      "id": "kr-02-raekoda",
+      "title": "Tallinna Raekoda · 600 aastat ajalugu",
+      "subtitle": "Зачем 600 лет назад построили Ратушу и кто доставлял вино и сладости на городские пиры",
+      "category": "Легенды Таллинна",
+      "level": "B1",
+      "audio": "/audio/listening/kr_02_raekoda.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 14.0,
+          "et": "On teada, et üle kuuesaja aasta tagasi otsustasid Vana Tallinna valitsejad ehitada oma nõupidamiste jaoks spetsiaalse hoone — Raekoja.",
+          "ru": "Известно, что более шестисот лет назад правители Старого Таллинна решили построить для своих заседаний особое здание — Ратушу."
+        },
+        {
+          "start": 14.0,
+          "end": 29.0,
+          "et": "Siin panid nad seadusi kirja, võtsid aukülalisi vastu, otsustasid kirikuasju, vaatasid kaebusi läbi ja pidasid kohut.",
+          "ru": "Здесь они записывали законы, принимали почётных гостей, решали церковные дела, рассматривали жалобы и вершили суд."
+        },
+        {
+          "start": 29.0,
+          "end": 44.0,
+          "et": "Pühade ajal pidutsesid. Kusjuures veini ja maiustusi pidude jaoks pidid hankima Raeapteegi omanikud.",
+          "ru": "По праздникам здесь пировали. Причём вино и сладости для пиров были обязаны поставлять владельцы Ратушной аптеки."
+        },
+        {
+          "start": 44.0,
+          "end": 64.0,
+          "et": "Raekoda ei olnud kohe alguses niisugune, nagu meie teda näeme. Seda on ümber ehitanud ja kaunistanud rohkem kui üks põlvkond müürseppi, krohvijaid, maalreid, kunstnikke, kiviraiujaid, seppi ja puuseppi.",
+          "ru": "Ратуша не сразу стала такой, какой мы видим её сейчас. Её перестраивало и украшало не одно поколение каменщиков, штукатуров, маляров, художников, резчиков по камню, кузнецов и плотников."
+        },
+        {
+          "start": 64.0,
+          "end": 79.0,
+          "et": "Töö oli huvitav, auväärne ja loomulikult kasulik: sellise töö eest maksti alati hästi. Aastate jooksul Raekoda kasvas ja suurenes.",
+          "ru": "Работа была интересной, почётной и, конечно, выгодной: за такой труд всегда хорошо платили. С годами Ратуша росла и расширялась."
+        }
+      ],
+      "glossary": {
+        "valitsejad": "правители",
+        "nõupidamiste": "совещаний (nõupidamine)",
+        "hoone": "здание",
+        "seadusi": "законы (seadus)",
+        "aukülalisi": "почётных гостей",
+        "kaebusi": "жалобы (kaebus)",
+        "kohut": "суд (kohus)",
+        "maiustusi": "сладости",
+        "hankima": "добывать, поставлять",
+        "põlvkond": "поколение",
+        "müürseppi": "каменщиков",
+        "puuseppi": "плотников",
+        "auväärne": "почётный"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Milleks ehitasid Vana Tallinna valitsejad Raekoja?",
+          "options": [
+            "Oma nõupidamiste, seaduste ja kohtu jaoks",
+            "Ainult kaubalaoks",
+            "Koolimajaks",
+            "Sadamahooneks"
+          ],
+          "answer": "Oma nõupidamiste, seaduste ja kohtu jaoks",
+          "explanation": "Ратушу построили для совещаний, законов, приёма почётных гостей и суда."
+        },
+        {
+          "id": "q2",
+          "prompt": "Kes pidid pidude jaoks veini ja maiustusi hankima?",
+          "options": [
+            "Raeapteegi omanikud",
+            "Kalurid",
+            "Välismaa kaupmehed",
+            "Raekoja valvurid"
+          ],
+          "answer": "Raeapteegi omanikud",
+          "explanation": "В тексте: «veini ja maiustusi pidude jaoks pidid hankima Raeapteegi omanikud»."
+        },
+        {
+          "id": "q3",
+          "prompt": "Kuidas hinnati Raekoja ehitajate ja meistrite tööd?",
+          "options": [
+            "See oli auväärne ja selle eest maksti hästi",
+            "See oli tasuta kohustus",
+            "Keegi ei tahtnud seda teha",
+            "Seda tegid ainult sõdurid"
+          ],
+          "answer": "See oli auväärne ja selle eest maksti hästi",
+          "explanation": "«Töö oli huvitav, auväärne ja loomulikult kasulik: sellise töö eest maksti alati hästi.»"
+        }
+      ],
+      "duration": 80.1
+    },
+    {
+      "id": "kr-05-elumaja",
+      "title": "Keskaegne elumaja ja valgusemaks",
+      "subtitle": "Почему фасады домов в Старом Таллинне такие узкие и зачем под крышей торчат балки с крюками",
+      "category": "Легенды Таллинна",
+      "level": "B1",
+      "audio": "/audio/listening/kr_05_elumaja.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 12.9,
+          "et": "Kas tahate teada, kuidas elumajad meie linnas viissada aastat tagasi välja nägid? Huvitaval kombel oli tänavalt näha ainult kitsas osa majast — otsaviil.",
+          "ru": "Хотите узнать, как выглядели жилые дома в нашем городе 500 лет назад? Любопытно, что с улицы была видна лишь узкая часть дома — торец (фронтон)."
+        },
+        {
+          "start": 12.9,
+          "end": 25.0,
+          "et": "Maja oli sügavusse välja venitatud ja ulatus tagumise küljega tihti teise tänavasse. Niimoodi ehitati sellepärast, et fassaadi laiuse pealt võeti maksu.",
+          "ru": "Дом был вытянут вглубь и задней стороной часто выходил на другую улицу. Строили так потому, что налог брали с ширины фасада."
+        },
+        {
+          "start": 25.0,
+          "end": 37.3,
+          "et": "Mida pikem fassaad, seda suurem maks. Ka akende eest tuli maksta — seda nimetati valgusemaksuks, nii et aknaid tehti vähe.",
+          "ru": "Чем шире фасад, тем больше налог. За окна тоже приходилось платить — это называлось налогом на свет, поэтому окон делали мало."
+        },
+        {
+          "start": 37.3,
+          "end": 53.6,
+          "et": "Tavaliselt oli igal korrusel üks aken. Kui ilmus klaas, oli see väga kallis. Linnakodanike majade aknad kaeti õlitatud lõuendiga, mida tihti kaunistati erksavärviliste joonistustega.",
+          "ru": "Обычно на этаже было по одному окну. Когда появилось стекло, оно стоило очень дорого, поэтому окна закрывали промасленным холстом с яркими рисунками."
+        },
+        {
+          "start": 60.4,
+          "end": 75.0,
+          "et": "Kõrgematel korrustel hoiti kaubavarusid. Need tõsteti üles talade abil. Olete ehk märganud, et mõne vana maja ülemise korruse aknaavast ulatuvad seniajani välja köite ja konksudega talad.",
+          "ru": "На верхних этажах хранили товары, которые поднимали с помощью балок. Вы, наверное, замечали, что под крышами старых домов до сих пор выступают балки с крюками."
+        }
+      ],
+      "glossary": {
+        "elumaja": "жилой дом",
+        "kitsas": "узкий",
+        "otsaviil": "фронтон, торец",
+        "maks": "налог",
+        "laius": "ширина",
+        "valgusemaks": "налог на свет",
+        "klaas": "стекло",
+        "lõuend": "холст",
+        "kaubavarusid": "запасы товаров",
+        "talade": "балок (tala)",
+        "köite": "верёвок (köis)",
+        "konksudega": "с крюками"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Miks ehitati keskaegsed majad tänavalt vaadates kitsad?",
+          "options": [
+            "Fassaadi laiuse pealt võeti maksu",
+            "Kive ei jätkunud",
+            "Tänavad olid liiga laiad",
+            "Kuningas keelas suured majad"
+          ],
+          "answer": "Fassaadi laiuse pealt võeti maksu",
+          "explanation": "Налог брали с ширины фасада («fassaadi laiuse pealt võeti maksu»)."
+        },
+        {
+          "id": "q2",
+          "prompt": "Kuidas nimetati akende eest makstavat maksu?",
+          "options": [
+            "Valgusemaks",
+            "Tänavamaks",
+            "Klaasimaks",
+            "Katusmaks"
+          ],
+          "answer": "Valgusemaks",
+          "explanation": "Налог на окна назывался valgusemaks (налог на свет)."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mida hoiti vanade majade ülemistel korrustel?",
+          "options": [
+            "Kaubavarusid",
+            "Hobuseid",
+            "Ainult mööblit",
+            "Vihmavett"
+          ],
+          "answer": "Kaubavarusid",
+          "explanation": "На верхних этажах хранили товары, поднимая их лебёдкой на балках с крюками."
+        }
+      ],
+      "duration": 75.1
+    },
+    {
+      "id": "kr-15-suplemine",
+      "title": "Suplemine Kadriorus ja Haaberstis",
+      "subtitle": "Как 200 лет назад купались в Таллинне: носильщики в полосатых костюмах и «купальный возок» на колёсах",
+      "category": "Легенды Таллинна",
+      "level": "B1",
+      "audio": "/audio/listening/kr_15_suplemine.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 16.7,
+          "et": "Veel üsna hiljuti, kakssada aastat tagasi, oli suplemine linnades ja kuurortides keeruline protseduur. Tallinnas oli näiteks mitu supelasutust. Kõige kallim oli Kadrioru supelasutus.",
+          "ru": "Ещё довольно недавно, двести лет назад, купание в городах и на курортах было сложной процедурой. Самой дорогой была купальня в Кадриорге."
+        },
+        {
+          "start": 16.7,
+          "end": 32.4,
+          "et": "Mööda mereranda kõndisid siin edasi-tagasi musta-valgetriibulistes supelkostüümides kandjad. Nad kandsid daame kätel meres seisvatesse supelmajadesse.",
+          "ru": "Вдоль берега здесь ходили носильщики в чёрно-белых полосатых купальных костюмах. Они носили дам на руках до стоявших в море купальных домиков."
+        },
+        {
+          "start": 32.4,
+          "end": 44.8,
+          "et": "Kui meres supelda oli külmavõitu, siis kasutati soojendatud mereveega vanne. Maksa — ja mõnule terviseks!",
+          "ru": "Если купаться в море было холодновато, пользовались ваннами с подогретой морской водой. Плати — и нежься на здоровье!"
+        },
+        {
+          "start": 44.8,
+          "end": 67.0,
+          "et": "Haaberstis oli meresupluse austajate teenindamiseks sisustatud spetsiaalne suplemistõld. Seda võis kasutada inimene, kes soovis üksinduses ümber riietuda ja supelda. Selle tõlla võtmeid võis saada küllalt kõrge tasu eest mõisavalitseja käest.",
+          "ru": "В Хааберсти для любителей морских купаний был оборудован специальный купальный возок — для тех, кто хотел переодеться и искупаться в уединении. Ключи выдавал управляющий за немалую плату."
+        },
+        {
+          "start": 67.0,
+          "end": 79.1,
+          "et": "Tõld meenutas millegi poolest ratastel majakest. Tollele rakendati hobune ette ja see vedas suplemistõlla merre.",
+          "ru": "Возок напоминал домик на колёсах. В него впрягали лошадь, и она завозила купальный возок прямо в море."
+        }
+      ],
+      "glossary": {
+        "suplemine": "купание",
+        "keeruline": "сложный",
+        "supelasutus": "купальное заведение",
+        "triibulistes": "в полосатых",
+        "kandjad": "носильщики",
+        "külmavõitu": "прохладно",
+        "mõnule": "наслаждайся (mõnulema)",
+        "suplemistõld": "купальный возок",
+        "üksinduses": "в одиночестве",
+        "mõisavalitseja": "управляющий имением",
+        "rakendati": "запрягали (rakendama)",
+        "vedas": "тянул, вёз"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Milline supelasutus oli Tallinnas kõige kallim?",
+          "options": [
+            "Kadrioru supelasutus",
+            "Pirita supelasutus",
+            "Nõmme bassein",
+            "Kakumäe rand"
+          ],
+          "answer": "Kadrioru supelasutus",
+          "explanation": "В записи: «Kõige kallim oli Kadrioru supelasutus»."
+        },
+        {
+          "id": "q2",
+          "prompt": "Mida tegid musta-valgetriibulistes kostüümides kandjad?",
+          "options": [
+            "Kandsid daame kätel meres seisvatesse supelmajadesse",
+            "Müüsid jäätist",
+            "Sõudsid paadiga",
+            "Mängisid muusikat"
+          ],
+          "answer": "Kandsid daame kätel meres seisvatesse supelmajadesse",
+          "explanation": "Носильщики переносили дам на руках в морские купальни."
+        },
+        {
+          "id": "q3",
+          "prompt": "Kuidas jõudis Haabersti suplemistõld merre?",
+          "options": [
+            "Sellele rakendati hobune ette, mis vedas tõlla merre",
+            "See liikus mootoriga",
+            "Inimesed lükkasid seda",
+            "See ujus iseenesest"
+          ],
+          "answer": "Sellele rakendati hobune ette, mis vedas tõlla merre",
+          "explanation": "В возок впрягали лошадь, и она завозила его в воду."
+        }
+      ],
+      "duration": 80.1
+    },
+    {
+      "id": "ke-kaplinski",
+      "title": "Eesti keele omapära ja kõlasõnad",
+      "subtitle": "Радиоэфир B2: что общего у эстонских парных слов «kila-kola, tühi-tähi, vinta-vänta» с баскским и японским языками",
+      "category": "Радиоэфир B2",
+      "level": "B2",
+      "audio": "/audio/listening/ke_kaplinski.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 11.0,
+          "et": "Aga mõningad asjad on meil ühised näiteks draviidi keeltega Lõuna-Indias, jaapani keelega, korea keelega.",
+          "ru": "Но некоторые черты у нас общие, например, с дравидийскими языками в Южной Индии, с японским и корейским языками."
+        },
+        {
+          "start": 11.0,
+          "end": 27.0,
+          "et": "Ja nii huvitav kui see ka ei ole, baski keelega — ainuke Lääne-Euroopa keel, kus sellised sõnapaarid nagu kila-kola, tühi-tähi, vinta-vänta, kiira-käära on väga tavalised ja produktiivsed.",
+          "ru": "И как ни удивительно, с баскским — единственным языком Западной Европы, где парные слова вроде kila-kola, tühi-tähi, vinta-vänta, kiira-käära очень обычны и продуктивны."
+        },
+        {
+          "start": 28.0,
+          "end": 46.0,
+          "et": "Aga millega seda siis seletada? Ma ei tea, seda ma tahakski teada, aga asja algus on peidetud sügavale aegade hämarusse ja ma tõesti ei tea.",
+          "ru": "Но чем же это объяснить? Я не знаю — сам хотел бы знать, но истоки скрыты глубоко во мгле веков."
+        },
+        {
+          "start": 46.0,
+          "end": 64.0,
+          "et": "Aga huvitav on, et mõnes keeles on sellised väljendid väga tavalised. Õigem on neid nimetada mimetilisteks või ideofoonilisteks — see tähendab, kus me kõla ja kõneorganite abil žestikuleerime.",
+          "ru": "Но любопытно, что в некоторых языках такие выражения очень часты. Правильнее называть их миметическими или идеофоническими — когда мы как бы жестикулируем с помощью звучания и речевого аппарата."
+        }
+      ],
+      "glossary": {
+        "ühised": "общие (ühine)",
+        "sõnapaarid": "пары слов",
+        "kila-kola": "барахло, скарб",
+        "tühi-tähi": "пустяки",
+        "vinta-vänta": "криво-косо",
+        "kiira-käära": "зигзагом",
+        "seletada": "объяснить",
+        "hämarusse": "во мглу, в сумерки",
+        "väljendid": "выражения",
+        "kõla": "звучание"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Millises Lääne-Euroopa keeles on sõnapaarid nagu «kila-kola» samuti väga produktiivsed?",
+          "options": [
+            "Baski keeles",
+            "Prantsuse keeles",
+            "Saksa keeles",
+            "Rootsi keeles"
+          ],
+          "answer": "Baski keeles",
+          "explanation": "Собеседник отмечает, что баскский — единственный язык Западной Европы с такой же продуктивностью парных слов."
+        },
+        {
+          "id": "q2",
+          "prompt": "Kuidas on keeleteaduses õigem nimetada sõnu nagu «vinta-vänta» ja «kiira-käära»?",
+          "options": [
+            "Mimetilisteks või ideofoonilisteks",
+            "Laensõnadeks",
+            "Lühenditeks",
+            "Ametisõnadeks"
+          ],
+          "answer": "Mimetilisteks või ideofoonilisteks",
+          "explanation": "«Õigem on neid nimetada mimetilisteks või ideofoonilisteks»."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mida tähendab eesti kõnekeelne paar «tühi-tähi»?",
+          "options": [
+            "Пустяки, мелочи",
+            "Тяжёлый труд",
+            "Дальняя дорога",
+            "Старая мебель"
+          ],
+          "answer": "Пустяки, мелочи",
+          "explanation": "tühi-tähi = пустяки, чепуха; kila-kola = скарб/барахло."
+        }
+      ],
+      "duration": 65.1
+    },
+    {
+      "id": "ke-rahvakeel",
+      "title": "Suuline kõne vs kirjalik tekst",
+      "subtitle": "Радиоэфир B2: почему дословная запись лекции или интервью никогда не равна готовой статье",
+      "category": "Радиоэфир B2",
+      "level": "B2",
+      "audio": "/audio/listening/ke_rahvakeel.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 18.0,
+          "et": "Tegelikult nad loomulikult ei kogu niivõrd keelt, kuivõrd seda sõnumit, mida keeles edasi antakse. Me püüame kirja panna keelt võimalikult täpselt nõnda, nagu inimene seda räägib.",
+          "ru": "На самом деле собиратели фиксируют не столько сам язык, сколько смысл, который передаётся в речи. Мы стараемся записать речь максимально точно так, как человек её произносит."
+        },
+        {
+          "start": 18.0,
+          "end": 41.0,
+          "et": "Õppejõud peab loengut ühtemoodi: selle loengu võib täies mahus ära trükkida, aga see kindlasti ei ole loengu põhjal valminud artikkel või uurimus, mis eeldab hoopis teistsugust teksti ülesehitust. Kindlasti on sealt välja jäetud parasiitsõnad, mis meie kõnesse sisse eksivad.",
+          "ru": "Преподаватель читает лекцию одним способом: её можно напечатать целиком, но это не будет статьёй или исследованием, которые требуют иной структуры и очищены от слов-паразитов."
+        },
+        {
+          "start": 41.0,
+          "end": 65.0,
+          "et": "Kindlasti on igaühel mõned oma isikupärased väljendid, mis suulise kõne puhul on nauditavad, aga kirjaliku teksti puhul muudavad teksti jälgimise raskeks. Juba Jakob Hurt oskas rahvaluulet kogudes vahet teha suulisel kõnel ja kirjalikul tekstil.",
+          "ru": "У каждого есть индивидуальные обороты, которые приятны в устной речи, но в письменном тексте мешают восприятию. Уже Якоб Хурт при сборе фольклора умел различать живую устную речь и письменную норму."
+        }
+      ],
+      "glossary": {
+        "sõnumit": "послание, сообщение",
+        "õppejõud": "преподаватель вуза",
+        "loengut": "лекцию (loeng)",
+        "uurimus": "исследование",
+        "ülesehitust": "структуру, построение",
+        "parasiitsõnad": "слова-паразиты",
+        "isikupärased": "своеобразные, индивидуальные",
+        "nauditavad": "приятные",
+        "rahvaluule": "фольклор"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Miks ei ole täpselt üles kirjutatud loeng veel valmis teadusartikkel?",
+          "options": [
+            "Artikkel eeldab teistsugust teksti ülesehitust ja ilma parasiitsõnadeta stiili",
+            "Loengud on alati liiga lühikesed",
+            "Õppejõud ei kasuta kirjakeelt",
+            "Artiklid on alati võõrkeeles"
+          ],
+          "answer": "Artikkel eeldab teistsugust teksti ülesehitust ja ilma parasiitsõnadeta stiili",
+          "explanation": "Письменная статья требует другой структуры текста и очищения от слов-паразитов."
+        },
+        {
+          "id": "q2",
+          "prompt": "Keda nimetatakse rahvaluule kogumise teerajajana, kes eristas suulist ja kirjalikku keelt?",
+          "options": [
+            "Jakob Hurt",
+            "Kristjan Jaak Peterson",
+            "Jaan Tätte",
+            "Lydia Koidula"
+          ],
+          "answer": "Jakob Hurt",
+          "explanation": "В эфире упоминается Якоб Хурт — крупнейший собиратель эстонского фольклора."
+        },
+        {
+          "id": "q3",
+          "prompt": "Kuidas mõjuvad kõneleja isikupärased väljendid kirjalikus tekstis?",
+          "options": [
+            "Need võivad muuta teksti jälgimise raskemaks",
+            "Need teevad teksti lühemaks",
+            "Need kaovad iseenesest",
+            "Need on kohustuslikud"
+          ],
+          "answer": "Need võivad muuta teksti jälgimise raskemaks",
+          "explanation": "В устной речи они приятны (nauditavad), а на письме могут затруднять чтение."
+        }
+      ],
+      "duration": 65.1
+    },
+    {
+      "id": "ke-voru",
+      "title": "Lõunaeesti ja võru keel",
+      "subtitle": "Радиоэфир B2: живое звучание выруского языка — откуда пошли прибалтийско-финские языки",
+      "category": "Радиоэфир B2",
+      "level": "B2",
+      "audio": "/audio/listening/ke_voru.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 15.0,
+          "et": "Aga siiski on meil soome keel, on eesti keel, on liivi keel ja nii edasi — ja nende läänemeresoome keelte keskel peetakse lõunaeesti keelt kõige vanemaks ja iseseisvamaks.",
+          "ru": "И всё же у нас есть финский, эстонский, ливский и другие языки — и среди прибалтийско-финских языков южноэстонский считают самым древним и обособленным."
+        },
+        {
+          "start": 15.0,
+          "end": 35.0,
+          "et": "Arvatakse, et kõigepealt läks lahku saami keel ja pärast seda kõik teised läänemeresoome keeled. Järgmine eraldi haru oligi lõunaeesti — mitmed keeleteadlased on niiviisi arvanud.",
+          "ru": "Считается, что сначала отделился саамский язык, а затем остальные прибалтийско-финские. Следующей самостоятельной ветвью стал именно южноэстонский — так считают многие лингвисты."
+        },
+        {
+          "start": 35.0,
+          "end": 52.0,
+          "et": "Mõned keelejooned näitavad, et igal pool mujal — soome, karjala, vepsa, vadja ja isegi liivi keeles — on ühtmoodi, aga lõunaeestis on teistmoodi. See näitab, et lahknevus pidi väga ammu sündima.",
+          "ru": "Некоторые языковые черты показывают, что везде — в финском, карельском, вепсском, водском и даже ливском — всё устроено одинаково, а в южноэстонском иначе. Значит, расхождение произошло очень давно."
+        },
+        {
+          "start": 52.0,
+          "end": 65.0,
+          "et": "Sealt pärinevadki võru keele juured: võru keel on saanud alguse siis, kui teisi läänemeresoome keeli tänasel kujul veel ei olnudki.",
+          "ru": "Отсюда и корни выруского языка: он зародился в эпоху, когда других прибалтийско-финских языков в современном виде ещё не существовало."
+        }
+      ],
+      "glossary": {
+        "läänemeresoome": "прибалтийско-финский",
+        "lõunaeesti": "южноэстонский",
+        "liivi": "ливский",
+        "haru": "ветвь",
+        "keeleteadlased": "лингвисты",
+        "keelejooned": "языковые черты",
+        "lahknevus": "расхождение",
+        "juured": "корни (juur)",
+        "võru keel": "выруский язык"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Millist keelt peetakse läänemeresoome keelte seas üheks vanimaks eraldi haruks?",
+          "options": [
+            "Lõunaeesti (võru) keelt",
+            "Rootsi keelt",
+            "Läti keelt",
+            "Taani keelt"
+          ],
+          "answer": "Lõunaeesti (võru) keelt",
+          "explanation": "Спикер на живом выруском объясняет, что южноэстонская ветвь отделилась очень рано."
+        },
+        {
+          "id": "q2",
+          "prompt": "Milliseid sugulaskeeli nimetatakse lõigus lisaks eesti ja soome keelele?",
+          "options": [
+            "Karjala, vepsa, vadja ja liivi keelt",
+            "Poola ja tšehhi keelt",
+            "Saksa ja hollandi keelt",
+            "Itaalia ja hispaania keelt"
+          ],
+          "answer": "Karjala, vepsa, vadja ja liivi keelt",
+          "explanation": "Упоминаются прибалтийско-финские языки: karjala, vepsa, vadja, liivi."
+        },
+        {
+          "id": "q3",
+          "prompt": "Millele viitab see, et lõunaeestis on mitmed keelejooned teistmoodi kui mujal?",
+          "options": [
+            "Et lahknevus pidi sündima väga ammu",
+            "Et keel tekkis alles 20. sajandil",
+            "Et see on slaavi keel",
+            "Et seda ei räägita enam"
+          ],
+          "answer": "Et lahknevus pidi sündima väga ammu",
+          "explanation": "Глубокие отличия говорят о том, что расхождение произошло очень давно."
+        }
+      ],
+      "duration": 65.1
+    },
+    {
+      "id": "ke-it",
+      "title": "IT-keel, lühendid ja inglise mõju",
+      "subtitle": "Радиоэфир B2: почему аббревиатуры вроде HDMI в эстонском языке оставляют без перевода",
+      "category": "Радиоэфир B2",
+      "level": "B2",
+      "audio": "/audio/listening/ke_it.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 14.6,
+          "et": "Lühenditega on selline lugu, et mida aeg edasi, seda rikkalikumaks valik muutub. Paraku tehnoloogia areng on see, mis tingib nende lühendite paljunemise.",
+          "ru": "С аббревиатурами такая история: чем дальше идёт время, тем богаче становится их выбор. Именно развитие технологий вызывает умножение сокращений."
+        },
+        {
+          "start": 15.0,
+          "end": 31.4,
+          "et": "Kuna arvutiteadus areneb ja sellega tuleb uusi tehnoloogiaid, on nende nimetustega see lugu, et kogu arendus on ikkagi ingliskeelne.",
+          "ru": "Поскольку информатика развивается и приходят новые технологии, вся разработка по-прежнему ведётся на английском языке."
+        },
+        {
+          "start": 32.0,
+          "end": 47.0,
+          "et": "Kõikide arendusprojektide nimed on algselt olnud inglise keeles. Võtame suvalise lühendi, kas või HDMI näiteks, mis telerite tehnilistes andmetes palju figureerib.",
+          "ru": "Названия всех проектов разработки изначально на английском. Возьмём любую аббревиатуру — хотя бы HDMI, которая часто встречается в характеристиках телевизоров."
+        },
+        {
+          "start": 47.7,
+          "end": 64.5,
+          "et": "See tähendab tegelikult hästi pikka lohisevat ingliskeelsete sõnade järge. Seda otseselt eesti keelde tõlkida tuleks veel lohisevam, nii et praktikas on mindud seda teed, et lühend jääb tõlkimata.",
+          "ru": "На деле это очень длинная громоздкая цепочка английских слов. Дословный перевод на эстонский вышел бы ещё громоздче, поэтому на практике аббревиатуру оставляют без перевода."
+        }
+      ],
+      "glossary": {
+        "lühend": "аббревиатура, сокращение",
+        "rikkalikumaks": "более богатым",
+        "tingib": "обуславливает (tingima)",
+        "paljunemise": "умножения",
+        "arvutiteadus": "информатика",
+        "arendus": "разработка",
+        "suvalise": "любого, случайного",
+        "lohisev": "громоздкий, растянутый",
+        "tõlkimata": "непереведённым"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Mis põhjustab IT-lühendite kiiret paljunemist?",
+          "options": [
+            "Tehnoloogia ja arvutiteaduse kiire areng",
+            "Koolireform",
+            "Ajalehtede pikkus",
+            "Ilmateade"
+          ],
+          "answer": "Tehnoloogia ja arvutiteaduse kiire areng",
+          "explanation": "В эфире: «tehnoloogia areng on see, mis tingib nende lühendite paljunemise»."
+        },
+        {
+          "id": "q2",
+          "prompt": "Millise konkreetse lühendi toob kõneleja näiteks telerite tehnilistest andmetest?",
+          "options": [
+            "HDMI",
+            "Wi-Fi",
+            "USB",
+            "HTTP"
+          ],
+          "answer": "HDMI",
+          "explanation": "Спикер приводит в пример аббревиатуру HDMI."
+        },
+        {
+          "id": "q3",
+          "prompt": "Miks jäetakse sellised lühendid praktikas eesti keelde tõlkimata?",
+          "options": [
+            "Otsetõlge tuleks veel pikem ja lohisevam",
+            "Seadus keelab tõlkimise",
+            "Eesti keeles pole tehnilisi sõnu",
+            "Need on salajased"
+          ],
+          "answer": "Otsetõlge tuleks veel pikem ja lohisevam",
+          "explanation": "Прямой перевод получился бы ещё длиннее и неудобнее (veel lohisevam)."
+        }
+      ],
+      "duration": 65.1
+    },
+    {
+      "id": "ke-joulud",
+      "title": "Jõulukeel ja päkapikud",
+      "subtitle": "Радиоэфир B2: как слово «päkapikk» (гном) превращается в целую субкультуру и инструмент воспитания",
+      "category": "Радиоэфир B2",
+      "level": "B2",
+      "audio": "/audio/listening/ke_joulud.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 15.4,
+          "et": "Ütleme siis jõulukeel, mis on nagu omaette subkultuur. Ja kuidas me selle ära tunneme? Eks ikka märksõnade kaudu!",
+          "ru": "Скажем так — рождественский язык, который существует как особая субкультура. И как мы его узнаём? Конечно, по ключевым словам!"
+        },
+        {
+          "start": 15.4,
+          "end": 30.5,
+          "et": "«Päkapikk» on ilmselt kõige enam kasutatav sõna jõulukeeles. Samas ühest sõnast ei piisa, et olla keel — tekib terve lause, tekst ja mõistmine selle päkapiku ümber.",
+          "ru": "«Päkapikk» (гном) — пожалуй, самое частое слово рождественского языка. Но одного слова мало: вокруг гнома возникают целые фразы, тексты и смыслы."
+        },
+        {
+          "start": 31.0,
+          "end": 49.0,
+          "et": "Päkapikke kasutatakse jõulukeeles kõige võimalikumate sõnumite edastamiseks. Päkapikk võib tähendada midagi väga head, aga ta võib tähendada ka midagi ohtlikku, sest päkapikke kasutatakse ka ähvardamiseks.",
+          "ru": "Гномов используют для передачи самых разных посланий: гном может означать что-то доброе, но порой и угрозу — ими нередко пугают."
+        },
+        {
+          "start": 49.0,
+          "end": 65.0,
+          "et": "Ma olen isegi tabanud ennast päkapikkudega oma lapsi ähvardamas, kui nad ei tee midagi sellist, mis mulle meelt mööda oleks. Ilmselt tuleb see paljudele tuttav ette oma lapsepõlvest.",
+          "ru": "Я даже ловила себя на том, что пугаю детей гномами, когда они делают что-то не по мне. Наверняка многим это знакомо из детства."
+        }
+      ],
+      "glossary": {
+        "jõulukeel": "рождественский язык",
+        "märksõna": "ключевое слово",
+        "päkapikk": "рождественский гном",
+        "ei piisa": "недостаточно (piisama)",
+        "edastamiseks": "для передачи",
+        "ohtlik": "опасный",
+        "ähvardama": "угрожать, пугать",
+        "tabanud": "поймала (себя на чём-л.)",
+        "meelt mööda": "по душе",
+        "lapsepõlv": "детство"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Milline sõna on kõneleja arvates jõulukeeles kõige enam kasutusel?",
+          "options": [
+            "Päkapikk",
+            "Kuusk",
+            "Lumi",
+            "Piparkook"
+          ],
+          "answer": "Päkapikk",
+          "explanation": "«Päkapikk on ilmselt kõige enam kasutatav sõna jõulukeeles.»"
+        },
+        {
+          "id": "q2",
+          "prompt": "Milleks vanemad vahel päkapikke vestluses lastega kasutavad?",
+          "options": [
+            "Laste ähvardamiseks ja korrale kutsumiseks",
+            "Matemaatika õpetamiseks",
+            "Sporditreeninguks",
+            "Ilma ennustamiseks"
+          ],
+          "answer": "Laste ähvardamiseks ja korrale kutsumiseks",
+          "explanation": "Ведущая признаётся, что родители нередко используют гномов, чтобы припугнуть непослушных детей."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mida tähendab väljend «meelt mööda olema»?",
+          "options": [
+            "Быть по душе, нравиться",
+            "Забыть дорогу",
+            "Быть в спешке",
+            "Уйти домой"
+          ],
+          "answer": "Быть по душе, нравиться",
+          "explanation": "meelt mööda = по душе, по нраву."
+        }
+      ],
+      "duration": 65.1
+    },
+    {
+      "id": "ke-luule",
+      "title": "Emakeelepäev ja luulekeel",
+      "subtitle": "Радиоэфир B2: День родного языка 14 марта, Кристьян Яак Петерсон и «Kas siis selle maa keel...»",
+      "category": "Радиоэфир B2",
+      "level": "B2",
+      "audio": "/audio/listening/ke_luule.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 12.2,
+          "et": "Aasta-aastalt ühel teatud kuupäeval — tema sünnipäeval, neljateistkümnendal märtsil, emakeelepäeval — korratakse seda sama lauset sada ja sada korda üle Eesti.",
+          "ru": "Из года в год в один определённый день — в его день рождения, 14 марта, в День родного языка — эту фразу повторяют сотни раз по всей Эстонии."
+        },
+        {
+          "start": 12.2,
+          "end": 33.4,
+          "et": "Kui suure süvenemisega, see on iseasi. Aga ta kujuneb terviklikuks sõnade kombinatsiooniks, umbes nii nagu «Kui Arno isaga koolimajja jõudis...» — kogu rahvas teab, mida see tähendab.",
+          "ru": "С какой глубиной — другой вопрос. Но строка становится цельным культурным кодом, как «Когда Арно с отцом пришли в школу...» — весь народ знает, что это значит."
+        },
+        {
+          "start": 33.4,
+          "end": 50.8,
+          "et": "Täpselt samamoodi teavad paljud meist, et kui öeldakse «Kas siis selle maa keel...», tähendab see rahvuslikku uhkust, iseolemist ja usku oma rahva tulevikku kõige laiemas mõttes.",
+          "ru": "Точно так же многие знают: когда звучит «Разве язык этой земли...», это означает национальную гордость, самобытность и веру в будущее своего народа."
+        },
+        {
+          "start": 50.8,
+          "end": 65.0,
+          "et": "See on Kristjan Jaak Petersoni vägev algus, ja rahvusliku ärkamise ajal kiidab ka Lydia Koidula eesti keelt ja kodumaad kõrgeks.",
+          "ru": "Это мощное начало Кристьяна Яака Петерсона, а в эпоху национального пробуждения Лидия Койдула также воспевает эстонский язык и родину."
+        }
+      ],
+      "glossary": {
+        "emakeelepäev": "День родного языка (14 марта)",
+        "kuupäev": "дата",
+        "süvenemisega": "с вдумчивостью",
+        "iseasi": "другое дело",
+        "terviklik": "целостный",
+        "rahvuslik": "национальный",
+        "uhkus": "гордость",
+        "iseolemine": "самобытность",
+        "tulevik": "будущее",
+        "ärkamisaeg": "эпоха пробуждения"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Millal tähistatakse Eestis emakeelepäeva?",
+          "options": [
+            "14. märtsil",
+            "24. veebruaril",
+            "23. juunil",
+            "1. septembril"
+          ],
+          "answer": "14. märtsil",
+          "explanation": "День родного языка отмечается 14 марта — в день рождения Кристьяна Яака Петерсона."
+        },
+        {
+          "id": "q2",
+          "prompt": "Mida sümboliseerib Kristjan Jaak Petersoni värsirida «Kas siis selle maa keel...»?",
+          "options": [
+            "Rahvuslikku uhkust, iseolemist ja usku tulevikku",
+            "Talvist ilmateadet",
+            "Kaubandusreegleid",
+            "Mereäärset puhkust"
+          ],
+          "answer": "Rahvuslikku uhkust, iseolemist ja usku tulevikku",
+          "explanation": "В эфире подчёркивается, что эта строка символизирует гордость, самобытность и веру в будущее народа."
+        },
+        {
+          "id": "q3",
+          "prompt": "Millise kuulsa eesti kirjanduslausega võrdleb kõneleja seda kultuurilist koodi?",
+          "options": [
+            "«Kui Arno isaga koolimajja jõudis...»",
+            "«Elas kord üks kuningas...»",
+            "«Tere hommikust, Tallinn!»",
+            "«Kevad on käes»"
+          ],
+          "answer": "«Kui Arno isaga koolimajja jõudis...»",
+          "explanation": "Сравнивается с легендарной первой фразой повести Оскара Лутса «Весна» («Kevade»)."
+        }
+      ],
+      "duration": 65.1
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "tt14-mina-ja-kodu",
+  "sourceBook": "course-b2-bonus",
+  "lessonNumber": 4,
+  "title": "Mina ja kodu",
+  "subtitle": "Акт VII · Глава IV (B1/B2): рынок квартир в Таллинне, аренда, планировка и неопределённые местоимения (Asesõna 2)",
+  "location": "Kalamaja · Новые кварталы",
+  "season": "autumn",
+  "assets": {
+    "background": "/assets/bg/estonian_home_living.png",
+    "cover": "/assets/ui/covers/tt14.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/tt_track_04.mp3",
+    "duration": 181.3,
+    "title": "Аудирование: Рынок квартир и новостроек в Таллинне (Korteriturg ja arendajad)"
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Korteriturg Tallinnas · Рынок квартир в Таллинне",
+      "setting": "Martin и Jüri обсуждают радиоинтервью о спросе на новые квартиры и работе застройщиков.",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "tt14-bk-d1-01",
+          "speaker": "martin",
+          "mood": "neutral",
+          "et": "Viimased kolm aastat osteti korteriturul peaaegu kõik, mis valmis ehitati, isegi enne maja ehitamise algust.",
+          "ru": "Последние три года на рынке квартир покупали почти всё, что строили, даже до начала строительства дома.",
+          "note": "valmis ehitama — достроить; nõudlust rahuldama — удовлетворять спрос.",
+          "track": "/audio/tts/tt14/tt14-bk-d1-01.mp3",
+          "start": 0.0,
+          "end": 8.1
+        },
+        {
+          "id": "tt14-bk-d1-02",
+          "speaker": "juri",
+          "mood": "serious",
+          "et": "Aga nüüd peavad arendajad rohkem läbi mõtlema keskkonna, planeeringu ja selle, kuidas inimesed ühistranspordiga tööle saavad.",
+          "ru": "Но теперь застройщикам приходится глубже продумывать окружение, планировку и то, как люди добираются на работу на общественном транспорте.",
+          "note": "arendaja (застройщик), planeering (планировка), ühistransport (общественный транспорт).",
+          "track": "/audio/tts/tt14/tt14-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 8.62
+        },
+        {
+          "id": "tt14-bk-d1-03",
+          "speaker": "player",
+          "mood": "neutral",
+          "et": "Nii et nõudlus heas piirkonnas asuvate korterite järele püsib endiselt tugev, nii üürimise kui ostmise näol.",
+          "ru": "Значит, спрос на квартиры в хорошем районе остаётся сильным — как на аренду, так и на покупку.",
+          "note": "üürimine (аренда), püsima (сохраняться), nõudlus mille järele (спрос на что).",
+          "track": "/audio/tts/tt14/tt14-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 7.58
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Keegi ja miski · Кто-то, никто, что-то, ничего",
+      "setting": "Mare объясняет, как склоняются неопределённые местоимения keegi и miski (частица -gi/-ki всегда в конце!).",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "tt14-bk-d2-01",
+          "speaker": "mare",
+          "mood": "happy",
+          "et": "Keegi on lifti kinni jäänud! Kellegi vihmavari on esikus, aga õues pole kedagi näha.",
+          "ru": "Кто-то застрял в лифте! Чей-то зонт в прихожей, а на улице никого не видно.",
+          "note": "keegi → kellegi → kedagi → kellelegi → kellelgi: -gi/-ki всегда стоит ПОСЛЕ падежного окончания!",
+          "track": "/audio/tts/tt14/tt14-bk-d2-01.mp3",
+          "start": 0.0,
+          "end": 6.32
+        },
+        {
+          "id": "tt14-bk-d2-02",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Meil pole millegi üle kaevata ja ma ei näe mitte midagi halba!",
+          "ru": "Нам не на что жаловаться, и я не вижу ничего плохого!",
+          "note": "miski → millegi → midagi → millelegi → millelgi.",
+          "track": "/audio/tts/tt14/tt14-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 4.65
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Неопределённые местоимения keegi / miski (Asesõna 2)",
+      "summary": "Частица -gi/-ki всегда ставится в самом конце слова ПОСЛЕ падежного окончания: keegi (кто-то) → kellegi (чей-то) → kedagi (кого-то) → kellelegi (кому-то) → kellelgi (у кого-то). Аналогично: miski → millegi → midagi → millelegi → millelgi.",
+      "examples": [
+        {
+          "et": "Ära seda kellelegi ütle! Kellelgi ei olnud aega.",
+          "ru": "Никому этого не говори! Ни у кого не было времени."
+        },
+        {
+          "et": "Meil pole millegi üle kaevata.",
+          "ru": "Нам не на что жаловаться."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Лексика недвижимости и аренды",
+      "summary": "korteriturg (рынок квартир), arendaja (застройщик), üürima (снимать/сдавать), planeering (планировка), nõudlus mille järele (спрос на что), välja müüdud (распродано).",
+      "examples": [
+        {
+          "et": "Head korterid kesklinnas on juba välja müüdud.",
+          "ru": "Хорошие квартиры в центре уже распроданы."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Аудирование: На что застройщикам теперь придётся обращать больше внимания?",
+      "options": [
+        "Keskkonnale, planeeringule ja ühistranspordile",
+        "Ainult fassaadi värvile",
+        "Ainult keldri suurusele",
+        "Mööbli hinnale"
+      ],
+      "answer": "Keskkonnale, planeeringule ja ühistranspordile",
+      "hint": "В записи: «projektid, mis mõtlevad rohkem keskkonnale, planeeringule, kuidas inimesed ühistranspordiga tööle saavad»."
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Аудирование: Что происходит с домами в хороших районах Таллинна ещё до начала стройки?",
+      "options": [
+        "Korterid on sageli juba välja müüdud",
+        "Keegi ei taha neid osta",
+        "Need jäävad tühjaks",
+        "Hinnad langevad poole võrra"
+      ],
+      "answer": "Korterid on sageli juba välja müüdud",
+      "hint": "В записи: «heades piirkondades on majad juba välja müüdud»."
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Asesõna 2: Ära seda ___ ütle! (никому)",
+      "options": [
+        "kellelegi",
+        "kellegi",
+        "kedagi",
+        "keegile"
+      ],
+      "answer": "kellelegi",
+      "hint": "Частица -gi всегда после окончания: kelle + le + gi = kellelegi."
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Asesõna 2: Õues pole ___ näha. (никого)",
+      "options": [
+        "kedagi",
+        "keegi",
+        "kellegi",
+        "kellelgi"
+      ],
+      "answer": "kedagi",
+      "hint": "Отрицание + видеть кого? → osastav: kedagi."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Asesõna 2: ___ ei olnud täna aega. (ни у кого)",
+      "options": [
+        "Kellelgi",
+        "Kellegi",
+        "Kellelegi",
+        "Keegil"
+      ],
+      "answer": "Kellelgi",
+      "hint": "У кого? — alalütlev + gi: kellelgi."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Asesõna 2: Meil pole ___ üle kaevata. (ни на что)",
+      "options": [
+        "millegi",
+        "midagi",
+        "miski",
+        "millelgi"
+      ],
+      "answer": "millegi",
+      "hint": "kaevata mille üle? — omastav + gi: millegi."
+    }
+  ],
+  "boss": {
+    "name": "Маклер Старого Города",
+    "title": "Хранитель ключей",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "___ vihmavari jäi esikusse. (чей-то)",
+        "options": [
+          "Kellegi",
+          "Kedagi",
+          "Kellelgi",
+          "Keegi"
+        ],
+        "answer": "Kellegi"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Meil pole enam ___ loota. (ни на что)",
+        "options": [
+          "millelegi",
+          "millegi",
+          "midagi",
+          "millelgi"
+        ],
+        "answer": "millelegi"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Keegi on lifti kinni ___. (застрял)",
+        "options": [
+          "jäänud",
+          "jääma",
+          "jääda",
+          "jäi"
+        ],
+        "answer": "jäänud"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt14-v01",
+      "lesson": 4,
+      "et": "korteriturg",
+      "forms": "korteriturg, -turu, -turgu",
+      "ru": "рынок квартир",
+      "en": "apartment market",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v02",
+      "lesson": 4,
+      "et": "nõudlus",
+      "forms": "nõudlus, nõudluse, nõudlust",
+      "ru": "спрос",
+      "en": "demand",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v03",
+      "lesson": 4,
+      "et": "arendaja",
+      "forms": "arendaja, arendaja, arendajat",
+      "ru": "застройщик, девелопер",
+      "en": "developer",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v04",
+      "lesson": 4,
+      "et": "planeering",
+      "forms": "planeering, planeeringu, planeeringut",
+      "ru": "планировка",
+      "en": "layout, planning",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v05",
+      "lesson": 4,
+      "et": "üürimine",
+      "forms": "üürimine, üürimise, üürimist",
+      "ru": "аренда",
+      "en": "renting",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v06",
+      "lesson": 4,
+      "et": "piirkond",
+      "forms": "piirkond, -konna, -konda",
+      "ru": "район, регион",
+      "en": "district, area",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v07",
+      "lesson": 4,
+      "et": "esik",
+      "forms": "esik, esiku, esikut",
+      "ru": "прихожая",
+      "en": "hallway",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v08",
+      "lesson": 4,
+      "et": "kaebama",
+      "forms": "kaebama, kaevata, kaebab",
+      "ru": "жаловаться",
+      "en": "to complain",
+      "pos": "гл."
+    },
+    {
+      "id": "tt14-v09",
+      "lesson": 4,
+      "et": "rahuldama",
+      "forms": "rahuldama, rahuldada, rahuldab",
+      "ru": "удовлетворять",
+      "en": "to satisfy",
+      "pos": "гл."
+    },
+    {
+      "id": "tt14-v10",
+      "lesson": 4,
+      "et": "endiselt",
+      "forms": "endiselt",
+      "ru": "по-прежнему",
+      "en": "still, as before",
+      "pos": "нареч."
+    },
+    {
+      "id": "tt14-v11",
+      "lesson": 4,
+      "et": "korter",
+      "forms": "korter, korteri, korterit",
+      "ru": "квартира",
+      "en": "apartment",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v12",
+      "lesson": 4,
+      "et": "keskkond",
+      "forms": "keskkond, -konna, -konda",
+      "ru": "окружающая среда",
+      "en": "environment",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v13",
+      "lesson": 4,
+      "et": "ühistransport",
+      "forms": "ühistransport, -spordi, -sporti",
+      "ru": "общественный транспорт",
+      "en": "public transport",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v14",
+      "lesson": 4,
+      "et": "vihmavari",
+      "forms": "vihmavari, -varju, -varju",
+      "ru": "зонт",
+      "en": "umbrella",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt14-v15",
+      "lesson": 4,
+      "et": "lootma",
+      "forms": "lootma, loota, loodab",
+      "ru": "надеяться",
+      "en": "to hope",
+      "pos": "гл."
+    }
+  ]
+}

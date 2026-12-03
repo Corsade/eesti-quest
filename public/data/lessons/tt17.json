@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "tt17-kuulus-ja-kummaline",
+  "sourceBook": "course-b2-bonus",
+  "lessonNumber": 7,
+  "title": "Kuulus ja kummaline",
+  "subtitle": "Акт VII · Глава VII (B1/B2): интервью с Яаном Тятте, театр и музыка, цепочки глаголов -ma / -da (Tegusõna + tegusõna)",
+  "location": "Vilsandi lava · Островная сцена",
+  "season": "summer",
+  "assets": {
+    "background": "/assets/bg/tallinn_oldtown_day.png",
+    "cover": "/assets/ui/covers/tt17.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/tt_track_11.mp3",
+    "duration": 294.6,
+    "title": "Аудирование: Юбилейное радиоинтервью с Яаном Тятте (500. külalistuba)"
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "500. külalistuba: Jaan Tätte · Интервью с Яаном Тятте",
+      "setting": "Kati и Mare слушают 500-й выпуск радиопередачи с актёром, певцом и драматургом Яаном Тятте.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "tt17-bk-d1-01",
+          "speaker": "kati",
+          "mood": "happy",
+          "et": "Täna on raadios 500. külalistuba ja külaliseks on Jaan Tätte — näitleja, laulja, näidendikirjutaja ja raamatu autor korraga!",
+          "ru": "Сегодня на радио 500-й выпуск передачи «Гостевая комната», и гость — Яан Тятте: актёр, певец, драматург и автор книг одновременно!",
+          "note": "korraga (одновременно), näidendikirjutaja (драматург).",
+          "track": "/audio/tts/tt17/tt17-bk-d1-01.mp3",
+          "start": 0.0,
+          "end": 8.99
+        },
+        {
+          "id": "tt17-bk-d1-02",
+          "speaker": "mare",
+          "mood": "happy",
+          "et": "Ja tema näidend \"Ristumine peateega\" on Saksamaal olnud juba kahekümne viies teatris ning kokku kaheksas riigis!",
+          "ru": "А его пьеса «Пересечение с главной дорогой» шла в Германии уже в двадцати пяти театрах и всего в восьми странах!",
+          "note": "esietendus (премьера), tõlge (перевод), hämmastav (удивительный).",
+          "track": "/audio/tts/tt17/tt17-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.81
+        },
+        {
+          "id": "tt17-bk-d1-03",
+          "speaker": "player",
+          "mood": "neutral",
+          "et": "Tõesti muljetavaldav! Ma pean kindlasti minema seda etendust vaatama.",
+          "ru": "Действительно впечатляет! Я обязательно должен пойти посмотреть этот спектакль.",
+          "note": "pidama + minema + vaatama: цепочка -ma инфинитивов!",
+          "track": "/audio/tts/tt17/tt17-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 5.17
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Tegusõna + -ma / -da / -mas · Связки двух глаголов",
+      "setting": "Jüri раскладывает по полочкам, какой глагол требует -ma, а какой -da.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "tt17-bk-d2-01",
+          "speaker": "juri",
+          "mood": "neutral",
+          "et": "Pidama, hakkama, minema, tulema, kutsuma ja asuma nõuavad -ma infinitiivi: ta asus õppima, me peame minema hakkama!",
+          "ru": "Глаголы pidama, hakkama, minema, tulema, kutsuma и asuma требуют -ma инфинитива: ta asus õppima, me peame minema hakkama!",
+          "note": "После глаголов движения и начала действия всегда -ma.",
+          "track": "/audio/tts/tt17/tt17-bk-d2-01.mp3",
+          "start": 0.0,
+          "end": 8.78
+        },
+        {
+          "id": "tt17-bk-d2-02",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Aga käima nõuab -mas vormi (käisin ujumas), ja tahtma, oskama, saama, võima nõuavad -da vormi!",
+          "ru": "А käima требует формы -mas (käisin ujumas), а tahtma, oskama, saama, võima требуют -da!",
+          "note": "käima + -mas; tahtma/oskama/saama/võima/meeldima + -da.",
+          "track": "/audio/tts/tt17/tt17-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 8.39
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Глагол + -ma инфинитив (Tegusõna + tegusõna)",
+      "summary": "С -ma используются: asuma (asub õppima), hakkama (hakkab sadama), kutsuma (kutsun sööma), minema (mine magama), pidama (peab olema), saatma (saatis tooma), tulema (tule vaatama), viima (viis ujuma), õppima (õpib sõitma), jääma (jäi ootama).",
+      "examples": [
+        {
+          "et": "Me peame varsti minema hakkama.",
+          "ru": "Нам скоро нужно начинать уходить."
+        },
+        {
+          "et": "Ema saatis mind poodi saia tooma.",
+          "ru": "Мама послала меня в магазин за булкой."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Глагол + -mas и Глагол + -da",
+      "summary": "käima + -mas (Eile käisin teatris etendust vaatamas). С -da используются модальные и оценочные глаголы: tahtma, soovima, oskama, saama, võima, tohtima, suutma, julgema, meeldima, armastama, kavatsema, lubama, proovima.",
+      "examples": [
+        {
+          "et": "Kas sa julged suurel laval laulda?",
+          "ru": "Ты осмелишься петь на большой сцене?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Аудирование: В скольких театрах Германии уже ставили пьесу «Ristumine peateega»?",
+      "options": [
+        "25 teatris",
+        "8 teatris",
+        "500 teatris",
+        "3 teatris"
+      ],
+      "answer": "25 teatris",
+      "hint": "В записи: «Saksamaa on selles mõttes hämmastav... see \"Ristumine peateega\" on olnud juba 25 teatris»."
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Аудирование: Сколько всего стран, по словам Яана Тятте, ставили его истории и песни?",
+      "options": [
+        "8 maad",
+        "25 maad",
+        "2 maad",
+        "50 maad"
+      ],
+      "answer": "8 maad",
+      "hint": "В записи: «Viimati sai mingil puhul loetud 8»."
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Tegusõna + tegusõna: Ta asus ___ Tartu Ülikoolis. (учиться)",
+      "options": [
+        "õppima",
+        "õppida",
+        "õppimas",
+        "õpib"
+      ],
+      "answer": "õppima",
+      "hint": "asuma + -ma инфинитив (asus õppima)."
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Tegusõna + tegusõna: Tule täna õhtul filmi ___! (смотреть)",
+      "options": [
+        "vaatama",
+        "vaadata",
+        "vaatamas",
+        "vaatab"
+      ],
+      "answer": "vaatama",
+      "hint": "tulema + -ma инфинитив (tule vaatama)."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Tegusõna + tegusõna: Eile käisin kontserdil uut bändi ___. (слушать)",
+      "options": [
+        "kuulamas",
+        "kuulama",
+        "kuulata",
+        "kuulab"
+      ],
+      "answer": "kuulamas",
+      "hint": "käima + -mas (käisin kuulamas)."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Tegusõna + tegusõna: Kas sa kavatsed homme esietendusele ___? (пойти)",
+      "options": [
+        "minna",
+        "minema",
+        "minemas",
+        "lähed"
+      ],
+      "answer": "minna",
+      "hint": "kavatsema + -da инфинитив (kavatsed minna)."
+    }
+  ],
+  "boss": {
+    "name": "Драматург Острова",
+    "title": "Мастер инфинитивов",
+    "sprite": "/assets/sprites/boss_chancellor.png",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Ema saatis lapse poodi piima ___. (принести)",
+        "options": [
+          "tooma",
+          "tuua",
+          "toomas",
+          "toob"
+        ],
+        "answer": "tooma"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Me ei jõua täna kõiki laule ära ___. (спеть)",
+        "options": [
+          "laulda",
+          "laulma",
+          "laulmas",
+          "laulab"
+        ],
+        "answer": "laulda"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Ma viisin lapsed järve äärde ___. (плавать)",
+        "options": [
+          "ujuma",
+          "ujuda",
+          "ujumas",
+          "ujuvad"
+        ],
+        "answer": "ujuma"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt17-v01",
+      "lesson": 7,
+      "et": "näidend",
+      "forms": "näidend, näidendi, näidendit",
+      "ru": "пьеса",
+      "en": "play (theater)",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt17-v02",
+      "lesson": 7,
+      "et": "esietendus",
+      "forms": "esietendus, -e, -t",
+      "ru": "премьера",
+      "en": "premiere",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt17-v03",
+      "lesson": 7,
+      "et": "looming",
+      "forms": "looming, loomingu, loomingut",
+      "ru": "творчество",
+      "en": "creative work",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt17-v04",
+      "lesson": 7,
+      "et": "etendama",
+      "forms": "etendama, etendada, etendab",
+      "ru": "ставить, играть на сцене",
+      "en": "to perform",
+      "pos": "гл."
+    },
+    {
+      "id": "tt17-v05",
+      "lesson": 7,
+      "et": "isemõtleja",
+      "forms": "isemõtleja, -ja, -jat",
+      "ru": "самостоятельный мыслитель",
+      "en": "independent thinker",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt17-v06",
+      "lesson": 7,
+      "et": "hämmastav",
+      "forms": "hämmastav, -a, -at",
+      "ru": "удивительный, поразительный",
+      "en": "astonishing",
+      "pos": "прил."
+    },
+    {
+      "id": "tt17-v07",
+      "lesson": 7,
+      "et": "peegeldama",
+      "forms": "peegeldama, peegeldada, peegeldab",
+      "ru": "отражать",
+      "en": "to reflect",
+      "pos": "гл."
+    },
+    {
+      "id": "tt17-v08",
+      "lesson": 7,
+      "et": "tõlge",
+      "forms": "tõlge, tõlke, tõlget",
+      "ru": "перевод",
+      "en": "translation",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt17-v09",
+      "lesson": 7,
+      "et": "asuma",
+      "forms": "asuma, asuda, asub",
+      "ru": "приступать; находиться",
+      "en": "to begin; be located",
+      "pos": "гл."
+    },
+    {
+      "id": "tt17-v10",
+      "lesson": 7,
+      "et": "kavatsema",
+      "forms": "kavatsema, kavatseda, kavatseb",
+      "ru": "намереваться",
+      "en": "to intend",
+      "pos": "гл."
+    },
+    {
+      "id": "tt17-v11",
+      "lesson": 7,
+      "et": "näitleja",
+      "forms": "näitleja, -ja, -jat",
+      "ru": "актёр",
+      "en": "actor",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt17-v12",
+      "lesson": 7,
+      "et": "laulja",
+      "forms": "laulja, -ja, -jat",
+      "ru": "певец",
+      "en": "singer",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt17-v13",
+      "lesson": 7,
+      "et": "etendus",
+      "forms": "etendus, etenduse, etendust",
+      "ru": "спектакль",
+      "en": "performance",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt17-v14",
+      "lesson": 7,
+      "et": "lava",
+      "forms": "lava, lava, lava",
+      "ru": "сцена",
+      "en": "stage",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt17-v15",
+      "lesson": 7,
+      "et": "julgema",
+      "forms": "julgema, julgeda, julgeb",
+      "ru": "осмеливаться",
+      "en": "to dare",
+      "pos": "гл."
+    }
+  ]
+}

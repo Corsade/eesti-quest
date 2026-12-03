@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "tt13-mina-ja-kool",
+  "sourceBook": "course-b2-bonus",
+  "lessonNumber": 3,
+  "title": "Mina ja kool",
+  "subtitle": "Акт VII · Глава III (B1/B2): школьная жизнь, интервью с Александрой, расписание и выражение времени (Kellaaeg)",
+  "location": "Tallinna gümnaasium · Гимназия",
+  "season": "spring",
+  "assets": {
+    "background": "/assets/bg/tallinn_classroom_office.png",
+    "cover": "/assets/ui/covers/tt13.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/tt_track_03.mp3",
+    "duration": 225.8,
+    "title": "Аудирование: Интервью со школьницей Александрой о школе и друзьях (Kool ja klassikaaslased)"
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Kool ja klassikaaslased · Школа и одноклассники",
+      "setting": "Mare и Kati слушают интервью с юной Александрой о том, что ей нравится в школе.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "tt13-bk-d1-01",
+          "speaker": "mare",
+          "mood": "happy",
+          "et": "Alexandrale meeldib koolis käimise juures kõige rohkem see, et seal on vahva õppida ja ta saab väga häid hindeid.",
+          "ru": "Александре больше всего нравится в школе то, что там здорово учиться и она получает отличные оценки.",
+          "note": "koolis käimise juures — в посещении школы; hinne, hinde, hinnet — оценка.",
+          "track": "/audio/tts/tt13/tt13-bk-d1-01.mp3",
+          "start": 0.0,
+          "end": 7.16
+        },
+        {
+          "id": "tt13-bk-d1-02",
+          "speaker": "kati",
+          "mood": "happy",
+          "et": "Klassikaaslastega saab ta väga hästi läbi, kuigi vahel poisid kiusavad tüdrukuid natuke.",
+          "ru": "С одноклассниками она очень хорошо ладит, хотя иногда мальчики немного дразнят девочек.",
+          "note": "läbi saama kellega — ладить с кем-л.; kiusama — дразнить/задирать.",
+          "track": "/audio/tts/tt13/tt13-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 5.8
+        },
+        {
+          "id": "tt13-bk-d1-03",
+          "speaker": "player",
+          "mood": "neutral",
+          "et": "Aga mida ta tahaks veel paremini osata? Ta tahaks osata paremini ujuda ja kiiremini joosta!",
+          "ru": "А что она хотела бы уметь лучше? Она хотела бы лучше плавать и быстрее бегать!",
+          "note": "osata + -da инфинитив (ujuda, joosta).",
+          "track": "/audio/tts/tt13/tt13-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 6.64
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Mis kell tund algab? · Который час и во сколько?",
+      "setting": "Jüri объясняет точные формулы времени: veerand, pool, kolmveerand и без пяти минут.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "tt13-bk-d2-01",
+          "speaker": "juri",
+          "mood": "neutral",
+          "et": "Esimene tund algab kell veerand üheksa, see tähendab 8.15, ja lõpeb kell üheksa.",
+          "ru": "Первый урок начинается в четверть девятого, то есть в 8:15, и заканчивается в девять.",
+          "note": "veerand üheksa = 8:15 (четверть девятого); pool üheksa = 8:30.",
+          "track": "/audio/tts/tt13/tt13-bk-d2-01.mp3",
+          "start": 0.0,
+          "end": 7.16
+        },
+        {
+          "id": "tt13-bk-d2-02",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Ja kui kell on 8.50, ütleme: kümne minuti pärast üheksa või kümme minutit üheksa peal!",
+          "ru": "А когда 8:50, говорим: без десяти девять — kümne minuti pärast üheksa!",
+          "note": "viie minuti pärast kolm = 2:55; kümme minutit kolm läbi = 3:10.",
+          "track": "/audio/tts/tt13/tt13-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 7.08
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Выражение времени (Kellaaeg)",
+      "summary": "Ровно: kell kaheksa (8:00). Четверть: veerand üheksa (8:15). Половина: pool üheksa (8:30). Без четверти: kolmveerand üheksa (8:45). Минуты после часа: kümme minutit kaheksa läbi (8:10). Минуты до часа: viie minuti pärast üheksa (8:55).",
+      "examples": [
+        {
+          "et": "Tund algab kell kolmveerand kümme (9.45).",
+          "ru": "Урок начинается в без четверти десять (9:45)."
+        },
+        {
+          "et": "Kell on viis minutit pool kolm läbi (14.35).",
+          "ru": "Сейчас пять минут четвёртого (14:35)."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Школьные глаголы и управление",
+      "summary": "läbi saama kellega (ладить с кем), ära leppima kellega (мириться с кем), aitama keda (помогать кому — osastav!), oskama + -da (уметь делать).",
+      "examples": [
+        {
+          "et": "Ma aitan sõpra kodutööga ja pärast me lepime ära.",
+          "ru": "Я помогаю другу с домашней работой, а потом мы миримся."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Аудирование: Что Александре больше всего нравится в школе?",
+      "options": [
+        "Seal on vahva õppida",
+        "Vahetunnid on väga pikad",
+        "Koolitoit on tasuta",
+        "Tunnid algavad kell kümme"
+      ],
+      "answer": "Seal on vahva õppida",
+      "hint": "В записи: «Mulle meeldib koolis käimise juures kõige rohkem see, et seal on vahva õppida.»"
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Аудирование: Что Александра хотела бы уметь лучше?",
+      "options": [
+        "Paremini ujuda ja joosta",
+        "Klaverit mängida",
+        "Saksa keelt rääkida",
+        "Joonistada"
+      ],
+      "answer": "Paremini ujuda ja joosta",
+      "hint": "В записи: «Ma tahaksin osata paremini ujuda ja ma tahaksin osata paremini joosta.»"
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Kellaaeg: Который час — «kell veerand kümme»?",
+      "options": [
+        "9.15",
+        "10.15",
+        "9.45",
+        "10.45"
+      ],
+      "answer": "9.15",
+      "hint": "veerand kümme = четверть десятого = 9:15."
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Kellaaeg: Который час — «kell kolmveerand kaheksa»?",
+      "options": [
+        "7.45",
+        "8.45",
+        "7.15",
+        "8.15"
+      ],
+      "answer": "7.45",
+      "hint": "kolmveerand kaheksa = три четверти восьмого = 7:45."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Управление: Kas sa vahel mõnda ___ aitad ka? (друга)",
+      "options": [
+        "sõpra",
+        "sõbrale",
+        "sõbraga",
+        "sõber"
+      ],
+      "answer": "sõpra",
+      "hint": "aitama keda? — osastav (sõpra)."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Управление: Kuidas sa ___ läbi saad? (с одноклассниками)",
+      "options": [
+        "klassikaaslastega",
+        "klassikaaslasi",
+        "klassikaaslastele",
+        "klassikaaslastest"
+      ],
+      "answer": "klassikaaslastega",
+      "hint": "läbi saama kellega? — kaasaütlev (-ga)."
+    }
+  ],
+  "boss": {
+    "name": "Дежурный по Звонку",
+    "title": "Страж расписания",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Kell on 14.30 — как это сказать по-эстонски?",
+        "options": [
+          "pool kolm",
+          "pool kaks",
+          "veerand kolm",
+          "kolmveerand kaks"
+        ],
+        "answer": "pool kolm"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Pärast tüli me ___ jälle ära. (миримся)",
+        "options": [
+          "lepime",
+          "leppima",
+          "leppida",
+          "lepitas"
+        ],
+        "answer": "lepime"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Ma tahaksin osata paremini ___. (плавать)",
+        "options": [
+          "ujuda",
+          "ujuma",
+          "ujumas",
+          "ujun"
+        ],
+        "answer": "ujuda"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt13-v01",
+      "lesson": 3,
+      "et": "klassikaaslane",
+      "forms": "klassikaaslane, -se, -st",
+      "ru": "одноклассник",
+      "en": "classmate",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt13-v02",
+      "lesson": 3,
+      "et": "hinne",
+      "forms": "hinne, hinde, hinnet",
+      "ru": "оценка, отметка",
+      "en": "grade",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt13-v03",
+      "lesson": 3,
+      "et": "vahva",
+      "forms": "vahva, vahva, vahvat",
+      "ru": "здорово, классный",
+      "en": "great, cool",
+      "pos": "прил."
+    },
+    {
+      "id": "tt13-v04",
+      "lesson": 3,
+      "et": "kiusama",
+      "forms": "kiusama, kiusata, kiusab",
+      "ru": "дразнить, задирать",
+      "en": "to tease",
+      "pos": "гл."
+    },
+    {
+      "id": "tt13-v05",
+      "lesson": 3,
+      "et": "kaklema",
+      "forms": "kaklema, kakelda, kakleb",
+      "ru": "драться",
+      "en": "to fight",
+      "pos": "гл."
+    },
+    {
+      "id": "tt13-v06",
+      "lesson": 3,
+      "et": "ära leppima",
+      "forms": "ära leppima, -leppida, lepib ära",
+      "ru": "мириться",
+      "en": "to make up",
+      "pos": "гл."
+    },
+    {
+      "id": "tt13-v07",
+      "lesson": 3,
+      "et": "läbi saama",
+      "forms": "läbi saama, -saada, saab läbi",
+      "ru": "ладить",
+      "en": "to get along",
+      "pos": "гл."
+    },
+    {
+      "id": "tt13-v08",
+      "lesson": 3,
+      "et": "omadus",
+      "forms": "omadus, omaduse, omadust",
+      "ru": "качество, черта",
+      "en": "quality, trait",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt13-v09",
+      "lesson": 3,
+      "et": "veerand",
+      "forms": "veerand, veerandi, veerandit",
+      "ru": "четверть",
+      "en": "quarter",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt13-v10",
+      "lesson": 3,
+      "et": "kolmveerand",
+      "forms": "kolmveerand, -i, -it",
+      "ru": "три четверти",
+      "en": "three quarters",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt13-v11",
+      "lesson": 3,
+      "et": "kodutöö",
+      "forms": "kodutöö, -töö, -tööd",
+      "ru": "домашнее задание",
+      "en": "homework",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt13-v12",
+      "lesson": 3,
+      "et": "vahetund",
+      "forms": "vahetund, -tunni, -tundi",
+      "ru": "перемена",
+      "en": "break, recess",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt13-v13",
+      "lesson": 3,
+      "et": "tüli",
+      "forms": "tüli, tüli, tüli",
+      "ru": "ссора",
+      "en": "quarrel",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt13-v14",
+      "lesson": 3,
+      "et": "ujuma",
+      "forms": "ujuma, ujuda, ujub",
+      "ru": "плавать",
+      "en": "to swim",
+      "pos": "гл."
+    },
+    {
+      "id": "tt13-v15",
+      "lesson": 3,
+      "et": "jooksma",
+      "forms": "jooksma, joosta, jookseb",
+      "ru": "бегать",
+      "en": "to run",
+      "pos": "гл."
+    }
+  ]
+}

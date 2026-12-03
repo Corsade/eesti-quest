@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "tt12-mina-ja-numbrid",
+  "sourceBook": "course-b2-bonus",
+  "lessonNumber": 2,
+  "title": "Mina ja numbrid",
+  "subtitle": "Акт VII · Глава II (B1/B2): демография и статистика, проценты, даты и порядковые числительные (Arvsõna)",
+  "location": "Tallinna ärikeskus · Статистический центр",
+  "season": "winter",
+  "assets": {
+    "background": "/assets/bg/tallinn_classroom_office.png",
+    "cover": "/assets/ui/covers/tt12.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/tt_track_02.mp3",
+    "duration": 187.3,
+    "title": "Аудирование: Прогноз ООН по населению и рынку труда Эстонии (Rahvaarv ja prognoos)"
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Rahvastiku prognoos · Демографический прогноз",
+      "setting": "Martin и Mare анализируют демографический прогноз ООН и учатся уверенно читать даты и числа.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "tt12-bk-d1-01",
+          "speaker": "martin",
+          "mood": "serious",
+          "et": "ÜRO tuli aastal 1999 välja tumeda prognoosiga, et aastaks 2050 langeb rahvaarv 46,1 protsendi võrra.",
+          "ru": "В 1999 году ООН выступила с мрачным прогнозом, что к 2050 году население снизится на 46,1 процента.",
+          "note": "protsendi võrra — на столько-то процентов; aastaks 2050 — к 2050 году (saav).",
+          "track": "/audio/tts/tt12/tt12-bk-d1-01.mp3",
+          "start": 0.0,
+          "end": 11.42
+        },
+        {
+          "id": "tt12-bk-d1-02",
+          "speaker": "mare",
+          "mood": "neutral",
+          "et": "Vähenev laste arv annab tunda tööturul, kui uute töötajate hulk kahaneb 23 000 inimeselt 11 000 inimeseni aastas.",
+          "ru": "Снижающееся число детей сказывается на рынке труда, когда приток новых работников падает с 23 000 до 11 000 человек в год.",
+          "note": "kahanema millest milleni — уменьшаться от ... до ... .",
+          "track": "/audio/tts/tt12/tt12-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 8.75
+        },
+        {
+          "id": "tt12-bk-d1-03",
+          "speaker": "player",
+          "mood": "neutral",
+          "et": "Sellele lisandub veel väljaränne rikkamatesse riikidesse ning rahvastik vananeb kiiresti.",
+          "ru": "К этому добавляется ещё эмиграция в более богатые страны, и население быстро стареет.",
+          "note": "väljaränne — эмиграция; rahvastik vananeb — население стареет.",
+          "track": "/audio/tts/tt12/tt12-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 5.93
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Kuupäevad ja järgarvud · Даты и порядковые числительные",
+      "setting": "Kati объясняет, как называть даты в именительном и местном падеже.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "tt12-bk-d2-01",
+          "speaker": "kati",
+          "mood": "happy",
+          "et": "Täna on esimene jaanuar, aga koosolek toimus esimesel mail ja loeng neljandal mail.",
+          "ru": "Сегодня первое января, а собрание состоялось первого мая и лекция четвёртого мая.",
+          "note": "Millal? Mitmendal? — alalütlev (-l): esimesel, teisel, kolmandal, neljandal, viiendal.",
+          "track": "/audio/tts/tt12/tt12-bk-d2-01.mp3",
+          "start": 0.0,
+          "end": 6.35
+        },
+        {
+          "id": "tt12-bk-d2-02",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Nii et 70ndad aastad ja 25-aastane töötaja kirjutatakse täpsete reeglite järgi!",
+          "ru": "Значит, «70-е годы» и «25-летний работник» пишутся по точным правилам!",
+          "note": "esimesel mail — 1 мая; kahekümne viiendal — 25-го числа.",
+          "track": "/audio/tts/tt12/tt12-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 8.44
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Порядковые числительные и даты (Mitmes? Mitmendal?)",
+      "summary": "Сколько-то числа: esimene → esimesel, teine → teisel, kolmas → kolmandal, neljas → neljandal, viies → viiendal, kuues → kuuendal. Во всех косвенных падежах порядок склонения: -nda- + падежное окончание.",
+      "examples": [
+        {
+          "et": "Koosolek toimus kolmandal mail.",
+          "ru": "Собрание состоялось третьего мая."
+        },
+        {
+          "et": "Täna on kahekümne teine november.",
+          "ru": "Сегодня двадцать второе ноября."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Числа в статистике: проценты и динамика",
+      "summary": "Используйте предлоги и падежи: 46% võrra (на 46%), 23 000 inimese asemel (вместо 23 000 человек), aastaks 2050 (к 2050 году), 2000 inimeseni aastas (до 2000 человек в год).",
+      "examples": [
+        {
+          "et": "Hinnad tõusid viie protsendi võrra.",
+          "ru": "Цены выросли на пять процентов."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Аудирование: На сколько процентов по прогнозу ООН 1999 года могло сократиться население к 2050 году?",
+      "options": [
+        "46,1% võrra",
+        "11% võrra",
+        "23% võrra",
+        "5% võrra"
+      ],
+      "answer": "46,1% võrra",
+      "hint": "В записи: «langeb Eesti rahvaarv 46,1% võrra»."
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Аудирование: Сколько новых работников в год приходило бы на рынок труда вместо 23 000?",
+      "options": [
+        "11 000 inimest",
+        "2 000 inimest",
+        "700 000 inimest",
+        "50 000 inimest"
+      ],
+      "answer": "11 000 inimest",
+      "hint": "В записи: «23 000 inimese asemel vaid 11 000 inimest aastas»."
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Arvsõna: Nõupidamine toimus ___ mail. (2 мая)",
+      "options": [
+        "teisel",
+        "teine",
+        "kahel",
+        "teises"
+      ],
+      "answer": "teisel",
+      "hint": "Millal? Mitmendal? — teisel mail."
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Arvsõna: Loeng algas ___ aprillil. (4 апреля)",
+      "options": [
+        "neljandal",
+        "neljas",
+        "neljal",
+        "neljandat"
+      ],
+      "answer": "neljandal",
+      "hint": "neljas → neljandal (основа neljanda- + -l)."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Arvsõna: Kohtumine määrati ___ juunile. (на 5 июня)",
+      "options": [
+        "viiendale",
+        "viiendal",
+        "viies",
+        "viiele"
+      ],
+      "answer": "viiendale",
+      "hint": "määrama millele? — alaleütlev: viiendale juunile."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Статистика: Rahvaarv vähenes viie protsendi ___. (на 5%)",
+      "options": [
+        "võrra",
+        "pärast",
+        "eest",
+        "kaudu"
+      ],
+      "answer": "võrra",
+      "hint": "На сколько процентов/единиц = omastav + võrra."
+    }
+  ],
+  "boss": {
+    "name": "Архивариус Цифр",
+    "title": "Повелитель числительных",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "Tund toimus ___ septembril. (3 сентября)",
+        "options": [
+          "kolmandal",
+          "kolmas",
+          "kolmel",
+          "kolmandat"
+        ],
+        "answer": "kolmandal"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Ta elab ___ korrusel. (на 6-м этаже)",
+        "options": [
+          "kuuendal",
+          "kuues",
+          "kuuel",
+          "kuuendasse"
+        ],
+        "answer": "kuuendal"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Aastaks 2050 elab siin vaid 700 ___ inimest. (тысяч)",
+        "options": [
+          "tuhat",
+          "tuhandet",
+          "tuhande",
+          "tuhanded"
+        ],
+        "answer": "tuhat"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt12-v01",
+      "lesson": 2,
+      "et": "rahvaarv",
+      "forms": "rahvaarv, -arvu, -arvu",
+      "ru": "численность населения",
+      "en": "population",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt12-v02",
+      "lesson": 2,
+      "et": "prognoos",
+      "forms": "prognoos, prognoosi, prognoosi",
+      "ru": "прогноз",
+      "en": "forecast",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt12-v03",
+      "lesson": 2,
+      "et": "tööturg",
+      "forms": "tööturg, -turu, -turgu",
+      "ru": "рынок труда",
+      "en": "labor market",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt12-v04",
+      "lesson": 2,
+      "et": "väljaränne",
+      "forms": "väljaränne, -rände, -rännet",
+      "ru": "эмиграция",
+      "en": "emigration",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt12-v05",
+      "lesson": 2,
+      "et": "vananema",
+      "forms": "vananema, vananeda, vananeb",
+      "ru": "стареть",
+      "en": "to age",
+      "pos": "гл."
+    },
+    {
+      "id": "tt12-v06",
+      "lesson": 2,
+      "et": "vähenema",
+      "forms": "vähenema, väheneda, väheneb",
+      "ru": "уменьшаться",
+      "en": "to decrease",
+      "pos": "гл."
+    },
+    {
+      "id": "tt12-v07",
+      "lesson": 2,
+      "et": "lisanduma",
+      "forms": "lisanduma, lisanduda, lisandub",
+      "ru": "добавляться",
+      "en": "to be added",
+      "pos": "гл."
+    },
+    {
+      "id": "tt12-v08",
+      "lesson": 2,
+      "et": "poolsajand",
+      "forms": "poolsajand, -i, -it",
+      "ru": "полвека",
+      "en": "half a century",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt12-v09",
+      "lesson": 2,
+      "et": "nõupidamine",
+      "forms": "nõupidamine, -mise, -mist",
+      "ru": "совещание",
+      "en": "meeting",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt12-v10",
+      "lesson": 2,
+      "et": "võrra",
+      "forms": "võrra",
+      "ru": "на (величину разницы)",
+      "en": "by (amount)",
+      "pos": "послелог"
+    },
+    {
+      "id": "tt12-v11",
+      "lesson": 2,
+      "et": "rahvastik",
+      "forms": "rahvastik, -u, -ku",
+      "ru": "население",
+      "en": "population",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt12-v12",
+      "lesson": 2,
+      "et": "töötaja",
+      "forms": "töötaja, -ja, -jat",
+      "ru": "работник",
+      "en": "worker",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt12-v13",
+      "lesson": 2,
+      "et": "hulk",
+      "forms": "hulk, hulga, hulka",
+      "ru": "количество, множество",
+      "en": "amount, multitude",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt12-v14",
+      "lesson": 2,
+      "et": "kahanema",
+      "forms": "kahanema, kahaneda, kahaneb",
+      "ru": "сокращаться, убывать",
+      "en": "to shrink",
+      "pos": "гл."
+    },
+    {
+      "id": "tt12-v15",
+      "lesson": 2,
+      "et": "koosolek",
+      "forms": "koosolek, -u, -ut",
+      "ru": "собрание",
+      "en": "meeting",
+      "pos": "сущ."
+    }
+  ]
+}

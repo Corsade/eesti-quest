@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "tt15-mina-ja-asjad",
+  "sourceBook": "course-b2-bonus",
+  "lessonNumber": 5,
+  "title": "Mina ja asjad",
+  "subtitle": "Акт VII · Глава V (B1/B2): весенние покупки, радиоэфир «Vox populi» и местоимения milline / selline (Asesõna 3)",
+  "location": "Viru Keskus · Торговый центр",
+  "season": "spring",
+  "assets": {
+    "background": "/assets/bg/tallinn_supermarket.png",
+    "cover": "/assets/ui/covers/tt15.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Mentor · Гид по Таллину",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и аналитик",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга и юрист",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Juht · Руководитель проектов",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2",
+          "serious": "/assets/sprites/juri_neutral.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/tt_track_05.mp3",
+    "duration": 244.7,
+    "title": "Аудирование: Радиоэфир «Vox populi» — весенние распродажи и покупки (Kevadised ostud)"
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Kevadised ostud · Весенние покупки и «Vox populi»",
+      "setting": "Kati и Mare обсуждают радиопередачу о том, как люди готовятся к весенне-летнему сезону, несмотря на метель за окном.",
+      "background": "/assets/bg/tallinn_supermarket.png",
+      "lines": [
+        {
+          "id": "tt15-bk-d1-01",
+          "speaker": "kati",
+          "mood": "happy",
+          "et": "Kuigi ilmateade lubab veel tuisku, alustavad kauplused juba kevadisi allahindlusi ja inimesed ostavad suvehooajaks uusi asju!",
+          "ru": "Хотя прогноз погоды ещё обещает метель, магазины уже начинают весенние распродажи, и люди покупают новые вещи к летнему сезону!",
+          "note": "kuigi (хотя), tuisk (метель), allahindlus (скидка/распродажа).",
+          "track": "/audio/tts/tt15/tt15-bk-d1-01.mp3",
+          "start": 0.0,
+          "end": 9.2
+        },
+        {
+          "id": "tt15-bk-d1-02",
+          "speaker": "mare",
+          "mood": "neutral",
+          "et": "Just! Millise variandi sa lõpuks valisid? Ma tahan täpselt sellist pilti ja sellist mööblit.",
+          "ru": "Именно! Какой вариант ты в итоге выбрала? Я хочу точно такую картину и такую мебель.",
+          "note": "milline → millise → millist; selline → sellise → sellist.",
+          "track": "/audio/tts/tt15/tt15-bk-d1-02.mp3",
+          "start": 0.0,
+          "end": 7.37
+        },
+        {
+          "id": "tt15-bk-d1-03",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Sellise autoga pole võimalik talvel sõita, aga sellisesse hubasesse kohvikusse lähen küll hea meelega!",
+          "ru": "На такой машине зимой не проехать, а вот в такое уютное кафе я пойду с удовольствием!",
+          "note": "sellise autoga (-ga), sellisesse kohvikusse (-sse).",
+          "track": "/audio/tts/tt15/tt15-bk-d1-03.mp3",
+          "start": 0.0,
+          "end": 7.18
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Milline, selline, niisugune · Согласование по падежам",
+      "setting": "Martin показывает, что milline/selline согласуются с существительным почти во всех падежах.",
+      "background": "/assets/bg/tallinn_supermarket.png",
+      "lines": [
+        {
+          "id": "tt15-bk-d2-01",
+          "speaker": "martin",
+          "mood": "neutral",
+          "et": "Pane tähele: millisesse majja, millises poes, millistest asjadest — küsisõna ja nimisõna ühilduvad alati käändes!",
+          "ru": "Обрати внимание: millisesse majja, millises poes, millistest asjadest.",
+          "note": "В последних 4 падежах (-ni, -na, -ta, -ga) определение остаётся в omastav: sellise autoga!",
+          "track": "/audio/tts/tt15/tt15-bk-d2-01.mp3",
+          "start": 0.0,
+          "end": 8.1
+        },
+        {
+          "id": "tt15-bk-d2-02",
+          "speaker": "player",
+          "mood": "happy",
+          "et": "Selge! Ainult neli viimast käänet (nina-ta-ga) jätavad omadussõna omastavasse!",
+          "ru": "Понятно! Только последние четыре падежа (-ni, -na, -ta, -ga) оставляют определение в родительном!",
+          "note": "Правило NINA-TA-GA: -ni, -na, -ta, -ga → sellise autoga, sellise hinnata.",
+          "track": "/audio/tts/tt15/tt15-bk-d2-02.mp3",
+          "start": 0.0,
+          "end": 6.97
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "title": "Местоимения milline / missugune / selline (Asesõna 3)",
+      "summary": "Образуют основу на -se- (omastav) и -st (osastav): milline – millise – millist – millisesse – millises – millisest. Аналогично: selline – sellise – sellist. В падежах -ni, -na, -ta, -ga определение стоит в omastav: sellise autoga (не *sellisega autoga!).",
+      "examples": [
+        {
+          "et": "Millise variandi sa lõpuks valisid?",
+          "ru": "Какой вариант ты в итоге выбрал?"
+        },
+        {
+          "et": "Sellise autoga pole võimalik sõita.",
+          "ru": "На такой машине невозможно ездить."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "Лексика покупок и погоды",
+      "summary": "allahindlus (скидка), kauplus (магазин), suvehooaeg (летний сезон), puhkusekraam (вещи для отпуска), ilmateade (прогноз погоды), tuisk (метель).",
+      "examples": [
+        {
+          "et": "Kauplused alustavad kevadisi allahindlusi.",
+          "ru": "Магазины начинают весенние распродажи."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex1",
+      "kind": "choice",
+      "prompt": "Аудирование: Что обещает прогноз погоды за окном в начале эфира «Vox populi»?",
+      "options": [
+        "Jätkuvalt tuisku",
+        "Kuumalainet +30",
+        "Tugevat äikest",
+        "Selget suveilma"
+      ],
+      "answer": "Jätkuvalt tuisku",
+      "hint": "В записи: «ilmateade lubab jätkuvalt tuisku, aga inimene tahab uskuda, et ükskord on muru roheline»."
+    },
+    {
+      "id": "ex2",
+      "kind": "choice",
+      "prompt": "Asesõna 3: ___ variandi sa lõpuks valisid? (какой — täissihitis)",
+      "options": [
+        "Millise",
+        "Milline",
+        "Millist",
+        "Millises"
+      ],
+      "answer": "Millise",
+      "hint": "valima (завершённое действие в прош. вр.) → omastav: millise variandi."
+    },
+    {
+      "id": "ex3",
+      "kind": "choice",
+      "prompt": "Asesõna 3: Ma tahan täpselt ___ pilti! (такую — osastav)",
+      "options": [
+        "sellist",
+        "selline",
+        "sellise",
+        "sellises"
+      ],
+      "answer": "sellist",
+      "hint": "tahtma mida? → osastav: sellist pilti."
+    },
+    {
+      "id": "ex4",
+      "kind": "choice",
+      "prompt": "Asesõna 3: ___ autoga pole võimalik sõita. (на такой)",
+      "options": [
+        "Sellise",
+        "Sellisega",
+        "Selline",
+        "Sellist"
+      ],
+      "answer": "Sellise",
+      "hint": "Перед падежом -ga определение стоит в omastav: sellise autoga."
+    },
+    {
+      "id": "ex5",
+      "kind": "choice",
+      "prompt": "Asesõna 3: ___ baari me küll ei lähe! (в такой)",
+      "options": [
+        "Sellisesse",
+        "Sellises",
+        "Sellisest",
+        "Selline"
+      ],
+      "answer": "Sellisesse",
+      "hint": "minema kuhu? → sisseütlev: sellisesse baari."
+    },
+    {
+      "id": "ex6",
+      "kind": "choice",
+      "prompt": "Asesõna 3: ___ artikkel sulle rohkem meeldib? (какая)",
+      "options": [
+        "Milline",
+        "Millise",
+        "Millist",
+        "Millises"
+      ],
+      "answer": "Milline",
+      "hint": "Подлежащее (kes/mis?) → nimetav: milline artikkel."
+    }
+  ],
+  "boss": {
+    "name": "Королева Витрин",
+    "title": "Хранительница скидок",
+    "sprite": "/assets/sprites/boss_inspector.png",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "b1",
+        "kind": "choice",
+        "prompt": "___ majja politsei läks? (в какой дом)",
+        "options": [
+          "Millisesse",
+          "Millises",
+          "Millise",
+          "Millist"
+        ],
+        "answer": "Millisesse"
+      },
+      {
+        "id": "b2",
+        "kind": "choice",
+        "prompt": "Ta ei taha ___ mööblit osta. (такую мебель)",
+        "options": [
+          "sellist",
+          "selline",
+          "sellise",
+          "sellisesse"
+        ],
+        "answer": "sellist"
+      },
+      {
+        "id": "b3",
+        "kind": "choice",
+        "prompt": "Ilma ___ vihmavarjuta saad märjaks. (без такого зонта)",
+        "options": [
+          "sellise",
+          "selliseta",
+          "sellist",
+          "selline"
+        ],
+        "answer": "sellise"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "tt15-v01",
+      "lesson": 5,
+      "et": "allahindlus",
+      "forms": "allahindlus, -e, -t",
+      "ru": "скидка, распродажа",
+      "en": "discount, sale",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v02",
+      "lesson": 5,
+      "et": "ilmateade",
+      "forms": "ilmateade, -teate, -teadet",
+      "ru": "прогноз погоды",
+      "en": "weather forecast",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v03",
+      "lesson": 5,
+      "et": "tuisk",
+      "forms": "tuisk, tuisu, tuisku",
+      "ru": "метель, вьюга",
+      "en": "blizzard",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v04",
+      "lesson": 5,
+      "et": "hooaeg",
+      "forms": "hooaeg, -aja, -aega",
+      "ru": "сезон",
+      "en": "season",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v05",
+      "lesson": 5,
+      "et": "kraam",
+      "forms": "kraam, kraami, kraami",
+      "ru": "вещи, пожитки",
+      "en": "stuff, gear",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v06",
+      "lesson": 5,
+      "et": "mööbel",
+      "forms": "mööbel, mööbli, mööblit",
+      "ru": "мебель",
+      "en": "furniture",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v07",
+      "lesson": 5,
+      "et": "muru",
+      "forms": "muru, muru, muru",
+      "ru": "газон, трава",
+      "en": "lawn, grass",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v08",
+      "lesson": 5,
+      "et": "lõpuks",
+      "forms": "lõpuks",
+      "ru": "наконец, в итоге",
+      "en": "finally",
+      "pos": "нареч."
+    },
+    {
+      "id": "tt15-v09",
+      "lesson": 5,
+      "et": "ehkki",
+      "forms": "ehkki",
+      "ru": "хотя, несмотря на то что",
+      "en": "although",
+      "pos": "союз"
+    },
+    {
+      "id": "tt15-v10",
+      "lesson": 5,
+      "et": "saatejuht",
+      "forms": "saatejuht, -juhi, -juhti",
+      "ru": "ведущий передачи",
+      "en": "host, presenter",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v11",
+      "lesson": 5,
+      "et": "kauplus",
+      "forms": "kauplus, kaupluse, kauplust",
+      "ru": "магазин",
+      "en": "shop",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v12",
+      "lesson": 5,
+      "et": "variant",
+      "forms": "variant, variandi, varianti",
+      "ru": "вариант",
+      "en": "option",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v13",
+      "lesson": 5,
+      "et": "hubane",
+      "forms": "hubane, hubase, hubast",
+      "ru": "уютный",
+      "en": "cozy",
+      "pos": "прил."
+    },
+    {
+      "id": "tt15-v14",
+      "lesson": 5,
+      "et": "artikkel",
+      "forms": "artikkel, artikli, artiklit",
+      "ru": "статья",
+      "en": "article",
+      "pos": "сущ."
+    },
+    {
+      "id": "tt15-v15",
+      "lesson": 5,
+      "et": "puhkus",
+      "forms": "puhkus, puhkuse, puhkust",
+      "ru": "отпуск, отдых",
+      "en": "vacation",
+      "pos": "сущ."
+    }
+  ]
+}
