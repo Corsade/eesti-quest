@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 1727,
+  "count": 1711,
   "vocab": [
     {
       "id": "v01-01",
@@ -15182,19 +15182,6 @@
       "id": "dict-0014",
       "lesson": 0,
       "lessonId": "dict-extra",
-      "lessonLabel": "Молодёжная культура",
-      "sourceBook": "dict-extra",
-      "et": "aknalaud",
-      "forms": "aknalaud",
-      "ru": "бодокдиний",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Молодёжная культура"
-    },
-    {
-      "id": "dict-0015",
-      "lesson": 0,
-      "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
       "sourceBook": "dict-extra",
       "et": "ala",
@@ -15205,7 +15192,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0016",
+      "id": "dict-0015",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15218,7 +15205,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0018",
+      "id": "dict-0017",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15231,7 +15218,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0019",
+      "id": "dict-0018",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15244,7 +15231,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0020",
+      "id": "dict-0019",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15257,7 +15244,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0021",
+      "id": "dict-0020",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15270,7 +15257,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0024",
+      "id": "dict-0023",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15283,7 +15270,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0025",
+      "id": "dict-0024",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15296,7 +15283,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0026",
+      "id": "dict-0025",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15309,7 +15296,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0027",
+      "id": "dict-0026",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15322,7 +15309,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0029",
+      "id": "dict-0028",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15335,7 +15322,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0030",
+      "id": "dict-0029",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15348,7 +15335,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0032",
+      "id": "dict-0031",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15361,7 +15348,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0033",
+      "id": "dict-0032",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15374,7 +15361,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0034",
+      "id": "dict-0033",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15387,7 +15374,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0036",
+      "id": "dict-0035",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15400,7 +15387,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0040",
+      "id": "dict-0039",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15413,7 +15400,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0041",
+      "id": "dict-0040",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15426,7 +15413,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0042",
+      "id": "dict-0041",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15439,7 +15426,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0043",
+      "id": "dict-0042",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15452,7 +15439,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0044",
+      "id": "dict-0043",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15465,20 +15452,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0045",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Архитектура",
-      "sourceBook": "dict-extra",
-      "et": "barokkstii",
-      "forms": "barokkstii",
-      "ru": "бардкко",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Архитектура"
-    },
-    {
-      "id": "dict-0046",
+      "id": "dict-0044",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15491,7 +15465,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0047",
+      "id": "dict-0045",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15504,7 +15478,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0048",
+      "id": "dict-0046",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15517,7 +15491,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0050",
+      "id": "dict-0048",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15530,20 +15504,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0051",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Салон красоты",
-      "sourceBook": "dict-extra",
-      "et": "deodorant",
-      "forms": "deodorant",
-      "ru": "разодорйнт",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Салон красоты"
-    },
-    {
-      "id": "dict-0053",
+      "id": "dict-0050",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15556,7 +15517,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0054",
+      "id": "dict-0051",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15569,7 +15530,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0055",
+      "id": "dict-0052",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15582,7 +15543,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0057",
+      "id": "dict-0054",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15595,7 +15556,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0058",
+      "id": "dict-0055",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15608,7 +15569,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0060",
+      "id": "dict-0057",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15621,7 +15582,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0061",
+      "id": "dict-0058",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15634,7 +15595,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0062",
+      "id": "dict-0059",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15647,7 +15608,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0064",
+      "id": "dict-0061",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15660,7 +15621,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0065",
+      "id": "dict-0062",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15673,7 +15634,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0066",
+      "id": "dict-0063",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15686,7 +15647,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0067",
+      "id": "dict-0064",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15699,7 +15660,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0068",
+      "id": "dict-0065",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15712,7 +15673,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0070",
+      "id": "dict-0067",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15725,7 +15686,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0071",
+      "id": "dict-0068",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15738,7 +15699,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0073",
+      "id": "dict-0070",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15751,7 +15712,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0074",
+      "id": "dict-0071",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15764,7 +15725,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0075",
+      "id": "dict-0072",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15777,7 +15738,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0077",
+      "id": "dict-0074",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15790,7 +15751,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0078",
+      "id": "dict-0075",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15803,7 +15764,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0079",
+      "id": "dict-0076",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15816,7 +15777,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0080",
+      "id": "dict-0077",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15829,7 +15790,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0081",
+      "id": "dict-0078",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15842,7 +15803,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0083",
+      "id": "dict-0080",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15855,7 +15816,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0084",
+      "id": "dict-0081",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15868,7 +15829,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0085",
+      "id": "dict-0082",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15881,7 +15842,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0086",
+      "id": "dict-0083",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15894,7 +15855,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0092",
+      "id": "dict-0089",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15907,7 +15868,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0093",
+      "id": "dict-0090",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15920,7 +15881,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0096",
+      "id": "dict-0093",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15933,7 +15894,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0097",
+      "id": "dict-0094",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15946,7 +15907,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0099",
+      "id": "dict-0096",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15959,7 +15920,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0100",
+      "id": "dict-0097",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15972,7 +15933,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0101",
+      "id": "dict-0098",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -15985,7 +15946,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0102",
+      "id": "dict-0099",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -15998,7 +15959,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0103",
+      "id": "dict-0100",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16011,20 +15972,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0104",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Аэропорт",
-      "sourceBook": "dict-extra",
-      "et": "hoiustaja",
-      "forms": "hoiustaja",
-      "ru": "вкладчик",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Аэропорт"
-    },
-    {
-      "id": "dict-0106",
+      "id": "dict-0102",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16037,7 +15985,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0108",
+      "id": "dict-0104",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16050,7 +15998,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0109",
+      "id": "dict-0105",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16063,7 +16011,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0110",
+      "id": "dict-0106",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16076,7 +16024,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0111",
+      "id": "dict-0107",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16089,7 +16037,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0112",
+      "id": "dict-0108",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16102,20 +16050,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0114",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Велосипед и мотоцикл",
-      "sourceBook": "dict-extra",
-      "et": "hunt",
-      "forms": "hunt",
-      "ru": "волк",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Велосипед и мотоцикл"
-    },
-    {
-      "id": "dict-0115",
+      "id": "dict-0110",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16128,7 +16063,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0117",
+      "id": "dict-0112",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16141,7 +16076,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0119",
+      "id": "dict-0114",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16154,7 +16089,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0120",
+      "id": "dict-0115",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16167,7 +16102,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0121",
+      "id": "dict-0116",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16180,7 +16115,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0123",
+      "id": "dict-0118",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16193,7 +16128,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0125",
+      "id": "dict-0120",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16206,7 +16141,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0126",
+      "id": "dict-0121",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16219,7 +16154,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0128",
+      "id": "dict-0123",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16232,7 +16167,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0130",
+      "id": "dict-0125",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16245,7 +16180,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0131",
+      "id": "dict-0126",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16258,7 +16193,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0132",
+      "id": "dict-0127",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16271,7 +16206,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0133",
+      "id": "dict-0128",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16284,20 +16219,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0136",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Приветствия и другие выражения",
-      "sourceBook": "dict-extra",
-      "et": "jaanalind",
-      "forms": "jaanalind",
-      "ru": "трус",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Приветствия и другие выражения"
-    },
-    {
-      "id": "dict-0138",
+      "id": "dict-0132",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16310,7 +16232,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0139",
+      "id": "dict-0133",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16323,7 +16245,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0140",
+      "id": "dict-0134",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16336,7 +16258,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0142",
+      "id": "dict-0136",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16349,7 +16271,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0143",
+      "id": "dict-0137",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16362,7 +16284,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0144",
+      "id": "dict-0138",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16375,7 +16297,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0145",
+      "id": "dict-0139",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16388,7 +16310,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0147",
+      "id": "dict-0141",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16401,7 +16323,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0148",
+      "id": "dict-0142",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16414,7 +16336,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0149",
+      "id": "dict-0143",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16427,7 +16349,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0153",
+      "id": "dict-0147",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16440,7 +16362,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0154",
+      "id": "dict-0148",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16453,7 +16375,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0155",
+      "id": "dict-0149",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16466,7 +16388,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0156",
+      "id": "dict-0150",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16479,7 +16401,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0157",
+      "id": "dict-0151",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16492,7 +16414,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0158",
+      "id": "dict-0152",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16505,7 +16427,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0159",
+      "id": "dict-0153",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16518,7 +16440,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0160",
+      "id": "dict-0154",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16531,7 +16453,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0161",
+      "id": "dict-0155",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16544,7 +16466,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0162",
+      "id": "dict-0156",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16557,7 +16479,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0163",
+      "id": "dict-0157",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16570,7 +16492,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0164",
+      "id": "dict-0158",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16583,7 +16505,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0165",
+      "id": "dict-0159",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16596,7 +16518,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0168",
+      "id": "dict-0162",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -16609,7 +16531,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0169",
+      "id": "dict-0163",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -16622,7 +16544,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0170",
+      "id": "dict-0164",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -16635,7 +16557,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0172",
+      "id": "dict-0166",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16648,7 +16570,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0174",
+      "id": "dict-0168",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -16661,7 +16583,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0176",
+      "id": "dict-0170",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -16674,7 +16596,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0177",
+      "id": "dict-0171",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -16687,7 +16609,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0178",
+      "id": "dict-0172",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -16700,20 +16622,20 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0181",
+      "id": "dict-0175",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
       "sourceBook": "dict-extra",
       "et": "kann",
       "forms": "kann",
-      "ru": "кувшин; кофейник щивать",
+      "ru": "кувшин; кофейник",
       "en": "",
       "pos": "",
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0182",
+      "id": "dict-0176",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16726,7 +16648,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0183",
+      "id": "dict-0177",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16739,7 +16661,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0184",
+      "id": "dict-0178",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16752,7 +16674,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0185",
+      "id": "dict-0179",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16765,7 +16687,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0186",
+      "id": "dict-0180",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16778,7 +16700,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0188",
+      "id": "dict-0182",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16791,7 +16713,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0189",
+      "id": "dict-0183",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16804,7 +16726,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0193",
+      "id": "dict-0187",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16817,7 +16739,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0194",
+      "id": "dict-0188",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16830,7 +16752,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0197",
+      "id": "dict-0191",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16843,7 +16765,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0199",
+      "id": "dict-0193",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16856,7 +16778,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0200",
+      "id": "dict-0194",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16869,7 +16791,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0201",
+      "id": "dict-0195",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16882,7 +16804,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0202",
+      "id": "dict-0196",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16895,7 +16817,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0203",
+      "id": "dict-0197",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16908,7 +16830,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0204",
+      "id": "dict-0198",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16921,7 +16843,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0206",
+      "id": "dict-0200",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16934,7 +16856,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0207",
+      "id": "dict-0201",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16947,7 +16869,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0208",
+      "id": "dict-0202",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16960,7 +16882,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0209",
+      "id": "dict-0203",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -16973,7 +16895,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0211",
+      "id": "dict-0205",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16986,7 +16908,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0213",
+      "id": "dict-0207",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -16999,7 +16921,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0214",
+      "id": "dict-0208",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17012,7 +16934,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0215",
+      "id": "dict-0209",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17025,7 +16947,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0217",
+      "id": "dict-0211",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17038,7 +16960,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0218",
+      "id": "dict-0212",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17051,7 +16973,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0219",
+      "id": "dict-0213",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17064,7 +16986,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0221",
+      "id": "dict-0215",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17077,7 +16999,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0223",
+      "id": "dict-0217",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17090,7 +17012,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0225",
+      "id": "dict-0219",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -17103,7 +17025,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0226",
+      "id": "dict-0220",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17116,7 +17038,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0227",
+      "id": "dict-0221",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -17129,7 +17051,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0228",
+      "id": "dict-0222",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -17142,7 +17064,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0229",
+      "id": "dict-0223",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -17155,7 +17077,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0230",
+      "id": "dict-0224",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17168,7 +17090,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0231",
+      "id": "dict-0225",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17181,7 +17103,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0232",
+      "id": "dict-0226",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17194,7 +17116,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0233",
+      "id": "dict-0227",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17207,7 +17129,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0234",
+      "id": "dict-0228",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17220,7 +17142,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0237",
+      "id": "dict-0231",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17233,7 +17155,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0238",
+      "id": "dict-0232",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17246,7 +17168,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0239",
+      "id": "dict-0233",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17259,7 +17181,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0241",
+      "id": "dict-0235",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17272,7 +17194,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0243",
+      "id": "dict-0237",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17285,7 +17207,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0244",
+      "id": "dict-0238",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17298,20 +17220,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0245",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Велосипед и мотоцикл",
-      "sourceBook": "dict-extra",
-      "et": "kurjategija",
-      "forms": "kurjategija",
-      "ru": "преступник",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Велосипед и мотоцикл"
-    },
-    {
-      "id": "dict-0246",
+      "id": "dict-0239",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17324,7 +17233,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0247",
+      "id": "dict-0240",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17337,7 +17246,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0249",
+      "id": "dict-0242",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17350,7 +17259,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0251",
+      "id": "dict-0244",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -17363,7 +17272,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0252",
+      "id": "dict-0245",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -17376,7 +17285,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0253",
+      "id": "dict-0246",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -17389,7 +17298,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0255",
+      "id": "dict-0248",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17402,7 +17311,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0256",
+      "id": "dict-0249",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17415,7 +17324,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0257",
+      "id": "dict-0250",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17428,7 +17337,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0258",
+      "id": "dict-0251",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17441,7 +17350,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0259",
+      "id": "dict-0252",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17454,7 +17363,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0260",
+      "id": "dict-0253",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17467,7 +17376,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0263",
+      "id": "dict-0256",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -17480,7 +17389,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0264",
+      "id": "dict-0257",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17493,7 +17402,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0267",
+      "id": "dict-0260",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17506,7 +17415,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0268",
+      "id": "dict-0261",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17519,7 +17428,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0271",
+      "id": "dict-0264",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17532,7 +17441,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0272",
+      "id": "dict-0265",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17545,7 +17454,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0273",
+      "id": "dict-0266",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17558,7 +17467,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0276",
+      "id": "dict-0269",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17571,7 +17480,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0278",
+      "id": "dict-0271",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17584,7 +17493,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0280",
+      "id": "dict-0273",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17597,7 +17506,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0284",
+      "id": "dict-0277",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17610,7 +17519,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0287",
+      "id": "dict-0280",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17623,7 +17532,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0288",
+      "id": "dict-0281",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17636,7 +17545,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0292",
+      "id": "dict-0285",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17649,7 +17558,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0296",
+      "id": "dict-0289",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17662,7 +17571,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0297",
+      "id": "dict-0290",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17675,7 +17584,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0298",
+      "id": "dict-0291",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17688,7 +17597,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0299",
+      "id": "dict-0292",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17701,7 +17610,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0300",
+      "id": "dict-0293",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17714,7 +17623,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0303",
+      "id": "dict-0296",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17727,7 +17636,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0304",
+      "id": "dict-0297",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17740,7 +17649,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0305",
+      "id": "dict-0298",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17753,7 +17662,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0307",
+      "id": "dict-0300",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17766,7 +17675,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0308",
+      "id": "dict-0301",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17779,20 +17688,20 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0312",
+      "id": "dict-0305",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
       "sourceBook": "dict-extra",
       "et": "majandus",
       "forms": "majandus",
-      "ru": "экономика; хозяйство училище",
+      "ru": "экономика; хозяйство",
       "en": "",
       "pos": "",
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0313",
+      "id": "dict-0306",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17805,7 +17714,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0315",
+      "id": "dict-0308",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17818,7 +17727,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0316",
+      "id": "dict-0309",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17831,7 +17740,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0317",
+      "id": "dict-0310",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17844,7 +17753,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0318",
+      "id": "dict-0311",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17857,7 +17766,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0319",
+      "id": "dict-0312",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17870,7 +17779,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0320",
+      "id": "dict-0313",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17883,7 +17792,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0322",
+      "id": "dict-0315",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17896,7 +17805,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0324",
+      "id": "dict-0317",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17909,7 +17818,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0325",
+      "id": "dict-0318",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17922,7 +17831,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0327",
+      "id": "dict-0320",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17935,7 +17844,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0329",
+      "id": "dict-0322",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17948,20 +17857,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0330",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Характер и поведение",
-      "sourceBook": "dict-extra",
-      "et": "mudelism",
-      "forms": "mudelism",
-      "ru": "меделйвм",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Характер и поведение"
-    },
-    {
-      "id": "dict-0332",
+      "id": "dict-0324",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -17974,7 +17870,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0333",
+      "id": "dict-0325",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -17987,7 +17883,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0335",
+      "id": "dict-0327",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18000,7 +17896,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0336",
+      "id": "dict-0328",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18013,7 +17909,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0337",
+      "id": "dict-0329",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18026,7 +17922,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0339",
+      "id": "dict-0331",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18039,7 +17935,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0340",
+      "id": "dict-0332",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18052,7 +17948,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0341",
+      "id": "dict-0333",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18065,7 +17961,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0343",
+      "id": "dict-0335",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18078,7 +17974,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0344",
+      "id": "dict-0336",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18091,7 +17987,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0347",
+      "id": "dict-0339",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18104,7 +18000,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0348",
+      "id": "dict-0340",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18117,7 +18013,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0350",
+      "id": "dict-0342",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18130,7 +18026,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0351",
+      "id": "dict-0343",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18143,7 +18039,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0352",
+      "id": "dict-0344",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18156,7 +18052,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0354",
+      "id": "dict-0346",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18169,7 +18065,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0355",
+      "id": "dict-0347",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18182,7 +18078,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0356",
+      "id": "dict-0348",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18195,7 +18091,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0357",
+      "id": "dict-0349",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18208,20 +18104,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0360",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Стройтельная площадка",
-      "sourceBook": "dict-extra",
-      "et": "müürsepp",
-      "forms": "müürsepp",
-      "ru": "менщик",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Стройтельная площадка"
-    },
-    {
-      "id": "dict-0361",
+      "id": "dict-0352",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18234,7 +18117,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0362",
+      "id": "dict-0353",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18247,20 +18130,20 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0363",
+      "id": "dict-0354",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
       "sourceBook": "dict-extra",
       "et": "naljakas",
       "forms": "naljakas",
-      "ru": "смешной цип, действительное прича",
+      "ru": "смешной; забавный",
       "en": "",
       "pos": "",
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0366",
+      "id": "dict-0357",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -18273,7 +18156,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0367",
+      "id": "dict-0358",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -18286,7 +18169,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0368",
+      "id": "dict-0359",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18299,7 +18182,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0370",
+      "id": "dict-0361",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18312,7 +18195,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0371",
+      "id": "dict-0362",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18325,7 +18208,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0372",
+      "id": "dict-0363",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18338,7 +18221,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0373",
+      "id": "dict-0364",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18351,7 +18234,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0374",
+      "id": "dict-0365",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18364,7 +18247,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0375",
+      "id": "dict-0366",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18377,7 +18260,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0376",
+      "id": "dict-0367",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18390,7 +18273,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0377",
+      "id": "dict-0368",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18403,20 +18286,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0378",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Университет",
-      "sourceBook": "dict-extra",
-      "et": "näidik",
-      "forms": "näidik",
-      "ru": "ране",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Университет"
-    },
-    {
-      "id": "dict-0379",
+      "id": "dict-0369",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18429,7 +18299,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0380",
+      "id": "dict-0370",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18442,7 +18312,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0381",
+      "id": "dict-0371",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18455,7 +18325,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0383",
+      "id": "dict-0373",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18468,7 +18338,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0384",
+      "id": "dict-0374",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18481,7 +18351,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0387",
+      "id": "dict-0377",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18494,7 +18364,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0388",
+      "id": "dict-0378",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18507,7 +18377,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0389",
+      "id": "dict-0379",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18520,7 +18390,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0391",
+      "id": "dict-0381",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18533,7 +18403,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0392",
+      "id": "dict-0382",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18546,7 +18416,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0393",
+      "id": "dict-0383",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18559,7 +18429,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0395",
+      "id": "dict-0385",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18572,7 +18442,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0397",
+      "id": "dict-0387",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18585,7 +18455,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0398",
+      "id": "dict-0388",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18598,7 +18468,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0399",
+      "id": "dict-0389",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18611,7 +18481,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0400",
+      "id": "dict-0390",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18624,33 +18494,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0401",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Салон красоты",
-      "sourceBook": "dict-extra",
-      "et": "peigmees",
-      "forms": "peigmees",
-      "ru": "женйх",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Салон красоты"
-    },
-    {
-      "id": "dict-0402",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Велосипед и мотоцикл",
-      "sourceBook": "dict-extra",
-      "et": "pendel",
-      "forms": "pendel",
-      "ru": "маятник",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Велосипед и мотоцикл"
-    },
-    {
-      "id": "dict-0403",
+      "id": "dict-0391",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18663,7 +18507,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0405",
+      "id": "dict-0393",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18676,20 +18520,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0406",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Характер и поведение",
-      "sourceBook": "dict-extra",
-      "et": "pessimism",
-      "forms": "pessimism",
-      "ru": "рессимйзм",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Характер и поведение"
-    },
-    {
-      "id": "dict-0408",
+      "id": "dict-0395",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18702,7 +18533,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0409",
+      "id": "dict-0396",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18715,7 +18546,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0411",
+      "id": "dict-0398",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18728,7 +18559,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0412",
+      "id": "dict-0399",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18741,7 +18572,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0413",
+      "id": "dict-0400",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18754,7 +18585,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0414",
+      "id": "dict-0401",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18767,7 +18598,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0415",
+      "id": "dict-0402",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18780,7 +18611,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0417",
+      "id": "dict-0404",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18793,7 +18624,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0418",
+      "id": "dict-0405",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18806,7 +18637,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0420",
+      "id": "dict-0407",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18819,7 +18650,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0422",
+      "id": "dict-0409",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18832,7 +18663,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0423",
+      "id": "dict-0410",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18845,7 +18676,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0424",
+      "id": "dict-0411",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18858,7 +18689,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0425",
+      "id": "dict-0412",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18871,7 +18702,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0426",
+      "id": "dict-0413",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18884,7 +18715,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0427",
+      "id": "dict-0414",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18897,7 +18728,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0428",
+      "id": "dict-0415",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18910,7 +18741,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0431",
+      "id": "dict-0418",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18923,7 +18754,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0432",
+      "id": "dict-0419",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18936,7 +18767,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0434",
+      "id": "dict-0421",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18949,7 +18780,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0436",
+      "id": "dict-0423",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18962,7 +18793,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0438",
+      "id": "dict-0425",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -18975,7 +18806,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0439",
+      "id": "dict-0426",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -18988,7 +18819,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0441",
+      "id": "dict-0428",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19001,7 +18832,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0442",
+      "id": "dict-0429",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19014,20 +18845,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0445",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Книгоиздание",
-      "sourceBook": "dict-extra",
-      "et": "põnevik",
-      "forms": "põnevik",
-      "ru": "рйллер",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Книгоиздание"
-    },
-    {
-      "id": "dict-0446",
+      "id": "dict-0432",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19040,7 +18858,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0447",
+      "id": "dict-0433",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19053,7 +18871,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0448",
+      "id": "dict-0434",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19066,7 +18884,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0449",
+      "id": "dict-0435",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19079,7 +18897,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0450",
+      "id": "dict-0436",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19092,7 +18910,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0452",
+      "id": "dict-0438",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19105,7 +18923,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0454",
+      "id": "dict-0440",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19118,7 +18936,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0456",
+      "id": "dict-0442",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19131,7 +18949,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0457",
+      "id": "dict-0443",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19144,7 +18962,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0458",
+      "id": "dict-0444",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19157,7 +18975,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0459",
+      "id": "dict-0445",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19170,7 +18988,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0463",
+      "id": "dict-0449",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19183,7 +19001,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0465",
+      "id": "dict-0451",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19196,7 +19014,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0467",
+      "id": "dict-0452",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19209,7 +19027,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0468",
+      "id": "dict-0453",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19222,7 +19040,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0469",
+      "id": "dict-0454",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19235,7 +19053,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0470",
+      "id": "dict-0455",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19248,7 +19066,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0471",
+      "id": "dict-0456",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19261,7 +19079,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0472",
+      "id": "dict-0457",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19274,7 +19092,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0473",
+      "id": "dict-0458",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19287,7 +19105,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0475",
+      "id": "dict-0460",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19300,7 +19118,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0476",
+      "id": "dict-0461",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19313,7 +19131,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0477",
+      "id": "dict-0462",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19326,7 +19144,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0478",
+      "id": "dict-0463",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19339,7 +19157,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0479",
+      "id": "dict-0464",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19352,7 +19170,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0480",
+      "id": "dict-0465",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19365,7 +19183,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0481",
+      "id": "dict-0466",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19378,7 +19196,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0483",
+      "id": "dict-0468",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19391,7 +19209,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0485",
+      "id": "dict-0470",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19404,7 +19222,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0486",
+      "id": "dict-0471",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19417,7 +19235,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0487",
+      "id": "dict-0472",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19430,7 +19248,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0488",
+      "id": "dict-0473",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19443,7 +19261,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0489",
+      "id": "dict-0474",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19456,7 +19274,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0491",
+      "id": "dict-0476",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19469,7 +19287,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0492",
+      "id": "dict-0477",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19482,7 +19300,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0493",
+      "id": "dict-0478",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19495,7 +19313,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0495",
+      "id": "dict-0480",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19508,7 +19326,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0496",
+      "id": "dict-0481",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19521,7 +19339,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0498",
+      "id": "dict-0483",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19534,7 +19352,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0499",
+      "id": "dict-0484",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19547,7 +19365,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0500",
+      "id": "dict-0485",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -19560,7 +19378,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0501",
+      "id": "dict-0486",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -19573,7 +19391,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0502",
+      "id": "dict-0487",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -19586,7 +19404,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0504",
+      "id": "dict-0488",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19599,7 +19417,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0506",
+      "id": "dict-0490",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19612,7 +19430,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0507",
+      "id": "dict-0491",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19625,7 +19443,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0509",
+      "id": "dict-0493",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19638,7 +19456,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0510",
+      "id": "dict-0494",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19651,7 +19469,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0511",
+      "id": "dict-0495",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19664,7 +19482,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0512",
+      "id": "dict-0496",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19677,7 +19495,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0515",
+      "id": "dict-0499",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19690,7 +19508,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0516",
+      "id": "dict-0500",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19703,7 +19521,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0517",
+      "id": "dict-0501",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19716,7 +19534,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0519",
+      "id": "dict-0503",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19729,7 +19547,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0520",
+      "id": "dict-0504",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19742,7 +19560,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0521",
+      "id": "dict-0505",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19755,7 +19573,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0522",
+      "id": "dict-0506",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19768,7 +19586,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0523",
+      "id": "dict-0507",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19781,7 +19599,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0524",
+      "id": "dict-0508",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19794,7 +19612,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0525",
+      "id": "dict-0509",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19807,7 +19625,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0526",
+      "id": "dict-0510",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19820,7 +19638,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0527",
+      "id": "dict-0511",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19833,7 +19651,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0528",
+      "id": "dict-0512",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19846,7 +19664,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0529",
+      "id": "dict-0513",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19859,7 +19677,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0530",
+      "id": "dict-0514",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19872,7 +19690,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0531",
+      "id": "dict-0515",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19885,7 +19703,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0532",
+      "id": "dict-0516",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19898,7 +19716,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0533",
+      "id": "dict-0517",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19911,7 +19729,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0534",
+      "id": "dict-0518",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19924,7 +19742,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0535",
+      "id": "dict-0519",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19937,7 +19755,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0536",
+      "id": "dict-0520",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19950,7 +19768,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0537",
+      "id": "dict-0521",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -19963,7 +19781,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0539",
+      "id": "dict-0523",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19976,7 +19794,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0540",
+      "id": "dict-0524",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -19989,7 +19807,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0541",
+      "id": "dict-0525",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20002,7 +19820,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0545",
+      "id": "dict-0529",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20015,7 +19833,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0546",
+      "id": "dict-0530",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20028,7 +19846,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0547",
+      "id": "dict-0531",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20041,7 +19859,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0548",
+      "id": "dict-0532",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20054,7 +19872,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0549",
+      "id": "dict-0533",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20067,7 +19885,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0550",
+      "id": "dict-0534",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20080,7 +19898,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0551",
+      "id": "dict-0535",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20093,7 +19911,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0553",
+      "id": "dict-0537",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20106,7 +19924,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0554",
+      "id": "dict-0538",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20119,7 +19937,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0555",
+      "id": "dict-0539",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20132,7 +19950,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0556",
+      "id": "dict-0540",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20145,7 +19963,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0558",
+      "id": "dict-0542",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20158,7 +19976,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0559",
+      "id": "dict-0543",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20171,7 +19989,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0560",
+      "id": "dict-0544",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20184,7 +20002,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0561",
+      "id": "dict-0545",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20197,7 +20015,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0562",
+      "id": "dict-0546",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20210,7 +20028,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0563",
+      "id": "dict-0547",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20223,7 +20041,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0564",
+      "id": "dict-0548",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20236,7 +20054,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0566",
+      "id": "dict-0550",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20249,7 +20067,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0567",
+      "id": "dict-0551",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20262,7 +20080,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0568",
+      "id": "dict-0552",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20275,20 +20093,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0569",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Велосипед и мотоцикл",
-      "sourceBook": "dict-extra",
-      "et": "terapeut",
-      "forms": "terapeut",
-      "ru": "зарапавт",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Велосипед и мотоцикл"
-    },
-    {
-      "id": "dict-0571",
+      "id": "dict-0554",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20301,20 +20106,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0573",
-      "lesson": 0,
-      "lessonId": "dict-extra",
-      "lessonLabel": "Приветствия и другие выражения",
-      "sourceBook": "dict-extra",
-      "et": "tiib",
-      "forms": "tiib",
-      "ru": "ерылб",
-      "en": "",
-      "pos": "сущ.",
-      "topic": "Приветствия и другие выражения"
-    },
-    {
-      "id": "dict-0574",
+      "id": "dict-0556",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20327,7 +20119,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0577",
+      "id": "dict-0559",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20340,7 +20132,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0578",
+      "id": "dict-0560",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20353,7 +20145,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0579",
+      "id": "dict-0561",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20366,7 +20158,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0582",
+      "id": "dict-0564",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20379,7 +20171,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0586",
+      "id": "dict-0568",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20392,7 +20184,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0587",
+      "id": "dict-0569",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20405,7 +20197,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0589",
+      "id": "dict-0571",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20418,7 +20210,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0590",
+      "id": "dict-0572",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20431,7 +20223,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0595",
+      "id": "dict-0577",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20444,7 +20236,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0596",
+      "id": "dict-0578",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20457,7 +20249,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0597",
+      "id": "dict-0579",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20470,7 +20262,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0599",
+      "id": "dict-0581",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20483,7 +20275,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0601",
+      "id": "dict-0583",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20496,7 +20288,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0604",
+      "id": "dict-0586",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20509,7 +20301,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0606",
+      "id": "dict-0588",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20522,7 +20314,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0608",
+      "id": "dict-0590",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20535,7 +20327,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0609",
+      "id": "dict-0591",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20548,7 +20340,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0610",
+      "id": "dict-0592",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20561,7 +20353,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0615",
+      "id": "dict-0597",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20574,20 +20366,20 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0616",
+      "id": "dict-0598",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
       "sourceBook": "dict-extra",
       "et": "v-partitsiip",
       "forms": "v-partitsiip",
-      "ru": "г-партиции",
+      "ru": "причастие настоящего времени на -v",
       "en": "",
       "pos": "",
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0620",
+      "id": "dict-0602",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20600,7 +20392,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0621",
+      "id": "dict-0603",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20613,7 +20405,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0622",
+      "id": "dict-0604",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20626,7 +20418,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0624",
+      "id": "dict-0606",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20639,7 +20431,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0625",
+      "id": "dict-0607",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20652,7 +20444,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0626",
+      "id": "dict-0608",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20665,7 +20457,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0628",
+      "id": "dict-0610",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20678,7 +20470,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0629",
+      "id": "dict-0611",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20691,7 +20483,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0631",
+      "id": "dict-0613",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20704,7 +20496,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0632",
+      "id": "dict-0614",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20717,7 +20509,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0633",
+      "id": "dict-0615",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20730,7 +20522,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0635",
+      "id": "dict-0617",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20743,7 +20535,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0636",
+      "id": "dict-0618",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20756,7 +20548,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0637",
+      "id": "dict-0619",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20769,7 +20561,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0640",
+      "id": "dict-0622",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20782,7 +20574,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0642",
+      "id": "dict-0624",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20795,7 +20587,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0644",
+      "id": "dict-0626",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20808,7 +20600,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0645",
+      "id": "dict-0627",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20821,7 +20613,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0647",
+      "id": "dict-0629",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20834,7 +20626,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0650",
+      "id": "dict-0632",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20847,7 +20639,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0653",
+      "id": "dict-0635",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -20860,7 +20652,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0654",
+      "id": "dict-0636",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -20873,7 +20665,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0655",
+      "id": "dict-0637",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20886,20 +20678,20 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0656",
+      "id": "dict-0638",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
       "sourceBook": "dict-extra",
       "et": "viskama",
       "forms": "vis/kama, ata, -kab, -atud",
-      "ru": "бросать;кидать; метать",
+      "ru": "бросать; кидать; метать",
       "en": "",
       "pos": "гл.",
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0657",
+      "id": "dict-0639",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20912,7 +20704,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0658",
+      "id": "dict-0640",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20925,7 +20717,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0659",
+      "id": "dict-0641",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20938,7 +20730,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0660",
+      "id": "dict-0642",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20951,7 +20743,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0661",
+      "id": "dict-0643",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20964,7 +20756,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0663",
+      "id": "dict-0645",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -20977,7 +20769,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0664",
+      "id": "dict-0646",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -20990,7 +20782,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0665",
+      "id": "dict-0647",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -21003,7 +20795,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0672",
+      "id": "dict-0654",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -21016,7 +20808,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0674",
+      "id": "dict-0656",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -21029,7 +20821,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0675",
+      "id": "dict-0657",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -21042,7 +20834,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0679",
+      "id": "dict-0661",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -21055,7 +20847,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0680",
+      "id": "dict-0662",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -21068,7 +20860,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0687",
+      "id": "dict-0669",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -21081,7 +20873,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0688",
+      "id": "dict-0670",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -21094,7 +20886,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0689",
+      "id": "dict-0671",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Числительные",
@@ -21107,7 +20899,7 @@
       "topic": "Числительные"
     },
     {
-      "id": "dict-0690",
+      "id": "dict-0672",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -21120,7 +20912,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0692",
+      "id": "dict-0674",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -21133,7 +20925,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0693",
+      "id": "dict-0675",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -21146,7 +20938,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0694",
+      "id": "dict-0676",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Грамматический словарь",
@@ -21159,7 +20951,7 @@
       "topic": "Грамматический словарь"
     },
     {
-      "id": "dict-0695",
+      "id": "dict-0677",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -21172,7 +20964,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0696",
+      "id": "dict-0678",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",
@@ -21185,7 +20977,7 @@
       "topic": "Базовый частотный словарь"
     },
     {
-      "id": "dict-0697",
+      "id": "dict-0679",
       "lesson": 0,
       "lessonId": "dict-extra",
       "lessonLabel": "Базовый частотный словарь",

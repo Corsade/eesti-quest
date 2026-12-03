@@ -488,12 +488,12 @@
           "section": "Аудирование · Osa 2",
           "prompt": "Kui palju sõiduautosid mahub uuele laevale?",
           "options": [
-            "166 autot",
-            "46 autot",
-            "80 autot"
+            "160 autot",
+            "80 autot",
+            "400 autot"
           ],
-          "answer": "166 autot",
-          "explain": "«Sõiduautosid mahub laevale 166. Seega võtab uus laev peale kaks korda rohkem autosid kui vanad laevad.»"
+          "answer": "160 autot",
+          "explain": "«Sõiduautosid mahub laevale 160. Seega võtab uus laev peale kaks korda rohkem autosid kui vanad laevad.»"
         },
         {
           "id": "b1-q8",
