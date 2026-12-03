@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "id": "tj04-eestlased",
+  "sourceBook": "course-b1",
+  "lessonNumber": 4,
+  "title": "Ega nimi meest ei riku",
+  "subtitle": "Акт V · Глава IV: известные эстонцы (Tuntud eestlased), биографии, творчество и вопросы для интервью",
+  "location": "Эстонский национальный музей (ERM), Тарту",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tartu_campus.png",
+    "cover": "/assets/ui/covers/tj04.png",
+    "characters": {
+      "lepp": {
+        "name": "Dr. Lepp",
+        "role": "Arst / Õppejõud · Врач и лектор",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/dr_lepp_neutral.png",
+          "happy": "/assets/sprites/dr_lepp_neutral.png"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Tuntud eestlased · Выдающиеся люди Эстонии",
+      "setting": "В музее в Тарту знакомимся с именами, которые знает каждый житель Эстонии: Арво Пярт, Лидия Койдула, Герд Кантер.",
+      "background": "/assets/bg/tartu_campus.png",
+      "lines": [
+        {
+          "id": "tj04-d1-01",
+          "speaker": "lepp",
+          "emotion": "happy",
+          "et": "Kes on maailmas kõige tuntum elav Eesti helilooja? See on muidugi Arvo Pärt!",
+          "ru": "Кто самый известный в мире ныне живущий эстонский композитор? Это, конечно, Арво Пярт!",
+          "start": 0.0,
+          "end": 5.96,
+          "grammarNote": "tuntud = известный; helilooja = композитор (heli звук + looja создатель).",
+          "glossary": {
+            "tuntum": "более известный",
+            "helilooja": "композитор"
+          },
+          "track": "/audio/tts/tj04/tj04-d1-01.mp3"
+        },
+        {
+          "id": "tj04-d1-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kirjanduses teavad kõik luuletajat Lydia Koidulat ja kirjanikku Anton Hansen Tammsaaret, kes kirjutas romaani \"Tõde ja õigus\".",
+          "ru": "В литературе все знают поэтессу Лидию Койдулу и писателя Антона Хансена Таммсааре, написавшего роман «Правда и справедливость».",
+          "start": 0.0,
+          "end": 8.59,
+          "grammarNote": "luuletaja = поэт; kirjanik = писатель.",
+          "glossary": {
+            "luuletajat": "поэтессу",
+            "kirjanikku": "писателя"
+          },
+          "track": "/audio/tts/tj04/tj04-d1-02.mp3"
+        },
+        {
+          "id": "tj04-d1-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Aga spordis? Olümpiavõitjad Gerd Kanter kettaheites ja Kristina Šmigun suusatamises!",
+          "ru": "А в спорте? Олимпийские чемпионы Герд Кантер в метании диска и Кристина Шмигун в лыжных гонках!",
+          "start": 0.0,
+          "end": 6.4,
+          "grammarNote": "olümpiavõitja = олимпийский чемпион.",
+          "glossary": {
+            "olümpiavõitjad": "олимпийские чемпионы"
+          },
+          "track": "/audio/tts/tj04/tj04-d1-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tj04-bio-verbs",
+      "title": "Глаголы биографии и творчества (B1)",
+      "summary": "sündima (родиться), õppima (учиться), looma (создавать), saavutama (достигать), esinema (выступать), pälvima (удостаиваться награды).",
+      "examples": [
+        {
+          "et": "Arvo Pärt sündis Paides ja tema muusikat esitatakse kogu maailmas.",
+          "ru": "Арво Пярт родился в Пайде, и его музыку исполняют по всему миру."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tj04-ex1",
+      "kind": "choice",
+      "prompt": "Кто такой «helilooja»?",
+      "options": [
+        "композитор",
+        "писатель",
+        "художник",
+        "учёный"
+      ],
+      "answer": "композитор",
+      "hint": "heli (звук) + looja (творец).",
+      "explanation": "Arvo Pärt on Eesti helilooja."
+    },
+    {
+      "id": "tj04-ex2",
+      "kind": "choice",
+      "prompt": "Кто написал главный эстонский роман «Tõde ja õigus» («Правда и справедливость»)?",
+      "options": [
+        "Anton Hansen Tammsaare",
+        "Arvo Pärt",
+        "Gerd Kanter",
+        "Jaan Kaplinski"
+      ],
+      "answer": "Anton Hansen Tammsaare",
+      "hint": "Классик эстонской прозы.",
+      "explanation": "A. H. Tammsaare — автор пятитомника «Tõde ja õigus»."
+    },
+    {
+      "id": "tj04-ex3",
+      "kind": "fill_gap",
+      "prompt": "Вставь слово «известный»: «Tuntud eestlased — ___ nad on?»",
+      "etTemplate": "Tuntud eestlased — ___ nad on?",
+      "answer": "kes",
+      "accepted": [
+        "kes"
+      ],
+      "hint": "Кто они?",
+      "explanation": "Заголовок раздела IV."
+    },
+    {
+      "id": "tj04-ex4",
+      "kind": "choice",
+      "prompt": "Что означает пословица «Ega nimi meest ei riku»?",
+      "options": [
+        "Не имя красит человека (букв. имя человека не портит).",
+        "По одёжке встречают.",
+        "Работа не волк.",
+        "Зима не останется в небе."
+      ],
+      "answer": "Не имя красит человека (букв. имя человека не портит).",
+      "hint": "rikkuma = портить.",
+      "explanation": "Заголовок раздела IV."
+    },
+    {
+      "id": "tj04-ex5",
+      "kind": "speak",
+      "prompt": "Скажи: «Арво Пярт — самый известный эстонский композитор»:",
+      "answer": "Arvo Pärt on kõige tuntum Eesti helilooja.",
+      "hint": "kõige tuntum.",
+      "explanation": "Факт из культуры Эстонии."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Хранитель Культуры",
+    "title": "Викторина «Tuntud eestlased»",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Проверь знания об эстонской культуре и лексике биографий!",
+    "victory": "Раздел IV Eesti-Quest пройден!",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "tj04-b1",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «поэт / поэтесса»?",
+        "options": [
+          "luuletaja",
+          "helilooja",
+          "näitleja",
+          "teadlane"
+        ],
+        "answer": "luuletaja",
+        "explanation": "luule (поэзия) -> luuletaja."
+      },
+      {
+        "id": "tj04-b2",
+        "kind": "choice",
+        "prompt": "В каком виде спорта прославился Герд Кантер?",
+        "options": [
+          "kettaheide (метание диска)",
+          "suusatamine (лыжи)",
+          "jalgpall (футбол)",
+          "tennis (теннис)"
+        ],
+        "answer": "kettaheide (метание диска)",
+        "explanation": "Олимпийский чемпион 2008 года."
+      },
+      {
+        "id": "tj04-b3",
+        "kind": "fill_gap",
+        "prompt": "Вставь глагол «родился» (sündima в прош. вр.): «Lydia Koidula ___ Vändras.»",
+        "etTemplate": "Lydia Koidula ___ Vändras.",
+        "answer": "sündis",
+        "accepted": [
+          "sündis"
+        ],
+        "explanation": "sündima -> sündis."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vtj4-01",
+      "lesson": 4,
+      "et": "helilooja",
+      "forms": "helilooja · helilooja · heliloojat",
+      "ru": "композитор",
+      "en": "composer",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj4-02",
+      "lesson": 4,
+      "et": "luuletaja",
+      "forms": "luuletaja · luuletaja · luuletajat",
+      "ru": "поэт",
+      "en": "poet",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj4-03",
+      "lesson": 4,
+      "et": "kirjanik",
+      "forms": "kirjanik · kirjaniku · kirjanikku",
+      "ru": "писатель",
+      "en": "writer",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj4-04",
+      "lesson": 4,
+      "et": "teadlane",
+      "forms": "teadlane · teadlase · teadlast",
+      "ru": "учёный",
+      "en": "scientist",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj4-05",
+      "lesson": 4,
+      "et": "kunstnik",
+      "forms": "kunstnik · kunstniku · kunstnikku",
+      "ru": "художник",
+      "en": "artist",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj4-06",
+      "lesson": 4,
+      "et": "näitleja",
+      "forms": "näitleja · näitleja · näitlejat",
+      "ru": "актёр",
+      "en": "actor",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj4-07",
+      "lesson": 4,
+      "et": "olümpiavõitja",
+      "forms": "olümpiavõitja · olümpiavõitja · olümpiavõitjat",
+      "ru": "олимпийский чемпион",
+      "en": "Olympic champion",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj4-08",
+      "lesson": 4,
+      "et": "romaan",
+      "forms": "romaan · romaani · romaani",
+      "ru": "роман",
+      "en": "novel",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj4-09",
+      "lesson": 4,
+      "et": "tõde",
+      "forms": "tõde · tõe · tõde",
+      "ru": "правда, истина",
+      "en": "truth",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj4-10",
+      "lesson": 4,
+      "et": "õigus",
+      "forms": "õigus · õiguse · õigust",
+      "ru": "право, справедливость",
+      "en": "right, justice",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj4-11",
+      "lesson": 4,
+      "et": "tuntud",
+      "forms": "tuntud",
+      "ru": "известный",
+      "en": "well-known",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj4-12",
+      "lesson": 4,
+      "et": "looma",
+      "forms": "looma · luua · loob",
+      "ru": "создавать, творить",
+      "en": "to create",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj4-13",
+      "lesson": 4,
+      "et": "saavutama",
+      "forms": "saavutama · saavutada · saavutab",
+      "ru": "достигать",
+      "en": "to achieve",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj4-14",
+      "lesson": 4,
+      "et": "rikkuma",
+      "forms": "rikkuma · rikkuda · rikub",
+      "ru": "портить, нарушать",
+      "en": "to spoil, violate",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj4-15",
+      "lesson": 4,
+      "et": "esinema",
+      "forms": "esinema · esineda · esineb",
+      "ru": "выступать",
+      "en": "to perform",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj4-16",
+      "lesson": 4,
+      "et": "pälvima",
+      "forms": "pälvima · pälvida · pälvib",
+      "ru": "удостаиваться, заслуживать",
+      "en": "to earn, receive",
+      "pos": "verb"
+    }
+  ]
+}

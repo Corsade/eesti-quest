@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "id": "tj09-maletate",
+  "sourceBook": "course-b1",
+  "lessonNumber": 9,
+  "title": "Kas te mäletate, et...?",
+  "subtitle": "Акт V · Мост A2 -> B1: повторение падежей, сложных предложений с et/sest/kui и повседневного общения",
+  "location": "Кафе на Ратушной площади Тарту",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tartu_campus.png",
+    "cover": "/assets/ui/covers/tj09.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Kas te mäletate, et...? · Повторение A2 перед B1",
+      "setting": "В тартуском кафе проверяем, насколько прочно закрепилась база базового курса A1 перед сложными темами B1.",
+      "background": "/assets/bg/tartu_campus.png",
+      "lines": [
+        {
+          "id": "tj09-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kas te mäletate, et eesti keeles on 14 käänet ja enne sõna \"et\" käib alati koma?",
+          "ru": "Вы помните, что в эстонском языке 14 падежей, а перед словом «et» всегда ставится запятая?",
+          "start": 0.0,
+          "end": 5.93,
+          "grammarNote": "kääne (падеж) -> 14 käänet; koma = запятая.",
+          "glossary": {
+            "mäletate": "помните",
+            "käänet": "падежей",
+            "koma": "запятая"
+          },
+          "track": "/audio/tts/tj09/tj09-d1-01.mp3"
+        },
+        {
+          "id": "tj09-d1-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Muidugi mäletan! Ma õpin eesti keelt, sest tahan Tartus ja Tallinnas vabalt suhelda.",
+          "ru": "Конечно, помню! Я учу эстонский язык, потому что хочу свободно общаться в Тарту и Таллине.",
+          "start": 0.0,
+          "end": 6.11,
+          "grammarNote": "sest = потому что; suhelda = общаться.",
+          "glossary": {
+            "sest": "потому что",
+            "vabalt": "свободно",
+            "suhelda": "общаться"
+          },
+          "track": "/audio/tts/tj09/tj09-d1-02.mp3"
+        },
+        {
+          "id": "tj09-d1-03",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Kui sa harjutad iga päev, siis märkad varsti, et saad kõigest aru!",
+          "ru": "Если ты тренируешься каждый день, то скоро заметишь, что всё понимаешь!",
+          "start": 0.0,
+          "end": 4.73,
+          "grammarNote": "kui..., siis... = если..., то...",
+          "glossary": {
+            "märkad": "заметишь",
+            "kõigest aru saama": "всё понимать"
+          },
+          "track": "/audio/tts/tj09/tj09-d1-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tj09-clauses",
+      "title": "Придаточные предложения: et, sest, kui, kuna, kuigi",
+      "summary": "Перед союзами et (что), sest / kuna (потому что), kui (если/когда), kuigi (хотя) в эстонском всегда ставится запятая.",
+      "examples": [
+        {
+          "et": "Ma tean, et eesti keel on ilus, kuigi grammatika vajab harjutamist.",
+          "ru": "Я знаю, что эстонский красив, хотя грамматика требует практики."
+        }
+      ]
+    },
+    {
+      "id": "g-tj09-14cases-map",
+      "title": "Карта 14 падежей (A2 -> B1 шпаргалка)",
+      "summary": "Три основы: nimetav / omastav / osastav. Внутренние: -sse / -s / -st. Внешние: -le / -l / -lt. Состояние/срок: -ks / -na. Предел/способ/отсутствие: -ni / -ta / -ga.",
+      "examples": [
+        {
+          "et": "kodu · kodu · kodu -> kodusse / kodus / kodust -> koduta / koduga.",
+          "ru": "дом -> в дом / дома / из дома -> без дома / с домом."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tj09-ex1",
+      "kind": "choice",
+      "prompt": "Какой союз означает «потому что»?",
+      "options": [
+        "sest",
+        "kuigi",
+        "ega",
+        "või"
+      ],
+      "answer": "sest",
+      "hint": "Ma õpin, ___ tahan suhelda.",
+      "explanation": "sest / kuna = потому что."
+    },
+    {
+      "id": "tj09-ex2",
+      "kind": "fill_gap",
+      "prompt": "Вставь союз «хотя»: «Ma läksin välja, ___ väljas sadas vihma.»",
+      "etTemplate": "Ma läksin välja, ___ väljas sadas vihma.",
+      "answer": "kuigi",
+      "accepted": [
+        "kuigi"
+      ],
+      "hint": "Уступительный союз.",
+      "explanation": "kuigi = хотя."
+    },
+    {
+      "id": "tj09-ex3",
+      "kind": "choice",
+      "prompt": "Сколько падежей в эстонском языке?",
+      "options": [
+        "14",
+        "6",
+        "10",
+        "18"
+      ],
+      "answer": "14",
+      "hint": "Знаменитое число эстонской грамматики.",
+      "explanation": "14 падежей (käänet)."
+    },
+    {
+      "id": "tj09-ex4",
+      "kind": "choice",
+      "prompt": "Что означает глагол «suhtlema»?",
+      "options": [
+        "общаться",
+        "забывать",
+        "обещать",
+        "переезжать"
+      ],
+      "answer": "общаться",
+      "hint": "vabalt suhelda.",
+      "explanation": "suhtlema · suhelda · suhtleb."
+    },
+    {
+      "id": "tj09-ex5",
+      "kind": "speak",
+      "prompt": "Скажи: «Я учу эстонский, потому что хочу свободно общаться»:",
+      "answer": "Ma õpin eesti keelt, sest tahan vabalt suhelda.",
+      "hint": "sest + tahan suhelda.",
+      "explanation": "Сложное предложение B1."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Хранитель 14 Падежей",
+    "title": "Мост A2 -> B1 (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Проверь союзы и падежи — без них в B1 не пройти!",
+    "victory": "Мост A2 -> B1 пройден!",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "tj09-b1",
+        "kind": "choice",
+        "prompt": "Какое окончание у падежа «без чего-то» (ilmaütlev)?",
+        "options": [
+          "-ta",
+          "-ga",
+          "-ni",
+          "-na"
+        ],
+        "answer": "-ta",
+        "explanation": "suhkruta, vihmavarjuta."
+      },
+      {
+        "id": "tj09-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь глагол «помнить» (1 л. ед.ч.): «Muidugi ma ___!»",
+        "etTemplate": "Muidugi ma ___!",
+        "answer": "mäletan",
+        "accepted": [
+          "mäletan"
+        ],
+        "explanation": "mäletama -> mäletan."
+      },
+      {
+        "id": "tj09-b3",
+        "kind": "choice",
+        "prompt": "Что означает «koma» в пунктуации?",
+        "options": [
+          "запятая",
+          "точка",
+          "вопросительный знак",
+          "кавычки"
+        ],
+        "answer": "запятая",
+        "explanation": "Enne \"et\" käib koma."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vtj9-01",
+      "lesson": 9,
+      "et": "kääne",
+      "forms": "kääne · käände · käänet",
+      "ru": "падеж",
+      "en": "grammatical case",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj9-02",
+      "lesson": 9,
+      "et": "koma",
+      "forms": "koma · koma · koma",
+      "ru": "запятая",
+      "en": "comma",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj9-03",
+      "lesson": 9,
+      "et": "lause",
+      "forms": "lause · lause · lauset",
+      "ru": "предложение",
+      "en": "sentence",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj9-04",
+      "lesson": 9,
+      "et": "reegel",
+      "forms": "reegel · reegli · reeglit",
+      "ru": "правило",
+      "en": "rule",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj9-05",
+      "lesson": 9,
+      "et": "erand",
+      "forms": "erand · erandi · erandit",
+      "ru": "исключение",
+      "en": "exception",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj9-06",
+      "lesson": 9,
+      "et": "harjutus",
+      "forms": "harjutus · harjutuse · harjutust",
+      "ru": "упражнение",
+      "en": "exercise",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj9-07",
+      "lesson": 9,
+      "et": "tase",
+      "forms": "tase · taseme · taset",
+      "ru": "уровень",
+      "en": "level",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj9-08",
+      "lesson": 9,
+      "et": "mäletama",
+      "forms": "mäletama · mäletada · mäletab",
+      "ru": "помнить",
+      "en": "to remember",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj9-09",
+      "lesson": 9,
+      "et": "suhtlema",
+      "forms": "suhtlema · suhelda · suhtleb",
+      "ru": "общаться",
+      "en": "to communicate",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj9-10",
+      "lesson": 9,
+      "et": "märkama",
+      "forms": "märkama · märgata · märkab",
+      "ru": "замечать",
+      "en": "to notice",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj9-11",
+      "lesson": 9,
+      "et": "harjutama",
+      "forms": "harjutama · harjutada · harjutab",
+      "ru": "тренироваться, упражняться",
+      "en": "to practice",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj9-12",
+      "lesson": 9,
+      "et": "vabalt",
+      "forms": "vabalt",
+      "ru": "свободно",
+      "en": "fluently, freely",
+      "pos": "adv"
+    },
+    {
+      "id": "vtj9-13",
+      "lesson": 9,
+      "et": "varsti",
+      "forms": "varsti",
+      "ru": "скоро",
+      "en": "soon",
+      "pos": "adv"
+    },
+    {
+      "id": "vtj9-14",
+      "lesson": 9,
+      "et": "kuigi",
+      "forms": "kuigi",
+      "ru": "хотя",
+      "en": "although",
+      "pos": "conj"
+    },
+    {
+      "id": "vtj9-15",
+      "lesson": 9,
+      "et": "kuna",
+      "forms": "kuna",
+      "ru": "так как, поскольку",
+      "en": "since, because",
+      "pos": "conj"
+    }
+  ]
+}

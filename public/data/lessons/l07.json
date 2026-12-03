@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "id": "l07-pere",
+  "sourceBook": "course-a1",
+  "lessonNumber": 7,
+  "title": "Kas teil on suur pere?",
+  "subtitle": "Семья и родственники, возраст (-aastane), minema vs käima, послелоги (ees, taga, all, peal)",
+  "location": "Уютный эстонский дом у моря в Хаапсалу",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/estonian_home_living.png",
+    "cover": "/assets/ui/covers/l07.png",
+    "characters": {
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l07.mp3",
+    "duration": 161.52
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Jutt 1 · Семья Эйно Хейна в Хаапсалу",
+      "setting": "Эйно приглашает нас в гости в свой дом с яблоневым садом у моря.",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "l07-d1-01",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Tere! Minu nimi on Eino Hein. Ma olen neljakümne kuue aastane. Ma elan ja töötan Haapsalus.",
+          "ru": "Привет! Меня зовут Эйно Хейн. Мне 46 лет. Я живу и работаю в Хаапсалу.",
+          "start": 37.65,
+          "end": 42.09,
+          "grammarNote": "Возраст образуется через omastav числительного + aastane (или: 46 aastat vana).",
+          "glossary": {
+            "aastane": "...-летний",
+            "Haapsalus": "в Хаапсалу"
+          }
+        },
+        {
+          "id": "l07-d1-02",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Ma olen abielus. Minu naise nimi on Tiina. Ta on kolmekümne seitsme aastane.",
+          "ru": "Я женат. Мою жену зовут Тийна. Ей 37 лет.",
+          "start": 47.65,
+          "end": 50.13,
+          "grammarNote": "abielus olema = быть женатым/замужем; vallaline = холост/не замужем.",
+          "glossary": {
+            "abielus": "в браке",
+            "naise": "жены"
+          }
+        },
+        {
+          "id": "l07-d1-03",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Meil on kaks last: tütar Anu ja poeg Andres. Anu käib lasteaias, aga Andres käib juba koolis.",
+          "ru": "У нас двое детей: дочь Ану и сын Андрес. Ану ходит в детсад, а Андрес уже ходит в школу.",
+          "start": 65.29,
+          "end": 71.41,
+          "grammarNote": "käima = регулярно посещать (требует Kus? lasteaias, koolis, tööl).",
+          "glossary": {
+            "last": "детей (osastav)",
+            "tütar": "дочь",
+            "poeg": "сын",
+            "lasteaias": "в детсаду"
+          }
+        },
+        {
+          "id": "l07-d1-04",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Meie pere elab suures majas mere ääres. Maja taga on väike aed.",
+          "ru": "Наша семья живёт в большом доме у моря. За домом есть небольшой сад.",
+          "start": 71.41,
+          "end": 75.17,
+          "grammarNote": "Послелоги стоят ПОСЛЕ существительного в omastav: mere ääres, maja taga, maja ees.",
+          "glossary": {
+            "pere": "семья",
+            "maja taga": "за домом",
+            "aed": "сад"
+          }
+        },
+        {
+          "id": "l07-d1-05",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Aias kasvavad õunapuud, pirnipuud ja kirsipuud. Maja ees on lilled.",
+          "ru": "В саду растут яблони, груши и вишни. Перед домом растут цветы.",
+          "start": 78.01,
+          "end": 83.49,
+          "grammarNote": "Сложные слова: õuna + puu = õunapuu, pirni + puu = pirnipuu.",
+          "glossary": {
+            "kasvavad": "растут",
+            "õunapuud": "яблони",
+            "maja ees": "перед домом"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoog 2 · Семейные загадки и знакомство",
+      "setting": "Кати смеётся над загадкой о братьях и шутливым знакомством Яака и Хелен.",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "l07-d2-01",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Peeter, mitu venda sul on?",
+          "ru": "Пеэтер, сколько у тебя братьев?",
+          "start": 96.31,
+          "end": 103.07,
+          "grammarNote": null,
+          "glossary": {
+            "venda": "брата"
+          }
+        },
+        {
+          "id": "l07-d2-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Mul on ainult üks vend.",
+          "ru": "У меня только один брат.",
+          "start": 110.07,
+          "end": 114.55,
+          "grammarNote": null,
+          "glossary": {
+            "ainult": "только"
+          }
+        },
+        {
+          "id": "l07-d2-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Imelik küll, sinu õde ütleb, et tal on kaks venda!",
+          "ru": "Странно, твоя сестра говорит, что у неё два брата!",
+          "start": 23.49,
+          "end": 29.05,
+          "grammarNote": "Загадка: в семье два мальчика (Пеэтер и его брат) и одна девочка!",
+          "glossary": {
+            "imelik": "странный",
+            "ütleb": "говорит"
+          }
+        },
+        {
+          "id": "l07-d2-04",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kas te olete abielus?",
+          "ru": "Вы женаты / замужем?",
+          "start": 114.55,
+          "end": 117.79,
+          "grammarNote": null,
+          "glossary": {
+            "abielus": "в браке"
+          }
+        },
+        {
+          "id": "l07-d2-05",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Ei, ma olen veel vallaline.",
+          "ru": "Нет, я ещё не замужем.",
+          "start": 130.59,
+          "end": 133.67,
+          "grammarNote": "vallaline = холостой / незамужняя.",
+          "glossary": {
+            "veel": "ещё",
+            "vallaline": "холост/незамужем"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-minema-kaima",
+      "title": "Minema (идти куда?) vs Käima (ходить регулярно где?)",
+      "summary": "minema обозначает движение к цели (+ Kuhu?: kooli, lasteaeda, tööle). käima обозначает регулярное посещение (+ Kus?: koolis, lasteaias, tööl).",
+      "examples": [
+        {
+          "et": "Hommikul läheb Anu lasteaeda. Ta käib juba lasteaias.",
+          "ru": "Утром Ану идёт в детсад. Она уже ходит в детсад."
+        },
+        {
+          "et": "Ma lähen tööle jalgsi. Ma käin iga päev tööl.",
+          "ru": "Я иду на работу пешком. Я каждый день хожу на работу."
+        }
+      ]
+    },
+    {
+      "id": "g-postpositions",
+      "title": "Послелоги места: ees, taga, all, peal, ääres",
+      "summary": "Ставятся ПОСЛЕ существительного в omastav: maja ees (перед домом), maja taga (за домом), puu all (под деревом), laua peal (на столе), mere ääres (у моря).",
+      "examples": [
+        {
+          "et": "Puu all on laud. Laua peal magab suur koer.",
+          "ru": "Под деревом стоит стол. На столе спит большая собака."
+        }
+      ]
+    },
+    {
+      "id": "g-age",
+      "title": "Как сказать возраст",
+      "summary": "Два равнозначных способа: «Andres on kümneaastane» (omastav + aastane) или «Andres on kümme aastat vana».",
+      "examples": [
+        {
+          "et": "Anu on viieaastane = Anu on viis aastat vana.",
+          "ru": "Ану пять лет."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l07-ex1",
+      "kind": "choice",
+      "prompt": "Выбери верный падеж после käima: «Andres käib juba ___.»",
+      "options": [
+        "koolis",
+        "kooli",
+        "koolist",
+        "koolile"
+      ],
+      "answer": "koolis",
+      "hint": "käima требует вопроса Kus? (где?).",
+      "explanation": "Andres käib juba koolis."
+    },
+    {
+      "id": "l07-ex2",
+      "kind": "choice",
+      "prompt": "Как сказать «за домом»?",
+      "options": [
+        "maja taga",
+        "maja ees",
+        "maja all",
+        "maja peal"
+      ],
+      "answer": "maja taga",
+      "hint": "ees = перед, taga = за.",
+      "explanation": "Maja taga on väike aed."
+    },
+    {
+      "id": "l07-ex3",
+      "kind": "fill_gap",
+      "prompt": "Как сказать «пятилетний» (viis -> viie + aastane)? «Anu on ___.»",
+      "etTemplate": "Anu on ___.",
+      "answer": "viieaastane",
+      "accepted": [
+        "viieaastane"
+      ],
+      "hint": "omastav от viis = viie.",
+      "explanation": "Таблица: viieaastane."
+    },
+    {
+      "id": "l07-ex4",
+      "kind": "compound",
+      "prompt": "Собери сложное слово «двоюродная сестра (дочь дяди)»: onu + tütar =",
+      "etTemplate": "onu + tütar = ___",
+      "answer": "onutütar",
+      "accepted": [
+        "onutütar"
+      ],
+      "hint": "Просто соедини omastav + tütar.",
+      "explanation": "Harjutus 7: onutütar."
+    },
+    {
+      "id": "l07-ex5",
+      "kind": "choice",
+      "prompt": "Кто такой «abikaasa»?",
+      "options": [
+        "супруг или супруга",
+        "тёща",
+        "внук",
+        "дядя"
+      ],
+      "answer": "супруг или супруга",
+      "hint": "В эстонском слово общее для мужа и жены.",
+      "explanation": "abikaasa = husband or wife."
+    },
+    {
+      "id": "l07-ex6",
+      "kind": "fill_gap",
+      "prompt": "Закончи ответ: «Kas teil lapsi on? — Jaa, mul on kaks ___.»",
+      "etTemplate": "Jaa, mul on kaks ___.",
+      "answer": "last",
+      "accepted": [
+        "last"
+      ],
+      "hint": "laps · lapse · last.",
+      "explanation": "mul on kaks last."
+    },
+    {
+      "id": "l07-ex7",
+      "kind": "speak",
+      "prompt": "Расскажи о семье: «Наша семья живёт в большом доме у моря»:",
+      "answer": "Meie pere elab suures majas mere ääres.",
+      "hint": "Протяни ää в ääres.",
+      "explanation": "Фраза из рассказа Эйно."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Хранитель Родословной",
+    "title": "Экзамен по семье и послелогам",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Разберись в семейном древе Минни и Михкеля и не перепутай minema с käima!",
+    "victory": "Семейный совет одобрил твои знания! Урок 7 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l07-b1",
+        "kind": "choice",
+        "prompt": "«Утром Ану идёт в детский сад» — выбери верный вариант:",
+        "options": [
+          "Hommikul läheb Anu lasteaeda.",
+          "Hommikul läheb Anu lasteaias.",
+          "Hommikul käib Anu lasteaeda.",
+          "Hommikul läheb Anu lasteaiast."
+        ],
+        "answer": "Hommikul läheb Anu lasteaeda.",
+        "explanation": "minema + Kuhu? (lasteaeda)."
+      },
+      {
+        "id": "l07-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь слово «под» (puu ___): «Puu ___ on laud.»",
+        "etTemplate": "Puu ___ on laud.",
+        "answer": "all",
+        "accepted": [
+          "all"
+        ],
+        "explanation": "Puu all on laud."
+      },
+      {
+        "id": "l07-b3",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «внук / внучка»?",
+        "options": [
+          "lapselaps",
+          "onupoeg",
+          "väimees",
+          "õepoeg"
+        ],
+        "answer": "lapselaps",
+        "explanation": "lapselaps = дитя дитяти."
+      },
+      {
+        "id": "l07-b4",
+        "kind": "choice",
+        "prompt": "Что означает «Ei, ma olen veel vallaline»?",
+        "options": [
+          "Нет, я ещё холост / не замужем.",
+          "Нет, я уже в браке.",
+          "Нет, у меня нет детей.",
+          "Нет, я живу один."
+        ],
+        "answer": "Нет, я ещё холост / не замужем.",
+        "explanation": "Диалог Яака и Хелен."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v07-01",
+      "lesson": 7,
+      "et": "pere",
+      "forms": "pere · pere · peret",
+      "ru": "семья",
+      "en": "family",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-02",
+      "lesson": 7,
+      "et": "abikaasa",
+      "forms": "abikaasa · abikaasa · abikaasat",
+      "ru": "супруг, супруга",
+      "en": "spouse",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-03",
+      "lesson": 7,
+      "et": "naine",
+      "forms": "naine · naise · naist",
+      "ru": "жена, женщина",
+      "en": "wife, woman",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-04",
+      "lesson": 7,
+      "et": "mees",
+      "forms": "mees · mehe · meest",
+      "ru": "муж, мужчина",
+      "en": "husband, man",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-05",
+      "lesson": 7,
+      "et": "laps",
+      "forms": "laps · lapse · last",
+      "ru": "ребёнок",
+      "en": "child",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-06",
+      "lesson": 7,
+      "et": "tütar",
+      "forms": "tütar · tütre · tütart",
+      "ru": "дочь",
+      "en": "daughter",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-07",
+      "lesson": 7,
+      "et": "poeg",
+      "forms": "poeg · poja · poega",
+      "ru": "сын",
+      "en": "son",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-08",
+      "lesson": 7,
+      "et": "vanaisa",
+      "forms": "vanaisa · vanaisa · vanaisa",
+      "ru": "дедушка",
+      "en": "grandfather",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-09",
+      "lesson": 7,
+      "et": "tädi",
+      "forms": "tädi · tädi · tädi",
+      "ru": "тётя",
+      "en": "aunt",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-10",
+      "lesson": 7,
+      "et": "onu",
+      "forms": "onu · onu · onu",
+      "ru": "дядя",
+      "en": "uncle",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-11",
+      "lesson": 7,
+      "et": "lapselaps",
+      "forms": "lapselaps · lapselapse · lapselast",
+      "ru": "внук, внучка",
+      "en": "grandchild",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-12",
+      "lesson": 7,
+      "et": "sugulane",
+      "forms": "sugulane · sugulase · sugulast",
+      "ru": "родственник",
+      "en": "relative",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-13",
+      "lesson": 7,
+      "et": "abielus",
+      "forms": "abielus",
+      "ru": "женатый, замужем",
+      "en": "married",
+      "pos": "adv"
+    },
+    {
+      "id": "v07-14",
+      "lesson": 7,
+      "et": "vallaline",
+      "forms": "vallaline · vallalise · vallalist",
+      "ru": "холостой, незамужняя",
+      "en": "single",
+      "pos": "adj"
+    },
+    {
+      "id": "v07-15",
+      "lesson": 7,
+      "et": "lasteaed",
+      "forms": "lasteaed · lasteaia · lasteaeda",
+      "ru": "детский сад",
+      "en": "kindergarten",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-16",
+      "lesson": 7,
+      "et": "aed",
+      "forms": "aed · aia · aeda",
+      "ru": "сад",
+      "en": "garden",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-17",
+      "lesson": 7,
+      "et": "puu",
+      "forms": "puu · puu · puud",
+      "ru": "дерево",
+      "en": "tree",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-18",
+      "lesson": 7,
+      "et": "õunapuu",
+      "forms": "õunapuu · õunapuu · õunapuud",
+      "ru": "яблоня",
+      "en": "apple tree",
+      "pos": "noun"
+    },
+    {
+      "id": "v07-19",
+      "lesson": 7,
+      "et": "käima",
+      "forms": "käima · käia · käib",
+      "ru": "ходить (регулярно)",
+      "en": "to attend, go",
+      "pos": "verb"
+    },
+    {
+      "id": "v07-20",
+      "lesson": 7,
+      "et": "kasvama",
+      "forms": "kasvama · kasvada · kasvab",
+      "ru": "расти",
+      "en": "to grow",
+      "pos": "verb"
+    },
+    {
+      "id": "v07-21",
+      "lesson": 7,
+      "et": "magama",
+      "forms": "magama · magada · magab",
+      "ru": "спать",
+      "en": "to sleep",
+      "pos": "verb"
+    },
+    {
+      "id": "v07-22",
+      "lesson": 7,
+      "et": "ees",
+      "forms": "ees",
+      "ru": "перед",
+      "en": "in front of",
+      "pos": "postp"
+    },
+    {
+      "id": "v07-23",
+      "lesson": 7,
+      "et": "taga",
+      "forms": "taga",
+      "ru": "за, позади",
+      "en": "behind",
+      "pos": "postp"
+    },
+    {
+      "id": "v07-24",
+      "lesson": 7,
+      "et": "all",
+      "forms": "all",
+      "ru": "под",
+      "en": "under",
+      "pos": "postp"
+    },
+    {
+      "id": "v07-25",
+      "lesson": 7,
+      "et": "peal",
+      "forms": "peal",
+      "ru": "на (поверхности)",
+      "en": "on top of",
+      "pos": "postp"
+    },
+    {
+      "id": "v07-26",
+      "lesson": 7,
+      "et": "ääres",
+      "forms": "ääres",
+      "ru": "у, на берегу",
+      "en": "by, beside",
+      "pos": "postp"
+    }
+  ]
+}

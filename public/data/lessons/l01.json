@@ -1,0 +1,827 @@
+{
+  "schemaVersion": 1,
+  "id": "l01-tere",
+  "sourceBook": "course-a1",
+  "lessonNumber": 1,
+  "title": "Tere!",
+  "subtitle": "Приветствия, знакомство, глаголы olema и elama, карта Эстонии",
+  "location": "Ратушная площадь, Старый Таллин",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_oldtown_day.png",
+    "cover": "/assets/ui/covers/l01.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l01.mp3",
+    "duration": 192.99
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Утренняя встреча",
+      "setting": "Солнечное утро на Ратушной площади. Кати машет тебе у входа в Старый город.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l01-d1-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Tere hommikust!",
+          "ru": "Доброе утро!",
+          "start": 83.22,
+          "end": 88.95,
+          "grammarNote": "Утреннее приветствие (до ~11:00). Днём говорят Tere päevast!, вечером — Tere õhtust!.",
+          "glossary": {
+            "Tere hommikust": "доброе утро"
+          }
+        },
+        {
+          "id": "l01-d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere!",
+          "ru": "Привет! / Здравствуйте!",
+          "start": 0.0,
+          "end": 1.52,
+          "grammarNote": "Tere! и Tervist! подходят в любое время суток.",
+          "glossary": {
+            "Tere": "привет, здравствуйте"
+          },
+          "track": "/audio/tts/l01/l01-d1-02.mp3"
+        },
+        {
+          "id": "l01-d1-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Kuidas läheb?",
+          "ru": "Как дела?",
+          "start": 109.15,
+          "end": 112.75,
+          "grammarNote": "Дословно: «Как идёт?» (глагол minema -> läheb).",
+          "glossary": {
+            "kuidas": "как",
+            "läheb": "идёт (дела)"
+          }
+        },
+        {
+          "id": "l01-d1-04",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Hästi. Aga sinul?",
+          "ru": "Хорошо. А у тебя?",
+          "start": 127.95,
+          "end": 129.95,
+          "grammarNote": "sinul = «у тебя» (падеж alalütlev на -l).",
+          "glossary": {
+            "hästi": "хорошо",
+            "aga": "а, но",
+            "sinul": "у тебя"
+          }
+        },
+        {
+          "id": "l01-d1-05",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Aitäh, pole viga.",
+          "ru": "Спасибо, неплохо.",
+          "start": 129.95,
+          "end": 132.15,
+          "grammarNote": "pole viga = ei ole viga («неплохо», досл. «нет изъяна»).",
+          "glossary": {
+            "aitäh": "спасибо",
+            "pole viga": "неплохо"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoog 2 · Знакомство (Tiiu и Peeter)",
+      "setting": "У городской ратуши знакомятся Тийу Киви и Пеэтер Тамм.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l01-d2-01",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Tervist!",
+          "ru": "Здравствуйте!",
+          "start": 0.0,
+          "end": 2.09,
+          "grammarNote": "Tervist! — нейтрально-вежливое приветствие.",
+          "glossary": {
+            "Tervist": "здравствуйте"
+          },
+          "track": "/audio/tts/l01/l01-d2-01.mp3"
+        },
+        {
+          "id": "l01-d2-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Tere!",
+          "ru": "Здравствуйте!",
+          "start": 0.0,
+          "end": 1.54,
+          "grammarNote": null,
+          "glossary": {
+            "Tere": "здравствуйте"
+          },
+          "track": "/audio/tts/l01/l01-d2-02.mp3"
+        },
+        {
+          "id": "l01-d2-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Saame tuttavaks. Minu nimi on Tiiu Kivi. Kuidas teie nimi on?",
+          "ru": "Давайте познакомимся. Меня зовут Тийу Киви. Как вас зовут?",
+          "start": 57.56,
+          "end": 71.14,
+          "grammarNote": "Saame tuttavaks — «познакомимся». Minu nimi on... — «моё имя...».",
+          "glossary": {
+            "saame tuttavaks": "давайте познакомимся",
+            "nimi": "имя",
+            "teie": "ваш, вы"
+          }
+        },
+        {
+          "id": "l01-d2-04",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Minu nimi on Peeter Tamm.",
+          "ru": "Меня зовут Пеэтер Тамм.",
+          "start": 94.95,
+          "end": 97.25,
+          "grammarNote": null,
+          "glossary": {
+            "minu": "мой",
+            "on": "есть"
+          }
+        },
+        {
+          "id": "l01-d2-05",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Väga meeldiv! Kas te elate Tallinnas?",
+          "ru": "Очень приятно! Вы живёте в Таллине?",
+          "start": 132.15,
+          "end": 134.75,
+          "grammarNote": "Вопросительная частица Kas всегда стоит на 1-м месте. Tallinnas — «в Таллине» (-s).",
+          "glossary": {
+            "väga meeldiv": "очень приятно",
+            "kas": "ли",
+            "elate": "живёте",
+            "Tallinnas": "в Таллине"
+          }
+        },
+        {
+          "id": "l01-d2-06",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Ei, praegu ma elan Tartus, aga sündinud olen Saaremaal.",
+          "ru": "Нет, сейчас я живу в Тарту, но родился на Сааремаа.",
+          "start": 134.75,
+          "end": 139.75,
+          "grammarNote": "Острова и -maa берут -l (Saaremaal), города обычно -s (Tartus, Tallinnas).",
+          "glossary": {
+            "praegu": "сейчас",
+            "elan": "живу",
+            "sündinud": "рождённый",
+            "Saaremaal": "на Сааремаа"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "title": "Dialoog 3 · Ошибка с именем и рассказ Лайне",
+      "setting": "Мартин перепутал имя знакомой, а затем Hõbekass показывает карту Эстонии.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l01-d3-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Tere hommikust, Liisa! Kuidas läheb?",
+          "ru": "Доброе утро, Лийза! Как дела?",
+          "start": 109.15,
+          "end": 112.75,
+          "grammarNote": null,
+          "glossary": {
+            "hommikust": "утра (из приветствия)"
+          }
+        },
+        {
+          "id": "l01-d3-02",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Minu nimi ei ole Liisa.",
+          "ru": "Меня зовут не Лийза.",
+          "start": 149.25,
+          "end": 152.35,
+          "grammarNote": "Отрицание глагола olema одинаково во всех лицах: ei ole (или pole).",
+          "glossary": {
+            "ei ole": "не есть, нет"
+          }
+        },
+        {
+          "id": "l01-d3-03",
+          "speaker": "martin",
+          "emotion": "serious",
+          "et": "Kas tõesti? Vabandage palun, mis teie nimi siis on?",
+          "ru": "Неужели? Извините, пожалуйста, как же вас зовут?",
+          "start": 57.56,
+          "end": 71.14,
+          "grammarNote": "Kas tõesti? — «Правда? Неужели?». Vabandage palun — вежливое «извините».",
+          "glossary": {
+            "kas tõesti": "неужели",
+            "vabandage": "извините",
+            "siis": "тогда, же"
+          }
+        },
+        {
+          "id": "l01-d3-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Minu nimi on Laura.",
+          "ru": "Меня зовут Лаура.",
+          "start": 155.75,
+          "end": 159.15,
+          "grammarNote": null,
+          "glossary": {
+            "nimi": "имя"
+          }
+        },
+        {
+          "id": "l01-d3-05",
+          "speaker": "mascot",
+          "emotion": "happy",
+          "et": "Tallinn asub Põhja-Eestis. Võru asub Lõuna-Eestis. Jõhvi asub Ida-Eestis. Haapsalu asub Lääne-Eestis.",
+          "ru": "Таллин находится в Северной Эстонии. Выру — в Южной. Йыхви — в Восточной. Хаапсалу — в Западной.",
+          "start": 132.15,
+          "end": 134.75,
+          "grammarNote": "Стороны света: põhi (север), lõuna (юг), ida (восток), lääs (запад).",
+          "glossary": {
+            "asub": "находится",
+            "Põhja-Eestis": "в Северной Эстонии",
+            "Lõuna-Eestis": "в Южной Эстонии"
+          }
+        },
+        {
+          "id": "l01-d3-06",
+          "speaker": "mascot",
+          "emotion": "happy",
+          "et": "Eesti on ilus maa. Ma armastan Eestimaad.",
+          "ru": "Эстония — красивая страна. Я люблю Эстонию.",
+          "start": 134.75,
+          "end": 139.75,
+          "grammarNote": "armastama + osastav: Eestimaad.",
+          "glossary": {
+            "ilus": "красивый",
+            "maa": "страна, земля",
+            "armastan": "люблю"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-olema",
+      "title": "Глагол olema (быть) и личные местоимения",
+      "summary": "В эстонском нет грамматического рода (ta = он/она). У местоимений есть полная и краткая формы: mina/ma, sina/sa, tema/ta, meie/me, teie/te, nemad/nad.",
+      "examples": [
+        {
+          "et": "Ma olen tubli. Sa oled tubli. Ta on tubli.",
+          "ru": "Я молодец. Ты молодец. Он/она молодец."
+        },
+        {
+          "et": "Me oleme tublid. Te olete tublid. Nad on tublid.",
+          "ru": "Мы / Вы / Они молодцы."
+        },
+        {
+          "et": "Ma ei ole Liisa. (ei ole = pole)",
+          "ru": "Я не Лийза."
+        }
+      ]
+    },
+    {
+      "id": "g-elama",
+      "title": "Спряжение глагола elama (жить) и отрицание",
+      "summary": "Личные окончания настоящего времени: -n, -d, -b, -me, -te, -vad. В отрицании (ei + основа без окончания) форма одна для всех лиц: ma/sa/ta/me/te/nad ei ela.",
+      "examples": [
+        {
+          "et": "Ma elan Tallinnas, aga ta elab Tartus.",
+          "ru": "Я живу в Таллине, а он/она живёт в Тарту."
+        },
+        {
+          "et": "Me ei ela Narvas.",
+          "ru": "Мы не живём в Нарве."
+        }
+      ]
+    },
+    {
+      "id": "g-kus",
+      "title": "Где? (Kus?) — окончания -s и -l",
+      "summary": "Большинство городов берут внутренний падеж -s (Tallinnas, Tartus, Põlvas), а острова и названия на -maa / -mägi берут внешний падеж -l (Saaremaal, Hiiumaal, Lasnamäel).",
+      "examples": [
+        {
+          "et": "Ma olen sündinud Haapsalus.",
+          "ru": "Я родился в Хаапсалу."
+        },
+        {
+          "et": "Ta elab Saaremaal.",
+          "ru": "Он/она живёт на Сааремаа."
+        }
+      ]
+    },
+    {
+      "id": "g-vowels",
+      "title": "Эстонские гласные õ, ä, ö, ü",
+      "summary": "Особые буквы эстонского алфавита различают смысл слов: õ (õhtu), ä (hästi), ö (öö), ü (üks).",
+      "examples": [
+        {
+          "et": "Õ nagu õhtu, Ä nagu hästi, Ö nagu öö, Ü nagu üks.",
+          "ru": "Õ как вечер, Ä как хорошо, Ö как ночь, Ü как один."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l01-ex1",
+      "kind": "choice",
+      "prompt": "Как пожелать доброго утра на эстонском?",
+      "options": [
+        "Tere hommikust!",
+        "Tere õhtust!",
+        "Head ööd!",
+        "Head aega!"
+      ],
+      "answer": "Tere hommikust!",
+      "hint": "hommik = утро",
+      "explanation": "Tere hommikust! — «Доброе утро!»."
+    },
+    {
+      "id": "l01-ex2",
+      "kind": "fill_gap",
+      "prompt": "Вставь правильную форму глагола olema: «Mina ___ Peeter Tamm.»",
+      "etTemplate": "Mina ___ Peeter Tamm.",
+      "answer": "olen",
+      "accepted": [
+        "olen"
+      ],
+      "hint": "mina + -n",
+      "explanation": "С местоимением mina/ma глагол olema имеет форму olen."
+    },
+    {
+      "id": "l01-ex3",
+      "kind": "choice",
+      "prompt": "Выбери правильную форму места для острова Saaremaa: «Ta elab ___.»",
+      "options": [
+        "Saaremaal",
+        "Saaremaas",
+        "Saaremaast",
+        "Saaremaa"
+      ],
+      "answer": "Saaremaal",
+      "hint": "Острова и -maa берут внешний падеж -l.",
+      "explanation": "Ma elan Saaremaal / Hiiumaal / Muhumaal."
+    },
+    {
+      "id": "l01-ex4",
+      "kind": "fill_gap",
+      "prompt": "Поставь глагол elama в отрицательную форму: «Me ___ Narvas.»",
+      "etTemplate": "Me ___ Narvas.",
+      "answer": "ei ela",
+      "accepted": [
+        "ei ela"
+      ],
+      "hint": "В отрицании личное окончание отпадает!",
+      "explanation": "Ma / sa / ta / me / te / nad ei ela."
+    },
+    {
+      "id": "l01-ex5",
+      "kind": "listen_build",
+      "prompt": "Собери фразу знакомства из диалога 2:",
+      "tokens": [
+        "Saame",
+        "tuttavaks.",
+        "Minu",
+        "nimi",
+        "on",
+        "Tiiu",
+        "Kivi."
+      ],
+      "answer": "Saame tuttavaks. Minu nimi on Tiiu Kivi.",
+      "hint": "«Давайте познакомимся. Меня зовут Тийу Киви.»",
+      "explanation": "Стандартная формула знакомства со.",
+      "audioTrack": "/audio/tts/l01/ex-l01-ex5.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 4.21
+    },
+    {
+      "id": "l01-ex6",
+      "kind": "choice",
+      "prompt": "Где находится город Võru?",
+      "options": [
+        "Lõuna-Eestis",
+        "Põhja-Eestis",
+        "Ida-Eestis",
+        "Lääne-Eestis"
+      ],
+      "answer": "Lõuna-Eestis",
+      "hint": "lõuna = юг",
+      "explanation": "Võru asub Lõuna-Eestis."
+    },
+    {
+      "id": "l01-ex7",
+      "kind": "speak",
+      "prompt": "Произнеси вслух приветствие и спроси, как дела:",
+      "answer": "Tere hommikust! Kuidas läheb?",
+      "hint": "Чётко произнеси ä в слове läheb.",
+      "explanation": "Базовый диалог приветствия из урока 1."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Страж Ратуши",
+    "title": "Экзамен на знакомство (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Страж Старого города проверяет документы: поздоровайся, представься и назови города Эстонии без единой ошибки!",
+    "victory": "Ворота Старого Таллина открыты! Урок 1 пройден на отлично.",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l01-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «Вы живёте в Таллине?»",
+        "options": [
+          "Kas te elate Tallinnas?",
+          "Kas te elad Tallinnas?",
+          "Kas te elate Tallinnal?",
+          "Mis te elate Tallinnas?"
+        ],
+        "answer": "Kas te elate Tallinnas?",
+        "explanation": "Te + -te (elate), вопрос начинается с Kas, Таллин -> Tallinnas."
+      },
+      {
+        "id": "l01-b2",
+        "kind": "fill_gap",
+        "prompt": "Переведи отрицание: «Меня зовут не Лийза» -> «Minu nimi ___ Liisa.»",
+        "etTemplate": "Minu nimi ___ Liisa.",
+        "answer": "ei ole",
+        "accepted": [
+          "ei ole",
+          "pole"
+        ],
+        "explanation": "ei ole (или pole)."
+      },
+      {
+        "id": "l01-b3",
+        "kind": "choice",
+        "prompt": "Как сказать «Спокойной ночи!»?",
+        "options": [
+          "Head ööd!",
+          "Tere õhtust!",
+          "Head päeva!",
+          "Nägemist!"
+        ],
+        "answer": "Head ööd!",
+        "explanation": "Head ööd!."
+      },
+      {
+        "id": "l01-b4",
+        "kind": "fill_gap",
+        "prompt": "Закончи фразу: «Haapsalu asub ___-Eestis.» (Западная Эстония)",
+        "etTemplate": "Haapsalu asub ___-Eestis.",
+        "answer": "Lääne",
+        "accepted": [
+          "Lääne",
+          "lääne"
+        ],
+        "explanation": "Haapsalu asub Lääne-Eestis."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v01-01",
+      "lesson": 1,
+      "et": "tere",
+      "forms": "tere",
+      "ru": "привет, здравствуйте",
+      "en": "hello",
+      "pos": "interj"
+    },
+    {
+      "id": "v01-02",
+      "lesson": 1,
+      "et": "tervist",
+      "forms": "tervist",
+      "ru": "здравствуйте",
+      "en": "hello",
+      "pos": "interj"
+    },
+    {
+      "id": "v01-03",
+      "lesson": 1,
+      "et": "hommik",
+      "forms": "hommik · hommiku · hommikut",
+      "ru": "утро",
+      "en": "morning",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-04",
+      "lesson": 1,
+      "et": "päev",
+      "forms": "päev · päeva · päeva",
+      "ru": "день",
+      "en": "day",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-05",
+      "lesson": 1,
+      "et": "õhtu",
+      "forms": "õhtu · õhtu · õhtut",
+      "ru": "вечер",
+      "en": "evening",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-06",
+      "lesson": 1,
+      "et": "öö",
+      "forms": "öö · öö · ööd",
+      "ru": "ночь",
+      "en": "night",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-07",
+      "lesson": 1,
+      "et": "nägemist",
+      "forms": "nägemist",
+      "ru": "до свидания",
+      "en": "goodbye",
+      "pos": "interj"
+    },
+    {
+      "id": "v01-08",
+      "lesson": 1,
+      "et": "head aega",
+      "forms": "head aega",
+      "ru": "до свидания, всего хорошего",
+      "en": "goodbye",
+      "pos": "phrase"
+    },
+    {
+      "id": "v01-09",
+      "lesson": 1,
+      "et": "aitäh",
+      "forms": "aitäh",
+      "ru": "спасибо",
+      "en": "thank you",
+      "pos": "interj"
+    },
+    {
+      "id": "v01-10",
+      "lesson": 1,
+      "et": "palun",
+      "forms": "palun",
+      "ru": "пожалуйста",
+      "en": "please",
+      "pos": "interj"
+    },
+    {
+      "id": "v01-11",
+      "lesson": 1,
+      "et": "kuidas",
+      "forms": "kuidas",
+      "ru": "как",
+      "en": "how",
+      "pos": "adv"
+    },
+    {
+      "id": "v01-12",
+      "lesson": 1,
+      "et": "hästi",
+      "forms": "hästi",
+      "ru": "хорошо",
+      "en": "well",
+      "pos": "adv"
+    },
+    {
+      "id": "v01-13",
+      "lesson": 1,
+      "et": "nimi",
+      "forms": "nimi · nime · nime",
+      "ru": "имя",
+      "en": "name",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-14",
+      "lesson": 1,
+      "et": "olema",
+      "forms": "olema · olla · on",
+      "ru": "быть",
+      "en": "to be",
+      "pos": "verb"
+    },
+    {
+      "id": "v01-15",
+      "lesson": 1,
+      "et": "elama",
+      "forms": "elama · elada · elab",
+      "ru": "жить",
+      "en": "to live",
+      "pos": "verb"
+    },
+    {
+      "id": "v01-16",
+      "lesson": 1,
+      "et": "asuma",
+      "forms": "asuma · asuda · asub",
+      "ru": "находиться, располагаться",
+      "en": "to be situated",
+      "pos": "verb"
+    },
+    {
+      "id": "v01-17",
+      "lesson": 1,
+      "et": "sündima",
+      "forms": "sündima · sündida · sünnib",
+      "ru": "рождаться",
+      "en": "to be born",
+      "pos": "verb"
+    },
+    {
+      "id": "v01-18",
+      "lesson": 1,
+      "et": "armastama",
+      "forms": "armastama · armastada · armastab",
+      "ru": "любить",
+      "en": "to love",
+      "pos": "verb"
+    },
+    {
+      "id": "v01-19",
+      "lesson": 1,
+      "et": "vabandama",
+      "forms": "vabandama · vabandada · vabandab",
+      "ru": "извиняться",
+      "en": "to apologize",
+      "pos": "verb"
+    },
+    {
+      "id": "v01-20",
+      "lesson": 1,
+      "et": "linn",
+      "forms": "linn · linna · linna",
+      "ru": "город",
+      "en": "city",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-21",
+      "lesson": 1,
+      "et": "maa",
+      "forms": "maa · maa · maad",
+      "ru": "страна, земля",
+      "en": "country, land",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-22",
+      "lesson": 1,
+      "et": "ilus",
+      "forms": "ilus · ilusa · ilusat",
+      "ru": "красивый",
+      "en": "beautiful",
+      "pos": "adj"
+    },
+    {
+      "id": "v01-23",
+      "lesson": 1,
+      "et": "tark",
+      "forms": "tark · targa · tarka",
+      "ru": "умный",
+      "en": "clever",
+      "pos": "adj"
+    },
+    {
+      "id": "v01-24",
+      "lesson": 1,
+      "et": "tubli",
+      "forms": "tubli · tubli · tublit",
+      "ru": "молодец, способный",
+      "en": "diligent, capable",
+      "pos": "adj"
+    },
+    {
+      "id": "v01-25",
+      "lesson": 1,
+      "et": "praegu",
+      "forms": "praegu",
+      "ru": "сейчас",
+      "en": "now",
+      "pos": "adv"
+    },
+    {
+      "id": "v01-26",
+      "lesson": 1,
+      "et": "silm",
+      "forms": "silm · silma · silma",
+      "ru": "глаз",
+      "en": "eye",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-27",
+      "lesson": 1,
+      "et": "kõrv",
+      "forms": "kõrv · kõrva · kõrva",
+      "ru": "ухо",
+      "en": "ear",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-28",
+      "lesson": 1,
+      "et": "käsi",
+      "forms": "käsi · käe · kätt",
+      "ru": "рука",
+      "en": "hand",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-29",
+      "lesson": 1,
+      "et": "jalg",
+      "forms": "jalg · jala · jalga",
+      "ru": "нога",
+      "en": "foot, leg",
+      "pos": "noun"
+    },
+    {
+      "id": "v01-30",
+      "lesson": 1,
+      "et": "pea",
+      "forms": "pea · pea · pead",
+      "ru": "голова",
+      "en": "head",
+      "pos": "noun"
+    }
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "id": "l10-toootsing",
+  "sourceBook": "course-a1",
+  "lessonNumber": 10,
+  "title": "Kas te otsite tööd?",
+  "subtitle": "Поиск работы, интервью, условное наклонение (-ks), siia/siin/siit, сводная таблица падежей места",
+  "location": "Редакция газеты «Päevaleht», Таллин",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_classroom_office.png",
+    "cover": "/assets/ui/covers/l10.png",
+    "characters": {
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l10.mp3",
+    "duration": 94.12
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Звонок в редакцию «Päevaleht»",
+      "setting": "Выпускница Тартуского университета Кюлли звонит главному редактору Пярнамяэ.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "l10-d1-01",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Tere päevast! Kas Päevalehe toimetus?",
+          "ru": "Добрый день! Это редакция «Päevaleht»?",
+          "start": 28.35,
+          "end": 31.31,
+          "grammarNote": "toimetus = редакция; peatoimetaja = главный редактор.",
+          "glossary": {
+            "toimetus": "редакция"
+          }
+        },
+        {
+          "id": "l10-d1-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Jaa, peatoimetaja Pärnamäe kuulab.",
+          "ru": "Да, главный редактор Пярнамяэ слушает.",
+          "start": 31.31,
+          "end": 34.39,
+          "grammarNote": null,
+          "glossary": {
+            "peatoimetaja": "главный редактор",
+            "kuulab": "слушает"
+          }
+        },
+        {
+          "id": "l10-d1-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Kas teil tublit ajakirjanikku on vaja?",
+          "ru": "Вам нужен способный журналист?",
+          "start": 34.39,
+          "end": 37.59,
+          "grammarNote": "vaja olema = vajama («нуждаться»). Объект стоит в osastav: ajakirjanikku.",
+          "glossary": {
+            "ajakirjanikku": "журналиста",
+            "on vaja": "нужно"
+          }
+        },
+        {
+          "id": "l10-d1-04",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Jaa, meil on üks vaba koht. Kas te olete varem ajakirjanikuna töötanud?",
+          "ru": "Да, у нас есть одно свободное место. Вы раньше работали журналистом?",
+          "start": 40.55,
+          "end": 43.19,
+          "grammarNote": "olete töötanud = вы работали (прошедшее время täisminevik).",
+          "glossary": {
+            "varem": "раньше",
+            "töötanud": "работали"
+          }
+        },
+        {
+          "id": "l10-d1-05",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Ei ole, kuid ma lõpetan sel kevadel Tartu Ülikooli.",
+          "ru": "Нет, но этой весной я оканчиваю Тартуский университет.",
+          "start": 43.19,
+          "end": 48.11,
+          "grammarNote": "sel kevadel = «этой весной», järgmisel kevadel = «следующей весной».",
+          "glossary": {
+            "lõpetan": "оканчиваю",
+            "sel kevadel": "этой весной",
+            "ülikooli": "университет"
+          }
+        },
+        {
+          "id": "l10-d1-06",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Hästi, aga ma tahaksin teiega lähemalt tutvuda! Kas pool kümme sobib teile?",
+          "ru": "Хорошо, но я хотел бы познакомиться с вами поближе! Половина десятого вам подходит?",
+          "start": 48.11,
+          "end": 53.11,
+          "grammarNote": "tahaksin — вежливое условное наклонение (tingiv kõneviis) на -ks(in).",
+          "glossary": {
+            "tahaksin": "я хотел бы",
+            "tutvuda": "познакомиться",
+            "sobib": "подходит"
+          }
+        },
+        {
+          "id": "l10-d1-07",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Sobib! Kohtume siis homme hommikul kell pool kümme.",
+          "ru": "Подходит! Тогда встретимся завтра утром в полдесятого.",
+          "start": 63.51,
+          "end": 67.03,
+          "grammarNote": null,
+          "glossary": {
+            "kohtume": "встретимся"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 2 & 4 · На интервью и шутка про попугаев",
+      "setting": "Встреча в редакции и весёлый анекдот про переводчика из курса.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "l10-d2-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Tervist, kas teie olete härra Pärnamäe? Minu nimi on Külli Kirsipuu.",
+          "ru": "Здравствуйте, вы господин Пярнамяэ? Меня зовут Кюлли Кирсипуу.",
+          "start": 74.01,
+          "end": 77.53,
+          "grammarNote": null,
+          "glossary": {
+            "härra": "господин"
+          }
+        },
+        {
+          "id": "l10-d2-02",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Väga meeldiv! Istuge, palun! Ajame veidi juttu!",
+          "ru": "Очень приятно! Садитесь, пожалуйста! Немного побеседуем!",
+          "start": 90.57,
+          "end": 92.57,
+          "grammarNote": "juttu ajama = juttu rääkima («беседовать»).",
+          "glossary": {
+            "istuge": "садитесь",
+            "ajame juttu": "побеседуем"
+          }
+        },
+        {
+          "id": "l10-d2-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Oi, kui ilusad papagoid! Ma ostan ühe.",
+          "ru": "Ой, какие красивые попугаи! Я куплю одного.",
+          "start": 0.0,
+          "end": 4.31,
+          "grammarNote": null,
+          "glossary": {
+            "papagoid": "попугаи",
+            "ostan": "куплю"
+          },
+          "track": "/audio/tts/l10/l10-d2-03.mp3"
+        },
+        {
+          "id": "l10-d2-04",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Me müüme nad ainult koos. Üks räägib hispaania keelt, aga teine on tema tõlk.",
+          "ru": "Мы продаём их только вместе. Один говорит по-испански, а второй — его переводчик.",
+          "start": 0.0,
+          "end": 5.96,
+          "grammarNote": "tõlk = переводчик.",
+          "glossary": {
+            "müüme": "продаём",
+            "koos": "вместе",
+            "tõlk": "переводчик"
+          },
+          "track": "/audio/tts/l10/l10-d2-04.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-conditional",
+      "title": "Условное наклонение (Tingiv kõneviis: -ks)",
+      "summary": "Выражает вежливую просьбу или желание («хотел бы»): основа наст. времени + -ks (+ личные окончания -in/-id/-ime/-ite/-id, которые часто опускаются).",
+      "examples": [
+        {
+          "et": "Ma tahaksin teiega tutvuda. Kui mul oleks aega, läheksin reisile.",
+          "ru": "Я хотел бы с вами познакомиться. Если бы у меня было время, я бы поехал в путешествие."
+        }
+      ]
+    },
+    {
+      "id": "g-siia-sinna",
+      "title": "Сюда / Здесь / Отсюда и Туда / Там / Оттуда",
+      "summary": "Ближе к говорящему: siia (сюда) -> siin (здесь) -> siit (отсюда). Дальше: sinna (туда) -> seal (там) -> sealt (оттуда).",
+      "examples": [
+        {
+          "et": "Tule siia! Olge siin! Minge siit ära!",
+          "ru": "Иди сюда! Будьте здесь! Уходите отсюда!"
+        }
+      ]
+    },
+    {
+      "id": "g-wordform",
+      "title": "Словообразование: -ja (деятель), -mine (процесс)",
+      "summary": "От глаголов легко образуются профессии (-ja) и процессы (-mine): ehitama -> ehitaja (строитель), ehitamine (строительство); koristama -> koristaja (уборщик).",
+      "examples": [
+        {
+          "et": "Onu Oskar on ehitaja. Maja ehitamine on raske töö.",
+          "ru": "Дядя Оскар — строитель. Строительство дома — тяжёлая работа."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l10-ex1",
+      "kind": "fill_gap",
+      "prompt": "Поставь глагол tahtma в вежливое условное наклонение (1-е лицо): «Ma ___ aidata.»",
+      "etTemplate": "Ma ___ aidata.",
+      "answer": "tahaksin",
+      "accepted": [
+        "tahaksin",
+        "tahaks"
+      ],
+      "hint": "tahan -> tahaks(in).",
+      "explanation": "Таблица: Ma tahaks(in) aidata."
+    },
+    {
+      "id": "l10-ex2",
+      "kind": "choice",
+      "prompt": "Выбери верную форму для «Иди сюда!»:",
+      "options": [
+        "Tule siia!",
+        "Tule siin!",
+        "Tule siit!",
+        "Tule sinna!"
+      ],
+      "answer": "Tule siia!",
+      "hint": "Kuhu? = siia (сюда).",
+      "explanation": "siia / siin / siit."
+    },
+    {
+      "id": "l10-ex3",
+      "kind": "choice",
+      "prompt": "Выбери краткую форму «в комнату» (Kuhu? от tuba):",
+      "options": [
+        "tuppa",
+        "toas",
+        "toast",
+        "tubasse"
+      ],
+      "answer": "tuppa",
+      "hint": "Таблица: ___ / toas / toast.",
+      "explanation": "tuppa / toas / toast."
+    },
+    {
+      "id": "l10-ex4",
+      "kind": "choice",
+      "prompt": "Как сказать «каждое утро» одним словом?",
+      "options": [
+        "hommikuti",
+        "sel hommikul",
+        "järgmisel hommikul",
+        "hommikul"
+      ],
+      "answer": "hommikuti",
+      "hint": "igal hommikul =...",
+      "explanation": "igal hommikul = hommikuti, igal õhtul = õhtuti."
+    },
+    {
+      "id": "l10-ex5",
+      "kind": "fill_gap",
+      "prompt": "Как по-эстонски «переводчик»?",
+      "etTemplate": "Üks räägib hispaania keelt, aga teine on tema ___.",
+      "answer": "tõlk",
+      "accepted": [
+        "tõlk"
+      ],
+      "hint": "Короткое слово с буквой õ.",
+      "explanation": "Диалог 4: tõlk."
+    },
+    {
+      "id": "l10-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери вопрос редактора «Вам подходит полдесятого?»:",
+      "tokens": [
+        "Kas",
+        "pool",
+        "kümme",
+        "sobib",
+        "teile?"
+      ],
+      "answer": "Kas pool kümme sobib teile?",
+      "hint": "sobima = подходить.",
+      "explanation": "Диалог 1.",
+      "audioTrack": "/audio/tts/l10/ex-l10-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.74
+    },
+    {
+      "id": "l10-ex7",
+      "kind": "speak",
+      "prompt": "Скажи вежливо: «Я хотел бы с вами познакомиться поближе!»:",
+      "answer": "Ma tahaksin teiega lähemalt tutvuda!",
+      "hint": "Чётко произнеси ä в lähemalt.",
+      "explanation": "Диалог 1."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Главный Редактор",
+    "title": "Финальное интервью (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Пройди собеседование в редакцию: условное наклонение, направления и анкета на работу!",
+    "victory": "Вы приняты в штат! Урок 10 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l10-b1",
+        "kind": "choice",
+        "prompt": "Какая триада для слова «банк» (pank) верна?",
+        "options": [
+          "panka / pangas / pangast",
+          "pangasse / pangas / pangast",
+          "panka / pangal / pangalt",
+          "pank / pangas / pangast"
+        ],
+        "answer": "panka / pangas / pangast",
+        "explanation": "Таблица: panka, pangas, pangast."
+      },
+      {
+        "id": "l10-b2",
+        "kind": "fill_gap",
+        "prompt": "Образуй профессию «строитель» от глагола ehitama:",
+        "etTemplate": "Onu Oskar on ___.",
+        "answer": "ehitaja",
+        "accepted": [
+          "ehitaja"
+        ],
+        "explanation": "ehitama -> ehitaja."
+      },
+      {
+        "id": "l10-b3",
+        "kind": "choice",
+        "prompt": "Что означает вопрос «Mis on teie elukutse?»",
+        "options": [
+          "Какая у вас профессия?",
+          "Где вы живёте?",
+          "Какой ваш год рождения?",
+          "Сколько вы зарабатываете?"
+        ],
+        "answer": "Какая у вас профессия?",
+        "explanation": "Анкета интервью: elukutse = профессия."
+      },
+      {
+        "id": "l10-b4",
+        "kind": "choice",
+        "prompt": "В чём разница между «algab» и «alustab»?",
+        "options": [
+          "Lõuna algab (начинается само) vs Aare alustab tööd (кто-то начинает что-то)",
+          "Это полные синонимы",
+          "algab — прошедшее время",
+          "alustab — только для школы"
+        ],
+        "answer": "Lõuna algab (начинается само) vs Aare alustab tööd (кто-то начинает что-то)",
+        "explanation": "Lõuna algab kell 12. Aare alustab tööd kell 8."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v10-01",
+      "lesson": 10,
+      "et": "otsima",
+      "forms": "otsima · otsida · otsib",
+      "ru": "искать",
+      "en": "to look for",
+      "pos": "verb"
+    },
+    {
+      "id": "v10-02",
+      "lesson": 10,
+      "et": "pakkuma",
+      "forms": "pakkuma · pakkuda · pakub",
+      "ru": "предлагать",
+      "en": "to offer",
+      "pos": "verb"
+    },
+    {
+      "id": "v10-03",
+      "lesson": 10,
+      "et": "vajama",
+      "forms": "vajama · vajada · vajab",
+      "ru": "нуждаться",
+      "en": "to need",
+      "pos": "verb"
+    },
+    {
+      "id": "v10-04",
+      "lesson": 10,
+      "et": "tutvuma",
+      "forms": "tutvuma · tutvuda · tutvub",
+      "ru": "знакомиться",
+      "en": "to get acquainted",
+      "pos": "verb"
+    },
+    {
+      "id": "v10-05",
+      "lesson": 10,
+      "et": "sobima",
+      "forms": "sobima · sobida · sobib",
+      "ru": "подходить",
+      "en": "to suit, fit",
+      "pos": "verb"
+    },
+    {
+      "id": "v10-06",
+      "lesson": 10,
+      "et": "alustama",
+      "forms": "alustama · alustada · alustab",
+      "ru": "начинать (что-то)",
+      "en": "to start",
+      "pos": "verb"
+    },
+    {
+      "id": "v10-07",
+      "lesson": 10,
+      "et": "lõpetama",
+      "forms": "lõpetama · lõpetada · lõpetab",
+      "ru": "заканчивать",
+      "en": "to finish, graduate",
+      "pos": "verb"
+    },
+    {
+      "id": "v10-08",
+      "lesson": 10,
+      "et": "istuma",
+      "forms": "istuma · istuda · istub",
+      "ru": "сидеть, садиться",
+      "en": "to sit",
+      "pos": "verb"
+    },
+    {
+      "id": "v10-09",
+      "lesson": 10,
+      "et": "ostma",
+      "forms": "ostma · osta · ostab",
+      "ru": "покупать",
+      "en": "to buy",
+      "pos": "verb"
+    },
+    {
+      "id": "v10-10",
+      "lesson": 10,
+      "et": "müüma",
+      "forms": "müüma · müüa · müüb",
+      "ru": "продавать",
+      "en": "to sell",
+      "pos": "verb"
+    },
+    {
+      "id": "v10-11",
+      "lesson": 10,
+      "et": "ajakirjanik",
+      "forms": "ajakirjanik · ajakirjaniku · ajakirjanikku",
+      "ru": "журналист",
+      "en": "journalist",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-12",
+      "lesson": 10,
+      "et": "kirjanik",
+      "forms": "kirjanik · kirjaniku · kirjanikku",
+      "ru": "писатель",
+      "en": "writer",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-13",
+      "lesson": 10,
+      "et": "tõlk",
+      "forms": "tõlk · tõlgi · tõlki",
+      "ru": "переводчик",
+      "en": "translator",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-14",
+      "lesson": 10,
+      "et": "kokk",
+      "forms": "kokk · koka · kokka",
+      "ru": "повар",
+      "en": "cook",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-15",
+      "lesson": 10,
+      "et": "ehitaja",
+      "forms": "ehitaja · ehitaja · ehitajat",
+      "ru": "строитель",
+      "en": "builder",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-16",
+      "lesson": 10,
+      "et": "koristaja",
+      "forms": "koristaja · koristaja · koristajat",
+      "ru": "уборщик",
+      "en": "cleaner",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-17",
+      "lesson": 10,
+      "et": "elektrik",
+      "forms": "elektrik · elektriku · elektrikut",
+      "ru": "электрик",
+      "en": "electrician",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-18",
+      "lesson": 10,
+      "et": "ärimees",
+      "forms": "ärimees · ärimehe · ärimeest",
+      "ru": "бизнесмен",
+      "en": "businessman",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-19",
+      "lesson": 10,
+      "et": "üliõpilane",
+      "forms": "üliõpilane · üliõpilase · üliõpilast",
+      "ru": "студент",
+      "en": "university student",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-20",
+      "lesson": 10,
+      "et": "ülikool",
+      "forms": "ülikool · ülikooli · ülikooli",
+      "ru": "университет",
+      "en": "university",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-21",
+      "lesson": 10,
+      "et": "elukutse",
+      "forms": "elukutse · elukutse · elukutset",
+      "ru": "профессия",
+      "en": "profession",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-22",
+      "lesson": 10,
+      "et": "toimetus",
+      "forms": "toimetus · toimetuse · toimetust",
+      "ru": "редакция",
+      "en": "editorial office",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-23",
+      "lesson": 10,
+      "et": "kuulutus",
+      "forms": "kuulutus · kuulutuse · kuulutust",
+      "ru": "объявление",
+      "en": "advertisement",
+      "pos": "noun"
+    },
+    {
+      "id": "v10-24",
+      "lesson": 10,
+      "et": "siia",
+      "forms": "siia",
+      "ru": "сюда",
+      "en": "to here",
+      "pos": "adv"
+    },
+    {
+      "id": "v10-25",
+      "lesson": 10,
+      "et": "sinna",
+      "forms": "sinna",
+      "ru": "туда",
+      "en": "to there",
+      "pos": "adv"
+    },
+    {
+      "id": "v10-26",
+      "lesson": 10,
+      "et": "seal",
+      "forms": "seal",
+      "ru": "там",
+      "en": "there",
+      "pos": "adv"
+    }
+  ]
+}

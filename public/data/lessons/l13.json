@@ -1,0 +1,1135 @@
+{
+  "schemaVersion": 1,
+  "id": "l13-kohvik",
+  "sourceBook": "course-a1",
+  "lessonNumber": 13,
+  "title": "Läheme kohvikusse",
+  "subtitle": "Пойдём в кафе — заказ, падеж osastav и сложные слова",
+  "location": "Hõbekassi Kohvik, Старый Таллин",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_cafe.png",
+    "cover": "/assets/ui/chapter13_cover.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Klient · Гость",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот кафе",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/l13/lesson13.mp3",
+    "duration": 126.69
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Кофе и пирожки",
+      "setting": "Утро в Hõbekassi Kohvik. Пахнет свежей выпечкой — за стойкой встречает Маре.",
+      "background": "/assets/bg/tallinn_cafe.png",
+      "lines": [
+        {
+          "id": "d1-01",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Tere päevast! Mida teile?",
+          "ru": "Добрый день! Что вам?",
+          "start": 18.28,
+          "end": 20.58,
+          "grammarNote": "Mida teile? — вежливое «Что вам подать?» (teile = вам, падеж alaleütlev).",
+          "glossary": {
+            "Tere päevast": "добрый день",
+            "mida": "что",
+            "teile": "вам"
+          }
+        },
+        {
+          "id": "d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Palun mulle üks kohv!",
+          "ru": "Мне, пожалуйста, один кофе!",
+          "start": 21.46,
+          "end": 23.8,
+          "grammarNote": "После üks («один») существительное стоит в именительном падеже (nimetav): üks kohv.",
+          "glossary": {
+            "palun": "пожалуйста",
+            "mulle": "мне",
+            "üks": "один",
+            "kohv": "кофе"
+          }
+        },
+        {
+          "id": "d1-03",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Suhkruga või ilma?",
+          "ru": "С сахаром или без?",
+          "start": 24.18,
+          "end": 25.5,
+          "grammarNote": "Окончание -ga (kaasaütlev) = «с чем-то»: suhkur -> suhkruga. ilma = «без».",
+          "glossary": {
+            "suhkruga": "с сахаром",
+            "või": "или",
+            "ilma": "без"
+          }
+        },
+        {
+          "id": "d1-04",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Ilma.",
+          "ru": "Без.",
+          "start": 26.0,
+          "end": 26.48,
+          "grammarNote": "Полная форма — ilma suhkruta («без сахара», падеж ilmaütlev на -ta).",
+          "glossary": {
+            "ilma": "без"
+          }
+        },
+        {
+          "id": "d1-05",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Aga koort soovite?",
+          "ru": "А сливки желаете?",
+          "start": 27.08,
+          "end": 28.66,
+          "grammarNote": "koort — osastav (партитив) от koor («сливки»), т.к. речь о неисчисляемой порции.",
+          "glossary": {
+            "aga": "а, но",
+            "koort": "сливки (osastav)",
+            "soovite": "вы желаете"
+          }
+        },
+        {
+          "id": "d1-06",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Jaa, palun!",
+          "ru": "Да, пожалуйста!",
+          "start": 29.1,
+          "end": 30.12,
+          "grammarNote": null,
+          "glossary": {
+            "jaa": "да",
+            "palun": "пожалуйста"
+          }
+        },
+        {
+          "id": "d1-07",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kas sooviksite ehk veel midagi?",
+          "ru": "Не желаете ли ещё чего-нибудь?",
+          "start": 30.7,
+          "end": 32.4,
+          "grammarNote": "sooviksite — условное наклонение (tingiv kõneviis) для особой вежливости.",
+          "glossary": {
+            "kas": "ли",
+            "sooviksite": "хотели бы",
+            "ehk": "может быть",
+            "veel": "ещё",
+            "midagi": "что-нибудь"
+          }
+        },
+        {
+          "id": "d1-08",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Mis pirukaid teil on?",
+          "ru": "Какие пирожки у вас есть?",
+          "start": 33.34,
+          "end": 35.48,
+          "grammarNote": "pirukaid — mitmuse osastav (партитив мн. ч.) от pirukas.",
+          "glossary": {
+            "mis": "какие",
+            "pirukaid": "пирожки (мн. osastav)",
+            "teil on": "у вас есть"
+          }
+        },
+        {
+          "id": "d1-09",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kapsa, porgandi ja viineri.",
+          "ru": "С капустой, морковью и сосиской.",
+          "start": 35.48,
+          "end": 38.96,
+          "grammarNote": "Начинка в сложных словах стоит в родительном падеже (omastav): kapsa-, porgandi-, viineri-.",
+          "glossary": {
+            "kapsa": "капустный",
+            "porgandi": "морковный",
+            "viineri": "с сосиской"
+          }
+        },
+        {
+          "id": "d1-10",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Ma võtan ühe viineri- ja ühe kapsapiruka.",
+          "ru": "Я возьму один пирожок с сосиской и один с капустой.",
+          "start": 39.08,
+          "end": 44.8,
+          "grammarNote": "Дефис в viineri- ja kapsapiruka заменяет общую вторую часть сложного слова (-piruka).",
+          "glossary": {
+            "võtan": "возьму",
+            "ühe": "один (omastav)",
+            "viineripirukas": "пирожок с сосиской",
+            "kapsapirukas": "пирожок с капустой"
+          }
+        },
+        {
+          "id": "d1-11",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kas veel midagi?",
+          "ru": "Что-нибудь ещё?",
+          "start": 45.56,
+          "end": 46.64,
+          "grammarNote": null,
+          "glossary": {
+            "veel": "ещё",
+            "midagi": "что-нибудь"
+          }
+        },
+        {
+          "id": "d1-12",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Ei, see on kõik.",
+          "ru": "Нет, это всё.",
+          "start": 47.38,
+          "end": 48.68,
+          "grammarNote": null,
+          "glossary": {
+            "ei": "нет",
+            "see on kõik": "это всё"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoog 2 · Вечернее вино и торт",
+      "setting": "Вечером в Hõbekassi Kohvik зажигают свечи. Время заказать ореховый торт и бокал вина.",
+      "background": "/assets/bg/tallinn_cafe_evening.png",
+      "lines": [
+        {
+          "id": "d2-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Palun mulle üks must kohv ja pähklikook!",
+          "ru": "Мне, пожалуйста, один чёрный кофе и ореховое пирожное!",
+          "start": 61.42,
+          "end": 64.0,
+          "grammarNote": "pähklikook = pähkli (omastav) + kook.",
+          "glossary": {
+            "must kohv": "чёрный кофе",
+            "pähklikook": "ореховое пирожное"
+          }
+        },
+        {
+          "id": "d2-02",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Palun! Kas see on kõik?",
+          "ru": "Пожалуйста! Это всё?",
+          "start": 65.1,
+          "end": 67.06,
+          "grammarNote": null,
+          "glossary": {
+            "palun": "пожалуйста",
+            "kas see on kõik": "это всё?"
+          }
+        },
+        {
+          "id": "d2-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Ei. Ma võtaksin veel veini.",
+          "ru": "Нет. Я бы взял ещё вина.",
+          "start": 67.58,
+          "end": 69.96,
+          "grammarNote": "võtaksin («я бы взял») + veini (osastav для неисчисляемого напитка).",
+          "glossary": {
+            "võtaksin": "взял бы",
+            "veel": "ещё",
+            "veini": "вина (osastav)"
+          }
+        },
+        {
+          "id": "d2-04",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Missugust te soovite? Meil on prantsuse, saksa ja bulgaaria veini.",
+          "ru": "Какое вы желаете? У нас есть французское, немецкое и болгарское вино.",
+          "start": 70.44,
+          "end": 74.96,
+          "grammarNote": "Названия стран в роли прилагательных пишутся с маленькой буквы: prantsuse, saksa, bulgaaria.",
+          "glossary": {
+            "missugust": "какое (osastav)",
+            "prantsuse": "французское",
+            "saksa": "немецкое",
+            "bulgaaria": "болгарское"
+          }
+        },
+        {
+          "id": "d2-05",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Mulle meeldib prantsuse.",
+          "ru": "Мне нравится французское.",
+          "start": 75.5,
+          "end": 77.2,
+          "grammarNote": "Mulle meeldib... — «Мне нравится...» (буквально: «мне по душе»).",
+          "glossary": {
+            "mulle meeldib": "мне нравится",
+            "prantsuse": "французское"
+          }
+        },
+        {
+          "id": "d2-06",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Soovite valget või punast?",
+          "ru": "Желаете белое или красное?",
+          "start": 77.66,
+          "end": 79.24,
+          "grammarNote": "valget, punast — osastav от valge (белый) и punane (красный).",
+          "glossary": {
+            "valget": "белое",
+            "punast": "красное"
+          }
+        },
+        {
+          "id": "d2-07",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Valget.",
+          "ru": "Белое.",
+          "start": 79.56,
+          "end": 80.06,
+          "grammarNote": null,
+          "glossary": {
+            "valget": "белое"
+          }
+        },
+        {
+          "id": "d2-08",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Kas suur klaas?",
+          "ru": "Большой бокал?",
+          "start": 80.54,
+          "end": 81.64,
+          "grammarNote": null,
+          "glossary": {
+            "suur": "большой",
+            "klaas": "бокал, стакан"
+          }
+        },
+        {
+          "id": "d2-09",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Jaa, suur.",
+          "ru": "Да, большой.",
+          "start": 82.12,
+          "end": 83.26,
+          "grammarNote": null,
+          "glossary": {
+            "jaa": "да",
+            "suur": "большой"
+          }
+        },
+        {
+          "id": "d2-10",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Kokku 96 krooni palun!",
+          "ru": "Итого 96 крон, пожалуйста!",
+          "start": 83.94,
+          "end": 86.38,
+          "grammarNote": "курс из 90-х, поэтому цены в кронах (krooni — ainsuse osastav после числительных > 1).",
+          "glossary": {
+            "kokku": "итого",
+            "krooni": "крон",
+            "palun": "пожалуйста"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "title": "Dialoog 3 · День зарплаты",
+      "setting": "Кати забегает в кафе в отличном настроении — сегодня день зарплаты, и она угощает!",
+      "background": "/assets/bg/tallinn_cafe.png",
+      "lines": [
+        {
+          "id": "d3-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Mul on täna palgapäev, ma teen sulle välja! Mida me võtame?",
+          "ru": "У меня сегодня день зарплаты, я тебя угощаю! Что возьмём?",
+          "start": 96.68,
+          "end": 102.1,
+          "grammarNote": "välja tegema (ma teen sulle välja) — идиома «угощать / платить за кого-то».",
+          "glossary": {
+            "palgapäev": "день зарплаты",
+            "teen välja": "угощаю",
+            "võtame": "возьмём"
+          }
+        },
+        {
+          "id": "d3-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Võtame kohvi ja siin on alati väga maitsvad koogid.",
+          "ru": "Возьмём кофе, и здесь всегда очень вкусные пирожные.",
+          "start": 103.38,
+          "end": 106.72,
+          "grammarNote": "maitsvad koogid — именительный мн. ч. на -d (mitmuse nimetav).",
+          "glossary": {
+            "alati": "всегда",
+            "maitsvad": "вкусные",
+            "koogid": "пирожные"
+          }
+        },
+        {
+          "id": "d3-03",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Jaa, valik on suur. Missugust sa soovid?",
+          "ru": "Да, выбор большой. Какое ты хочешь?",
+          "start": 106.72,
+          "end": 111.1,
+          "grammarNote": "valik on suur — «выбор большой».",
+          "glossary": {
+            "valik": "выбор",
+            "suur": "большой",
+            "missugust": "какое"
+          }
+        },
+        {
+          "id": "d3-04",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Minu lemmik on kohupiimakook.",
+          "ru": "Моё любимое — творожное пирожное.",
+          "start": 111.6,
+          "end": 115.08,
+          "grammarNote": "kohupiimakook = kohupiima (творог, omastav) + kook (пирожное).",
+          "glossary": {
+            "lemmik": "любимое",
+            "kohupiimakook": "творожное пирожное"
+          }
+        },
+        {
+          "id": "d3-05",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Mina võtan täna vist ühe suure puuviljakoogi.",
+          "ru": "А я возьму сегодня, пожалуй, одно большое фруктовое пирожное.",
+          "start": 116.16,
+          "end": 119.68,
+          "grammarNote": "ühe suure puuviljakoogi — всё словосочетание в omastav (целый объект при глаголе võtma).",
+          "glossary": {
+            "vist": "пожалуй",
+            "suure": "большое",
+            "puuviljakoogi": "фруктовое пирожное"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-osastav-num",
+      "title": "Числительные + Ainsuse osastav (ед. ч.)",
+      "summary": "После 1 (üks) слово стоит в nimetav, а после 2, 3, 4... — всегда в ЕДИНСТВЕННОМ числе партитива (ainsuse osastav)!",
+      "examples": [
+        {
+          "et": "üks kook -> kaks kooki",
+          "ru": "одно пирожное -> два пирожных"
+        },
+        {
+          "et": "üks õlu -> kaks õlut",
+          "ru": "одно пиво -> два пива"
+        },
+        {
+          "et": "6 pirukat, 17 kohvikut, 24 tuba",
+          "ru": "6 пирожков, 17 кафе, 24 комнаты"
+        }
+      ]
+    },
+    {
+      "id": "g-mitmuse-osastav",
+      "title": "Palju / vähe + Mitmuse osastav (мн. ч.)",
+      "summary": "После palju («много») и vähe («мало») используется партитив множественного числа: окончания -sid, -id, -e, -i, -u.",
+      "examples": [
+        {
+          "et": "palju kaarte, palju kooke, palju kasse",
+          "ru": "много карт, много пирожных, много кошек"
+        },
+        {
+          "et": "palju päevi, palju koeri, palju lilli",
+          "ru": "много дней, много собак, много цветов"
+        },
+        {
+          "et": "palju laudu, palju õunu, palju sõpru",
+          "ru": "много столов, много яблок, много друзей"
+        }
+      ]
+    },
+    {
+      "id": "g-ga-ta",
+      "title": "С чем (-ga) и без чего (ilma...-ta)",
+      "summary": "При заказе кофе/чая: основа omastav + -ga («с») или ilma + основа omastav + -ta («без»).",
+      "examples": [
+        {
+          "et": "Ma joon koorega / piimaga / suhkruga kohvi.",
+          "ru": "Я пью кофе со сливками / с молоком / с сахаром."
+        },
+        {
+          "et": "Ma joon ilma suhkruta kohvi.",
+          "ru": "Я пью кофе без сахара."
+        }
+      ]
+    },
+    {
+      "id": "g-liitsonad",
+      "title": "Сложные слова (Liitsõnad)",
+      "summary": "В эстонском слова склеиваются через omastav первой части: kapsa + pirukas = kapsapirukas, rongi + pilet = rongipilet.",
+      "examples": [
+        {
+          "et": "kohupiim + kook -> kohupiimakook",
+          "ru": "творожное пирожное"
+        },
+        {
+          "et": "porgand + mahl -> porgandimahl",
+          "ru": "морковный сок"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "kind": "listen_build",
+      "prompt": "Послушай фрагмент диалога и собери фразу Маре из слов:",
+      "audioStart": 30.7,
+      "audioEnd": 32.4,
+      "tokens": [
+        "Kas",
+        "sooviksite",
+        "ehk",
+        "veel",
+        "midagi?"
+      ],
+      "answer": "Kas sooviksite ehk veel midagi?",
+      "hint": "Вежливое предложение: «Не желаете ли ещё чего-нибудь?»",
+      "explanation": "sooviksite — вежливое условное наклонение от soovima."
+    },
+    {
+      "id": "ex-2",
+      "kind": "fill_gap",
+      "prompt": "Поставь слово в ainsuse osastav после числительного: 6 (pirukas)",
+      "etTemplate": "Palun mulle kuus ___.",
+      "answer": "pirukat",
+      "accepted": [
+        "pirukat",
+        "6 pirukat"
+      ],
+      "hint": "pirukas · piruka · pirukat",
+      "explanation": "По ключу: 6 pirukat (после чисел > 1 всегда ainsuse osastav)."
+    },
+    {
+      "id": "ex-3",
+      "kind": "choice",
+      "prompt": "Выбери правильную форму после глагола Ma joon («Я пью»): külm vesi",
+      "options": [
+        "Ma joon külm vesi.",
+        "Ma joon külma vett.",
+        "Ma joon külma vee.",
+        "Ma joon külmad veed."
+      ],
+      "answer": "Ma joon külma vett.",
+      "hint": "Напиток как неисчисляемая масса требует ainsuse osastav.",
+      "explanation": "По ключу: Ma joon sooja piima, külma vett, pirnimahla."
+    },
+    {
+      "id": "ex-4",
+      "kind": "compound",
+      "prompt": "Собери сложное слово из двух основ: käsi + kell («наручные часы»)",
+      "etTemplate": "käsi + kell = ___",
+      "answer": "käekell",
+      "accepted": [
+        "käekell"
+      ],
+      "hint": "Omastav от käsi — käe!",
+      "explanation": "По ключу(№6.5): käekell."
+    },
+    {
+      "id": "ex-5",
+      "kind": "choice",
+      "prompt": "Какая форма mitmuse osastav верна после palju? (sõber — друг)",
+      "options": [
+        "palju sõbre",
+        "palju sõpru",
+        "palju sõberi",
+        "palju sõberid"
+      ],
+      "answer": "palju sõpru",
+      "hint": "Таблица: sõber · sõbra · sõpra ·...",
+      "explanation": "По таблицеи ключу: palju sõpru (как laudu, õunu, põtru)."
+    },
+    {
+      "id": "ex-6",
+      "kind": "fix_error",
+      "prompt": "Исправь ошибки в предложении из курса: «Võtke veel üks morgantipirukas!»",
+      "etTemplate": "Võtke veel üks ___!",
+      "answer": "porgandipirukas",
+      "accepted": [
+        "porgandipirukas",
+        "Võtke veel üks porgandipirukas!"
+      ],
+      "hint": "Морковь по-эстонски — porgand (omastav porgandi).",
+      "explanation": "По ключу(№10.6): Võtke veel üks porgandipirukas!"
+    },
+    {
+      "id": "ex-7",
+      "kind": "speak",
+      "prompt": "Произнеси вслух заказ кофе и пирожков (прослушай образец и запиши себя):",
+      "audioStart": 39.08,
+      "audioEnd": 44.8,
+      "answer": "Ma võtan ühe viineri- ja ühe kapsapiruka.",
+      "hint": "Говори чётко, обрати внимание на долгое õ в võtan и ü в ühe.",
+      "explanation": "Живая фраза из первого диалога урока 13."
+    }
+  ],
+  "boss": {
+    "name": "Hõbekassi Inspektor",
+    "title": "Финальная проверка у стойки (без подсказок!)",
+    "sprite": "/assets/sprites/mare_serious.png",
+    "intro": "Маре складывает руки на груди, а кот Hõbekass поправляет очки. Пора доказать, что ты справишься с реальным заказом в Таллине без подсказок!",
+    "victory": "Браво! Маре выбивает чек со скидкой постоянного гостя, а Hõbekass одобрительно кивает. Урок 13 пройден!",
+    "hp": 5,
+    "rounds": [
+      {
+        "id": "b-1",
+        "kind": "choice",
+        "prompt": "Как правильно заказать два пива? (üks õlu -> kaks...)",
+        "options": [
+          "kaks õlu",
+          "kaks õlle",
+          "kaks õlut",
+          "kaks õlud"
+        ],
+        "answer": "kaks õlut",
+        "explanation": "õlu · õlle · õlut."
+      },
+      {
+        "id": "b-2",
+        "kind": "fill_gap",
+        "prompt": "Заполни пропуск по диалогу Harjutus 8: «Palun ___ üks must kohv.»",
+        "etTemplate": "Palun ___ üks must kohv.",
+        "answer": "mulle",
+        "accepted": [
+          "mulle"
+        ],
+        "explanation": "По ключу(№8.2): Palun mulle üks must kohv."
+      },
+      {
+        "id": "b-3",
+        "kind": "choice",
+        "prompt": "Выбери правильное сложное слово: pank + kaart",
+        "options": [
+          "pankkaart",
+          "pangakaart",
+          "pankaart",
+          "pangaakaart"
+        ],
+        "answer": "pangakaart",
+        "explanation": "Omastav от pank — panga -> pangakaart."
+      },
+      {
+        "id": "b-4",
+        "kind": "listen_build",
+        "prompt": "Послушай вопрос официанта Мартина из 2-го диалога и собери его точно:",
+        "audioStart": 77.66,
+        "audioEnd": 79.24,
+        "tokens": [
+          "Soovite",
+          "valget",
+          "või",
+          "punast?"
+        ],
+        "answer": "Soovite valget või punast?",
+        "explanation": "valget и punast — ainsuse osastav от valge и punane."
+      },
+      {
+        "id": "b-5",
+        "kind": "choice",
+        "prompt": "Как сказать «Я пью кофе без сахара»?",
+        "options": [
+          "Ma joon suhkruga kohvi.",
+          "Ma joon ilma suhkruta kohvi.",
+          "Ma joon ilma suhkru kohvi.",
+          "Ma joon suhkurta kohvi."
+        ],
+        "answer": "Ma joon ilma suhkruta kohvi.",
+        "explanation": "Падеж ilmaütlev строится от основы omastav (suhkru) + -ta -> ilma suhkruta."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v13-01",
+      "lesson": 13,
+      "et": "arvama",
+      "forms": "arvama, arvata, arvab",
+      "ru": "считать; думать",
+      "en": "to think",
+      "pos": "verb"
+    },
+    {
+      "id": "v13-02",
+      "lesson": 13,
+      "et": "astuma",
+      "forms": "astuma, astuda, astub",
+      "ru": "ступать; шагать; входить",
+      "en": "to step; to enter",
+      "pos": "verb"
+    },
+    {
+      "id": "v13-03",
+      "lesson": 13,
+      "et": "baar",
+      "forms": "baar, -i, -i",
+      "ru": "бар",
+      "en": "bar",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-04",
+      "lesson": 13,
+      "et": "edasi",
+      "forms": "edasi",
+      "ru": "дальше",
+      "en": "ahead, forward",
+      "pos": "adv"
+    },
+    {
+      "id": "v13-05",
+      "lesson": 13,
+      "et": "heeringas",
+      "forms": "heeringas, heeringa, heeringat",
+      "ru": "сельдь",
+      "en": "herring",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-06",
+      "lesson": 13,
+      "et": "hõbe",
+      "forms": "hõbe, -da, -dat",
+      "ru": "серебро",
+      "en": "silver",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-07",
+      "lesson": 13,
+      "et": "hääl",
+      "forms": "hääl, -e, -t",
+      "ru": "голос",
+      "en": "voice",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-08",
+      "lesson": 13,
+      "et": "ilma",
+      "forms": "ilma",
+      "ru": "без",
+      "en": "without",
+      "pos": "prep"
+    },
+    {
+      "id": "v13-09",
+      "lesson": 13,
+      "et": "ilu",
+      "forms": "ilu, -, -",
+      "ru": "красота",
+      "en": "beauty",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-10",
+      "lesson": 13,
+      "et": "jakk",
+      "forms": "jakk, jaki, jakki",
+      "ru": "жакет",
+      "en": "jacket",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-11",
+      "lesson": 13,
+      "et": "kilu",
+      "forms": "kilu, -, -; -sid",
+      "ru": "килька",
+      "en": "sprat",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-12",
+      "lesson": 13,
+      "et": "klient",
+      "forms": "klient, kliendi, klienti",
+      "ru": "клиент",
+      "en": "client",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-13",
+      "lesson": 13,
+      "et": "kohvik",
+      "forms": "kohvik, -u, -ut",
+      "ru": "кафе",
+      "en": "café",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-14",
+      "lesson": 13,
+      "et": "kokteil",
+      "forms": "kokteil, -i, -i",
+      "ru": "коктейль",
+      "en": "cocktail",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-15",
+      "lesson": 13,
+      "et": "kook",
+      "forms": "kook, koogi, kooki",
+      "ru": "пирожное",
+      "en": "cake",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-16",
+      "lesson": 13,
+      "et": "kostüüm",
+      "forms": "kostüüm, -i, -i",
+      "ru": "костюм (женский)",
+      "en": "suit",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-17",
+      "lesson": 13,
+      "et": "kott",
+      "forms": "kott, koti, kotti",
+      "ru": "сумка; мешок",
+      "en": "bag, handbag",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-18",
+      "lesson": 13,
+      "et": "kuningas",
+      "forms": "kuningas, kuninga, kuningat",
+      "ru": "король",
+      "en": "king",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-19",
+      "lesson": 13,
+      "et": "kõrge",
+      "forms": "kõrge, -, -t",
+      "ru": "высокий",
+      "en": "high",
+      "pos": "adj"
+    },
+    {
+      "id": "v13-20",
+      "lesson": 13,
+      "et": "kõrts",
+      "forms": "kõrts, -i, -i",
+      "ru": "кабак, ресторан",
+      "en": "pub, tavern",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-21",
+      "lesson": 13,
+      "et": "kõver",
+      "forms": "kõver, -a, -at",
+      "ru": "кривой, косой",
+      "en": "curved",
+      "pos": "adj"
+    },
+    {
+      "id": "v13-22",
+      "lesson": 13,
+      "et": "maitsev",
+      "forms": "maitsev, maitsva, maitsvat",
+      "ru": "вкусный",
+      "en": "tasty",
+      "pos": "adj"
+    },
+    {
+      "id": "v13-23",
+      "lesson": 13,
+      "et": "midagi",
+      "forms": "midagi",
+      "ru": "что-нибудь",
+      "en": "something",
+      "pos": "pron"
+    },
+    {
+      "id": "v13-24",
+      "lesson": 13,
+      "et": "pada",
+      "forms": "pada, paja, pada",
+      "ru": "котёл",
+      "en": "cauldron, pot",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-25",
+      "lesson": 13,
+      "et": "pirukas",
+      "forms": "pirukas, piruka, pirukat",
+      "ru": "пирог, пирожок",
+      "en": "pie",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-26",
+      "lesson": 13,
+      "et": "praad",
+      "forms": "praad, prae, praadi",
+      "ru": "жаркое",
+      "en": "meat dish",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-27",
+      "lesson": 13,
+      "et": "riis",
+      "forms": "riis, -i, -i",
+      "ru": "рис",
+      "en": "rice",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-28",
+      "lesson": 13,
+      "et": "seelik",
+      "forms": "seelik, -u, -ut",
+      "ru": "юбка",
+      "en": "skirt",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-29",
+      "lesson": 13,
+      "et": "seltskond",
+      "forms": "seltskond, -konna, -konda",
+      "ru": "компания, общество",
+      "en": "company",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-30",
+      "lesson": 13,
+      "et": "sisse",
+      "forms": "sisse",
+      "ru": "внутрь, в",
+      "en": "into",
+      "pos": "adv"
+    },
+    {
+      "id": "v13-31",
+      "lesson": 13,
+      "et": "sissepääs",
+      "forms": "sissepääs, -u, -u",
+      "ru": "вход",
+      "en": "admission, entrance",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-32",
+      "lesson": 13,
+      "et": "šokolaad",
+      "forms": "šokolaad, -i, -i",
+      "ru": "шоколад",
+      "en": "chocolate",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-33",
+      "lesson": 13,
+      "et": "tasu",
+      "forms": "tasu, -, -",
+      "ru": "плата",
+      "en": "payment",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-34",
+      "lesson": 13,
+      "et": "tasuta",
+      "forms": "tasuta",
+      "ru": "бесплатно",
+      "en": "free of charge",
+      "pos": "adv"
+    },
+    {
+      "id": "v13-35",
+      "lesson": 13,
+      "et": "tellima",
+      "forms": "tellima, tellida, tellib",
+      "ru": "заказывать",
+      "en": "to order, to book",
+      "pos": "verb"
+    },
+    {
+      "id": "v13-36",
+      "lesson": 13,
+      "et": "tort",
+      "forms": "tort, tordi, torti",
+      "ru": "торт",
+      "en": "birthday cake, fancy cake",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-37",
+      "lesson": 13,
+      "et": "tähendama",
+      "forms": "tähendama, tähendada, tähendab",
+      "ru": "значить, означать",
+      "en": "to mean",
+      "pos": "verb"
+    },
+    {
+      "id": "v13-38",
+      "lesson": 13,
+      "et": "tükk",
+      "forms": "tükk, tüki, tükki",
+      "ru": "штука; кусок",
+      "en": "piece",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-39",
+      "lesson": 13,
+      "et": "vahukoor",
+      "forms": "vahukoor, -e, -t",
+      "ru": "взбитые сливки",
+      "en": "whipped cream",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-40",
+      "lesson": 13,
+      "et": "valik",
+      "forms": "valik, -u, -ut",
+      "ru": "выбор",
+      "en": "choice",
+      "pos": "noun"
+    },
+    {
+      "id": "v13-41",
+      "lesson": 13,
+      "et": "võima",
+      "forms": "võima, võida, võib",
+      "ru": "мочь",
+      "en": "can",
+      "pos": "verb"
+    },
+    {
+      "id": "v13-42",
+      "lesson": 13,
+      "et": "värske",
+      "forms": "värske, -, -t",
+      "ru": "свежий",
+      "en": "fresh",
+      "pos": "adj"
+    },
+    {
+      "id": "v13-43",
+      "lesson": 13,
+      "et": "väsinud",
+      "forms": "väsinud",
+      "ru": "усталый",
+      "en": "tired",
+      "pos": "adj"
+    },
+    {
+      "id": "v13-44",
+      "lesson": 13,
+      "et": "õhuke",
+      "forms": "õhuke, -se, -st",
+      "ru": "тонкий",
+      "en": "thin",
+      "pos": "adj"
+    },
+    {
+      "id": "v13-45",
+      "lesson": 13,
+      "et": "õlu",
+      "forms": "õlu, õlle, õlut",
+      "ru": "пиво",
+      "en": "beer",
+      "pos": "noun"
+    }
+  ]
+}

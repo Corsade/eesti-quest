@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "id": "l08-tegevused",
+  "sourceBook": "course-a1",
+  "lessonNumber": 8,
+  "title": "Mida sa täna teed?",
+  "subtitle": "Дни недели, порядковые числительные, даты, праздники Эстонии и -ma / -da инфинитив",
+  "location": "Театр Эстония и уютная гостиная",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/estonian_home_living.png",
+    "cover": "/assets/ui/covers/l08.png",
+    "characters": {
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l08.mp3",
+    "duration": 129.67
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Планы на вечер и экзамен",
+      "setting": "Кати зовёт Мартина в кино, но у него завтра утром экзамен по эстонскому.",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "l08-d1-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Mida sa täna õhtul teed?",
+          "ru": "Что ты делаешь сегодня вечером?",
+          "start": 26.19,
+          "end": 28.19,
+          "grammarNote": "tegema -> ma teen, sa teed, ta teeb.",
+          "glossary": {
+            "täna": "сегодня",
+            "teed": "делаешь"
+          }
+        },
+        {
+          "id": "l08-d1-02",
+          "speaker": "martin",
+          "emotion": "thinking",
+          "et": "Ma pean eesti keelt õppima.",
+          "ru": "Я должен учить эстонский язык.",
+          "start": 28.19,
+          "end": 30.67,
+          "grammarNote": "pidama («должен») всегда требует -ma инфинитива: pean õppima!",
+          "glossary": {
+            "pean": "должна",
+            "õppima": "учить (-ma)"
+          }
+        },
+        {
+          "id": "l08-d1-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Õpi homme! Lähme parem kinno!",
+          "ru": "Учи завтра! Пойдём лучше в кино!",
+          "start": 30.67,
+          "end": 33.79,
+          "grammarNote": "kinno = «в кино» (краткий sisseütlev от kino).",
+          "glossary": {
+            "homme": "завтра",
+            "parem": "лучше",
+            "kinno": "в кино"
+          }
+        },
+        {
+          "id": "l08-d1-04",
+          "speaker": "martin",
+          "emotion": "thinking",
+          "et": "Ma tõesti ei saa. Mul on juba homme hommikul eksam.",
+          "ru": "Я правда не могу. У меня уже завтра утром экзамен.",
+          "start": 33.79,
+          "end": 38.83,
+          "grammarNote": "saama («мочь») требует -da инфинитива: ma ei saa tulla.",
+          "glossary": {
+            "tõesti": "правда",
+            "eksam": "экзамен"
+          }
+        },
+        {
+          "id": "l08-d1-05",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Aga kas sa homme õhtul oled vaba?",
+          "ru": "А завтра вечером ты свободен?",
+          "start": 38.83,
+          "end": 42.11,
+          "grammarNote": null,
+          "glossary": {
+            "vaba": "свободный"
+          }
+        },
+        {
+          "id": "l08-d1-06",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Jaa, õhtul olen ma vaba. Helista mulle pärast tööd!",
+          "ru": "Да, вечером я свободен. Позвони мне после работы!",
+          "start": 44.99,
+          "end": 47.63,
+          "grammarNote": "pärast + osastav: pärast tööd, pärast tundi, pärast kooli.",
+          "glossary": {
+            "helista": "позвони",
+            "pärast": "после"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoog 2 · В театре (ряды и места)",
+      "setting": "Путаница с местами в зале театра «Эстония» — тренируем порядковые числительные.",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "l08-d2-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Öelge palun, mitmes rida see on?",
+          "ru": "Скажите, пожалуйста, какой это ряд?",
+          "start": 67.87,
+          "end": 70.11,
+          "grammarNote": "mitmes? = «который по счёту?» (порядковые числительные).",
+          "glossary": {
+            "mitmes": "который по счёту",
+            "rida": "ряд"
+          }
+        },
+        {
+          "id": "l08-d2-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kümnes.",
+          "ru": "Десятый.",
+          "start": 0.0,
+          "end": 1.96,
+          "grammarNote": "Порядковые от 4 и выше: omastav + -s (neljas, viies, kümnes).",
+          "glossary": {
+            "kümnes": "десятый"
+          },
+          "track": "/audio/tts/l08/l08-d2-02.mp3"
+        },
+        {
+          "id": "l08-d2-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage, mitmes koht teil on?",
+          "ru": "Извините, какое у вас место?",
+          "start": 98.02,
+          "end": 107.46,
+          "grammarNote": null,
+          "glossary": {
+            "koht": "место"
+          }
+        },
+        {
+          "id": "l08-d2-04",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kaheksateistkümnes. Vaadake, teil on ju üheteistkümnes rida! See siin on kaheteistkümnes.",
+          "ru": "Восемнадцатое. Посмотрите, у вас же одиннадцатый ряд! А здесь двенадцатый.",
+          "start": 115.14,
+          "end": 119.46,
+          "grammarNote": null,
+          "glossary": {
+            "üheteistkümnes": "одиннадцатый",
+            "kaheteistkümnes": "двенадцатый"
+          }
+        },
+        {
+          "id": "l08-d2-05",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Oi, vabandust!",
+          "ru": "Ой, извините!",
+          "start": 122.18,
+          "end": 124.34,
+          "grammarNote": null,
+          "glossary": {
+            "vabandust": "извините"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-weekdays",
+      "title": "Дни недели и относительное время",
+      "summary": "esmaspäev, teisipäev, kolmapäev, neljapäev, reede, laupäev, pühapäev (на вопрос Millal? + -l: esmaspäeval, reedel). Линия времени: üleeile (позавчера) -> eile (вчера) -> täna (сегодня) -> homme (завтра) -> ülehomme (послезавтра).",
+      "examples": [
+        {
+          "et": "Eile oli teisipäev, täna on kolmapäev, homme on neljapäev.",
+          "ru": "Вчера был вторник, сегодня среда, завтра четверг."
+        }
+      ]
+    },
+    {
+      "id": "g-ordinals",
+      "title": "Порядковые числительные (Mitmes?) и даты",
+      "summary": "1–3 особые: esimene, teine, kolmas. Далее: основа omastav + -s (neljas, viies, kuues, seitsmes, kaheksas, üheksas, kümnes). Дата: «Täna on kolmas veebruar».",
+      "examples": [
+        {
+          "et": "24. veebruar on Eesti Vabariigi aastapäev.",
+          "ru": "24 февраля — День независимости Эстонии."
+        },
+        {
+          "et": "24. juuni on jaanipäev.",
+          "ru": "24 июня — Иванов день (Яанипяэв)."
+        }
+      ]
+    },
+    {
+      "id": "g-ma-da",
+      "title": "Два инфинитива: -ma vs -da",
+      "summary": "-ma: после pidama (должен), hakkama (начинать), minema/tulema/sõitma (движение с целью), õpetama. -da: после meeldima (нравится), oskama (уметь), armastama (любить), saama (мочь), tahtma (хотеть).",
+      "examples": [
+        {
+          "et": "Ma pean õppima. Lähme tennist mängima!",
+          "ru": "Я должен учиться. Пойдём играть в теннис!"
+        },
+        {
+          "et": "Mulle meeldib raadiot kuulata. Ta oskab tantsida.",
+          "ru": "Мне нравится слушать радио. Она умеет танцевать."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l08-ex1",
+      "kind": "choice",
+      "prompt": "Выбери правильный инфинитив после «Mulle meeldib»: «Mulle meeldib raadiot ___.»",
+      "options": [
+        "kuulata",
+        "kuulama",
+        "kuulan",
+        "kuulab"
+      ],
+      "answer": "kuulata",
+      "hint": "После meeldima всегда -da инфинитив!",
+      "explanation": "Mulle meeldib raadiot kuulata."
+    },
+    {
+      "id": "l08-ex2",
+      "kind": "choice",
+      "prompt": "Выбери правильный инфинитив после «Ma pean»: «Ma pean eesti keelt ___.»",
+      "options": [
+        "õppima",
+        "õppida",
+        "õpin",
+        "õpib"
+      ],
+      "answer": "õppima",
+      "hint": "После pidama (должен) всегда -ma инфинитив!",
+      "explanation": "Ma pean eesti keelt õppima."
+    },
+    {
+      "id": "l08-ex3",
+      "kind": "fill_gap",
+      "prompt": "Напиши по-эстонски «третий» (3-й): «Täna on ___ veebruar.»",
+      "etTemplate": "Täna on ___ veebruar.",
+      "answer": "kolmas",
+      "accepted": [
+        "kolmas"
+      ],
+      "hint": "1 esimene, 2 teine, 3...",
+      "explanation": "Täna on kolmas veebruar."
+    },
+    {
+      "id": "l08-ex4",
+      "kind": "choice",
+      "prompt": "Какой праздник отмечают в Эстонии 24 февраля?",
+      "options": [
+        "Eesti Vabariigi aastapäev",
+        "jaanipäev",
+        "mardipäev",
+        "uusaasta"
+      ],
+      "answer": "Eesti Vabariigi aastapäev",
+      "hint": "День независимости Республики.",
+      "explanation": "24. veebr — Eesti Vabariigi aastapäev."
+    },
+    {
+      "id": "l08-ex5",
+      "kind": "fill_gap",
+      "prompt": "Как по-эстонски «послезавтра»?",
+      "etTemplate": "eile, täna, homme, ___",
+      "answer": "ülehomme",
+      "accepted": [
+        "ülehomme"
+      ],
+      "hint": "üle + homme.",
+      "explanation": "üleeile, eile, täna, homme, ülehomme."
+    },
+    {
+      "id": "l08-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери фразу «Позвони мне после работы!»:",
+      "tokens": [
+        "Helista",
+        "mulle",
+        "pärast",
+        "tööd!"
+      ],
+      "answer": "Helista mulle pärast tööd!",
+      "hint": "pärast + osastav.",
+      "explanation": "Диалог 1.",
+      "audioTrack": "/audio/tts/l08/ex-l08-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.51
+    },
+    {
+      "id": "l08-ex7",
+      "kind": "speak",
+      "prompt": "Спроси друга о планах на сегодняшний вечер:",
+      "answer": "Mida sa täna õhtul teed?",
+      "hint": "Чётко произнеси ä в täna и õ в õhtul.",
+      "explanation": "Заглавная фраза 8-го урока."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Билетёр Театра",
+    "title": "Дуэль -ma / -da и дат (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Не перепутай -ma и -da инфинитивы, этажи и дни недели — иначе в театр не пустят!",
+    "victory": "Занавес поднимается! Урок 8 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l08-b1",
+        "kind": "choice",
+        "prompt": "«Пойдём играть в теннис!» — какой инфинитив нужен после Lähme?",
+        "options": [
+          "Lähme tennist mängima!",
+          "Lähme tennist mängida!",
+          "Lähme tennist mängin!",
+          "Lähme tennist mängib!"
+        ],
+        "answer": "Lähme tennist mängima!",
+        "explanation": "После глаголов движения (minema/lähme) всегда -ma инфинитив!"
+      },
+      {
+        "id": "l08-b2",
+        "kind": "fill_gap",
+        "prompt": "Напиши «во вторник» (teisipäev + -l): «___ ma teen lõunat.»",
+        "etTemplate": "___ ma teen lõunat.",
+        "answer": "Teisipäeval",
+        "accepted": [
+          "Teisipäeval",
+          "teisipäeval"
+        ],
+        "explanation": "Teisipäeval ma teen lõunat."
+      },
+      {
+        "id": "l08-b3",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «седьмой этаж»?",
+        "options": [
+          "seitsmes korrus",
+          "seitse korrus",
+          "seitsme korrus",
+          "seitsmendal korrus"
+        ],
+        "answer": "seitsmes korrus",
+        "explanation": "(Liftis): Ei, see on seitsmes."
+      },
+      {
+        "id": "l08-b4",
+        "kind": "choice",
+        "prompt": "Как сказать «С Рождеством!»?",
+        "options": [
+          "Häid jõule!",
+          "Head uut aastat!",
+          "Palju õnne!",
+          "Head nädalavahetust!"
+        ],
+        "answer": "Häid jõule!",
+        "explanation": "Häid jõule!"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v08-01",
+      "lesson": 8,
+      "et": "esmaspäev",
+      "forms": "esmaspäev · esmaspäeva · esmaspäeva",
+      "ru": "понедельник",
+      "en": "Monday",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-02",
+      "lesson": 8,
+      "et": "teisipäev",
+      "forms": "teisipäev · teisipäeva · teisipäeva",
+      "ru": "вторник",
+      "en": "Tuesday",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-03",
+      "lesson": 8,
+      "et": "kolmapäev",
+      "forms": "kolmapäev · kolmapäeva · kolmapäeva",
+      "ru": "среда",
+      "en": "Wednesday",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-04",
+      "lesson": 8,
+      "et": "neljapäev",
+      "forms": "neljapäev · neljapäeva · neljapäeva",
+      "ru": "четверг",
+      "en": "Thursday",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-05",
+      "lesson": 8,
+      "et": "reede",
+      "forms": "reede · reede · reedet",
+      "ru": "пятница",
+      "en": "Friday",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-06",
+      "lesson": 8,
+      "et": "laupäev",
+      "forms": "laupäev · laupäeva · laupäeva",
+      "ru": "суббота",
+      "en": "Saturday",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-07",
+      "lesson": 8,
+      "et": "pühapäev",
+      "forms": "pühapäev · pühapäeva · pühapäeva",
+      "ru": "воскресенье",
+      "en": "Sunday",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-08",
+      "lesson": 8,
+      "et": "üleeile",
+      "forms": "üleeile",
+      "ru": "позавчера",
+      "en": "day before yesterday",
+      "pos": "adv"
+    },
+    {
+      "id": "v08-09",
+      "lesson": 8,
+      "et": "eile",
+      "forms": "eile",
+      "ru": "вчера",
+      "en": "yesterday",
+      "pos": "adv"
+    },
+    {
+      "id": "v08-10",
+      "lesson": 8,
+      "et": "täna",
+      "forms": "täna",
+      "ru": "сегодня",
+      "en": "today",
+      "pos": "adv"
+    },
+    {
+      "id": "v08-11",
+      "lesson": 8,
+      "et": "homme",
+      "forms": "homme",
+      "ru": "завтра",
+      "en": "tomorrow",
+      "pos": "adv"
+    },
+    {
+      "id": "v08-12",
+      "lesson": 8,
+      "et": "ülehomme",
+      "forms": "ülehomme",
+      "ru": "послезавтра",
+      "en": "day after tomorrow",
+      "pos": "adv"
+    },
+    {
+      "id": "v08-13",
+      "lesson": 8,
+      "et": "esimene",
+      "forms": "esimene · esimese · esimest",
+      "ru": "первый",
+      "en": "first",
+      "pos": "num"
+    },
+    {
+      "id": "v08-14",
+      "lesson": 8,
+      "et": "teine",
+      "forms": "teine · teise · teist",
+      "ru": "второй",
+      "en": "second",
+      "pos": "num"
+    },
+    {
+      "id": "v08-15",
+      "lesson": 8,
+      "et": "kolmas",
+      "forms": "kolmas · kolmanda · kolmandat",
+      "ru": "третий",
+      "en": "third",
+      "pos": "num"
+    },
+    {
+      "id": "v08-16",
+      "lesson": 8,
+      "et": "kuupäev",
+      "forms": "kuupäev · kuupäeva · kuupäeva",
+      "ru": "дата, число",
+      "en": "date",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-17",
+      "lesson": 8,
+      "et": "püha",
+      "forms": "püha · püha · püha",
+      "ru": "праздник",
+      "en": "holiday",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-18",
+      "lesson": 8,
+      "et": "korrus",
+      "forms": "korrus · korruse · korrust",
+      "ru": "этаж",
+      "en": "floor",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-19",
+      "lesson": 8,
+      "et": "rida",
+      "forms": "rida · rea · rida",
+      "ru": "ряд",
+      "en": "row",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-20",
+      "lesson": 8,
+      "et": "koht",
+      "forms": "koht · koha · kohta",
+      "ru": "место",
+      "en": "seat, place",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-21",
+      "lesson": 8,
+      "et": "kino",
+      "forms": "kino · kino · kino",
+      "ru": "кино",
+      "en": "cinema",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-22",
+      "lesson": 8,
+      "et": "teater",
+      "forms": "teater · teatri · teatrit",
+      "ru": "театр",
+      "en": "theatre",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-23",
+      "lesson": 8,
+      "et": "kontsert",
+      "forms": "kontsert · kontserdi · kontserti",
+      "ru": "концерт",
+      "en": "concert",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-24",
+      "lesson": 8,
+      "et": "eksam",
+      "forms": "eksam · eksami · eksamit",
+      "ru": "экзамен",
+      "en": "exam",
+      "pos": "noun"
+    },
+    {
+      "id": "v08-25",
+      "lesson": 8,
+      "et": "vaba",
+      "forms": "vaba · vaba · vaba",
+      "ru": "свободный",
+      "en": "free",
+      "pos": "adj"
+    },
+    {
+      "id": "v08-26",
+      "lesson": 8,
+      "et": "helistama",
+      "forms": "helistama · helistada · helistab",
+      "ru": "звонить",
+      "en": "to call",
+      "pos": "verb"
+    },
+    {
+      "id": "v08-27",
+      "lesson": 8,
+      "et": "kuulama",
+      "forms": "kuulama · kuulata · kuulab",
+      "ru": "слушать",
+      "en": "to listen",
+      "pos": "verb"
+    },
+    {
+      "id": "v08-28",
+      "lesson": 8,
+      "et": "mängima",
+      "forms": "mängima · mängida · mängib",
+      "ru": "играть",
+      "en": "to play",
+      "pos": "verb"
+    },
+    {
+      "id": "v08-29",
+      "lesson": 8,
+      "et": "tantsima",
+      "forms": "tantsima · tantsida · tantsib",
+      "ru": "танцевать",
+      "en": "to dance",
+      "pos": "verb"
+    },
+    {
+      "id": "v08-30",
+      "lesson": 8,
+      "et": "koristama",
+      "forms": "koristama · koristada · koristab",
+      "ru": "убирать",
+      "en": "to tidy, clean",
+      "pos": "verb"
+    }
+  ]
+}

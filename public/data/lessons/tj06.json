@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "id": "tj06-reis",
+  "sourceBook": "course-b1",
+  "lessonNumber": 6,
+  "title": "Tasa sõuad, kaugele jõuad",
+  "subtitle": "Акт V · Глава VI: путешествия, обмен валюты (valuutat vahetada), турпакеты и полезные фразы в поездке",
+  "location": "Пункт обмена валюты и турагентство, Таллин",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_hotel_lobby.png",
+    "cover": "/assets/ui/covers/tj06.png?v=2",
+    "characters": {
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Valuutavahetus · Обмен валюты перед поездкой",
+      "setting": "Неэме летит в Египет и меняет 320 евро на египетские фунты — точный диалог из Eesti-Quest.",
+      "background": "/assets/bg/tallinn_hotel_lobby.png",
+      "lines": [
+        {
+          "id": "tj06-d1-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Tere! Soovin valuutat vahetada. Sõidan Egiptusesse — mis raha seal on?",
+          "ru": "Здравствуйте! Я хочу обменять валюту. Я еду в Египет — какая там валюта?",
+          "start": 0.0,
+          "end": 6.53,
+          "grammarNote": "valuutat vahetada = обменять валюту.",
+          "glossary": {
+            "valuutat": "валюту",
+            "vahetada": "обменять"
+          },
+          "track": "/audio/tts/tj06/tj06-d1-01.mp3"
+        },
+        {
+          "id": "tj06-d1-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Nael — Egiptuse nael. Kas te tahate osta või müüa?",
+          "ru": "Фунт — египетский фунт. Вы хотите купить или продать?",
+          "start": 0.0,
+          "end": 4.88,
+          "grammarNote": "ost (покупка) vs müük (продажа).",
+          "glossary": {
+            "nael": "фунт",
+            "müüa": "продать"
+          },
+          "track": "/audio/tts/tj06/tj06-d1-02.mp3"
+        },
+        {
+          "id": "tj06-d1-03",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Osta. Siis soovin vahetada 320 eurot Egiptuse naelte vastu.",
+          "ru": "Купить. Тогда я хочу обменять 320 евро на египетские фунты.",
+          "start": 0.0,
+          "end": 6.19,
+          "grammarNote": "vahetada mida? mille vastu? = обменять что на что.",
+          "glossary": {
+            "eurot": "евро",
+            "vastu": "на (в обмен на)"
+          },
+          "track": "/audio/tts/tj06/tj06-d1-03.mp3"
+        },
+        {
+          "id": "tj06-d1-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Siis 2300 Egiptuse naela. Palun, kontrollige igaks juhuks üle! Head reisi!",
+          "ru": "Тогда 2300 египетских фунтов. Пожалуйста, перепроверьте на всякий случай! Счастливого пути!",
+          "start": 0.0,
+          "end": 8.02,
+          "grammarNote": "üle kontrollima = перепроверять; igaks juhuks = на всякий случай.",
+          "glossary": {
+            "kontrollige üle": "перепроверьте",
+            "igaks juhuks": "на всякий случай"
+          },
+          "track": "/audio/tts/tj06/tj06-d1-04.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tj06-exchange",
+      "title": "Обмен валюты и турпакеты",
+      "summary": "vahetada (mida?) eurosid (mille vastu?) dollarite / naelte vastu. Mida pakett sisaldab? (Что включает в себя пакет?): lend, majutus (проживание), hommikusöök, transfeer.",
+      "examples": [
+        {
+          "et": "Soovin vahetada eurosid Norra kroonide vastu. Mida see reisipakett sisaldab?",
+          "ru": "Хочу обменять евро на норвежские кроны. Что включает этот турпакет?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tj06-ex1",
+      "kind": "fill_gap",
+      "prompt": "Вставь послелог «в обмен на»: «Soovin vahetada eurosid Egiptuse naelte ___.»",
+      "etTemplate": "Soovin vahetada eurosid Egiptuse naelte ___.",
+      "answer": "vastu",
+      "accepted": [
+        "vastu"
+      ],
+      "hint": "mille vastu?",
+      "explanation": "Диалог Неэме."
+    },
+    {
+      "id": "tj06-ex2",
+      "kind": "choice",
+      "prompt": "Что означает фраза «Kontrollige igaks juhuks üle!»?",
+      "options": [
+        "Перепроверьте на всякий случай!",
+        "Оплатите наличными!",
+        "Предъявите паспорт!",
+        "Счастливого пути!"
+      ],
+      "answer": "Перепроверьте на всякий случай!",
+      "hint": "igaks juhuks = на всякий случай.",
+      "explanation": "Диалог обмена валюты."
+    },
+    {
+      "id": "tj06-ex3",
+      "kind": "choice",
+      "prompt": "Что означает вопрос «Mida pakett sisaldab?» в турагентстве?",
+      "options": [
+        "Что включает в себя турпакет?",
+        "Сколько стоит билет?",
+        "Когда вылетает самолёт?",
+        "Где находится обменник?"
+      ],
+      "answer": "Что включает в себя турпакет?",
+      "hint": "sisaldama = содержать, включать.",
+      "explanation": "Раздел 2."
+    },
+    {
+      "id": "tj06-ex4",
+      "kind": "choice",
+      "prompt": "Что означает пословица «Tasa sõuad, kaugele jõuad»?",
+      "options": [
+        "Тише едешь — дальше будешь (букв. тихо гребёшь — далеко доплывёшь).",
+        "В гостях хорошо, а дома лучше.",
+        "Работа не волк.",
+        "Как потопаешь, так и полопаешь."
+      ],
+      "answer": "Тише едешь — дальше будешь (букв. тихо гребёшь — далеко доплывёшь).",
+      "hint": "sõudma = грести.",
+      "explanation": "Заголовок раздела VI."
+    },
+    {
+      "id": "tj06-ex5",
+      "kind": "speak",
+      "prompt": "Скажи в обменнике: «Здравствуйте! Я хочу обменять валюту»:",
+      "answer": "Tere! Soovin valuutat vahetada.",
+      "hint": "valuuta -> valuutat.",
+      "explanation": "Первая реплика диалога."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Таможенник Аэропорта",
+    "title": "Валюта и турпакет (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Обменяй валюту и проверь условия турпакета без ошибок!",
+    "victory": "Посадка разрешена! Раздел VI Eesti-Quest пройден!",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "tj06-b1",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «фунт (валюта)»?",
+        "options": [
+          "nael",
+          "kroon",
+          "liir",
+          "rubla"
+        ],
+        "answer": "nael",
+        "explanation": "Inglise nael, Egiptuse nael."
+      },
+      {
+        "id": "tj06-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь слово «на всякий случай» (___ juhuks): «Kontrollige ___ juhuks üle!»",
+        "etTemplate": "Kontrollige ___ juhuks üle!",
+        "answer": "igaks",
+        "accepted": [
+          "igaks"
+        ],
+        "explanation": "igaks juhuks."
+      },
+      {
+        "id": "tj06-b3",
+        "kind": "choice",
+        "prompt": "Что означает «majutus» в описании турпакета?",
+        "options": [
+          "проживание / размещение",
+          "перелёт",
+          "страховка",
+          "экскурсия"
+        ],
+        "answer": "проживание / размещение",
+        "explanation": "maja -> majutus."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vtj6-01",
+      "lesson": 6,
+      "et": "valuuta",
+      "forms": "valuuta · valuuta · valuutat",
+      "ru": "валюта",
+      "en": "currency",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-02",
+      "lesson": 6,
+      "et": "nael",
+      "forms": "nael · naela · naela",
+      "ru": "фунт (и гвоздь)",
+      "en": "pound",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-03",
+      "lesson": 6,
+      "et": "ost",
+      "forms": "ost · ostu · ostu",
+      "ru": "покупка",
+      "en": "purchase, buy",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-04",
+      "lesson": 6,
+      "et": "müük",
+      "forms": "müük · müügi · müüki",
+      "ru": "продажа",
+      "en": "sale, sell",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-05",
+      "lesson": 6,
+      "et": "pakett",
+      "forms": "pakett · paketi · paketti",
+      "ru": "пакет (услуг/туристический)",
+      "en": "package",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-06",
+      "lesson": 6,
+      "et": "majutus",
+      "forms": "majutus · majutuse · majutust",
+      "ru": "проживание, размещение",
+      "en": "accommodation",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-07",
+      "lesson": 6,
+      "et": "kindlustus",
+      "forms": "kindlustus · kindlustuse · kindlustust",
+      "ru": "страховка",
+      "en": "insurance",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-08",
+      "lesson": 6,
+      "et": "sisaldama",
+      "forms": "sisaldama · sisaldada · sisaldab",
+      "ru": "содержать, включать в себя",
+      "en": "to contain, include",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj6-09",
+      "lesson": 6,
+      "et": "üle kontrollima",
+      "forms": "üle kontrollima · üle kontrollida · kontrollib üle",
+      "ru": "перепроверять",
+      "en": "to double-check",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj6-10",
+      "lesson": 6,
+      "et": "sõudma",
+      "forms": "sõudma · sõuda · sõuab",
+      "ru": "грести",
+      "en": "to row",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj6-11",
+      "lesson": 6,
+      "et": "igaks juhuks",
+      "forms": "igaks juhuks",
+      "ru": "на всякий случай",
+      "en": "just in case",
+      "pos": "adv"
+    },
+    {
+      "id": "vtj6-12",
+      "lesson": 6,
+      "et": "dollar",
+      "forms": "dollar · dollari · dollarit",
+      "ru": "доллар",
+      "en": "dollar",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-13",
+      "lesson": 6,
+      "et": "rubla",
+      "forms": "rubla · rubla · rubla",
+      "ru": "рубль",
+      "en": "rouble",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-14",
+      "lesson": 6,
+      "et": "kroon",
+      "forms": "kroon · krooni · krooni",
+      "ru": "крона",
+      "en": "krone, kroon",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-15",
+      "lesson": 6,
+      "et": "transfeer",
+      "forms": "transfeer · transfeeri · transfeeri",
+      "ru": "трансфер",
+      "en": "transfer",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj6-16",
+      "lesson": 6,
+      "et": "reisipakett",
+      "forms": "reisipakett · reisipaketi · reisipaketti",
+      "ru": "турпакет",
+      "en": "travel package",
+      "pos": "noun"
+    }
+  ]
+}

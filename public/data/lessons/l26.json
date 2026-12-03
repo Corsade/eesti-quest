@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "id": "l26-ilm",
+  "sourceBook": "course-a1",
+  "lessonNumber": 26,
+  "title": "Mis ilm täna on?",
+  "subtitle": "Погода и прогноз, стороны света и ветра, прилагательные на -ne и уменьшительный суффикс -ke",
+  "location": "Берег Балтийского моря и уютная гостиная",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/season_autumn_lahemaa.png",
+    "cover": "/assets/ui/covers/l26.png",
+    "characters": {
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l26.mp3",
+    "duration": 166.4
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoogid 1–2 · Прогноз погоды и горячий чай",
+      "setting": "Собираемся на улицу по прогнозу радио, а потом отогреваемся чаем с мёдом и глинтвейном.",
+      "background": "/assets/bg/season_autumn_lahemaa.png",
+      "lines": [
+        {
+          "id": "l26-d1-01",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Mis ma täna selga panen? Kas väljas on külm?",
+          "ru": "Что мне сегодня надеть? На улице холодно?",
+          "start": 12.08,
+          "end": 19.02,
+          "grammarNote": null,
+          "glossary": {
+            "väljas": "на улице",
+            "külm": "холодно"
+          }
+        },
+        {
+          "id": "l26-d1-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Ma pole väljas käinud, aga raadio lubas 3-5 kraadi. Õhtupoolikul lubas vihma ja tugevat tuult. Nii et pane soojalt riidesse!",
+          "ru": "Я на улицу не выходил, но по радио обещали 3-5 градусов. Во второй половине дня обещали дождь и сильный ветер. Так что одевайся тепло!",
+          "start": 19.02,
+          "end": 24.02,
+          "grammarNote": "lubama = обещать / прогнозировать (о погоде); soojalt riidesse panema = тепло одеться.",
+          "glossary": {
+            "lubas": "обещали (по прогнозу)",
+            "kraadi": "градусов",
+            "soojalt": "тепло"
+          }
+        },
+        {
+          "id": "l26-d1-03",
+          "speaker": "kati",
+          "emotion": "serious",
+          "et": "Oi, oi kui külm! Ma olen läbi külmunud. Ootasin pool tundi trolli.",
+          "ru": "Ой, как холодно! Я промёрзла насквозь. Полчаса ждала троллейбус.",
+          "start": 46.02,
+          "end": 49.02,
+          "grammarNote": "läbi külmunud = промёрзший насквозь.",
+          "glossary": {
+            "läbi külmunud": "промёрзла насквозь"
+          }
+        },
+        {
+          "id": "l26-d1-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Mine siis kohe sooja vanni! Ma teen sulle kuuma pärnaõieteed meega.",
+          "ru": "Тогда иди скорее в тёплую ванну! Я сделаю тебе горячий липовый чай с мёдом.",
+          "start": 49.02,
+          "end": 54.02,
+          "grammarNote": "pärnaõietee = липовый чай; mesi -> meega (с мёдом).",
+          "glossary": {
+            "pärnaõieteed": "липового чая",
+            "meega": "с мёдом"
+          }
+        },
+        {
+          "id": "l26-d1-05",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Aga kuidas oleks hõõgveiniga? Siin on päris jahe — jooksin ise ka sinuga ühe klaasikese!",
+          "ru": "А как насчёт глинтвейна? Здесь довольно прохладно — я бы тоже выпила с тобой стаканчик!",
+          "start": 59.02,
+          "end": 63.02,
+          "grammarNote": "klaas -> klaasike (уменьшительное на -ke: õunake, õeke).",
+          "glossary": {
+            "hõõgveiniga": "с глинтвейном",
+            "jahe": "прохладный",
+            "klaasikese": "стаканчик"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Ilmateade · Сводка погоды по Эстонии",
+      "setting": "Слушаем прогноз погоды: циклоны, ветра и шутка про сороконожку (Sajajalgne).",
+      "background": "/assets/bg/season_autumn_lahemaa.png",
+      "lines": [
+        {
+          "id": "l26-d2-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Eestis kujundab ilma madalrõhkkond. Päeval on peamiselt pilves ilm, mitmel pool sajab vihma.",
+          "ru": "Погоду в Эстонии формирует область низкого давления. Днём преимущественно облачно, местами идёт дождь.",
+          "start": 0.0,
+          "end": 7.03,
+          "grammarNote": "madalrõhkkond (циклон) <-> kõrgrõhkkond (антициклон).",
+          "glossary": {
+            "madalrõhkkond": "низкое давление",
+            "pilves": "облачно"
+          },
+          "track": "/audio/tts/l26/l26-d2-01.mp3"
+        },
+        {
+          "id": "l26-d2-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Homseks on oodata pilves ilma, aeg-ajalt sajab lund, tuiskab. Puhub kirde- ja idatuul kuni 15 meetrit sekundis.",
+          "ru": "На завтра ожидается облачная погода, временами снег и метель. Дует северо-восточный и восточный ветер до 15 м/с.",
+          "start": 0.0,
+          "end": 8.99,
+          "grammarNote": "sajab + osastav: sajab vihma, lund, rahet, lörtsi.",
+          "glossary": {
+            "tuiskab": "метёт (метель)",
+            "kirdetuul": "северо-восточный ветер"
+          },
+          "track": "/audio/tts/l26/l26-d2-02.mp3"
+        },
+        {
+          "id": "l26-d2-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Tänavad on märjad ja teed on libedad — inimesed kiirustavad koju!",
+          "ru": "Улицы мокрые, дороги скользкие — люди спешат домой!",
+          "start": 0.0,
+          "end": 4.78,
+          "grammarNote": "märg (мокрый) <-> kuiv (сухой); libe = скользкий.",
+          "glossary": {
+            "märjad": "мокрые",
+            "libedad": "скользкие"
+          },
+          "track": "/audio/tts/l26/l26-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-weather-adj-ne",
+      "title": "Прилагательные на -ne",
+      "summary": "Образуются от основы omastav + -ne: vihm -> vihmane (дождливый), tuul -> tuuline (ветреный), pilv -> pilvine (облачный), lumi -> lumine (снежный), jää -> jäine (ледяной), kuld -> kuldne (золотой), kevad -> kevadine, suvi -> suvine, sügis -> sügisene, talv -> talvine.",
+      "examples": [
+        {
+          "et": "Täna on taevas pilvine ja puhub jäine tuul.",
+          "ru": "Сегодня небо облачное и дует ледяной ветер."
+        },
+        {
+          "et": "Talvised õhtud on pikad ja pimedad, aga lumine mets on kaunis.",
+          "ru": "Зимние вечера длинные и тёмные, зато снежный лес красив."
+        }
+      ]
+    },
+    {
+      "id": "g-compass-winds",
+      "title": "Стороны света и ветра",
+      "summary": "põhi (север), lõuna (юг), ida (восток), lääs (запад), kirre (северо-восток), kagu (юго-восток), edel (юго-запад), loe (северо-запад). С ветром: põhjatuul, lõunatuul, idatuul, läänetuul, kirdetuul, kagutuul, edelatuul, loodetuul.",
+      "examples": [
+        {
+          "et": "Puhub lõuna- ja kagutuul kiirusega 5-10 m/s.",
+          "ru": "Дует южный и юго-восточный ветер со скоростью 5-10 м/с."
+        }
+      ]
+    },
+    {
+      "id": "g-sajab-diminutive",
+      "title": "Осадки (sajab + osastav) и уменьшительное -ke",
+      "summary": "sajab vihma (идёт дождь), sajab lund (идёт снег), sajab rahet (идёт град), sajab lörtsi (идёт мокрый снег). Уменьшительные: klaas -> klaasike, õun -> õunake, õde -> õeke.",
+      "examples": [
+        {
+          "et": "Kas vihma hakkab sadama? Jooksin ühe klaasikese!",
+          "ru": "Не пойдёт ли дождь? Я бы выпил стаканчик!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l26-ex1",
+      "kind": "choice",
+      "prompt": "Выбери правильную форму прилагательного: «Puhub ___ tuul.» (ледяной)",
+      "options": [
+        "jäine",
+        "jääne",
+        "jääline",
+        "jäätud"
+      ],
+      "answer": "jäine",
+      "hint": "jää -> jäine.",
+      "explanation": "Harjutus 1.5: Puhub jäine tuul."
+    },
+    {
+      "id": "l26-ex2",
+      "kind": "choice",
+      "prompt": "Выбери правильную форму: «Lumine mets on väga kaunis» — от какого слова «lumine»?",
+      "options": [
+        "lumi (снег)",
+        "luu (кость)",
+        "lõuna (юг)",
+        "lill (цветок)"
+      ],
+      "answer": "lumi (снег)",
+      "hint": "lumi -> lumine (не lumene!).",
+      "explanation": "Harjutus 1.7."
+    },
+    {
+      "id": "l26-ex3",
+      "kind": "fill_gap",
+      "prompt": "Поставь «lumi» в osastav после sajab: «Homseks sajab ___.»",
+      "etTemplate": "Homseks sajab ___.",
+      "answer": "lund",
+      "accepted": [
+        "lund"
+      ],
+      "hint": "lumi · lume · lund.",
+      "explanation": "sajab vihma, lund, rahet, lörtsi."
+    },
+    {
+      "id": "l26-ex4",
+      "kind": "choice",
+      "prompt": "Какая сторона света называется «lääs»?",
+      "options": [
+        "запад",
+        "восток",
+        "север",
+        "юг"
+      ],
+      "answer": "запад",
+      "hint": "põhi = север, lõuna = юг, ida = восток.",
+      "explanation": "Роза ветров."
+    },
+    {
+      "id": "l26-ex5",
+      "kind": "choice",
+      "prompt": "Что означает слово «lörts» в прогнозе погоды?",
+      "options": [
+        "мокрый снег / слякоть",
+        "град",
+        "гроза",
+        "туман"
+      ],
+      "answer": "мокрый снег / слякоть",
+      "hint": "rahe = град, äike = гроза, udu = туман.",
+      "explanation": "Символы погоды."
+    },
+    {
+      "id": "l26-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери совет «Так что одевайся тепло!»:",
+      "tokens": [
+        "Nii",
+        "et",
+        "pane",
+        "soojalt",
+        "riidesse!"
+      ],
+      "answer": "Nii et pane soojalt riidesse!",
+      "hint": "soojalt riidesse panema.",
+      "explanation": "Диалог 1.",
+      "audioTrack": "/audio/tts/l26/ex-l26-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.82
+    },
+    {
+      "id": "l26-ex7",
+      "kind": "speak",
+      "prompt": "Спроси о погоде: «Какая сегодня погода? На улице холодно?»:",
+      "answer": "Mis ilm täna on? Kas väljas on külm?",
+      "hint": "Чётко произнеси ä и ü.",
+      "explanation": "Полезные вопросы."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Синоптик Балтики",
+    "title": "Штормовое предупреждение (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Расшифруй прогноз погоды, стороны света и прилагательные на -ne без единой ошибки!",
+    "victory": "Прогноз сбылся на 100%! Урок 26 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l26-b1",
+        "kind": "choice",
+        "prompt": "Какой антоним у «kõrgrõhkkond» (высокое давление)?",
+        "options": [
+          "madalrõhkkond",
+          "läänerannik",
+          "vahelduv pilvisus",
+          "äikesevihm"
+        ],
+        "answer": "madalrõhkkond",
+        "explanation": "Harjutus 4: kõrgrõhkkond — madalrõhkkond."
+      },
+      {
+        "id": "l26-b2",
+        "kind": "fill_gap",
+        "prompt": "Образуй уменьшительное от «väike klaas» (-ke): «Jooksin ühe ___!» (nimetav)",
+        "etTemplate": "väike klaas = ___",
+        "answer": "klaasike",
+        "accepted": [
+          "klaasike"
+        ],
+        "explanation": "väike klaas = klaasike."
+      },
+      {
+        "id": "l26-b3",
+        "kind": "choice",
+        "prompt": "Что означает «Tänavad on libedad»?",
+        "options": [
+          "Улицы скользкие.",
+          "Улицы сухие.",
+          "Улицы тёплые.",
+          "Улицы солнечные."
+        ],
+        "answer": "Улицы скользкие.",
+        "explanation": "libe = скользкий."
+      },
+      {
+        "id": "l26-b4",
+        "kind": "choice",
+        "prompt": "Какая форма правильна: «в летний день» (suvine)?",
+        "options": [
+          "suvisel päeval",
+          "suvesel päeval",
+          "suvis päeval",
+          "suveline päeval"
+        ],
+        "answer": "suvisel päeval",
+        "explanation": "Harjutus 1.11: ilusal suvisel päeval."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v26-01",
+      "lesson": 26,
+      "et": "ilm",
+      "forms": "ilm · ilma · ilma",
+      "ru": "погода",
+      "en": "weather",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-02",
+      "lesson": 26,
+      "et": "ilmateade",
+      "forms": "ilmateade · ilmateate · ilmateadet",
+      "ru": "прогноз погоды",
+      "en": "weather forecast",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-03",
+      "lesson": 26,
+      "et": "vihm",
+      "forms": "vihm · vihma · vihma",
+      "ru": "дождь",
+      "en": "rain",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-04",
+      "lesson": 26,
+      "et": "lumi",
+      "forms": "lumi · lume · lund",
+      "ru": "снег",
+      "en": "snow",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-05",
+      "lesson": 26,
+      "et": "lörts",
+      "forms": "lörts · lörtsi · lörtsi",
+      "ru": "мокрый снег",
+      "en": "sleet",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-06",
+      "lesson": 26,
+      "et": "rahe",
+      "forms": "rahe · rahe · rahet",
+      "ru": "град",
+      "en": "hail",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-07",
+      "lesson": 26,
+      "et": "äike",
+      "forms": "äike · äikese · äikest",
+      "ru": "гроза",
+      "en": "thunderstorm",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-08",
+      "lesson": 26,
+      "et": "udu",
+      "forms": "udu · udu · udu",
+      "ru": "туман",
+      "en": "fog",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-09",
+      "lesson": 26,
+      "et": "pilv",
+      "forms": "pilv · pilve · pilve",
+      "ru": "облако, туча",
+      "en": "cloud",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-10",
+      "lesson": 26,
+      "et": "tuul",
+      "forms": "tuul · tuule · tuult",
+      "ru": "ветер",
+      "en": "wind",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-11",
+      "lesson": 26,
+      "et": "kraad",
+      "forms": "kraad · kraadi · kraadi",
+      "ru": "градус",
+      "en": "degree",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-12",
+      "lesson": 26,
+      "et": "põhi",
+      "forms": "põhi · põhja · põhja",
+      "ru": "север, дно",
+      "en": "north, bottom",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-13",
+      "lesson": 26,
+      "et": "lõuna",
+      "forms": "lõuna · lõuna · lõunat",
+      "ru": "юг, обед",
+      "en": "south, lunch",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-14",
+      "lesson": 26,
+      "et": "ida",
+      "forms": "ida · ida · ida",
+      "ru": "восток",
+      "en": "east",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-15",
+      "lesson": 26,
+      "et": "lääs",
+      "forms": "lääs · lääne · läänt",
+      "ru": "запад",
+      "en": "west",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-16",
+      "lesson": 26,
+      "et": "kirre",
+      "forms": "kirre · kirde · kirret",
+      "ru": "северо-восток",
+      "en": "northeast",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-17",
+      "lesson": 26,
+      "et": "kagu",
+      "forms": "kagu · kagu · kagu",
+      "ru": "юго-восток",
+      "en": "southeast",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-18",
+      "lesson": 26,
+      "et": "edel",
+      "forms": "edel · edela · edelat",
+      "ru": "юго-запад",
+      "en": "southwest",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-19",
+      "lesson": 26,
+      "et": "loe",
+      "forms": "loe · loode · loet",
+      "ru": "северо-запад",
+      "en": "northwest",
+      "pos": "noun"
+    },
+    {
+      "id": "v26-20",
+      "lesson": 26,
+      "et": "libe",
+      "forms": "libe · libeda · libedat",
+      "ru": "скользкий",
+      "en": "slippery",
+      "pos": "adj"
+    },
+    {
+      "id": "v26-21",
+      "lesson": 26,
+      "et": "märg",
+      "forms": "märg · märja · märga",
+      "ru": "мокрый",
+      "en": "wet",
+      "pos": "adj"
+    },
+    {
+      "id": "v26-22",
+      "lesson": 26,
+      "et": "kuiv",
+      "forms": "kuiv · kuiva · kuiva",
+      "ru": "сухой",
+      "en": "dry",
+      "pos": "adj"
+    },
+    {
+      "id": "v26-23",
+      "lesson": 26,
+      "et": "jahe",
+      "forms": "jahe · jaheda · jahedat",
+      "ru": "прохладный",
+      "en": "cool, chilly",
+      "pos": "adj"
+    },
+    {
+      "id": "v26-24",
+      "lesson": 26,
+      "et": "palav",
+      "forms": "palav · palava · palavat",
+      "ru": "жаркий",
+      "en": "hot",
+      "pos": "adj"
+    },
+    {
+      "id": "v26-25",
+      "lesson": 26,
+      "et": "puhuma",
+      "forms": "puhuma · puhuda · puhub",
+      "ru": "дуть",
+      "en": "to blow",
+      "pos": "verb"
+    },
+    {
+      "id": "v26-26",
+      "lesson": 26,
+      "et": "sulama",
+      "forms": "sulama · sulada · sulab",
+      "ru": "таять",
+      "en": "to melt",
+      "pos": "verb"
+    },
+    {
+      "id": "v26-27",
+      "lesson": 26,
+      "et": "tuiskama",
+      "forms": "tuiskama · tuisata · tuiskab",
+      "ru": "мести (о метели)",
+      "en": "to drift (snow)",
+      "pos": "verb"
+    },
+    {
+      "id": "v26-28",
+      "lesson": 26,
+      "et": "külmuma",
+      "forms": "külmuma · külmuda · külmub",
+      "ru": "замерзать",
+      "en": "to freeze",
+      "pos": "verb"
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "id": "l11-hommik",
+  "sourceBook": "course-a1",
+  "lessonNumber": 11,
+  "title": "Tere hommikust!",
+  "subtitle": "Утренний распорядок, комнаты, одежда (selga/jalga/pähe), завтрак и частота действий",
+  "location": "Таллинская квартира и утренний трамвай",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_tram_station.png",
+    "cover": "/assets/ui/covers/l11.png",
+    "characters": {
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l11.mp3",
+    "duration": 39.47
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Hommik · Утро в квартире",
+      "setting": "Звенит будильник — пора вставать, умываться, завтракать и одеваться на работу.",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "l11-d1-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Äratuskell heliseb. Ma teen silmad lahti ja tõusen üles.",
+          "ru": "Звенит будильник. Я открываю глаза и встаю.",
+          "start": 21.9,
+          "end": 25.9,
+          "grammarNote": "lahti tegema = avama (открывать).",
+          "glossary": {
+            "äratuskell": "будильник",
+            "heliseb": "звенит",
+            "lahti tegema": "открывать"
+          }
+        },
+        {
+          "id": "l11-d1-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Ma lähen vannituppa, pesen nägu ja ajan habet.",
+          "ru": "Я иду в ванную, умываюсь и бреюсь.",
+          "start": 33.9,
+          "end": 37.9,
+          "grammarNote": "vannituba -> vannituppa (Kuhu?); habet ajama = бриться.",
+          "glossary": {
+            "vannituppa": "в ванную",
+            "pesen nägu": "умываюсь",
+            "ajan habet": "бреюсь"
+          }
+        },
+        {
+          "id": "l11-d1-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Pane kiiresti riidesse! Ma lähen kööki ja söön hommikust.",
+          "ru": "Одевайся быстрее! Я иду на кухню и завтракаю.",
+          "start": 0.0,
+          "end": 4.94,
+          "grammarNote": "riidesse panema = одеваться; hommikust sööma = завтракать.",
+          "glossary": {
+            "riidesse panema": "одеваться",
+            "kööki": "на кухню",
+            "hommikust sööma": "завтракать"
+          },
+          "track": "/audio/tts/l11/l11-d1-03.mp3"
+        },
+        {
+          "id": "l11-d1-04",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Ma lähen esikusse. Panen mantli selga, salli kaela, mütsi pähe ja kingad jalga.",
+          "ru": "Я иду в прихожую. Надеваю пальто, шарф на шею, шапку на голову и туфли на ноги.",
+          "start": 0.0,
+          "end": 6.82,
+          "grammarNote": "Запомни 5 частей тела: selga (на спину/верх), kaela (на шею), pähe (на голову), kätte (на руки), jalga (на ноги)!",
+          "glossary": {
+            "esikusse": "в прихожую",
+            "selga": "на себя (верх)",
+            "pähe": "на голову",
+            "jalga": "на ноги"
+          },
+          "track": "/audio/tts/l11/l11-d1-04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Hommikusöök · Что ты ешь и пьёшь утром?",
+      "setting": "Кати и Маре обсуждают привычки на завтрак.",
+      "background": "/assets/bg/tallinn_tram_station.png",
+      "lines": [
+        {
+          "id": "l11-d2-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Mida sina hommikuti tavaliselt sööd ja jood?",
+          "ru": "Что ты обычно ешь и пьёшь по утрам?",
+          "start": 0.0,
+          "end": 3.53,
+          "grammarNote": "sööma -> söön, sööd, sööb; jooma -> joon, jood, joob.",
+          "glossary": {
+            "hommikuti": "по утрам",
+            "sööd": "ешь",
+            "jood": "пьёшь"
+          },
+          "track": "/audio/tts/l11/l11-d2-01.mp3"
+        },
+        {
+          "id": "l11-d2-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Tavaliselt ma söön võileiba või putru moosiga ja joon kohvi.",
+          "ru": "Обычно я ем бутерброд или кашу с вареньем и пью кофе.",
+          "start": 0.0,
+          "end": 4.44,
+          "grammarNote": "Еда и напитки после sööma/jooma стоят в osastav: võileiba, putru, kohvi, teed, mahla.",
+          "glossary": {
+            "võileiba": "бутерброд",
+            "putru": "кашу",
+            "moosiga": "с вареньем"
+          },
+          "track": "/audio/tts/l11/l11-d2-02.mp3"
+        },
+        {
+          "id": "l11-d2-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Mõnikord ma söön müslit piimaga, aga piimasuppi ma ei söö mitte kunagi!",
+          "ru": "Иногда я ем мюсли с молоком, а молочный суп я никогда не ем!",
+          "start": 0.0,
+          "end": 5.62,
+          "grammarNote": "Шкала частоты: alati -> tavaliselt -> mõnikord -> mitte kunagi.",
+          "glossary": {
+            "mõnikord": "иногда",
+            "mitte kunagi": "никогда"
+          },
+          "track": "/audio/tts/l11/l11-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-dressing",
+      "title": "Надевать одежду: selga / jalga / pähe / kaela / kätte",
+      "summary": "В эстонском важно, на какую часть тела надевают вещь: mantel/särk/kampsun -> selga; püksid/kingad -> jalga; müts/kaabu -> pähe; sall -> kaela; kindad -> kätte.",
+      "examples": [
+        {
+          "et": "Ma panen mantli selga ja mütsi pähe.",
+          "ru": "Я надеваю пальто и шапку."
+        },
+        {
+          "et": "Pane kindad kätte ja kingad jalga!",
+          "ru": "Надень перчатки и обуй туфли!"
+        }
+      ]
+    },
+    {
+      "id": "g-rooms",
+      "title": "Комнаты дома (Kuhu?): краткий sisseütlev",
+      "summary": "elutuba -> elutuppa, magamistuba -> magamistuppa, vannituba -> vannituppa, köök -> kööki, esik -> esikusse, koridor -> koridori.",
+      "examples": [
+        {
+          "et": "Ma lähen vannituppa ja siis kööki.",
+          "ru": "Я иду в ванную, а потом на кухню."
+        }
+      ]
+    },
+    {
+      "id": "g-freq",
+      "title": "Частота действий и приёмы пищи",
+      "summary": "alati (всегда) — tavaliselt (обычно) — mõnikord (иногда) — mitte kunagi (никогда). Завтракать / обедать / ужинать: hommikust / lõunat / õhtust sööma.",
+      "examples": [
+        {
+          "et": "Kus sa lõunat sööd? Millal me õhtust sööme?",
+          "ru": "Где ты обедаешь? Когда мы ужинаем?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l11-ex1",
+      "kind": "choice",
+      "prompt": "Куда надевают шарф («Pane sall ___!»)?",
+      "options": [
+        "kaela",
+        "pähe",
+        "selga",
+        "kätte"
+      ],
+      "answer": "kaela",
+      "hint": "kael = шея.",
+      "explanation": "Pane sall kaela!"
+    },
+    {
+      "id": "l11-ex2",
+      "kind": "choice",
+      "prompt": "Куда надевают перчатки («Pane kindad ___!»)?",
+      "options": [
+        "kätte",
+        "jalga",
+        "selga",
+        "kaela"
+      ],
+      "answer": "kätte",
+      "hint": "käsi -> kätte.",
+      "explanation": "Pane kindad kätte!"
+    },
+    {
+      "id": "l11-ex3",
+      "kind": "fill_gap",
+      "prompt": "Поставь «köök» (кухня) в Kuhu?: «Ma lähen ___.»",
+      "etTemplate": "Ma lähen ___.",
+      "answer": "kööki",
+      "accepted": [
+        "kööki"
+      ],
+      "hint": "köök · köögi · kööki.",
+      "explanation": "Ma lähen kööki."
+    },
+    {
+      "id": "l11-ex4",
+      "kind": "fill_gap",
+      "prompt": "Поставь «puder» (каша) в osastav: «Ma söön ___ moosiga.»",
+      "etTemplate": "Ma söön ___ moosiga.",
+      "answer": "putru",
+      "accepted": [
+        "putru"
+      ],
+      "hint": "puder · pudru · putru.",
+      "explanation": "Ma söön putru moosiga."
+    },
+    {
+      "id": "l11-ex5",
+      "kind": "choice",
+      "prompt": "Как сказать «посуда: тарелка, ложка, вилка, нож»?",
+      "options": [
+        "taldrik, lusikas, kahvel, nuga",
+        "tass, kruus, pott, pann",
+        "seep, hari, käterätt, tekk",
+        "müts, sall, mantel, kindad"
+      ],
+      "answer": "taldrik, lusikas, kahvel, nuga",
+      "hint": "Столовые приборы со.",
+      "explanation": "Таблица посуды."
+    },
+    {
+      "id": "l11-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери вопрос из упражнения 3: «Ты пьёшь кофе или чай?»",
+      "tokens": [
+        "Kas",
+        "sa",
+        "jood",
+        "kohvi",
+        "või",
+        "teed?"
+      ],
+      "answer": "Kas sa jood kohvi või teed?",
+      "hint": "Вопросительное слово Kas на первом месте.",
+      "explanation": "Harjutus 3.1.",
+      "audioTrack": "/audio/tts/l11/ex-l11-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.51
+    },
+    {
+      "id": "l11-ex7",
+      "kind": "speak",
+      "prompt": "Скажи вслух: «Обычно я ем бутерброд и пью кофе»:",
+      "answer": "Tavaliselt ma söön võileiba ja joon kohvi.",
+      "hint": "Протяни öö в söön.",
+      "explanation": "Модель завтрака со."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Утренний Будильник",
+    "title": "Сборы на работу за 60 секунд",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Не перепутай selga, pähe, jalga и kätte — иначе выйдешь на улицу в шапке на ногах!",
+    "victory": "Успел позавтракать и одеться идеально! Урок 11 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l11-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «Надень пальто!»?",
+        "options": [
+          "Pane mantel selga!",
+          "Pane mantel pähe!",
+          "Pane mantel jalga!",
+          "Pane mantel kätte!"
+        ],
+        "answer": "Pane mantel selga!",
+        "explanation": "mantel -> selga."
+      },
+      {
+        "id": "l11-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь «vannituba» в Kuhu?: «Ma lähen ___.»",
+        "etTemplate": "Ma lähen ___.",
+        "answer": "vannituppa",
+        "accepted": [
+          "vannituppa"
+        ],
+        "explanation": "tuba -> tuppa -> vannituppa."
+      },
+      {
+        "id": "l11-b3",
+        "kind": "choice",
+        "prompt": "Как сказать «Я завтракаю»?",
+        "options": [
+          "Ma söön hommikust.",
+          "Ma söön hommik.",
+          "Ma söön hommikul.",
+          "Ma söön hommikusse."
+        ],
+        "answer": "Ma söön hommikust.",
+        "explanation": "hommikust / lõunat / õhtust sööma."
+      },
+      {
+        "id": "l11-b4",
+        "kind": "choice",
+        "prompt": "Что означает «lahti tegema»?",
+        "options": [
+          "открывать (= avama)",
+          "закрывать",
+          "бриться",
+          "одеваться"
+        ],
+        "answer": "открывать (= avama)",
+        "explanation": "lahti tegema = avama."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v11-01",
+      "lesson": 11,
+      "et": "äratuskell",
+      "forms": "äratuskell · äratuskella · äratuskella",
+      "ru": "будильник",
+      "en": "alarm clock",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-02",
+      "lesson": 11,
+      "et": "vannituba",
+      "forms": "vannituba · vannitoa · vannituba",
+      "ru": "ванная комната",
+      "en": "bathroom",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-03",
+      "lesson": 11,
+      "et": "magamistuba",
+      "forms": "magamistuba · magamistoa · magamistuba",
+      "ru": "спальня",
+      "en": "bedroom",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-04",
+      "lesson": 11,
+      "et": "elutuba",
+      "forms": "elutuba · elutoa · elutuba",
+      "ru": "гостиная",
+      "en": "living room",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-05",
+      "lesson": 11,
+      "et": "köök",
+      "forms": "köök · köögi · kööki",
+      "ru": "кухня",
+      "en": "kitchen",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-06",
+      "lesson": 11,
+      "et": "esik",
+      "forms": "esik · esiku · esikut",
+      "ru": "прихожая",
+      "en": "entryway",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-07",
+      "lesson": 11,
+      "et": "aken",
+      "forms": "aken · akna · akent",
+      "ru": "окно",
+      "en": "window",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-08",
+      "lesson": 11,
+      "et": "seep",
+      "forms": "seep · seebi · seepi",
+      "ru": "мыло",
+      "en": "soap",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-09",
+      "lesson": 11,
+      "et": "käterätt",
+      "forms": "käterätt · käteräti · käterätti",
+      "ru": "полотенце",
+      "en": "towel",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-10",
+      "lesson": 11,
+      "et": "hambahari",
+      "forms": "hambahari · hambaharja · hambaharja",
+      "ru": "зубная щётка",
+      "en": "toothbrush",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-11",
+      "lesson": 11,
+      "et": "mantel",
+      "forms": "mantel · mantli · mantlit",
+      "ru": "пальто",
+      "en": "coat",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-12",
+      "lesson": 11,
+      "et": "kampsun",
+      "forms": "kampsun · kampsuni · kampsunit",
+      "ru": "свитер",
+      "en": "sweater",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-13",
+      "lesson": 11,
+      "et": "sall",
+      "forms": "sall · salli · salli",
+      "ru": "шарф",
+      "en": "scarf",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-14",
+      "lesson": 11,
+      "et": "müts",
+      "forms": "müts · mütsi · mütsi",
+      "ru": "шапка",
+      "en": "hat",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-15",
+      "lesson": 11,
+      "et": "kindad",
+      "forms": "kindad · kinnaste · kindaid",
+      "ru": "перчатки",
+      "en": "gloves",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-16",
+      "lesson": 11,
+      "et": "kingad",
+      "forms": "kingad · kingade · kingi",
+      "ru": "туфли",
+      "en": "shoes",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-17",
+      "lesson": 11,
+      "et": "püksid",
+      "forms": "püksid · pükste · pükse",
+      "ru": "брюки",
+      "en": "trousers",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-18",
+      "lesson": 11,
+      "et": "võileib",
+      "forms": "võileib · võileiva · võileiba",
+      "ru": "бутерброд",
+      "en": "sandwich",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-19",
+      "lesson": 11,
+      "et": "puder",
+      "forms": "puder · pudru · putru",
+      "ru": "каша",
+      "en": "porridge",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-20",
+      "lesson": 11,
+      "et": "moos",
+      "forms": "moos · moosi · moosi",
+      "ru": "варенье",
+      "en": "jam",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-21",
+      "lesson": 11,
+      "et": "taldrik",
+      "forms": "taldrik · taldriku · taldrikut",
+      "ru": "тарелка",
+      "en": "plate",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-22",
+      "lesson": 11,
+      "et": "lusikas",
+      "forms": "lusikas · lusika · lusikat",
+      "ru": "ложка",
+      "en": "spoon",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-23",
+      "lesson": 11,
+      "et": "kahvel",
+      "forms": "kahvel · kahvli · kahvlit",
+      "ru": "вилка",
+      "en": "fork",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-24",
+      "lesson": 11,
+      "et": "nuga",
+      "forms": "nuga · noa · nuga",
+      "ru": "нож",
+      "en": "knife",
+      "pos": "noun"
+    },
+    {
+      "id": "v11-25",
+      "lesson": 11,
+      "et": "sööma",
+      "forms": "sööma · süüa · sööb",
+      "ru": "есть",
+      "en": "to eat",
+      "pos": "verb"
+    },
+    {
+      "id": "v11-26",
+      "lesson": 11,
+      "et": "jooma",
+      "forms": "jooma · juua · joob",
+      "ru": "пить",
+      "en": "to drink",
+      "pos": "verb"
+    },
+    {
+      "id": "v11-27",
+      "lesson": 11,
+      "et": "pesema",
+      "forms": "pesema · pesta · peseb",
+      "ru": "мыть",
+      "en": "to wash",
+      "pos": "verb"
+    },
+    {
+      "id": "v11-28",
+      "lesson": 11,
+      "et": "panema",
+      "forms": "panema · panna · paneb",
+      "ru": "класть, надевать",
+      "en": "to put",
+      "pos": "verb"
+    }
+  ]
+}

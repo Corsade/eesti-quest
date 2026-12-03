@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "id": "l17-linnas",
+  "sourceBook": "course-a1",
+  "lessonNumber": 17,
+  "title": "Võõras linnas",
+  "subtitle": "Ориентирование в городе, транспорт Таллина, модальные глаголы и послелоги (juurde/ette/taha)",
+  "location": "Площадь Свободы и Балтийский вокзал, Таллин",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_tram_station.png",
+    "cover": "/assets/ui/covers/l17.png",
+    "characters": {
+      "juri": {
+        "name": "Jüri",
+        "role": "Konduktor · Городской гид",
+        "accent": "#0EA5E9",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l17.mp3",
+    "duration": 110.68
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Как доехать до вокзала",
+      "setting": "У остановки трамвая в центре Таллина ты спрашиваешь дорогу к Балтийскому вокзалу.",
+      "background": "/assets/bg/tallinn_tram_station.png",
+      "lines": [
+        {
+          "id": "l17-d1-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage, kas te võite mulle öelda, milline buss või tramm läheb raudteejaama?",
+          "ru": "Извините, не подскажете, какой автобус или трамвай идёт к железнодорожному вокзалу?",
+          "start": 19.23,
+          "end": 24.83,
+          "grammarNote": "võima + -da инфинитив (võite öelda). raudteejaama = «на ж/д вокзал» (Kuhu?).",
+          "glossary": {
+            "milline": "какой",
+            "raudteejaama": "на ж/д вокзал"
+          }
+        },
+        {
+          "id": "l17-d1-02",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Jaama saate trammiga number 1 või 2. Trammipeatus on seal, üle tee.",
+          "ru": "До вокзала можно доехать на трамвае № 1 или 2. Трамвайная остановка там, через дорогу.",
+          "start": 24.83,
+          "end": 29.15,
+          "grammarNote": "üle tee = «через дорогу» (предлог üle + omastav).",
+          "glossary": {
+            "trammipeatus": "трамвайная остановка",
+            "üle tee": "через дорогу"
+          }
+        },
+        {
+          "id": "l17-d1-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Kas mõni buss ka jaama läheb?",
+          "ru": "А какой-нибудь автобус тоже идёт на вокзал?",
+          "start": 32.11,
+          "end": 34.75,
+          "grammarNote": null,
+          "glossary": {
+            "mõni": "какой-нибудь"
+          }
+        },
+        {
+          "id": "l17-d1-04",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Jah, võite sõita number üheksaga, aga bussipeatus on kaugemal ja bussid on alati täis.",
+          "ru": "Да, можете поехать на девятом, но автобусная остановка дальше, и автобусы всегда переполнены.",
+          "start": 38.15,
+          "end": 41.99,
+          "grammarNote": "kaugemal = «дальше» (сравнительная степень); täis = «полный».",
+          "glossary": {
+            "kaugemal": "дальше",
+            "täis": "полный, битком"
+          }
+        },
+        {
+          "id": "l17-d1-05",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Aitäh, ma lähen siis trammiga.",
+          "ru": "Спасибо, тогда я поеду на трамвае.",
+          "start": 41.99,
+          "end": 49.34,
+          "grammarNote": null,
+          "glossary": {
+            "siis": "тогда"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 2–3 · Путь к Ратушной площади и на Тоомпеа",
+      "setting": "На площади Свободы Маре объясняет, как пройти к Ратуше и подняться на Вышгород (Тоомпеа).",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l17-d2-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage, kuidas ma saan Raekoja platsile?",
+          "ru": "Извините, как мне пройти к Ратушной площади?",
+          "start": 51.5,
+          "end": 61.83,
+          "grammarNote": "Kuidas ma saan...? — универсальная формула вопроса о маршруте.",
+          "glossary": {
+            "kuidas ma saan": "как мне добраться",
+            "platsile": "на площадь"
+          }
+        },
+        {
+          "id": "l17-d2-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Minge üle tänava ja keerake ümber nurga paremale. Siis minge otse edasi umbes 500 meetrit ja keerake veel kord paremale! Seal juba raekoda paistabki.",
+          "ru": "Перейдите улицу и поверните за угол направо. Потом идите прямо около 500 метров и поверните ещё раз направо! Там уже и ратуша видна.",
+          "start": 66.47,
+          "end": 72.31,
+          "grammarNote": "ümber nurga = «за угол»; otse edasi = «прямо вперёд»; paistma = «виднеться».",
+          "glossary": {
+            "ümber nurga": "за угол",
+            "otse edasi": "прямо вперёд",
+            "paistab": "виднеется"
+          }
+        },
+        {
+          "id": "l17-d2-03",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Vabandage, kas te võiksite juhatada mind Toompeale?",
+          "ru": "Извините, не могли бы вы подсказать дорогу на Тоомпеа?",
+          "start": 86.42,
+          "end": 94.07,
+          "grammarNote": "juhatama = «показывать дорогу, направлять».",
+          "glossary": {
+            "juhatada": "показать дорогу",
+            "Toompeale": "на Тоомпеа"
+          }
+        },
+        {
+          "id": "l17-d2-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Praegu oleme Vabaduse väljakul. Minge üle väljaku, trepist üles ja oletegi kohal!",
+          "ru": "Сейчас мы на площади Свободы. Перейдите площадь, поднимитесь по лестнице вверх — и вы на месте!",
+          "start": 19.23,
+          "end": 24.83,
+          "grammarNote": "kohal olema = «быть на месте»; trepist üles = «вверх по лестнице».",
+          "glossary": {
+            "Vabaduse väljakul": "на площади Свободы",
+            "trepist üles": "вверх по лестнице",
+            "kohal": "на месте"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-modals",
+      "title": "Модальные глаголы: pidama, tahtma, võima, tohtima, saama, oskama",
+      "summary": "pidama (должен) требует -ma инфинитива; все остальные — -da инфинитива! Важно: ei tohi = «нельзя (запрещено)», ei või = «нельзя / не разрешено».",
+      "examples": [
+        {
+          "et": "Me peame töö kohe lõpetama (-ma).",
+          "ru": "Мы должны сразу закончить работу."
+        },
+        {
+          "et": "Vales kohas ei tohi parkida (-da). Juhiloata ei või autot juhtida.",
+          "ru": "В неположенном месте нельзя парковаться. Без прав нельзя водить машину."
+        }
+      ]
+    },
+    {
+      "id": "g-postp-triad",
+      "title": "Триада послелогов: Kuhu / Kus / Kust",
+      "summary": "Около: juurde -> juures -> juurest. Перед: ette -> ees -> eest. За: taha -> taga -> tagant. Ставятся после слова в omastav.",
+      "examples": [
+        {
+          "et": "Keerake hotelli ette! Buss seisab hotelli ees. Buss väljub hotelli eest.",
+          "ru": "Поверните к (перед) отелю! Автобус стоит перед отелем. Автобус отправляется от (из-перед) отеля."
+        }
+      ]
+    },
+    {
+      "id": "g-directions",
+      "title": "Предлоги маршрута: üle, läbi, mööda, ümber",
+      "summary": "üle (+ omastav): üle tee, üle silla, üle väljaku (через). läbi (+ omastav): läbi tunneli, läbi pargi (сквозь/через). mööda (+ osastav): mööda tänavat (вдоль улицы).",
+      "examples": [
+        {
+          "et": "Minge üle silla ja läbi pargi, siis sõitke mööda tänavat edasi!",
+          "ru": "Пройдите через мост и парк, затем поезжайте дальше по улице!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l17-ex1",
+      "kind": "choice",
+      "prompt": "Как сказать «Автобус отправляется от (из-перед) отеля»?",
+      "options": [
+        "Buss väljub hotelli eest.",
+        "Buss väljub hotelli ette.",
+        "Buss väljub hotelli ees.",
+        "Buss väljub hotelli taga."
+      ],
+      "answer": "Buss väljub hotelli eest.",
+      "hint": "Kust? (откуда?) -> eest.",
+      "explanation": "Таблица: hotelli ette / ees / eest."
+    },
+    {
+      "id": "l17-ex2",
+      "kind": "choice",
+      "prompt": "Как перевести «В неположенном месте нельзя парковаться»?",
+      "options": [
+        "Vales kohas ei tohi parkida.",
+        "Vales kohas ei pea parkida.",
+        "Vales kohas ei oska parkima.",
+        "Vales kohas ei tohi parkima."
+      ],
+      "answer": "Vales kohas ei tohi parkida.",
+      "hint": "tohtima + -da инфинитив.",
+      "explanation": "Vales kohas ei tohi / ei või parkida."
+    },
+    {
+      "id": "l17-ex3",
+      "kind": "fill_gap",
+      "prompt": "Вставь предлог «через / сквозь» (парк): «Minge ___ pargi!»",
+      "etTemplate": "Minge ___ pargi!",
+      "answer": "läbi",
+      "accepted": [
+        "läbi"
+      ],
+      "hint": "läbi tunneli, ___ pargi.",
+      "explanation": "Minge läbi pargi!"
+    },
+    {
+      "id": "l17-ex4",
+      "kind": "choice",
+      "prompt": "Что такое «ülekäigurada» на улице?",
+      "options": [
+        "пешеходный переход",
+        "светофор",
+        "перекрёсток",
+        "тротуар"
+      ],
+      "answer": "пешеходный переход",
+      "hint": "üle käima + rada (тропа для перехода).",
+      "explanation": "Иллюстрация."
+    },
+    {
+      "id": "l17-ex5",
+      "kind": "fill_gap",
+      "prompt": "Замени запрет командой на «вы»: «Ei tohi kõnniteel sõita!» -> «___ sõitke kõnniteel!»",
+      "etTemplate": "___ sõitke kõnniteel!",
+      "answer": "Ärge",
+      "accepted": [
+        "Ärge",
+        "ärge"
+      ],
+      "hint": "Harjutus 3.",
+      "explanation": "Ärge sõitke jalgrattaga kõnniteel!"
+    },
+    {
+      "id": "l17-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери фразу «Перейдите улицу и поверните направо за угол»:",
+      "tokens": [
+        "Minge",
+        "üle",
+        "tänava",
+        "ja",
+        "keerake",
+        "ümber",
+        "nurga",
+        "paremale."
+      ],
+      "answer": "Minge üle tänava ja keerake ümber nurga paremale.",
+      "hint": "üle tänava + ümber nurga.",
+      "explanation": "Диалог 2.",
+      "audioTrack": "/audio/tts/l17/ex-l17-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.66
+    },
+    {
+      "id": "l17-ex7",
+      "kind": "speak",
+      "prompt": "Спроси на вокзале, когда отправляется поезд в Москву:",
+      "answer": "Vabandage palun, millal Moskva rong välja läheb?",
+      "hint": "välja minema = väljuma.",
+      "explanation": "Диалог 4."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Инспектор Движения",
+    "title": "Навигация по Таллину без подсказок",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Проведи гостя по улицам Таллина, не перепутай pärast/üle/läbi и соблюдай правила движения!",
+    "victory": "Город покорен! Теперь ты не заблудишься ни в Таллине, ни в Тарту. Урок 17 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l17-b1",
+        "kind": "choice",
+        "prompt": "Что означает «Fooris põleb punane tuli»?",
+        "options": [
+          "На светофоре горит красный свет.",
+          "Перейдите по пешеходному переходу.",
+          "Трамвайная остановка через дорогу.",
+          "Автобус переполнен."
+        ],
+        "answer": "На светофоре горит красный свет.",
+        "explanation": "Подпись."
+      },
+      {
+        "id": "l17-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь форму «до следующего перекрёстка» (-ni от ristmik): «Sõitke järgmise ___!»",
+        "etTemplate": "Sõitke järgmise ___!",
+        "answer": "ristmikuni",
+        "accepted": [
+          "ristmikuni"
+        ],
+        "explanation": "Sõitke järgmise ristmikuni!"
+      },
+      {
+        "id": "l17-b3",
+        "kind": "choice",
+        "prompt": "Какой синоним у глагола «saabuma» (прибывать)?",
+        "options": [
+          "kohale jõudma",
+          "välja sõitma",
+          "üle minema",
+          "ümber keerama"
+        ],
+        "answer": "kohale jõudma",
+        "explanation": "saabuma = kohale jõudma."
+      },
+      {
+        "id": "l17-b4",
+        "kind": "choice",
+        "prompt": "Как сказать «без водительских прав»?",
+        "options": [
+          "juhiloata",
+          "juhiloaga",
+          "juhiloast",
+          "juhiloas"
+        ],
+        "answer": "juhiloata",
+        "explanation": "Падеж ilmaütlev (-ta): juhiloata ei või autot juhtida."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v17-01",
+      "lesson": 17,
+      "et": "võõras",
+      "forms": "võõras · võõra · võõrast",
+      "ru": "чужой, незнакомый",
+      "en": "foreign, unfamiliar",
+      "pos": "adj"
+    },
+    {
+      "id": "v17-02",
+      "lesson": 17,
+      "et": "raudteejaam",
+      "forms": "raudteejaam · raudteejaama · raudteejaama",
+      "ru": "железнодорожный вокзал",
+      "en": "railway station",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-03",
+      "lesson": 17,
+      "et": "bussijaam",
+      "forms": "bussijaam · bussijaama · bussijaama",
+      "ru": "автовокзал",
+      "en": "bus station",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-04",
+      "lesson": 17,
+      "et": "lennujaam",
+      "forms": "lennujaam · lennujaama · lennujaama",
+      "ru": "аэропорт",
+      "en": "airport",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-05",
+      "lesson": 17,
+      "et": "reisisadam",
+      "forms": "reisisadam · reisisadama · reisisadamat",
+      "ru": "пассажирский порт",
+      "en": "passenger port",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-06",
+      "lesson": 17,
+      "et": "peatus",
+      "forms": "peatus · peatuse · peatust",
+      "ru": "остановка",
+      "en": "stop",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-07",
+      "lesson": 17,
+      "et": "väljak",
+      "forms": "väljak · väljaku · väljakut",
+      "ru": "площадь",
+      "en": "square",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-08",
+      "lesson": 17,
+      "et": "sild",
+      "forms": "sild · silla · silda",
+      "ru": "мост",
+      "en": "bridge",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-09",
+      "lesson": 17,
+      "et": "tunnel",
+      "forms": "tunnel · tunneli · tunnelit",
+      "ru": "туннель",
+      "en": "tunnel",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-10",
+      "lesson": 17,
+      "et": "ristmik",
+      "forms": "ristmik · ristmiku · ristmikku",
+      "ru": "перекрёсток",
+      "en": "intersection",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-11",
+      "lesson": 17,
+      "et": "kõnnitee",
+      "forms": "kõnnitee · kõnnitee · kõnniteed",
+      "ru": "тротуар",
+      "en": "sidewalk",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-12",
+      "lesson": 17,
+      "et": "sõidutee",
+      "forms": "sõidutee · sõidutee · sõiduteed",
+      "ru": "проезжая часть",
+      "en": "roadway",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-13",
+      "lesson": 17,
+      "et": "ülekäigurada",
+      "forms": "ülekäigurada · ülekäiguraja · ülekäigurada",
+      "ru": "пешеходный переход",
+      "en": "crosswalk",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-14",
+      "lesson": 17,
+      "et": "valgusfoor",
+      "forms": "valgusfoor · valgusfoori · valgusfoori",
+      "ru": "светофор",
+      "en": "traffic light",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-15",
+      "lesson": 17,
+      "et": "liiklusmärk",
+      "forms": "liiklusmärk · liiklusmärgi · liiklusmärki",
+      "ru": "дорожный знак",
+      "en": "traffic sign",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-16",
+      "lesson": 17,
+      "et": "parkla",
+      "forms": "parkla · parkla · parklat",
+      "ru": "парковка",
+      "en": "parking lot",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-17",
+      "lesson": 17,
+      "et": "jalakäija",
+      "forms": "jalakäija · jalakäija · jalakäijat",
+      "ru": "пешеход",
+      "en": "pedestrian",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-18",
+      "lesson": 17,
+      "et": "sõiduplaan",
+      "forms": "sõiduplaan · sõiduplaani · sõiduplaani",
+      "ru": "расписание движения",
+      "en": "timetable",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-19",
+      "lesson": 17,
+      "et": "nurk",
+      "forms": "nurk · nurga · nurka",
+      "ru": "угол",
+      "en": "corner",
+      "pos": "noun"
+    },
+    {
+      "id": "v17-20",
+      "lesson": 17,
+      "et": "väljuma",
+      "forms": "väljuma · väljuda · väljub",
+      "ru": "отправляться, выходить",
+      "en": "to depart",
+      "pos": "verb"
+    },
+    {
+      "id": "v17-21",
+      "lesson": 17,
+      "et": "saabuma",
+      "forms": "saabuma · saabuda · saabub",
+      "ru": "прибывать",
+      "en": "to arrive",
+      "pos": "verb"
+    },
+    {
+      "id": "v17-22",
+      "lesson": 17,
+      "et": "juhatama",
+      "forms": "juhatama · juhatada · juhatab",
+      "ru": "показывать дорогу, руководить",
+      "en": "to direct, guide",
+      "pos": "verb"
+    },
+    {
+      "id": "v17-23",
+      "lesson": 17,
+      "et": "tohtima",
+      "forms": "tohtima · tohtida · tohib",
+      "ru": "сметь, иметь разрешение",
+      "en": "may, be allowed",
+      "pos": "verb"
+    },
+    {
+      "id": "v17-24",
+      "lesson": 17,
+      "et": "parkima",
+      "forms": "parkima · parkida · pargib",
+      "ru": "парковаться",
+      "en": "to park",
+      "pos": "verb"
+    },
+    {
+      "id": "v17-25",
+      "lesson": 17,
+      "et": "otse",
+      "forms": "otse",
+      "ru": "прямо",
+      "en": "straight",
+      "pos": "adv"
+    },
+    {
+      "id": "v17-26",
+      "lesson": 17,
+      "et": "läbi",
+      "forms": "läbi",
+      "ru": "сквозь, через",
+      "en": "through",
+      "pos": "prep"
+    },
+    {
+      "id": "v17-27",
+      "lesson": 17,
+      "et": "üle",
+      "forms": "üle",
+      "ru": "через, над",
+      "en": "across, over",
+      "pos": "prep"
+    }
+  ]
+}

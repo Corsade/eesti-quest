@@ -1,0 +1,7 @@
+services:
+  eesti-quest:
+    build: .
+    container_name: eesti-quest
+    restart: unless-stopped
+    ports:
+      - "${PORT:-4173}:80"

@@ -1,0 +1,339 @@
+import { playSegment, stopSegment, playSfx, createMicRecorder } from './audio.js';
+import { awardXp, normalizeEstonian, saveState } from './state.js';
+
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, (c) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
+}
+
+function shuffle(list) {
+  const arr = [...list];
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+export function renderPractice(root, { lesson, state, mode = 'exercises', onHeaderUpdate, onGoBoss, onGoVocab }) {
+  const isBoss = mode === 'boss';
+  const items = isBoss ? lesson.boss.rounds : lesson.exercises;
+  let idx = 0;
+  let bossHp = isBoss ? lesson.boss.hp : 0;
+  let playerHp = 3;
+  let builtTokens = [];
+  let bankTokens = [];
+  let feedback = null;
+  let solved = false;
+  let showHint = false;
+  let micRecorder = null;
+  let micRecording = false;
+  let micAudioUrl = '';
+  let micError = '';
+
+  function initRound() {
+    const item = items[idx];
+    builtTokens = [];
+    bankTokens = item?.tokens ? shuffle(item.tokens.map((t, i) => ({ id: i, text: t }))) : [];
+    feedback = null;
+    solved = false;
+    showHint = false;
+    micError = '';
+    if (micAudioUrl) {
+      URL.revokeObjectURL(micAudioUrl);
+      micAudioUrl = '';
+    }
+  }
+
+  function checkAnswer(userValue) {
+    if (solved) return;
+    const item = items[idx];
+    const accepted = (item.accepted && item.accepted.length ? item.accepted : [item.answer]).map(normalizeEstonian);
+    const ok = accepted.includes(normalizeEstonian(userValue));
+    if (ok) {
+      solved = true;
+      playSfx('ok');
+      let gained = 0;
+      if (!isBoss) {
+        const exKey = `${lesson.id}:${item.id}`;
+        if (!state.exercisesDone[exKey]) {
+          state.exercisesDone[exKey] = true;
+          gained = awardXp(state, 15, true);
+        }
+        saveState(state);
+      } else {
+        bossHp = Math.max(0, bossHp - 1);
+        if (!state.bossesDone[lesson.id]) {
+          gained = awardXp(state, 30, true);
+        }
+      }
+      onHeaderUpdate();
+      feedback = {
+        ok: true,
+        text: gained > 0
+          ? `Верно! +${gained} XP. ${item.explanation || ''}`
+          : `Верно! (повторное прохождение без XP) ${item.explanation || ''}`,
+      };
+    } else {
+      playSfx('bad');
+      awardXp(state, 0, false);
+      if (isBoss) playerHp = Math.max(0, playerHp - 1);
+      onHeaderUpdate();
+      feedback = {
+        ok: false,
+        text: isBoss
+          ? `Промах! Босс атакует. Попробуй точнее.`
+          : `Почти! Проверь падеж или диакритику (õ, ä, ö, ü).`,
+      };
+    }
+    draw();
+  }
+
+  function drawVictory() {
+    if (isBoss) {
+      state.bossesDone[lesson.id] = true;
+      saveState(state);
+      onHeaderUpdate();
+    }
+    root.innerHTML = `
+      <section class="panel victory-panel">
+        <img class="victory-sprite" src="${esc(isBoss ? '/assets/sprites/mare_happy.png' : '/assets/sprites/mascot_happy.png')}" alt="Victory" />
+        <div class="victory-copy">
+          <span class="badge">${isBoss ? 'BOSS DEFEATED' : 'ТРЕНИРОВКА ЗАВЕРШЕНА'}</span>
+          <h2>${esc(isBoss ? lesson.boss.name + ' повержен!' : 'Упражнения урока пройдены!')}</h2>
+          <p>${esc(isBoss ? lesson.boss.victory : 'Все задания главы выполнены. Готов к боссу без подсказок?')}</p>
+          <div class="row-actions">
+            ${!isBoss ? `<button class="btn-primary" data-act="go-boss">Выйти на Босс-файт →</button>` : ''}
+            <button class="btn-ghost" data-act="go-vocab">Открыть SRS-словарь</button>
+            <button class="btn-ghost" data-act="restart">Пройти ещё раз</button>
+          </div>
+        </div>
+      </section>
+    `;
+    const goBoss = root.querySelector('[data-act="go-boss"]');
+    if (goBoss) goBoss.onclick = () => onGoBoss();
+    root.querySelector('[data-act="go-vocab"]').onclick = () => onGoVocab();
+    root.querySelector('[data-act="restart"]').onclick = () => {
+      idx = 0;
+      bossHp = lesson.boss.hp;
+      playerHp = 3;
+      initRound();
+      draw();
+    };
+  }
+
+  function drawDefeat() {
+    root.innerHTML = `
+      <section class="panel victory-panel is-defeat">
+        <img class="victory-sprite" src="/assets/sprites/mascot_strict.png" alt="Retry" />
+        <div class="victory-copy">
+          <span class="badge badge-danger">HP = 0</span>
+          <h2>Босс устоял — но это только разминка!</h2>
+          <p>Загляни в заметки по грамматике или словарь и попробуй снова.</p>
+          <div class="row-actions">
+            <button class="btn-primary" data-act="restart">Реванш!</button>
+            <button class="btn-ghost" data-act="go-vocab">Повторить слова</button>
+          </div>
+        </div>
+      </section>
+    `;
+    root.querySelector('[data-act="restart"]').onclick = () => {
+      idx = 0;
+      bossHp = lesson.boss.hp;
+      playerHp = 3;
+      initRound();
+      draw();
+    };
+    root.querySelector('[data-act="go-vocab"]').onclick = () => onGoVocab();
+  }
+
+  function draw() {
+    if (isBoss && playerHp <= 0) { drawDefeat(); return; }
+    if (idx >= items.length) { drawVictory(); return; }
+    const item = items[idx];
+
+    const bossBanner = isBoss ? `
+      <div class="boss-hud">
+        <div class="boss-portrait">
+          <img src="${esc(lesson.boss.sprite)}" alt="${esc(lesson.boss.name)}" />
+        </div>
+        <div class="boss-meta">
+          <div class="boss-title-row">
+            <strong>${esc(lesson.boss.name)}</strong>
+            <span class="badge badge-danger">БЕЗ ПОДСКАЗОК</span>
+          </div>
+          <div class="hp-bars">
+            <div class="hp-row">
+              <span>Босс HP</span>
+              <div class="hp-track"><div class="hp-fill is-boss" style="width:${Math.round((bossHp / lesson.boss.hp) * 100)}%"></div></div>
+              <b>${bossHp}/${lesson.boss.hp}</b>
+            </div>
+            <div class="hp-row">
+              <span>Твоё HP</span>
+              <div class="hp-track"><div class="hp-fill is-player" style="width:${Math.round((playerHp / 3) * 100)}%"></div></div>
+              <b>${playerHp}/3</b>
+            </div>
+          </div>
+        </div>
+      </div>
+    ` : '';
+
+    let bodyHtml = '';
+    if (item.kind === 'choice') {
+      bodyHtml = `
+        <div class="choice-grid">
+          ${item.options.map((opt, i) => `
+            <button type="button" class="choice-btn" data-choice="${i}" ${solved ? 'disabled' : ''}>${esc(opt)}</button>
+          `).join('')}
+        </div>
+      `;
+    } else if (item.kind === 'listen_build') {
+      bodyHtml = `
+        <div class="listen-bar">
+          <button type="button" class="btn-primary" data-act="play-clip">🔊 Прослушать фразу</button>
+        </div>
+        <div class="token-tray">
+          ${builtTokens.length
+            ? builtTokens.map((t, i) => `<button type="button" class="token-chip is-placed" data-unplace="${i}" ${solved ? 'disabled' : ''}>${esc(t.text)}</button>`).join('')
+            : '<span class="muted">Нажимай на слова ниже, чтобы собрать фразу...</span>'}
+        </div>
+        <div class="token-bank">
+          ${bankTokens.map((t, i) => `<button type="button" class="token-chip" data-place="${i}" ${solved ? 'disabled' : ''}>${esc(t.text)}</button>`).join('')}
+        </div>
+        ${!solved ? `<button type="button" class="btn-primary" data-act="check-build" ${builtTokens.length === 0 ? 'disabled' : ''}>Проверить фразу</button>` : ''}
+      `;
+    } else if (item.kind === 'speak') {
+      bodyHtml = `
+        <div class="speak-box">
+          <p class="speak-model" lang="et">${esc(item.answer)}</p>
+          <div class="row-actions">
+            <button type="button" class="btn-ghost" data-act="play-clip">🔊 Образец диктора</button>
+            <button type="button" class="btn-primary ${micRecording ? 'is-recording' : ''}" data-act="mic">
+              ${micRecording ? '⏹ Остановить запись' : '🎙 Записать голос'}
+            </button>
+          </div>
+          ${micError ? `<p class="feedback is-bad">${esc(micError)}</p>` : ''}
+          ${micAudioUrl ? `<audio controls src="${micAudioUrl}" class="mic-player"></audio>` : ''}
+          ${!solved ? `<button type="button" class="btn-primary" data-act="speak-ok">Я произнёс и сверил с образцом ✓</button>` : ''}
+        </div>
+      `;
+    } else {
+      // fill_gap, compound, fix_error
+      bodyHtml = `
+        ${item.etTemplate ? `<p class="et-template" lang="et">${esc(item.etTemplate)}</p>` : ''}
+        <div class="diacritic-bar">
+          ${['õ', 'ä', 'ö', 'ü', 'š', 'ž'].map((ch) => `<button type="button" class="dia-btn" data-char="${ch}">${ch}</button>`).join('')}
+        </div>
+        <form class="gap-form" data-act="gap-form">
+          <input type="text" class="text-input" id="gapInput" placeholder="Введи ответ на эстонском..." autocomplete="off" ${solved ? 'disabled' : ''} />
+          <button type="submit" class="btn-primary" ${solved ? 'disabled' : ''}>Проверить</button>
+        </form>
+      `;
+    }
+
+    root.innerHTML = `
+      <section class="practice-wrap ${isBoss ? 'is-boss' : ''}">
+        ${bossBanner}
+        <div class="panel practice-card">
+          <div class="practice-head">
+            <span class="badge">${isBoss ? `РАУНД ${idx + 1}/${items.length}` : `ЗАДАНИЕ ${idx + 1}/${items.length}`}</span>
+
+          </div>
+          <h2 class="practice-prompt">${esc(item.prompt)}</h2>
+          ${bodyHtml}
+          ${!isBoss && item.hint && !solved ? `
+            <div class="hint-area">
+              <button type="button" class="btn-link" data-act="hint">${showHint ? 'Скрыть подсказку' : 'Показать подсказку'}</button>
+              ${showHint ? `<p class="hint-text">${esc(item.hint)}</p>` : ''}
+            </div>
+          ` : ''}
+          ${feedback ? `<div class="feedback ${feedback.ok ? 'is-ok' : 'is-bad'}">${esc(feedback.text)}</div>` : ''}
+          ${solved ? `
+            <div class="row-actions">
+              <button type="button" class="btn-primary" data-act="next">${idx === items.length - 1 ? 'Завершить →' : 'Дальше →'}</button>
+            </div>
+          ` : ''}
+        </div>
+      </section>
+    `;
+
+    root.querySelectorAll('[data-choice]').forEach((btn) => {
+      btn.onclick = () => checkAnswer(item.options[Number(btn.dataset.choice)]);
+    });
+    root.querySelectorAll('[data-place]').forEach((btn) => {
+      btn.onclick = () => {
+        const i = Number(btn.dataset.place);
+        builtTokens.push(bankTokens.splice(i, 1)[0]);
+        playSfx('click');
+        draw();
+      };
+    });
+    root.querySelectorAll('[data-unplace]').forEach((btn) => {
+      btn.onclick = () => {
+        const i = Number(btn.dataset.unplace);
+        bankTokens.push(builtTokens.splice(i, 1)[0]);
+        playSfx('click');
+        draw();
+      };
+    });
+    const checkBuild = root.querySelector('[data-act="check-build"]');
+    if (checkBuild) checkBuild.onclick = () => checkAnswer(builtTokens.map((t) => t.text).join(' '));
+
+    const playClip = root.querySelector('[data-act="play-clip"]');
+    if (playClip) playClip.onclick = () => playSegment(item.audioTrack || lesson.audio?.track, item.audioStart, item.audioEnd, { fallbackText: item.answer });
+
+    const micBtn = root.querySelector('[data-act="mic"]');
+    if (micBtn) micBtn.onclick = async () => {
+      if (!micRecording) {
+        try {
+          micError = '';
+          micRecorder = await createMicRecorder();
+          micRecorder.start();
+          micRecording = true;
+          draw();
+        } catch (err) {
+          micError = err.message;
+          draw();
+        }
+      } else {
+        micRecording = false;
+        micAudioUrl = await micRecorder.stop();
+        draw();
+      }
+    };
+
+    const speakOk = root.querySelector('[data-act="speak-ok"]');
+    if (speakOk) speakOk.onclick = () => checkAnswer(item.answer);
+
+    const gapForm = root.querySelector('[data-act="gap-form"]');
+    const gapInput = root.querySelector('#gapInput');
+    if (gapForm && gapInput) {
+      gapForm.onsubmit = (e) => {
+        e.preventDefault();
+        if (gapInput.value.trim()) checkAnswer(gapInput.value);
+      };
+      root.querySelectorAll('[data-char]').forEach((btn) => {
+        btn.onclick = () => {
+          gapInput.value += btn.dataset.char;
+          gapInput.focus();
+        };
+      });
+    }
+
+    const hintBtn = root.querySelector('[data-act="hint"]');
+    if (hintBtn) hintBtn.onclick = () => { showHint = !showHint; draw(); };
+
+    const nextBtn = root.querySelector('[data-act="next"]');
+    if (nextBtn) nextBtn.onclick = () => {
+      stopSegment();
+      idx += 1;
+      initRound();
+      draw();
+    };
+  }
+
+  initRound();
+  draw();
+  return () => stopSegment();
+}

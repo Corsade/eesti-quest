@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "id": "l14-kaubamaja",
+  "sourceBook": "course-a1",
+  "lessonNumber": 14,
+  "title": "Läheme kaubamajja",
+  "subtitle": "Универмаг, отделы, примерка одежды и обуви (selga/seljas/seljast), размеры и посадка",
+  "location": "Tallinna Kaubamaja · Отдел одежды и обуви",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_supermarket.png",
+    "cover": "/assets/ui/covers/l14.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l14.mp3",
+    "duration": 159.45
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Покупаем туфли",
+      "setting": "В обувном отделе Каубамая покупатель ищет светло-коричневые туфли 38–39 размера.",
+      "background": "/assets/bg/tallinn_supermarket.png",
+      "lines": [
+        {
+          "id": "l14-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Tere päevast, kas ma saan teid aidata?",
+          "ru": "Добрый день, могу я вам помочь?",
+          "start": 19.19,
+          "end": 21.87,
+          "grammarNote": "teid = вас (osastav от teie).",
+          "glossary": {
+            "aidata": "помочь"
+          }
+        },
+        {
+          "id": "l14-d1-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Jaa, ma soovin osta tänavakingi. Ma kannan numbrit 38.",
+          "ru": "Да, я хочу купить уличные туфли. Я ношу 38-й размер.",
+          "start": 21.87,
+          "end": 26.07,
+          "grammarNote": "kandma -> ma kannan (носить одежду/размер).",
+          "glossary": {
+            "tänavakingi": "уличные туфли",
+            "kannan": "ношу"
+          }
+        },
+        {
+          "id": "l14-d1-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Siin on tumedamad ja seal heledamad. Palun proovige jalga! Kas on parajad?",
+          "ru": "Здесь потемнее, а там посветлее. Примерьте, пожалуйста! Они впору?",
+          "start": 44.87,
+          "end": 47.87,
+          "grammarNote": "paras (мн.ч. parajad) = «впору, подходящего размера».",
+          "glossary": {
+            "tumedamad": "темнее",
+            "heledamad": "светлее",
+            "parajad": "впору"
+          }
+        },
+        {
+          "id": "l14-d1-04",
+          "speaker": "martin",
+          "emotion": "thinking",
+          "et": "Ei, need on natuke kitsad. Kas teil suuremat numbrit on?",
+          "ru": "Нет, они немного узкие. У вас есть размер побольше?",
+          "start": 47.87,
+          "end": 54.87,
+          "grammarNote": "kitsas (узкий) <-> lai (широкий); suurem -> suuremat (osastav).",
+          "glossary": {
+            "kitsad": "узкие",
+            "suuremat": "больший"
+          }
+        },
+        {
+          "id": "l14-d1-05",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Jaa, oodake üks hetk, kohe toon! Proovige palun neid! Hind on 870 krooni.",
+          "ru": "Да, подождите минутку, сейчас принесу! Примерьте эти! Цена 870 крон (~55 евро сегодня).",
+          "start": 54.87,
+          "end": 57.87,
+          "grammarNote": "Машина времени 90-х: 870 крон -> сегодня ~55 eurot.",
+          "glossary": {
+            "oodake": "подождите",
+            "kohe": "сейчас же"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 2–3 · Примерка пальто и костюма",
+      "setting": "В отделе готовой одежды выбираем белое пальто и новый костюм.",
+      "background": "/assets/bg/tallinn_supermarket.png",
+      "lines": [
+        {
+          "id": "l14-d2-01",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Millist mantlit te soovite, pikka või lühikest, heledat või tumedat?",
+          "ru": "Какое пальто вы желаете — длинное или короткое, светлое или тёмное?",
+          "start": 83.38,
+          "end": 86.38,
+          "grammarNote": "Антонимы в osastav: pikka / lühikest, heledat / tumedat.",
+          "glossary": {
+            "pikka": "длинное",
+            "lühikest": "короткое"
+          }
+        },
+        {
+          "id": "l14-d2-02",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Heledat ja pikka. Ma arvan, et see beež on liiga lai.",
+          "ru": "Светлое и длинное. Я думаю, это бежевое слишком широкое.",
+          "start": 103.38,
+          "end": 106.38,
+          "grammarNote": "liiga = «слишком» (liiga suur, liiga lai, liiga kitsas).",
+          "glossary": {
+            "beež": "бежевый",
+            "liiga": "слишком",
+            "lai": "широкий"
+          }
+        },
+        {
+          "id": "l14-d2-03",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Aga valge on number väiksem. Proovige seda selga!",
+          "ru": "А белое на размер меньше. Примерьте его!",
+          "start": 109.38,
+          "end": 112.38,
+          "grammarNote": "selga proovima = примерять (верхнюю одежду).",
+          "glossary": {
+            "väiksem": "меньше",
+            "selga proovima": "примерять"
+          }
+        },
+        {
+          "id": "l14-d2-04",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "See on küll kena ja täiesti paras! Ja sobib suurepäraselt!",
+          "ru": "Оно очень симпатичное и идеально впору! И прекрасно подходит!",
+          "start": 114.38,
+          "end": 117.38,
+          "grammarNote": "täiesti paras = абсолютно впору.",
+          "glossary": {
+            "kena": "симпатичный",
+            "täiesti": "полностью"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-wear-triad",
+      "title": "Триада одежды: надеть / носить / снять",
+      "summary": "Направление (надеть/примерить) -> На себе -> Снять: selga / seljas / seljast (верх); jalga / jalas / jalast (обувь/брюки); pähe / peas / peast (шапка); kaela / kaelas / kaelast (шарф); kätte / käes / käest (перчатки).",
+      "examples": [
+        {
+          "et": "Ma panen pintsaku selga -> Mul on pintsak seljas -> Ma võtan pintsaku seljast.",
+          "ru": "Надеваю пиджак -> На мне пиджак -> Снимаю пиджак."
+        },
+        {
+          "et": "Võtke kingad jalast, enne kui tuppa astute!",
+          "ru": "Снимите обувь, прежде чем зайти в комнату!"
+        }
+      ]
+    },
+    {
+      "id": "g-departments",
+      "title": "Отделы универмага и этажи (esimesel / teisel / kolmandal korrusel)",
+      "summary": "Отделы строятся через mitmuse omastav + osakond: mänguasjade osakond (игрушки), meeste valmisriiete osakond (мужская одежда), toiduainete osakond (продукты).",
+      "examples": [
+        {
+          "et": "Mänguasjade osakond asub teisel korrusel.",
+          "ru": "Отдел игрушек находится на втором этаже."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l14-ex1",
+      "kind": "fill_gap",
+      "prompt": "Вставь форму «на ногах (уже обуты)»: «Mul on juba kingad ___.»",
+      "etTemplate": "Mul on juba kingad ___.",
+      "answer": "jalas",
+      "accepted": [
+        "jalas"
+      ],
+      "hint": "jalga (надеть) / jalas (надеты) / jalast (снять).",
+      "explanation": "Harjutus 3.2: Mul on juba kingad jalas."
+    },
+    {
+      "id": "l14-ex2",
+      "kind": "fill_gap",
+      "prompt": "Попроси снять обувь («с ног»): «Võtke kingad ___, enne kui tuppa astute!»",
+      "etTemplate": "Võtke kingad ___, enne kui tuppa astute!",
+      "answer": "jalast",
+      "accepted": [
+        "jalast"
+      ],
+      "hint": "Снять = -st (jalast).",
+      "explanation": "Harjutus 3.13: Võtke kingad jalast!"
+    },
+    {
+      "id": "l14-ex3",
+      "kind": "choice",
+      "prompt": "Что означает «See mantel on täiesti paras»?",
+      "options": [
+        "Это пальто точно впору.",
+        "Это пальто слишком узкое.",
+        "Это пальто слишком длинное.",
+        "Это пальто слишком дорогое."
+      ],
+      "answer": "Это пальто точно впору.",
+      "hint": "paras = как раз по размеру.",
+      "explanation": "täiesti paras."
+    },
+    {
+      "id": "l14-ex4",
+      "kind": "choice",
+      "prompt": "Как сказать «на третьем этаже»?",
+      "options": [
+        "kolmandal korrusel",
+        "kolmas korrusel",
+        "kolmel korrusel",
+        "kolmandas korruses"
+      ],
+      "answer": "kolmandal korrusel",
+      "hint": "Таблица этажей.",
+      "explanation": "kolmas korrus -> kolmandal korrusel."
+    },
+    {
+      "id": "l14-ex5",
+      "kind": "fix_error",
+      "prompt": "Исправь орфографическую ошибку (i/j) в предложении: «Tõnu käib lasteajas.»",
+      "etTemplate": "Tõnu käib ___.",
+      "answer": "lasteaias",
+      "accepted": [
+        "lasteaias",
+        "Tõnu käib lasteaias."
+      ],
+      "hint": "aed -> aia -> aias (не ajas!).",
+      "explanation": "Harjutus 5.3: Tõnu käib lasteaias."
+    },
+    {
+      "id": "l14-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери вопрос покупателя «У вас есть размер побольше?»:",
+      "tokens": [
+        "Kas",
+        "teil",
+        "suuremat",
+        "numbrit",
+        "on?"
+      ],
+      "answer": "Kas teil suuremat numbrit on?",
+      "hint": "suurem -> suuremat.",
+      "explanation": "Диалог 1.",
+      "audioTrack": "/audio/tts/l14/ex-l14-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.72
+    },
+    {
+      "id": "l14-ex7",
+      "kind": "speak",
+      "prompt": "Попроси примерить блузку:",
+      "answer": "Kas ma võin seda pluusi selga proovida?",
+      "hint": "Обрати внимание на õ в võin.",
+      "explanation": "Harjutus 4.2."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Стилист Каубамая",
+    "title": "Примерка без подсказок",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Подбери размер, этаж и правильную форму selga / seljas / seljast без единого промаха!",
+    "victory": "Идеальный образ подобран! Урок 14 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l14-b1",
+        "kind": "fill_gap",
+        "prompt": "«Сними эту рубашку, она уже грязная!»: «Võta see särk ___!»",
+        "etTemplate": "Võta see särk ___!",
+        "answer": "seljast",
+        "accepted": [
+          "seljast"
+        ],
+        "explanation": "Harjutus 3.11: Võta see särk seljast!"
+      },
+      {
+        "id": "l14-b2",
+        "kind": "choice",
+        "prompt": "Что значит «Minu ülikond on väikseks jäänud»?",
+        "options": [
+          "Мой костюм стал мне мал.",
+          "Мой костюм слишком широкий.",
+          "Я купил новый костюм.",
+          "Костюм стоит 2000 крон."
+        ],
+        "answer": "Мой костюм стал мне мал.",
+        "explanation": "Диалог 3."
+      },
+      {
+        "id": "l14-b3",
+        "kind": "choice",
+        "prompt": "Где находится «proovikabiin»?",
+        "options": [
+          "Примерочная кабина",
+          "Касса",
+          "Обувной отдел",
+          "Выход"
+        ],
+        "answer": "Примерочная кабина",
+        "explanation": "Ma lähen proovikabiini."
+      },
+      {
+        "id": "l14-b4",
+        "kind": "choice",
+        "prompt": "Выбери верную пару антонимов:",
+        "options": [
+          "hele (светлый) — tume (тёмный)",
+          "kitsas (широкий) — lai (узкий)",
+          "pikk (короткий) — lühike (длинный)",
+          "paras (большой) — suur (впору)"
+        ],
+        "answer": "hele (светлый) — tume (тёмный)",
+        "explanation": "hele <-> tume, kitsas <-> lai, pikk <-> lühike."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v14-01",
+      "lesson": 14,
+      "et": "kaubamaja",
+      "forms": "kaubamaja · kaubamaja · kaubamaja",
+      "ru": "универмаг",
+      "en": "department store",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-02",
+      "lesson": 14,
+      "et": "osakond",
+      "forms": "osakond · osakonna · osakonda",
+      "ru": "отдел",
+      "en": "department",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-03",
+      "lesson": 14,
+      "et": "jalatsid",
+      "forms": "jalatsid · jalatsite · jalatseid",
+      "ru": "обувь",
+      "en": "footwear",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-04",
+      "lesson": 14,
+      "et": "valmisriided",
+      "forms": "valmisriided · valmisriiete · valmisriideid",
+      "ru": "готовая одежда",
+      "en": "ready-made clothes",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-05",
+      "lesson": 14,
+      "et": "ülikond",
+      "forms": "ülikond · ülikonna · ülikonda",
+      "ru": "костюм",
+      "en": "suit",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-06",
+      "lesson": 14,
+      "et": "pintsak",
+      "forms": "pintsak · pintsaku · pintsakut",
+      "ru": "пиджак",
+      "en": "jacket",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-07",
+      "lesson": 14,
+      "et": "pluus",
+      "forms": "pluus · pluusi · pluusi",
+      "ru": "блузка, рубашка",
+      "en": "blouse",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-08",
+      "lesson": 14,
+      "et": "kleit",
+      "forms": "kleit · kleidi · kleiti",
+      "ru": "платье",
+      "en": "dress",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-09",
+      "lesson": 14,
+      "et": "särk",
+      "forms": "särk · särgi · särki",
+      "ru": "рубашка",
+      "en": "shirt",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-10",
+      "lesson": 14,
+      "et": "saapad",
+      "forms": "saapad · saabaste · saapaid",
+      "ru": "сапоги",
+      "en": "boots",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-11",
+      "lesson": 14,
+      "et": "kübar",
+      "forms": "kübar · kübara · kübarat",
+      "ru": "шляпа",
+      "en": "hat",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-12",
+      "lesson": 14,
+      "et": "proovikabiin",
+      "forms": "proovikabiin · proovikabiini · proovikabiini",
+      "ru": "примерочная",
+      "en": "fitting room",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-13",
+      "lesson": 14,
+      "et": "peegel",
+      "forms": "peegel · peegli · peeglit",
+      "ru": "зеркало",
+      "en": "mirror",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-14",
+      "lesson": 14,
+      "et": "suurus",
+      "forms": "suurus · suuruse · suurust",
+      "ru": "размер",
+      "en": "size",
+      "pos": "noun"
+    },
+    {
+      "id": "v14-15",
+      "lesson": 14,
+      "et": "paras",
+      "forms": "paras · paraja · parajat",
+      "ru": "впору, подходящий",
+      "en": "right size, fitting",
+      "pos": "adj"
+    },
+    {
+      "id": "v14-16",
+      "lesson": 14,
+      "et": "kitsas",
+      "forms": "kitsas · kitsa · kitsast",
+      "ru": "узкий, тесный",
+      "en": "narrow, tight",
+      "pos": "adj"
+    },
+    {
+      "id": "v14-17",
+      "lesson": 14,
+      "et": "lai",
+      "forms": "lai · laia · laia",
+      "ru": "широкий",
+      "en": "wide",
+      "pos": "adj"
+    },
+    {
+      "id": "v14-18",
+      "lesson": 14,
+      "et": "hele",
+      "forms": "hele · heleda · heledat",
+      "ru": "светлый",
+      "en": "light (colour)",
+      "pos": "adj"
+    },
+    {
+      "id": "v14-19",
+      "lesson": 14,
+      "et": "tume",
+      "forms": "tume · tumeda · tumedat",
+      "ru": "тёмный",
+      "en": "dark",
+      "pos": "adj"
+    },
+    {
+      "id": "v14-20",
+      "lesson": 14,
+      "et": "moodne",
+      "forms": "moodne · moodsa · moodsat",
+      "ru": "модный",
+      "en": "fashionable",
+      "pos": "adj"
+    },
+    {
+      "id": "v14-21",
+      "lesson": 14,
+      "et": "beež",
+      "forms": "beež · beeži · beeži",
+      "ru": "бежевый",
+      "en": "beige",
+      "pos": "adj"
+    },
+    {
+      "id": "v14-22",
+      "lesson": 14,
+      "et": "liiga",
+      "forms": "liiga",
+      "ru": "слишком",
+      "en": "too (excessively)",
+      "pos": "adv"
+    },
+    {
+      "id": "v14-23",
+      "lesson": 14,
+      "et": "proovima",
+      "forms": "proovima · proovida · proovib",
+      "ru": "примерять, пробовать",
+      "en": "to try on, taste",
+      "pos": "verb"
+    },
+    {
+      "id": "v14-24",
+      "lesson": 14,
+      "et": "kandma",
+      "forms": "kandma · kanda · kannab",
+      "ru": "носить",
+      "en": "to wear, carry",
+      "pos": "verb"
+    },
+    {
+      "id": "v14-25",
+      "lesson": 14,
+      "et": "tooma",
+      "forms": "tooma · tuua · toob",
+      "ru": "приносить",
+      "en": "to bring",
+      "pos": "verb"
+    },
+    {
+      "id": "v14-26",
+      "lesson": 14,
+      "et": "ootama",
+      "forms": "ootama · oodata · ootab",
+      "ru": "ждать",
+      "en": "to wait",
+      "pos": "verb"
+    }
+  ]
+}

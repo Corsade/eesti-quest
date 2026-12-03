@@ -1,0 +1,743 @@
+{
+  "schemaVersion": 1,
+  "id": "l02-keel",
+  "sourceBook": "course-a1",
+  "lessonNumber": 2,
+  "title": "Kas te räägite eesti keelt?",
+  "subtitle": "Языки, страны, национальности, глаголы rääkima, oskama, õppima, lugema",
+  "location": "Старый Таллин · Площадь Европы",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_oldtown_day.png",
+    "cover": "/assets/ui/covers/l02.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l02.mp3",
+    "duration": 130.43
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Швед, говорящий по-эстонски",
+      "setting": "В Старом городе путешественник из Швеции заговаривает с Маре по-эстонски.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l02-d1-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Vabandage, kas te räägite eesti keelt?",
+          "ru": "Извините, вы говорите по-эстонски?",
+          "start": 33.01,
+          "end": 36.37,
+          "grammarNote": "rääkima + язык в osastav: eesti keelt (keel -> keelt). Названия языков пишутся с маленькой буквы!",
+          "glossary": {
+            "räägite": "говорите",
+            "eesti keelt": "по-эстонски (эстонский язык)"
+          }
+        },
+        {
+          "id": "l02-d1-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Jaa, räägin.",
+          "ru": "Да, говорю.",
+          "start": 36.37,
+          "end": 37.89,
+          "grammarNote": "В кратком утвердительном ответе повторяется глагол: räägin.",
+          "glossary": {
+            "jaa": "да",
+            "räägin": "говорю"
+          }
+        },
+        {
+          "id": "l02-d1-03",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Väga meeldiv. Ma olen rootslane, aga räägin ka natuke eesti keelt.",
+          "ru": "Очень приятно. Я швед, но тоже немного говорю по-эстонски.",
+          "start": 39.69,
+          "end": 44.89,
+          "grammarNote": "Национальности пишутся с маленькой буквы и часто оканчиваются на -lane: rootslane, eestlane, venelane.",
+          "glossary": {
+            "rootslane": "швед",
+            "ka": "также",
+            "natuke": "немного"
+          }
+        },
+        {
+          "id": "l02-d1-04",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kas te elate Rootsis?",
+          "ru": "Вы живёте в Швеции?",
+          "start": 44.89,
+          "end": 46.41,
+          "grammarNote": "Rootsis — «в Швеции».",
+          "glossary": {
+            "Rootsis": "в Швеции"
+          }
+        },
+        {
+          "id": "l02-d1-05",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Ei, praegu ma elan ja töötan Inglismaal, kuid sündinud olen Rootsis.",
+          "ru": "Нет, сейчас я живу и работаю в Англии, но родился в Швеции.",
+          "start": 47.81,
+          "end": 53.85,
+          "grammarNote": "kuid = aga («но»). Страны на -maa берут -l: Inglismaal, Saksamaal, Venemaal.",
+          "glossary": {
+            "töötan": "работаю",
+            "Inglismaal": "в Англии",
+            "kuid": "но, однако"
+          }
+        },
+        {
+          "id": "l02-d1-06",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Aga kus te olete siis eesti keelt õppinud?",
+          "ru": "А где же вы учили эстонский язык?",
+          "start": 53.85,
+          "end": 57.21,
+          "grammarNote": "olete õppinud — прошедшее время (täisminevik) от õppima.",
+          "glossary": {
+            "kus": "где",
+            "õppinud": "учил(и)"
+          }
+        },
+        {
+          "id": "l02-d1-07",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Minu vanaema on pärit Eestist. Tema õpetab mulle oma emakeelt.",
+          "ru": "Моя бабушка родом из Эстонии. Она учит меня своему родному языку.",
+          "start": 61.13,
+          "end": 65.21,
+          "grammarNote": "pärit olema + kust? (-st/-lt): Eestist, Saksamaalt. õppima (учиться) vs õpetama (учить кого-то).",
+          "glossary": {
+            "vanaema": "бабушка",
+            "pärit": "родом",
+            "õpetab": "обучает",
+            "emakeelt": "родному языку"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 2–5 · Кто какими языками владеет?",
+      "setting": "Кати и Маре обсуждают французский, норвежский, немецкий и датский языки.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l02-d2-01",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Kas te räägite prantsuse keelt?",
+          "ru": "Вы говорите по-французски?",
+          "start": 67.41,
+          "end": 72.49,
+          "grammarNote": null,
+          "glossary": {
+            "prantsuse keel": "французский язык"
+          }
+        },
+        {
+          "id": "l02-d2-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Ei, üldse ei räägi. Prantsuse keel on väga raske.",
+          "ru": "Нет, совсем не говорю. Французский язык очень трудный.",
+          "start": 72.49,
+          "end": 76.57,
+          "grammarNote": "üldse ei... = «совсем не...».",
+          "glossary": {
+            "üldse": "вообще, совсем",
+            "raske": "трудный"
+          }
+        },
+        {
+          "id": "l02-d2-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Kas te oskate saksa keelt?",
+          "ru": "Вы знаете немецкий язык?",
+          "start": 102.31,
+          "end": 104.47,
+          "grammarNote": "oskama (уметь/владеть языком): ma oskan, sa oskad, ta oskab.",
+          "glossary": {
+            "oskate": "умеете, владеете",
+            "saksa keel": "немецкий язык"
+          }
+        },
+        {
+          "id": "l02-d2-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Jaa, veidi oskan. Koolis olen õppinud. Eriti raske on grammatika.",
+          "ru": "Да, немного знаю. Учила в школе. Особенно трудна грамматика.",
+          "start": 111.07,
+          "end": 118.34,
+          "grammarNote": "veidi = natuke («немного»).",
+          "glossary": {
+            "veidi": "немного",
+            "koolis": "в школе",
+            "eriti": "особенно"
+          }
+        },
+        {
+          "id": "l02-d2-05",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Kas te räägite taani keelt?",
+          "ru": "Вы говорите по-датски?",
+          "start": 121.3,
+          "end": 123.86,
+          "grammarNote": null,
+          "glossary": {
+            "taani keel": "датский язык"
+          }
+        },
+        {
+          "id": "l02-d2-06",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Ma saan aru, aga ei räägi. Kuid ma oskan rootsi keelt.",
+          "ru": "Я понимаю, но не говорю. Но я знаю шведский язык.",
+          "start": 123.86,
+          "end": 126.02,
+          "grammarNote": "aru saama — «понимать» (ma saan aru, ma ei saa aru).",
+          "glossary": {
+            "saan aru": "понимаю",
+            "rootsi keel": "шведский язык"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-verbs-l2",
+      "title": "Ключевые глаголы: rääkima, oskama, õppima, lugema",
+      "summary": "У многих глаголов в настоящем времени чередуется ступень основы: rääkima -> ma räägin, õppima -> ma õpin, lugema -> ma loen.",
+      "examples": [
+        {
+          "et": "Ma räägin eesti keelt. Nad räägivad inglise keelt.",
+          "ru": "Я говорю по-эстонски. Они говорят по-английски."
+        },
+        {
+          "et": "Ma loen head raamatut. Sa loed, ta loeb.",
+          "ru": "Я читаю хорошую книгу. Ты читаешь, он читает."
+        }
+      ]
+    },
+    {
+      "id": "g-kust",
+      "title": "Откуда? (Kust sa pärit oled?) — окончания -st и -lt",
+      "summary": "Если «где?» = -s (Eestis, Rootsis), то «откуда?» = -st (Eestist, Rootsist). Если «где?» = -l (Saksamaal, Inglismaal), то «откуда?» = -lt (Saksamaalt, Inglismaalt).",
+      "examples": [
+        {
+          "et": "Ma elan Eestis. Ma olen pärit Eestist.",
+          "ru": "Я живу в Эстонии. Я родом из Эстонии."
+        },
+        {
+          "et": "Ma elan Saksamaal. Ma olen pärit Saksamaalt.",
+          "ru": "Я живу в Германии. Я родом из Германии."
+        }
+      ]
+    },
+    {
+      "id": "g-imperative",
+      "title": "Повелительное наклонение (Ты / Вы)",
+      "summary": "На «ты»: основа 1-го лица без -n (räägi! õpi! loe!). На «вы»: основа da-инфинитива + -ge/-ke (rääkige! õppige! lugege! teadke!).",
+      "examples": [
+        {
+          "et": "Õpi eesti keelt! Õppige eesti keelt!",
+          "ru": "Учи / Учите эстонский язык!"
+        },
+        {
+          "et": "Õpetaja õpetab ja õpilane õpib.",
+          "ru": "Учитель учит, а ученик учится."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l02-ex1",
+      "kind": "fill_gap",
+      "prompt": "Вставь подходящее местоимение: «Kas ___ oskate saksa keelt?»",
+      "etTemplate": "Kas ___ oskate saksa keelt?",
+      "answer": "te",
+      "accepted": [
+        "te",
+        "teie"
+      ],
+      "hint": "Окончание -te указывает на «вы».",
+      "explanation": "С окончанием -te используется te / teie."
+    },
+    {
+      "id": "l02-ex2",
+      "kind": "choice",
+      "prompt": "Откуда родом Анна и Калле? «Anne ja Kalle on pärit ___.»",
+      "options": [
+        "Eestist",
+        "Eestis",
+        "Eestilt",
+        "Eestisse"
+      ],
+      "answer": "Eestist",
+      "hint": "pärit olema + kust? (-st)",
+      "explanation": "Eesti -> Eestis (где) -> Eestist (откуда)."
+    },
+    {
+      "id": "l02-ex3",
+      "kind": "fill_gap",
+      "prompt": "Поставь глагол lugema в 1-е лицо: «Ma ___ praegu väga head raamatut.»",
+      "etTemplate": "Ma ___ praegu väga head raamatut.",
+      "answer": "loen",
+      "accepted": [
+        "loen"
+      ],
+      "hint": "lugema -> ma loen (выпадает g)",
+      "explanation": "lugema · lugeda · loeb -> ma loen."
+    },
+    {
+      "id": "l02-ex4",
+      "kind": "choice",
+      "prompt": "Какая столица у Латвии (Läti pealinn)?",
+      "options": [
+        "Riia",
+        "Vilnius",
+        "Helsingi",
+        "Stockholm"
+      ],
+      "answer": "Riia",
+      "hint": "Балтийские столицы: Tallinn, Riia, Vilnius.",
+      "explanation": "Läti pealinn on Riia."
+    },
+    {
+      "id": "l02-ex5",
+      "kind": "choice",
+      "prompt": "Выбери верную пару: учитель учит, ученик учится.",
+      "options": [
+        "Õpetaja õpetab ja õpilane õpib.",
+        "Õpetaja õpib ja õpilane õpetab.",
+        "Õpilane õpetab ja õpik õpib.",
+        "Õpetaja räägib ja õpik õpib."
+      ],
+      "answer": "Õpetaja õpetab ja õpilane õpib.",
+      "hint": "õpetama = обучать, õppima = учиться.",
+      "explanation": "Точная фраза со."
+    },
+    {
+      "id": "l02-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери фразу «Я понимаю, но не говорю»:",
+      "tokens": [
+        "Ma",
+        "saan",
+        "aru,",
+        "aga",
+        "ei",
+        "räägi."
+      ],
+      "answer": "Ma saan aru, aga ei räägi.",
+      "hint": "aru saama = понимать.",
+      "explanation": "Полезнейшая фраза из диалога 5.",
+      "audioTrack": "/audio/tts/l02/ex-l02-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.8
+    },
+    {
+      "id": "l02-ex7",
+      "kind": "speak",
+      "prompt": "Спроси вежливо, говорит ли собеседник по-эстонски:",
+      "answer": "Vabandage, kas te räägite eesti keelt?",
+      "hint": "Следи за долгим ää в räägite.",
+      "explanation": "Заглавная фраза 2-го урока."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Полиглот Балтии",
+    "title": "Языковой контроль без подсказок",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Инспектор проверяет знание стран, языков, национальностей и капризного чередования ступеней!",
+    "victory": "Отлично! Ты уверенно говоришь о языках и странах. Урок 2 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l02-b1",
+        "kind": "choice",
+        "prompt": "Как правильно сказать «из Германии» (Kust?)?",
+        "options": [
+          "Saksamaalt",
+          "Saksamaast",
+          "Saksamaal",
+          "Saksamaale"
+        ],
+        "answer": "Saksamaalt",
+        "explanation": "Страны на -maa берут -l / -lt: Saksamaal -> Saksamaalt."
+      },
+      {
+        "id": "l02-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь rääkima в форму «они говорят»: «Nad ___ vene keelt.»",
+        "etTemplate": "Nad ___ vene keelt.",
+        "answer": "räägivad",
+        "accepted": [
+          "räägivad"
+        ],
+        "explanation": "rääkima -> räägin, räägid, räägib, räägime, räägite, räägivad."
+      },
+      {
+        "id": "l02-b3",
+        "kind": "choice",
+        "prompt": "Как образовать вежливую команду «Учите!» от õppima?",
+        "options": [
+          "Õppige!",
+          "Õpige!",
+          "Õpike!",
+          "Õppike!"
+        ],
+        "answer": "Õppige!",
+        "explanation": "Основа õppi-da + -ge -> Õppige!."
+      },
+      {
+        "id": "l02-b4",
+        "kind": "fill_gap",
+        "prompt": "Дополни пословицу: «Mida Juku ei õpi, seda Juhan ei ___.» (знает)",
+        "etTemplate": "Mida Juku ei õpi, seda Juhan ei ___.",
+        "answer": "tea",
+        "accepted": [
+          "tea"
+        ],
+        "explanation": "teadma -> ma tean -> ei tea."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v02-01",
+      "lesson": 2,
+      "et": "rääkima",
+      "forms": "rääkima · rääkida · räägib",
+      "ru": "говорить",
+      "en": "to speak",
+      "pos": "verb"
+    },
+    {
+      "id": "v02-02",
+      "lesson": 2,
+      "et": "oskama",
+      "forms": "oskama · osata · oskab",
+      "ru": "уметь, знать (язык)",
+      "en": "to know how",
+      "pos": "verb"
+    },
+    {
+      "id": "v02-03",
+      "lesson": 2,
+      "et": "õppima",
+      "forms": "õppima · õppida · õpib",
+      "ru": "учиться, учить",
+      "en": "to learn, study",
+      "pos": "verb"
+    },
+    {
+      "id": "v02-04",
+      "lesson": 2,
+      "et": "õpetama",
+      "forms": "õpetama · õpetada · õpetab",
+      "ru": "учить (кого-то), преподавать",
+      "en": "to teach",
+      "pos": "verb"
+    },
+    {
+      "id": "v02-05",
+      "lesson": 2,
+      "et": "lugema",
+      "forms": "lugema · lugeda · loeb",
+      "ru": "читать",
+      "en": "to read",
+      "pos": "verb"
+    },
+    {
+      "id": "v02-06",
+      "lesson": 2,
+      "et": "kirjutama",
+      "forms": "kirjutama · kirjutada · kirjutab",
+      "ru": "писать",
+      "en": "to write",
+      "pos": "verb"
+    },
+    {
+      "id": "v02-07",
+      "lesson": 2,
+      "et": "teadma",
+      "forms": "teadma · teada · teab",
+      "ru": "знать",
+      "en": "to know",
+      "pos": "verb"
+    },
+    {
+      "id": "v02-08",
+      "lesson": 2,
+      "et": "töötama",
+      "forms": "töötama · töötada · töötab",
+      "ru": "работать",
+      "en": "to work",
+      "pos": "verb"
+    },
+    {
+      "id": "v02-09",
+      "lesson": 2,
+      "et": "aru saama",
+      "forms": "aru saama · aru saada · saab aru",
+      "ru": "понимать",
+      "en": "to understand",
+      "pos": "verb"
+    },
+    {
+      "id": "v02-10",
+      "lesson": 2,
+      "et": "pärit olema",
+      "forms": "pärit olema · pärit olla · on pärit",
+      "ru": "быть родом",
+      "en": "to be from",
+      "pos": "verb"
+    },
+    {
+      "id": "v02-11",
+      "lesson": 2,
+      "et": "keel",
+      "forms": "keel · keele · keelt",
+      "ru": "язык",
+      "en": "language",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-12",
+      "lesson": 2,
+      "et": "emakeel",
+      "forms": "emakeel · emakeele · emakeelt",
+      "ru": "родной язык",
+      "en": "mother tongue",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-13",
+      "lesson": 2,
+      "et": "riik",
+      "forms": "riik · riigi · riiki",
+      "ru": "государство, страна",
+      "en": "state, country",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-14",
+      "lesson": 2,
+      "et": "pealinn",
+      "forms": "pealinn · pealinna · pealinna",
+      "ru": "столица",
+      "en": "capital",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-15",
+      "lesson": 2,
+      "et": "rahvus",
+      "forms": "rahvus · rahvuse · rahvust",
+      "ru": "национальность",
+      "en": "nationality",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-16",
+      "lesson": 2,
+      "et": "eestlane",
+      "forms": "eestlane · eestlase · eestlast",
+      "ru": "эстонец, эстонка",
+      "en": "Estonian",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-17",
+      "lesson": 2,
+      "et": "venelane",
+      "forms": "venelane · venelase · venelast",
+      "ru": "русский, русская",
+      "en": "Russian",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-18",
+      "lesson": 2,
+      "et": "soomlane",
+      "forms": "soomlane · soomlase · soomlast",
+      "ru": "финн, финка",
+      "en": "Finn",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-19",
+      "lesson": 2,
+      "et": "rootslane",
+      "forms": "rootslane · rootslase · rootslast",
+      "ru": "швед, шведка",
+      "en": "Swede",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-20",
+      "lesson": 2,
+      "et": "sakslane",
+      "forms": "sakslane · sakslase · sakslast",
+      "ru": "немец, немка",
+      "en": "German",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-21",
+      "lesson": 2,
+      "et": "õpetaja",
+      "forms": "õpetaja · õpetaja · õpetajat",
+      "ru": "учитель",
+      "en": "teacher",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-22",
+      "lesson": 2,
+      "et": "õpilane",
+      "forms": "õpilane · õpilase · õpilast",
+      "ru": "ученик",
+      "en": "student",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-23",
+      "lesson": 2,
+      "et": "õpik",
+      "forms": "õpik · õpiku · õpikut",
+      "ru": "курс",
+      "en": "textbook",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-24",
+      "lesson": 2,
+      "et": "raamat",
+      "forms": "raamat · raamatu · raamatut",
+      "ru": "книга",
+      "en": "book",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-25",
+      "lesson": 2,
+      "et": "natuke",
+      "forms": "natuke",
+      "ru": "немного",
+      "en": "a little",
+      "pos": "adv"
+    },
+    {
+      "id": "v02-26",
+      "lesson": 2,
+      "et": "veidi",
+      "forms": "veidi",
+      "ru": "немного, чуть-чуть",
+      "en": "a bit",
+      "pos": "adv"
+    },
+    {
+      "id": "v02-27",
+      "lesson": 2,
+      "et": "raske",
+      "forms": "raske · raske · rasket",
+      "ru": "трудный, тяжёлый",
+      "en": "difficult",
+      "pos": "adj"
+    },
+    {
+      "id": "v02-28",
+      "lesson": 2,
+      "et": "üldse",
+      "forms": "üldse",
+      "ru": "вообще, совсем",
+      "en": "at all",
+      "pos": "adv"
+    },
+    {
+      "id": "v02-29",
+      "lesson": 2,
+      "et": "vanaema",
+      "forms": "vanaema · vanaema · vanaema",
+      "ru": "бабушка",
+      "en": "grandmother",
+      "pos": "noun"
+    },
+    {
+      "id": "v02-30",
+      "lesson": 2,
+      "et": "kool",
+      "forms": "kool · kooli · kooli",
+      "ru": "школа",
+      "en": "school",
+      "pos": "noun"
+    }
+  ]
+}

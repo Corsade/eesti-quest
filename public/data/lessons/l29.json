@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "id": "l29-sugis",
+  "sourceBook": "course-a1",
+  "lessonNumber": 29,
+  "title": "Sügis tulnud ju",
+  "subtitle": "Осень в Лахемаа, Мардипяэв и Кадрипяэв, наречия места (kaugele/kaugel/kaugelt) и краткая превосходная степень (-im)",
+  "location": "Осенний лес и тропа в Лахемаа",
+  "season": "autumn",
+  "assets": {
+    "background": "/assets/bg/season_autumn_lahemaa.png",
+    "cover": "/assets/ui/covers/l29.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Mardipäev ja Kadripäev · Осенний фольклор Эстонии",
+      "setting": "Золотой осенний лес в Лахемаа: журавли летят на юг, а Маре рассказывает про ряженых.",
+      "background": "/assets/bg/season_autumn_lahemaa.png",
+      "lines": [
+        {
+          "id": "l29-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Sügis algab 23. septembril. Kured lähevad — kurjad ilmad; haned lähevad — hallad maas; luiged lähevad — lumi taga!",
+          "ru": "Осень начинается 23 сентября. Журавли улетают — к ненастью; гуси улетают — заморозки на земле; лебеди улетают — следом снег!",
+          "start": 0.0,
+          "end": 9.8,
+          "grammarNote": "Знаменитая эстонская народная примета.",
+          "glossary": {
+            "kured": "журавли",
+            "haned": "гуси",
+            "luiged": "лебеди",
+            "hallad": "заморозки"
+          },
+          "track": "/audio/tts/l29/l29-d1-01.mp3"
+        },
+        {
+          "id": "l29-d1-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Mida tehakse mardipäeval 10. novembril ja kadripäeval 25. novembril?",
+          "ru": "Что делают в Мардипяэв 10 ноября и в Кадрипяэв 25 ноября?",
+          "start": 0.0,
+          "end": 5.93,
+          "grammarNote": "mardipäev (10.11 — мужской праздник, тёмные одежды), kadripäev (25.11 — женский, светлые одежды).",
+          "glossary": {
+            "mardipäeval": "в Мардипяэв",
+            "kadripäeval": "в Кадрипяэв"
+          },
+          "track": "/audio/tts/l29/l29-d1-02.mp3"
+        },
+        {
+          "id": "l29-d1-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Lapsed jooksevad marti ja kadrit! Nad laulavad ukse taga: \"Lase mardid sisse!\" ja soovivad perele head õnne.",
+          "ru": "Дети ходят ряжеными (колядуют)! Они поют за дверью: «Пустите мартов внутрь!» — и желают семье удачи.",
+          "start": 0.0,
+          "end": 8.23,
+          "grammarNote": "sisse / sees / seest (внутрь / внутри / изнутри).",
+          "glossary": {
+            "jooksevad marti": "ходят ряжеными на Мардипяэв",
+            "lase sisse": "впусти"
+          },
+          "track": "/audio/tts/l29/l29-d1-03.mp3"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Sügisstress ja matk · Как победить осеннюю хандру",
+      "setting": "Обсуждаем лучшие способы справиться с осенней усталостью и собираемся в поход.",
+      "background": "/assets/bg/season_autumn_lahemaa.png",
+      "lines": [
+        {
+          "id": "l29-d2-01",
+          "speaker": "martin",
+          "emotion": "thinking",
+          "et": "Õhtud on nii pimedad! Mis on parim ravim sügisstressi vastu?",
+          "ru": "Вечера такие тёмные! Какое лучшее лекарство от осеннего стресса?",
+          "start": 0.0,
+          "end": 4.91,
+          "grammarNote": "parim = kõige parem (краткая превосходная степень!).",
+          "glossary": {
+            "parim": "лучший",
+            "sügisstressi": "осеннего стресса"
+          },
+          "track": "/audio/tts/l29/l29-d2-01.mp3"
+        },
+        {
+          "id": "l29-d2-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Minu arust on mõnusaim positiivne mõtlemine, hea muusika ja suur pidu sõpradega — või reis soojale maale!",
+          "ru": "По-моему, самое приятное — позитивное мышление, хорошая музыка и большая вечеринка с друзьями — или поездка в тёплую страну!",
+          "start": 0.0,
+          "end": 8.05,
+          "grammarNote": "mõnusaim = kõige mõnusam.",
+          "glossary": {
+            "mõnusaim": "самый приятный",
+            "positiivne mõtlemine": "позитивное мышление"
+          },
+          "track": "/audio/tts/l29/l29-d2-02.mp3"
+        },
+        {
+          "id": "l29-d2-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Aga mina lähen metsa seenele! Loodus on sügisel kõige ilusam — ilusaim aeg aastas!",
+          "ru": "А я пойду в лес за грибами! Природа осенью самая красивая — прекраснейшее время года!",
+          "start": 0.0,
+          "end": 6.61,
+          "grammarNote": "ilusaim = kõige ilusam.",
+          "glossary": {
+            "seenele": "за грибами",
+            "ilusaim": "самый красивый"
+          },
+          "track": "/audio/tts/l29/l29-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-place-triads-l29",
+      "title": "Триады наречий места: Kuhu / Kus / Kust",
+      "summary": "kaugele / kaugel / kaugelt (далеко); lähedale / lähedal / lähedalt (близко); sisse / sees / seest (внутри); välja / väljas / väljast (снаружи); äärde / ääres / äärest (у края); maha / maas / maast (на земле/вниз).",
+      "examples": [
+        {
+          "et": "Lase mardid sisse! Lumi on maas. Nad on lähedalt sugulased.",
+          "ru": "Впусти мартов! На земле снег. Они близкие родственники."
+        }
+      ]
+    },
+    {
+      "id": "g-short-superlative",
+      "title": "Краткая превосходная степень",
+      "summary": "Вместо «kõige + -m» можно использовать краткую форму: hea -> parim, suur -> suurim, väike -> väikseim, pikk -> pikim, lühike -> lühim, vana -> vanim, noor -> noorim, ilus -> ilusaim, tähtis -> tähtsaim.",
+      "examples": [
+        {
+          "et": "See on minu parim sõber ja kauneim sügis.",
+          "ru": "Это мой лучший друг и самая красивая осень."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l29-ex1",
+      "kind": "choice",
+      "prompt": "Какая краткая превосходная степень от «hea» (самый лучший)?",
+      "options": [
+        "parim",
+        "heaim",
+        "paremim",
+        "kõige hea"
+      ],
+      "answer": "parim",
+      "hint": "Таблица.",
+      "explanation": "hea -> parem -> kõige parem = parim."
+    },
+    {
+      "id": "l29-ex2",
+      "kind": "fill_gap",
+      "prompt": "Закончи фразу «На земле лежит снег» (maha / ___ / maast): «Lumi on ___.»",
+      "etTemplate": "Lumi on ___.",
+      "answer": "maas",
+      "accepted": [
+        "maas"
+      ],
+      "hint": "Вопрос Kus? (где?).",
+      "explanation": "Lumi on maas."
+    },
+    {
+      "id": "l29-ex3",
+      "kind": "choice",
+      "prompt": "Когда в Эстонии отмечают Mardipäev и Kadripäev?",
+      "options": [
+        "10 ноября и 25 ноября",
+        "1 сентября и 1 октября",
+        "23 апреля и 24 июня",
+        "24 декабря и 31 декабря"
+      ],
+      "answer": "10 ноября и 25 ноября",
+      "hint": "Оба праздника в ноябре.",
+      "explanation": "Mardipäev 10.11, Kadripäev 25.11."
+    },
+    {
+      "id": "l29-ex4",
+      "kind": "fill_gap",
+      "prompt": "Преобразуй в безличный залог: «Õhtul me vaatame televiisorit.» -> «Õhtul ___ televiisorit.»",
+      "etTemplate": "Õhtul ___ televiisorit.",
+      "answer": "vaadatakse",
+      "accepted": [
+        "vaadatakse"
+      ],
+      "hint": "vaatama -> vaadatakse.",
+      "explanation": "Образец упражнения 1."
+    },
+    {
+      "id": "l29-ex5",
+      "kind": "choice",
+      "prompt": "Кто из птиц по народной примете приносит за собой снег («___ lähevad — lumi taga»)?",
+      "options": [
+        "luiged (лебеди)",
+        "kured (журавли)",
+        "haned (гуси)",
+        "pääsukesed (ласточки)"
+      ],
+      "answer": "luiged (лебеди)",
+      "hint": "Стих.",
+      "explanation": "Kured -> kurjad ilmad, haned -> hallad maas, luiged -> lumi taga."
+    },
+    {
+      "id": "l29-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери пословицу о погоде на Мардипяэв и Кадрипяэв:",
+      "tokens": [
+        "Kui",
+        "Mart",
+        "must,",
+        "siis",
+        "Kadri",
+        "valge."
+      ],
+      "answer": "Kui Mart must, siis Kadri valge.",
+      "hint": "Если на Марта грязь, то на Кадри снег.",
+      "explanation": "Пословица со.",
+      "audioTrack": "/audio/tts/l29/ex-l29-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.11
+    },
+    {
+      "id": "l29-ex7",
+      "kind": "speak",
+      "prompt": "Произнеси призыв ряженых у двери:",
+      "answer": "Lase mardid sisse!",
+      "hint": "sisse — внутрь.",
+      "explanation": "Lase mardid sisse!"
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Главный Мардисант",
+    "title": "Загадки осени (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Отгадай краткие превосходные степени и триады места — иначе ряженые не уйдут!",
+    "victory": "Загадки отгаданы, урожай спасён! Урок 29 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l29-b1",
+        "kind": "choice",
+        "prompt": "Какая краткая превосходная степень от «vana» (самый старый)?",
+        "options": [
+          "vanim",
+          "vanaim",
+          "vanemim",
+          "vanem"
+        ],
+        "answer": "vanim",
+        "explanation": "Таблица: vana -> vanim, noor -> noorim."
+      },
+      {
+        "id": "l29-b2",
+        "kind": "fill_gap",
+        "prompt": "Закончи триаду «снаружи» (välja / väljas / ___):",
+        "etTemplate": "välja -> väljas -> ___",
+        "answer": "väljast",
+        "accepted": [
+          "väljast"
+        ],
+        "explanation": "välja / väljas / väljast."
+      },
+      {
+        "id": "l29-b3",
+        "kind": "choice",
+        "prompt": "Что означает слово «videvik»?",
+        "options": [
+          "сумерки",
+          "рассвет",
+          "полдень",
+          "буря"
+        ],
+        "answer": "сумерки",
+        "explanation": "Словарь на полях."
+      },
+      {
+        "id": "l29-b4",
+        "kind": "choice",
+        "prompt": "Что берут в поход (matkale): «telk» — это...",
+        "options": [
+          "палатка",
+          "купальник",
+          "зонтик",
+          "чемодан"
+        ],
+        "answer": "палатка",
+        "explanation": "Упражнение: matkale -> telgi."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v29-01",
+      "lesson": 29,
+      "et": "kurg",
+      "forms": "kurg · kure · kurge",
+      "ru": "журавль, аист",
+      "en": "crane, stork",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-02",
+      "lesson": 29,
+      "et": "luik",
+      "forms": "luik · luige · luike",
+      "ru": "лебедь",
+      "en": "swan",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-03",
+      "lesson": 29,
+      "et": "hani",
+      "forms": "hani · hane · hane",
+      "ru": "гусь",
+      "en": "goose",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-04",
+      "lesson": 29,
+      "et": "mardipäev",
+      "forms": "mardipäev · mardipäeva · mardipäeva",
+      "ru": "Мардипяэв (10 ноября)",
+      "en": "St Martin’s Day",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-05",
+      "lesson": 29,
+      "et": "kadripäev",
+      "forms": "kadripäev · kadripäeva · kadripäeva",
+      "ru": "Кадрипяэв (25 ноября)",
+      "en": "St Catherine’s Day",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-06",
+      "lesson": 29,
+      "et": "mardisant",
+      "forms": "mardisant · mardisandi · mardisanti",
+      "ru": "ряженый на Мардипяэв",
+      "en": "Martinmas mummer",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-07",
+      "lesson": 29,
+      "et": "videvik",
+      "forms": "videvik · videviku · videvikku",
+      "ru": "сумерки",
+      "en": "dusk, twilight",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-08",
+      "lesson": 29,
+      "et": "ajaviide",
+      "forms": "ajaviide · ajaviite · ajaviidet",
+      "ru": "времяпрепровождение",
+      "en": "pastime",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-09",
+      "lesson": 29,
+      "et": "meelelahutus",
+      "forms": "meelelahutus · meelelahutuse · meelelahutust",
+      "ru": "развлечение",
+      "en": "entertainment",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-10",
+      "lesson": 29,
+      "et": "matk",
+      "forms": "matk · matka · matka",
+      "ru": "поход",
+      "en": "hike",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-11",
+      "lesson": 29,
+      "et": "telk",
+      "forms": "telk · telgi · telki",
+      "ru": "палатка",
+      "en": "tent",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-12",
+      "lesson": 29,
+      "et": "jõusaal",
+      "forms": "jõusaal · jõusaali · jõusaali",
+      "ru": "тренажёрный зал",
+      "en": "gym",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-13",
+      "lesson": 29,
+      "et": "mõtlemine",
+      "forms": "mõtlemine · mõtlemise · mõtlemist",
+      "ru": "мышление",
+      "en": "thinking",
+      "pos": "noun"
+    },
+    {
+      "id": "v29-14",
+      "lesson": 29,
+      "et": "parim",
+      "forms": "parim · parima · parimat",
+      "ru": "лучший",
+      "en": "best",
+      "pos": "adj"
+    },
+    {
+      "id": "v29-15",
+      "lesson": 29,
+      "et": "suurim",
+      "forms": "suurim · suurima · suurimat",
+      "ru": "крупнейший",
+      "en": "largest",
+      "pos": "adj"
+    },
+    {
+      "id": "v29-16",
+      "lesson": 29,
+      "et": "vanim",
+      "forms": "vanim · vanima · vanimat",
+      "ru": "старейший",
+      "en": "oldest",
+      "pos": "adj"
+    },
+    {
+      "id": "v29-17",
+      "lesson": 29,
+      "et": "noorim",
+      "forms": "noorim · noorima · noorimat",
+      "ru": "младший",
+      "en": "youngest",
+      "pos": "adj"
+    },
+    {
+      "id": "v29-18",
+      "lesson": 29,
+      "et": "tähtsaim",
+      "forms": "tähtsaim · tähtsaima · tähtsaimat",
+      "ru": "важнейший",
+      "en": "most important",
+      "pos": "adj"
+    },
+    {
+      "id": "v29-19",
+      "lesson": 29,
+      "et": "kaugele",
+      "forms": "kaugele",
+      "ru": "далеко (куда)",
+      "en": "far away (to)",
+      "pos": "adv"
+    },
+    {
+      "id": "v29-20",
+      "lesson": 29,
+      "et": "kaugelt",
+      "forms": "kaugelt",
+      "ru": "издалека",
+      "en": "from afar",
+      "pos": "adv"
+    },
+    {
+      "id": "v29-21",
+      "lesson": 29,
+      "et": "maas",
+      "forms": "maas",
+      "ru": "на земле",
+      "en": "on the ground",
+      "pos": "adv"
+    },
+    {
+      "id": "v29-22",
+      "lesson": 29,
+      "et": "külmetama",
+      "forms": "külmetama · külmetada · külmetab",
+      "ru": "мёрзнуть",
+      "en": "to feel cold",
+      "pos": "verb"
+    },
+    {
+      "id": "v29-23",
+      "lesson": 29,
+      "et": "nõudma",
+      "forms": "nõudma · nõuda · nõuab",
+      "ru": "требовать",
+      "en": "to demand",
+      "pos": "verb"
+    }
+  ]
+}

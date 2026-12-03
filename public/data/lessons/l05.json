@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "id": "l05-kell",
+  "sourceBook": "course-a1",
+  "lessonNumber": 5,
+  "title": "Mis kell on?",
+  "subtitle": "Который час, расписание автобусов и поездов, Kuhu / Kus / Kust, глагол minema",
+  "location": "Балтийский вокзал и автовокзал Таллина",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_classroom_office.png",
+    "cover": "/assets/ui/covers/l05.png",
+    "characters": {
+      "juri": {
+        "name": "Jüri",
+        "role": "Konduktor · Городской гид",
+        "accent": "#0EA5E9",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l05.mp3",
+    "duration": 150.15
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoogid 1–3 · Который час? Утро дома",
+      "setting": "Утро в Таллине: кто-то спрашивает время на улице, а Кати едва не проспала.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l05-d1-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage palun, mis kell on?",
+          "ru": "Извините, пожалуйста, который час?",
+          "start": 47.57,
+          "end": 48.57,
+          "grammarNote": "Mis kell on? — «Который час?». Kell on... — «Сейчас... часов».",
+          "glossary": {
+            "kell": "часы, время"
+          }
+        },
+        {
+          "id": "l05-d1-02",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Kell on täpselt üheksa.",
+          "ru": "Ровно девять часов.",
+          "start": 60.94,
+          "end": 62.94,
+          "grammarNote": "täpselt = «ровно, точно».",
+          "glossary": {
+            "täpselt": "ровно, точно",
+            "üheksa": "девять"
+          }
+        },
+        {
+          "id": "l05-d1-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Aitäh!",
+          "ru": "Спасибо!",
+          "start": 36.7,
+          "end": 37.7,
+          "grammarNote": null,
+          "glossary": {
+            "aitäh": "спасибо"
+          }
+        },
+        {
+          "id": "l05-d1-04",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Pole tänu väärt.",
+          "ru": "Не за что.",
+          "start": 37.7,
+          "end": 39.7,
+          "grammarNote": "Вежливый ответ на благодарность: Pole tänu väärt! / Võtke heaks!.",
+          "glossary": {
+            "pole tänu väärt": "не за что"
+          }
+        },
+        {
+          "id": "l05-d1-05",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Ema, ema, mis kell on?",
+          "ru": "Мама, мама, который час?",
+          "start": 65.94,
+          "end": 67.94,
+          "grammarNote": null,
+          "glossary": {
+            "ema": "мама"
+          }
+        },
+        {
+          "id": "l05-d1-06",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Pool kuus. Tõuse kiiresti üles!",
+          "ru": "Половина шестого (5:30). Вставай быстрее!",
+          "start": 85.26,
+          "end": 88.26,
+          "grammarNote": "pool kuus = 5:30 (как по-русски «полшестого»!). üles tõusma — глагол с отделяемой приставкой.",
+          "glossary": {
+            "pool kuus": "полшестого (5:30)",
+            "tõuse üles": "вставай",
+            "kiiresti": "быстро"
+          }
+        },
+        {
+          "id": "l05-d1-07",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Juba pool kuus! Oi, oi, oi, ma jään kooli hiljaks!",
+          "ru": "Уже полшестого! Ой-ой-ой, я опоздаю в школу!",
+          "start": 48.57,
+          "end": 50.57,
+          "grammarNote": "hiljaks jääma = опаздывать (куда? kooli, tööle, tundi).",
+          "glossary": {
+            "juba": "уже",
+            "hiljaks jääma": "опаздывать"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 4–5 · Автовокзал и ж/д вокзал",
+      "setting": "В кассе автовокзала и на Балтийском вокзале покупаем билеты в Элву и Тарту.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "l05-d2-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage, mis kell läheb järgmine buss Elvasse?",
+          "ru": "Извините, во сколько идёт следующий автобус в Элву?",
+          "start": 104.99,
+          "end": 107.99,
+          "grammarNote": "Kuhu? Elvasse (-sse). В расписаниях 90-х цены ещё в кронах!",
+          "glossary": {
+            "järgmine": "следующий",
+            "buss": "автобус",
+            "Elvasse": "в Элву"
+          }
+        },
+        {
+          "id": "l05-d2-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Üks hetk, palun! 17.45.",
+          "ru": "Одну минуту, пожалуйста! В 17:45.",
+          "start": 0.0,
+          "end": 4.36,
+          "grammarNote": "В Эстонии время в расписаниях пишут через точку: 17.45.",
+          "glossary": {
+            "üks hetk": "одну минутку"
+          },
+          "track": "/audio/tts/l05/l05-d2-02.mp3"
+        },
+        {
+          "id": "l05-d2-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Ja mis pilet maksab?",
+          "ru": "А сколько стоит билет?",
+          "start": 110.99,
+          "end": 113.99,
+          "grammarNote": "Mis pilet maksab? = Kui palju pilet maksab?",
+          "glossary": {
+            "pilet": "билет",
+            "maksab": "стоит"
+          }
+        },
+        {
+          "id": "l05-d2-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "21 krooni ja 50 senti.",
+          "ru": "21 крона и 50 центов. (90-е гг., сегодня в евро!)",
+          "start": 113.99,
+          "end": 115.99,
+          "grammarNote": "Машина времени 90-х: до 2011 года были kroonid (21 krooni), сейчас — eurod (eurot).",
+          "glossary": {
+            "kroon": "крона (ист.)",
+            "sent": "цент"
+          }
+        },
+        {
+          "id": "l05-d2-05",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage palun, millal läheb rong Tartusse?",
+          "ru": "Извините, пожалуйста, когда идёт поезд в Тарту?",
+          "start": 126.26,
+          "end": 137.38,
+          "grammarNote": "millal? = когда? rong = поезд.",
+          "glossary": {
+            "millal": "когда",
+            "rong": "поезд",
+            "Tartusse": "в Тарту"
+          }
+        },
+        {
+          "id": "l05-d2-06",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Kell 18.35. Pilet maksab 47 krooni.",
+          "ru": "В 18:35. Билет стоит 47 крон.",
+          "start": 0.0,
+          "end": 5.9,
+          "grammarNote": null,
+          "glossary": {
+            "kell": "в (столько-то часов)"
+          },
+          "track": "/audio/tts/l05/l05-d2-06.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-clock",
+      "title": "Как называть время: täpselt, veerand, pool, kolmveerand",
+      "summary": "Как и в русском, доли часа считаются к СЛЕДУЮЩЕМУ часу: veerand viis = 4:15 (четверть пятого), pool seitse = 6:30 (полседьмого), kolmveerand üks = 12:45 (без четверти час).",
+      "examples": [
+        {
+          "et": "Kell on pool seitse (6.30).",
+          "ru": "Половина седьмого (6:30)."
+        },
+        {
+          "et": "Kell on veerand viis (4.15). Kell on kolmveerand üks (12.45).",
+          "ru": "Четверть пятого (4:15). Без четверти час (12:45)."
+        }
+      ]
+    },
+    {
+      "id": "g-kuhu-kus-kust",
+      "title": "Триада Kuhu? / Kus? / Kust? (Куда / Где / Откуда)",
+      "summary": "Глаголы движения minema, sõitma требуют Kuhu?; olema, elama — Kus?; tulema, pärit olema — Kust?. Запомни краткие формы Kuhu: koju, kooli, linna, tundi, tööle.",
+      "examples": [
+        {
+          "et": "Tartusse -> Tartus -> Tartust; Jõgevale -> Jõgeval -> Jõgevalt",
+          "ru": "в Тарту -> в Тарту -> из Тарту; в Йыгева -> в Йыгева -> из Йыгева"
+        },
+        {
+          "et": "koju -> kodus -> kodust; tööle -> tööl -> töölt",
+          "ru": "домой -> дома -> из дома; на работу -> на работе -> с работы"
+        }
+      ]
+    },
+    {
+      "id": "g-minema",
+      "title": "Неправильный глагол minema (идти)",
+      "summary": "В настоящем времени основа меняется на lähe-: ma lähen, sa lähed, ta läheb, me läheme, te lähete, nad lähevad. Команды: Mine! / Minge!.",
+      "examples": [
+        {
+          "et": "Ma lähen Tartusse. Me läheme tööle.",
+          "ru": "Я еду в Тарту. Мы идём на работу."
+        },
+        {
+          "et": "hommikul, päeval, õhtul, öösel",
+          "ru": "утром, днём, вечером, ночью"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l05-ex1",
+      "kind": "choice",
+      "prompt": "Сколько времени показывает «Kell on pool seitse»?",
+      "options": [
+        "6:30",
+        "7:30",
+        "6:15",
+        "7:15"
+      ],
+      "answer": "6:30",
+      "hint": "pool + следующий час.",
+      "explanation": "Kell on pool seitse = 6:30."
+    },
+    {
+      "id": "l05-ex2",
+      "kind": "choice",
+      "prompt": "Выбери верную триаду для «дом» (Kuhu / Kus / Kust):",
+      "options": [
+        "koju / kodus / kodust",
+        "kodusse / kodus / kodust",
+        "koju / kodul / kodult",
+        "kodule / kodus / kodust"
+      ],
+      "answer": "koju / kodus / kodust",
+      "hint": "«Домой» — краткая форма koju!",
+      "explanation": "Таблица: koju, kodus, kodust."
+    },
+    {
+      "id": "l05-ex3",
+      "kind": "fill_gap",
+      "prompt": "Поставь глагол minema в форму «мы идём»: «Me ___ Haapsallu.»",
+      "etTemplate": "Me ___ Haapsallu.",
+      "answer": "läheme",
+      "accepted": [
+        "läheme"
+      ],
+      "hint": "minema -> lähen, lähed, läheb,...",
+      "explanation": "Me läheme."
+    },
+    {
+      "id": "l05-ex4",
+      "kind": "choice",
+      "prompt": "Как сказать «ночью» (Millal?)?",
+      "options": [
+        "öösel",
+        "ööl",
+        "öös",
+        "ööse"
+      ],
+      "answer": "öösel",
+      "hint": "hommikul, päeval, õhtul,...",
+      "explanation": "Иллюстрация Millal?: öösel."
+    },
+    {
+      "id": "l05-ex5",
+      "kind": "fill_gap",
+      "prompt": "Заверши запрет «Не опаздывай!»: «Ära jää ___!»",
+      "etTemplate": "Ära jää ___!",
+      "answer": "hiljaks",
+      "accepted": [
+        "hiljaks"
+      ],
+      "hint": "hiljaks jääma = опаздывать.",
+      "explanation": "Ära jää hiljaks!."
+    },
+    {
+      "id": "l05-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери вопрос о поезде в Тарту:",
+      "tokens": [
+        "Vabandage",
+        "palun,",
+        "millal",
+        "läheb",
+        "rong",
+        "Tartusse?"
+      ],
+      "answer": "Vabandage palun, millal läheb rong Tartusse?",
+      "hint": "«Извините, пожалуйста, когда идёт поезд в Тарту?»",
+      "explanation": "Диалог на ж/д вокзале.",
+      "audioTrack": "/audio/tts/l05/ex-l05-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.97
+    },
+    {
+      "id": "l05-ex7",
+      "kind": "speak",
+      "prompt": "Спроси время и поблагодари:",
+      "answer": "Vabandage palun, mis kell on?",
+      "hint": "Чётко произнеси двойное ll в kell.",
+      "explanation": "Базовый вопрос о времени."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Диспетчер Вокзала",
+    "title": "Успей на поезд (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Поезд на Тарту отправляется через 5 минут! Назови время, направления и глаголы движения без единой ошибки.",
+    "victory": "Успел в вагон за секунду до отправления! Урок 5 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l05-b1",
+        "kind": "choice",
+        "prompt": "Какое время означает «kolmveerand üks»?",
+        "options": [
+          "12:45",
+          "1:45",
+          "1:15",
+          "12:15"
+        ],
+        "answer": "12:45",
+        "explanation": "kolmveerand üks = три четверти первого."
+      },
+      {
+        "id": "l05-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь «töö» в форму Kuhu? (на работу): «Ma lähen ___.»",
+        "etTemplate": "Ma lähen ___.",
+        "answer": "tööle",
+        "accepted": [
+          "tööle"
+        ],
+        "explanation": "tööle / tööl / töölt."
+      },
+      {
+        "id": "l05-b3",
+        "kind": "choice",
+        "prompt": "Как сказать «К сожалению, у меня нет часов»?",
+        "options": [
+          "Kahjuks mul ei ole kella.",
+          "Kahjuks mul ei ole kell.",
+          "Kahjuks ma ei ole kella.",
+          "Kahjuks mulle ei ole kella."
+        ],
+        "answer": "Kahjuks mul ei ole kella.",
+        "explanation": "Диалог 2: Kahjuks mul ei ole kella."
+      },
+      {
+        "id": "l05-b4",
+        "kind": "fill_gap",
+        "prompt": "Образуй вежливую команду от üles tõusma («Вставайте!»): «___ üles!»",
+        "etTemplate": "___ üles!",
+        "answer": "Tõuske",
+        "accepted": [
+          "Tõuske",
+          "tõuske"
+        ],
+        "explanation": "Tõuse üles! / Tõuske üles!."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v05-01",
+      "lesson": 5,
+      "et": "kell",
+      "forms": "kell · kella · kella",
+      "ru": "часы, время",
+      "en": "clock, time",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-02",
+      "lesson": 5,
+      "et": "tund",
+      "forms": "tund · tunni · tundi",
+      "ru": "час, урок",
+      "en": "hour, lesson",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-03",
+      "lesson": 5,
+      "et": "minut",
+      "forms": "minut · minuti · minutit",
+      "ru": "минута",
+      "en": "minute",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-04",
+      "lesson": 5,
+      "et": "sekund",
+      "forms": "sekund · sekundi · sekundit",
+      "ru": "секунда",
+      "en": "second",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-05",
+      "lesson": 5,
+      "et": "ööpäev",
+      "forms": "ööpäev · ööpäeva · ööpäeva",
+      "ru": "сутки",
+      "en": "24 hours",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-06",
+      "lesson": 5,
+      "et": "pool",
+      "forms": "pool · poole · poolt",
+      "ru": "половина",
+      "en": "half",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-07",
+      "lesson": 5,
+      "et": "veerand",
+      "forms": "veerand · veerandi · veerandit",
+      "ru": "четверть",
+      "en": "quarter",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-08",
+      "lesson": 5,
+      "et": "kolmveerand",
+      "forms": "kolmveerand",
+      "ru": "три четверти",
+      "en": "three quarters",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-09",
+      "lesson": 5,
+      "et": "täpselt",
+      "forms": "täpselt",
+      "ru": "ровно, точно",
+      "en": "exactly",
+      "pos": "adv"
+    },
+    {
+      "id": "v05-10",
+      "lesson": 5,
+      "et": "millal",
+      "forms": "millal",
+      "ru": "когда",
+      "en": "when",
+      "pos": "adv"
+    },
+    {
+      "id": "v05-11",
+      "lesson": 5,
+      "et": "kuhu",
+      "forms": "kuhu",
+      "ru": "куда",
+      "en": "where to",
+      "pos": "adv"
+    },
+    {
+      "id": "v05-12",
+      "lesson": 5,
+      "et": "kust",
+      "forms": "kust",
+      "ru": "откуда",
+      "en": "where from",
+      "pos": "adv"
+    },
+    {
+      "id": "v05-13",
+      "lesson": 5,
+      "et": "minema",
+      "forms": "minema · minna · läheb",
+      "ru": "идти, ехать",
+      "en": "to go",
+      "pos": "verb"
+    },
+    {
+      "id": "v05-14",
+      "lesson": 5,
+      "et": "tulema",
+      "forms": "tulema · tulla · tuleb",
+      "ru": "приходить",
+      "en": "to come",
+      "pos": "verb"
+    },
+    {
+      "id": "v05-15",
+      "lesson": 5,
+      "et": "sõitma",
+      "forms": "sõitma · sõita · sõidab",
+      "ru": "ехать",
+      "en": "to ride, travel",
+      "pos": "verb"
+    },
+    {
+      "id": "v05-16",
+      "lesson": 5,
+      "et": "üles tõusma",
+      "forms": "üles tõusma · üles tõusta · tõuseb üles",
+      "ru": "вставать",
+      "en": "to get up",
+      "pos": "verb"
+    },
+    {
+      "id": "v05-17",
+      "lesson": 5,
+      "et": "hiljaks jääma",
+      "forms": "hiljaks jääma · hiljaks jääda · jääb hiljaks",
+      "ru": "опаздывать",
+      "en": "to be late",
+      "pos": "verb"
+    },
+    {
+      "id": "v05-18",
+      "lesson": 5,
+      "et": "maksma",
+      "forms": "maksma · maksta · maksab",
+      "ru": "стоить, платить",
+      "en": "to cost, pay",
+      "pos": "verb"
+    },
+    {
+      "id": "v05-19",
+      "lesson": 5,
+      "et": "buss",
+      "forms": "buss · bussi · bussi",
+      "ru": "автобус",
+      "en": "bus",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-20",
+      "lesson": 5,
+      "et": "rong",
+      "forms": "rong · rongi · rongi",
+      "ru": "поезд",
+      "en": "train",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-21",
+      "lesson": 5,
+      "et": "pilet",
+      "forms": "pilet · pileti · piletit",
+      "ru": "билет",
+      "en": "ticket",
+      "pos": "noun"
+    },
+    {
+      "id": "v05-22",
+      "lesson": 5,
+      "et": "järgmine",
+      "forms": "järgmine · järgmise · järgmist",
+      "ru": "следующий",
+      "en": "next",
+      "pos": "adj"
+    },
+    {
+      "id": "v05-23",
+      "lesson": 5,
+      "et": "kiiresti",
+      "forms": "kiiresti",
+      "ru": "быстро",
+      "en": "quickly",
+      "pos": "adv"
+    },
+    {
+      "id": "v05-24",
+      "lesson": 5,
+      "et": "kahjuks",
+      "forms": "kahjuks",
+      "ru": "к сожалению",
+      "en": "unfortunately",
+      "pos": "adv"
+    },
+    {
+      "id": "v05-25",
+      "lesson": 5,
+      "et": "öösel",
+      "forms": "öösel",
+      "ru": "ночью",
+      "en": "at night",
+      "pos": "adv"
+    },
+    {
+      "id": "v05-26",
+      "lesson": 5,
+      "et": "koju",
+      "forms": "koju",
+      "ru": "домой",
+      "en": "home (direction)",
+      "pos": "adv"
+    }
+  ]
+}

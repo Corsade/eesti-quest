@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "id": "review-oppida",
+  "sourceBook": "course-a1",
+  "lessonNumber": 20,
+  "title": "Õppida pole kunagi hilja",
+  "subtitle": "Промежуточный экзамен 3 (Акт II, Уроки 11–20): покупки, город, отель, телефон, письма и прошедшее время",
+  "location": "Экзаменационный зал Акта II",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/estonia_exam_hall.png",
+    "cover": "/assets/ui/covers/review-oppida.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "boss": {
+        "name": "Peainspektor",
+        "role": "Keeleinspektor · Босс главы",
+        "accent": "#E11D48",
+        "sprites": {
+          "serious": "/assets/sprites/boss_inspector.png?v=2",
+          "neutral": "/assets/sprites/boss_inspector.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/review_oppida.mp3",
+    "duration": 181.92
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Telefonikõned · Экзаменационные звонки",
+      "setting": "Финальная проверка Акта II: звонок в турагентство и запись на языковые курсы.",
+      "background": "/assets/bg/estonia_exam_hall.png",
+      "lines": [
+        {
+          "id": "ro-d1-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere päevast! Millal algab järgmine saksa keele kursus?",
+          "ru": "Добрый день! Когда начинается следующий курс немецкого языка?",
+          "start": 19.38,
+          "end": 23.46,
+          "grammarNote": "algama (начинаться) -> algab.",
+          "glossary": {
+            "kursus": "курс"
+          }
+        },
+        {
+          "id": "ro-d1-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kursus algab 11. mail, toimub kolm korda nädalas kaks tundi korraga ja lõpeb 29. juunil.",
+          "ru": "Курс начинается 11 мая, проходит три раза в неделю по два часа и заканчивается 29 июня.",
+          "start": 0.0,
+          "end": 7.86,
+          "grammarNote": "11. mail (üheteistkümnendal mail), 29. juunil (kahekümne üheksandal juunil).",
+          "glossary": {
+            "kolm korda nädalas": "три раза в неделю",
+            "lõpeb": "заканчивается"
+          },
+          "track": "/audio/tts/review-oppida/ro-d1-02.mp3"
+        },
+        {
+          "id": "ro-d1-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Suurepärane! Ma helistan homme uuesti. Jääme ootama. Nägemiseni!",
+          "ru": "Прекрасно! Я позвоню завтра снова. Будем ждать. До свидания!",
+          "start": 0.0,
+          "end": 6.71,
+          "grammarNote": "Õppida pole kunagi hilja! — «Учиться никогда не поздно!».",
+          "glossary": {
+            "jääme ootama": "будем ждать"
+          },
+          "track": "/audio/tts/review-oppida/ro-d1-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-act2-summary",
+      "title": "Сводка Акта II (Уроки 11–20)",
+      "summary": "Вы освоили: одежду (selga/seljas/seljast), степени сравнения (-m / kõige -m), прошедшее время (lihtminevik и ei + -nud), порядковые в падежах (esimesel mail), модальные глаголы, длительность (-ks) и полный/частичный объект.",
+      "examples": [
+        {
+          "et": "Õppida pole kunagi hilja!",
+          "ru": "Учиться никогда не поздно!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ro-ex1",
+      "kind": "choice",
+      "prompt": "Что означает вопрос «Kui kauaks?»?",
+      "options": [
+        "На сколько времени?",
+        "Как давно?",
+        "В каком году?",
+        "На каком этаже?"
+      ],
+      "answer": "На сколько времени?",
+      "hint": "Ответ всегда в падеже -ks (kaheks päevaks).",
+      "explanation": "Kui kauaks? = На как долго?"
+    },
+    {
+      "id": "ro-ex2",
+      "kind": "fill_gap",
+      "prompt": "Поставь «tegema» в отрицательное прошедшее время: «Ma ___ seda katki.»",
+      "etTemplate": "Ma ___ seda katki.",
+      "answer": "ei teinud",
+      "accepted": [
+        "ei teinud"
+      ],
+      "hint": "ei + причастие на -nud.",
+      "explanation": "tegema -> tegin / ei teinud."
+    },
+    {
+      "id": "ro-ex3",
+      "kind": "choice",
+      "prompt": "Как сказать «Я иду в кафе / Я в кафе / Я из кафе»?",
+      "options": [
+        "kohvikusse / kohvikus / kohvikust",
+        "kohvikule / kohvikul / kohvikult",
+        "kohvik / kohvikus / kohvikust",
+        "kohviku / kohvikul / kohvikust"
+      ],
+      "answer": "kohvikusse / kohvikus / kohvikust",
+      "hint": "Внутренние падежи -sse / -s / -st.",
+      "explanation": "kohvikusse -> kohvikus -> kohvikust."
+    },
+    {
+      "id": "ro-ex4",
+      "kind": "choice",
+      "prompt": "Выбери верную форму: «Во вторник, 22 февраля»:",
+      "options": [
+        "teisipäeval, kahekümne teisel veebruaril",
+        "teisipäev, kakskümmend kaks veebruar",
+        "teisipäevas, kahekümne teises veebruaris",
+        "teisipäeval, kahekümne teine veebruar"
+      ],
+      "answer": "teisipäeval, kahekümne teisel veebruaril",
+      "hint": "Окончание -l у дня недели, числа и месяца.",
+      "explanation": "Уроки 16 и 19."
+    },
+    {
+      "id": "ro-ex5",
+      "kind": "speak",
+      "prompt": "Произнеси девиз 3-го экзамена: «Учиться никогда не поздно!»:",
+      "answer": "Õppida pole kunagi hilja!",
+      "hint": "Чётко произнеси õ в õppida.",
+      "explanation": "Заголовок раздела."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Хранитель Акта II",
+    "title": "Большой экзамен Акта II (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Пять вопросов по всем урокам 11–20. Победи — и откроется Акт III: Здоровье, дом и времена года!",
+    "victory": "АКТ II ПРОЙДЕН! Ты уверенно ориентируешься в эстонском городе, магазинах, отелях и переписке!",
+    "hp": 5,
+    "rounds": [
+      {
+        "id": "ro-b1",
+        "kind": "choice",
+        "prompt": "«Снимите шапку!» — выбери верную форму:",
+        "options": [
+          "Võtke müts peast!",
+          "Võtke müts pähe!",
+          "Võtke müts peas!",
+          "Võtke müts seljast!"
+        ],
+        "answer": "Võtke müts peast!",
+        "explanation": "pähe / peas / peast (урок 14)."
+      },
+      {
+        "id": "ro-b2",
+        "kind": "fill_gap",
+        "prompt": "«Я приехал в Таллин на три дня» (kolm -> kolmeks): «Ma tulin Tallinna ___ päevaks.»",
+        "etTemplate": "Ma tulin Tallinna ___ päevaks.",
+        "answer": "kolmeks",
+        "accepted": [
+          "kolmeks"
+        ],
+        "explanation": "Запланированный срок: kolmeks päevaks (урок 18)."
+      },
+      {
+        "id": "ro-b3",
+        "kind": "choice",
+        "prompt": "Какой глагол означает «отменяться (о спектакле/рейсе)»?",
+        "options": [
+          "ära jääma",
+          "edasi lükkama",
+          "vastu tulema",
+          "välja tegema"
+        ],
+        "answer": "ära jääma",
+        "explanation": "Etendus jäi ära (урок 20)."
+      },
+      {
+        "id": "ro-b4",
+        "kind": "fill_gap",
+        "prompt": "Поставь «nägema» в форму «я видел» (прош. время): «Ma ___ teda eile.»",
+        "etTemplate": "Ma ___ teda eile.",
+        "answer": "nägin",
+        "accepted": [
+          "nägin"
+        ],
+        "explanation": "nägema -> nägin / ei näinud (урок 15)."
+      },
+      {
+        "id": "ro-b5",
+        "kind": "choice",
+        "prompt": "Как сказать «Спасибо за приглашение!»?",
+        "options": [
+          "Tänan kutse eest!",
+          "Tänan kutsele!",
+          "Tänan kutsest!",
+          "Tänan kutsega!"
+        ],
+        "answer": "Tänan kutse eest!",
+        "explanation": "tänama mille eest? (урок 19)."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vro-01",
+      "lesson": 20,
+      "et": "hilja",
+      "forms": "hilja",
+      "ru": "поздно",
+      "en": "late",
+      "pos": "adv"
+    },
+    {
+      "id": "vro-02",
+      "lesson": 20,
+      "et": "kunagi",
+      "forms": "kunagi",
+      "ru": "когда-нибудь, никогда (с ei/mitte)",
+      "en": "ever, never",
+      "pos": "adv"
+    },
+    {
+      "id": "vro-03",
+      "lesson": 20,
+      "et": "kursus",
+      "forms": "kursus · kursuse · kursust",
+      "ru": "курс",
+      "en": "course",
+      "pos": "noun"
+    },
+    {
+      "id": "vro-04",
+      "lesson": 20,
+      "et": "kord",
+      "forms": "kord · korra · korda",
+      "ru": "раз, порядок",
+      "en": "time, order",
+      "pos": "noun"
+    },
+    {
+      "id": "vro-05",
+      "lesson": 20,
+      "et": "korraga",
+      "forms": "korraga",
+      "ru": "за раз, сразу",
+      "en": "at once",
+      "pos": "adv"
+    },
+    {
+      "id": "vro-06",
+      "lesson": 20,
+      "et": "reisibüroo",
+      "forms": "reisibüroo · reisibüroo · reisibürood",
+      "ru": "турагентство",
+      "en": "travel agency",
+      "pos": "noun"
+    },
+    {
+      "id": "vro-07",
+      "lesson": 20,
+      "et": "külm",
+      "forms": "külm · külma · külma",
+      "ru": "холодный",
+      "en": "cold",
+      "pos": "adj"
+    },
+    {
+      "id": "vro-08",
+      "lesson": 20,
+      "et": "kauge",
+      "forms": "kauge · kauge · kauget",
+      "ru": "далёкий",
+      "en": "distant, far",
+      "pos": "adj"
+    },
+    {
+      "id": "vro-09",
+      "lesson": 20,
+      "et": "raha",
+      "forms": "raha · raha · raha",
+      "ru": "деньги",
+      "en": "money",
+      "pos": "noun"
+    },
+    {
+      "id": "vro-10",
+      "lesson": 20,
+      "et": "info",
+      "forms": "info · info · infot",
+      "ru": "информация",
+      "en": "information",
+      "pos": "noun"
+    },
+    {
+      "id": "vro-11",
+      "lesson": 20,
+      "et": "vanalinn",
+      "forms": "vanalinn · vanalinna · vanalinna",
+      "ru": "старый город",
+      "en": "old town",
+      "pos": "noun"
+    },
+    {
+      "id": "vro-12",
+      "lesson": 20,
+      "et": "koolitus",
+      "forms": "koolitus · koolituse · koolitust",
+      "ru": "обучение, тренинг",
+      "en": "training",
+      "pos": "noun"
+    },
+    {
+      "id": "vro-13",
+      "lesson": 20,
+      "et": "tulemus",
+      "forms": "tulemus · tulemuse · tulemust",
+      "ru": "результат",
+      "en": "result",
+      "pos": "noun"
+    },
+    {
+      "id": "vro-14",
+      "lesson": 20,
+      "et": "kogemus",
+      "forms": "kogemus · kogemuse · kogemust",
+      "ru": "опыт",
+      "en": "experience",
+      "pos": "noun"
+    },
+    {
+      "id": "vro-15",
+      "lesson": 20,
+      "et": "ootama jääma",
+      "forms": "ootama jääma · ootama jääda · jääb ootama",
+      "ru": "оставаться ждать",
+      "en": "to keep waiting",
+      "pos": "verb"
+    }
+  ]
+}

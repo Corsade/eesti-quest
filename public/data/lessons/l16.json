@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "id": "l16-meeles",
+  "sourceBook": "course-a1",
+  "lessonNumber": 16,
+  "title": "Pea meeles!",
+  "subtitle": "Даты в падежах (esimesel jaanuaril), годы, этажи и кабинеты, CV и история эстонской книги",
+  "location": "Таллинский бизнес-центр и библиотека",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_tram_station.png",
+    "cover": "/assets/ui/covers/l16.png",
+    "characters": {
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Konduktor · Городской гид",
+        "accent": "#0EA5E9",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l16.mp3",
+    "duration": 65.62
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · В офисе: когда приедут гости?",
+      "setting": "В офисе коллеги уточняют дату приезда делегации из Швеции.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "l16-d1-01",
+          "speaker": "mare",
+          "emotion": "thinking",
+          "et": "Kuule, mitmes täna on?",
+          "ru": "Слушай, какое сегодня число?",
+          "start": 11.27,
+          "end": 16.71,
+          "grammarNote": "Mitmes täna on? = Mis kuupäev täna on?",
+          "glossary": {
+            "kuule": "слушай",
+            "mitmes": "какое число"
+          }
+        },
+        {
+          "id": "l16-d1-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Seitsmeteistkümnes.",
+          "ru": "Семнадцатое.",
+          "start": 16.71,
+          "end": 18.47,
+          "grammarNote": null,
+          "glossary": {
+            "seitsmeteistkümnes": "семнадцатый"
+          }
+        },
+        {
+          "id": "l16-d1-03",
+          "speaker": "mare",
+          "emotion": "thinking",
+          "et": "Kas täna tulevad need Rootsi külalised?",
+          "ru": "Сегодня приезжают те шведские гости?",
+          "start": 18.47,
+          "end": 20.99,
+          "grammarNote": null,
+          "glossary": {
+            "Rootsi": "шведские"
+          }
+        },
+        {
+          "id": "l16-d1-04",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Algul nad ütlesid, et tulevad seitsmeteistkümnendal, aga eile keegi helistas ja ütles, et tulevad kahekümnendal.",
+          "ru": "Сначала они сказали, что приедут семнадцатого, но вчера кто-то позвонил и сказал, что приедут двадцатого.",
+          "start": 22.91,
+          "end": 30.99,
+          "grammarNote": "Склонение порядковых: seitsmeteistkümnes -> seitsmeteistkümnendal (на -ndal!).",
+          "glossary": {
+            "algul": "сначала",
+            "ütlesid": "сказали",
+            "kahekümnendal": "двадцатого"
+          }
+        },
+        {
+          "id": "l16-d1-05",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Mine küsi sekretärilt, võib-olla temal on viimane info.",
+          "ru": "Сходи спроси у секретаря, может быть, у неё есть последняя информация.",
+          "start": 35.59,
+          "end": 39.99,
+          "grammarNote": "küsima + kellelt? (-lt): sekretärilt («у секретаря»).",
+          "glossary": {
+            "küsi": "спроси",
+            "sekretärilt": "у секретаря",
+            "võib-olla": "может быть"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 2–3 · В фойе и коридоре: поиск кабинета",
+      "setting": "Ищем отдел кадров и кабинет руководителя по этажам.",
+      "background": "/assets/bg/tallinn_tram_station.png",
+      "lines": [
+        {
+          "id": "l16-d2-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage, mitmendal korrusel asub personaliosakond?",
+          "ru": "Извините, на каком этаже находится отдел кадров?",
+          "start": 43.39,
+          "end": 50.87,
+          "grammarNote": "mitmendal korrusel? = «на каком этаже?».",
+          "glossary": {
+            "mitmendal": "на котором",
+            "personaliosakond": "отдел кадров"
+          }
+        },
+        {
+          "id": "l16-d2-02",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Seitsmendal. Nad on kahes toas, seitsmesajas üheksandas ja üheteistkümnendas.",
+          "ru": "На седьмом. Они в двух кабинетах — в 709-м и 711-м.",
+          "start": 57.43,
+          "end": 61.79,
+          "grammarNote": null,
+          "glossary": {
+            "seitsmendal": "на седьмом",
+            "toas": "в комнате"
+          }
+        },
+        {
+          "id": "l16-d2-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage, ma ei leia juhataja kabinetti. Kas see ei ole siis viies korrus?",
+          "ru": "Извините, я не могу найти кабинет заведующего. Разве это не пятый этаж?",
+          "start": 0.0,
+          "end": 5.12,
+          "grammarNote": null,
+          "glossary": {
+            "ei leia": "не нахожу",
+            "juhataja": "руководитель"
+          },
+          "track": "/audio/tts/l16/l16-d2-03.mp3"
+        },
+        {
+          "id": "l16-d2-04",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Ei, see on juba kuues. Minge trepist alla ja keerake paremale. Vasakut kätt esimene uks ongi.",
+          "ru": "Нет, это уже шестой. Спуститесь по лестнице вниз и поверните направо. Первая дверь по левую руку — она и есть.",
+          "start": 0.0,
+          "end": 7.63,
+          "grammarNote": "trepist alla = вниз по лестнице; vasakut kätt = по левую руку.",
+          "glossary": {
+            "trepist alla": "вниз по лестнице",
+            "keerake paremale": "поверните направо"
+          },
+          "track": "/audio/tts/l16/l16-d2-04.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-ordinal-cases",
+      "title": "Склонение порядковых числительных (даты и этажи)",
+      "summary": "1: esimene -> esimesel; 2: teine -> teisel; 3+: основа omastav + -ndal (kolmandal, neljandal, viiendal, kümnendal, kahekümnendal). В дате окончания -l получают и число, и месяц: esimesel jaanuaril!",
+      "examples": [
+        {
+          "et": "Ma olen sündinud kahekümne esimesel aprillil.",
+          "ru": "Я родился двадцать первого апреля."
+        },
+        {
+          "et": "Mitmendal korrusel? — Seitsmendal. Mitmendas klassis? — Üheteistkümnendas.",
+          "ru": "На каком этаже? — На седьмом. В каком классе? — В одиннадцатом."
+        }
+      ]
+    },
+    {
+      "id": "g-years-history",
+      "title": "Годы и история эстонского языка",
+      "summary": "В году склоняется только ПОСЛЕДНЕЕ слово: 1862. aastal (tuhande kaheksasaja kuuekümne teisel aastal). В 1525 г. вышла первая книга с эстонским текстом, в 1862 г. — эпос «Kalevipoeg», а букву õ ввёл Отто Вильгельм Мазинг!",
+      "examples": [
+        {
+          "et": "Rahvuseepos Kalevipoeg ilmus 1862. aastal.",
+          "ru": "Народный эпос «Калевипоэг» вышел в 1862 году."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l16-ex1",
+      "kind": "choice",
+      "prompt": "Как сказать «третьего марта» (Millal?)?",
+      "options": [
+        "kolmandal märtsil",
+        "kolmas märts",
+        "kolmes märtsis",
+        "kolmandal märts"
+      ],
+      "answer": "kolmandal märtsil",
+      "hint": "Оба слова получают окончание -l!",
+      "explanation": "Таблица: 3. märts -> kolmandal märtsil."
+    },
+    {
+      "id": "l16-ex2",
+      "kind": "fill_gap",
+      "prompt": "Напиши «на девятом этаже» (9 -> üheksandal): «Me elame ___ korrusel.»",
+      "etTemplate": "Me elame ___ korrusel.",
+      "answer": "üheksandal",
+      "accepted": [
+        "üheksandal"
+      ],
+      "hint": "üheksas -> üheksandal.",
+      "explanation": "Harjutus 4."
+    },
+    {
+      "id": "l16-ex3",
+      "kind": "choice",
+      "prompt": "Кто ввёл букву «õ» в эстонский алфавит?",
+      "options": [
+        "Otto Wilhelm Masing",
+        "Friedrich Reinhold Kreutzwald",
+        "Johann Voldemar Jannsen",
+        "Lydia Koidula"
+      ],
+      "answer": "Otto Wilhelm Masing",
+      "hint": "Редактор «Ma-rahwa Näddala-leht» (1821).",
+      "explanation": "Otto Wilhelm Masing ввёл букву õ."
+    },
+    {
+      "id": "l16-ex4",
+      "kind": "choice",
+      "prompt": "В каком падеже стоит слово после küsima («спросить у секретаря»)?",
+      "options": [
+        "sekretärilt (-lt)",
+        "sekretäril (-l)",
+        "sekretärist (-st)",
+        "sekretärile (-le)"
+      ],
+      "answer": "sekretärilt (-lt)",
+      "hint": "küsima kellelt?",
+      "explanation": "Mine küsi sekretärilt."
+    },
+    {
+      "id": "l16-ex5",
+      "kind": "fill_gap",
+      "prompt": "Ответь отрицательно в прошедшем времени: «Kas sa käisid kinos?» -> «Ei ___, ma käisin kontserdil.»",
+      "etTemplate": "Ei ___, ma käisin kontserdil.",
+      "answer": "käinud",
+      "accepted": [
+        "käinud"
+      ],
+      "hint": "käima -> ei käinud.",
+      "explanation": "Harjutus 5."
+    },
+    {
+      "id": "l16-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери вопрос «На каком этаже находится отдел кадров?»:",
+      "tokens": [
+        "Vabandage,",
+        "mitmendal",
+        "korrusel",
+        "asub",
+        "personaliosakond?"
+      ],
+      "answer": "Vabandage, mitmendal korrusel asub personaliosakond?",
+      "hint": "mitmendal korrusel.",
+      "explanation": "Диалог 2.",
+      "audioTrack": "/audio/tts/l16/ex-l16-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.94
+    },
+    {
+      "id": "l16-ex7",
+      "kind": "speak",
+      "prompt": "Произнеси: «Запомни! Собрание отдела в субботу»:",
+      "answer": "Pea meeles! Osakonna koosolek on laupäeval.",
+      "hint": "meeles pidama = помнить.",
+      "explanation": "Заглавное выражение урока 16."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Архивариус Истории",
+    "title": "Даты, этажи и факты (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Назови даты, этажи и вехи эстонской культуры без шпаргалок!",
+    "victory": "Память как у слона! Урок 16 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l16-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «в двадцатом веке» (XX saj)?",
+        "options": [
+          "kahekümnendal sajandil",
+          "kahekümnes sajand",
+          "kahekümnendas sajandis",
+          "kakskümmend sajandil"
+        ],
+        "answer": "kahekümnendal sajandil",
+        "explanation": "XX saj — kahekümnendal sajandil."
+      },
+      {
+        "id": "l16-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь «в одиннадцатый класс» (11 -> üheteistkümnendasse): «Miina läheb ___ klassi.»",
+        "etTemplate": "Miina läheb ___ klassi.",
+        "answer": "üheteistkümnendasse",
+        "accepted": [
+          "üheteistkümnendasse"
+        ],
+        "explanation": "Harjutus 4: mitmendasse klassi?"
+      },
+      {
+        "id": "l16-b3",
+        "kind": "choice",
+        "prompt": "Что означает выражение «naist võtma»?",
+        "options": [
+          "жениться (= abielluma)",
+          "познакомиться",
+          "позвонить жене",
+          "пойти в гости"
+        ],
+        "answer": "жениться (= abielluma)",
+        "explanation": "naist võtma = abielluma."
+      },
+      {
+        "id": "l16-b4",
+        "kind": "choice",
+        "prompt": "В каком году был опубликован эпос «Kalevipoeg»?",
+        "options": [
+          "1862",
+          "1525",
+          "1739",
+          "1821"
+        ],
+        "answer": "1862",
+        "explanation": "Kalevipoeg ilmus 1862. aastal."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v16-01",
+      "lesson": 16,
+      "et": "meeles pidama",
+      "forms": "meeles pidama · meeles pidada · peab meeles",
+      "ru": "помнить, держать в уме",
+      "en": "to remember",
+      "pos": "verb"
+    },
+    {
+      "id": "v16-02",
+      "lesson": 16,
+      "et": "koosolek",
+      "forms": "koosolek · koosoleku · koosolekut",
+      "ru": "собрание, совещание",
+      "en": "meeting",
+      "pos": "noun"
+    },
+    {
+      "id": "v16-03",
+      "lesson": 16,
+      "et": "juhataja",
+      "forms": "juhataja · juhataja · juhatajat",
+      "ru": "заведующий, руководитель",
+      "en": "manager",
+      "pos": "noun"
+    },
+    {
+      "id": "v16-04",
+      "lesson": 16,
+      "et": "kabinet",
+      "forms": "kabinet · kabineti · kabinetti",
+      "ru": "кабинет",
+      "en": "office room",
+      "pos": "noun"
+    },
+    {
+      "id": "v16-05",
+      "lesson": 16,
+      "et": "trepp",
+      "forms": "trepp · trepi · treppi",
+      "ru": "лестница",
+      "en": "stairs",
+      "pos": "noun"
+    },
+    {
+      "id": "v16-06",
+      "lesson": 16,
+      "et": "uks",
+      "forms": "uks · ukse · ust",
+      "ru": "дверь",
+      "en": "door",
+      "pos": "noun"
+    },
+    {
+      "id": "v16-07",
+      "lesson": 16,
+      "et": "haridus",
+      "forms": "haridus · hariduse · haridust",
+      "ru": "образование",
+      "en": "education",
+      "pos": "noun"
+    },
+    {
+      "id": "v16-08",
+      "lesson": 16,
+      "et": "sajand",
+      "forms": "sajand · sajandi · sajandit",
+      "ru": "век, столетие",
+      "en": "century",
+      "pos": "noun"
+    },
+    {
+      "id": "v16-09",
+      "lesson": 16,
+      "et": "ajaleht",
+      "forms": "ajaleht · ajalehe · ajalehte",
+      "ru": "газета",
+      "en": "newspaper",
+      "pos": "noun"
+    },
+    {
+      "id": "v16-10",
+      "lesson": 16,
+      "et": "uudis",
+      "forms": "uudis · uudise · uudist",
+      "ru": "новость",
+      "en": "news",
+      "pos": "noun"
+    },
+    {
+      "id": "v16-11",
+      "lesson": 16,
+      "et": "viimane",
+      "forms": "viimane · viimase · viimast",
+      "ru": "последний",
+      "en": "last, latest",
+      "pos": "adj"
+    },
+    {
+      "id": "v16-12",
+      "lesson": 16,
+      "et": "algul",
+      "forms": "algul",
+      "ru": "сначала",
+      "en": "at first",
+      "pos": "adv"
+    },
+    {
+      "id": "v16-13",
+      "lesson": 16,
+      "et": "ammu",
+      "forms": "ammu",
+      "ru": "давно",
+      "en": "long ago",
+      "pos": "adv"
+    },
+    {
+      "id": "v16-14",
+      "lesson": 16,
+      "et": "võib-olla",
+      "forms": "võib-olla",
+      "ru": "может быть",
+      "en": "maybe",
+      "pos": "adv"
+    },
+    {
+      "id": "v16-15",
+      "lesson": 16,
+      "et": "keegi",
+      "forms": "keegi · kellegi · kedagi",
+      "ru": "кто-то",
+      "en": "someone",
+      "pos": "pron"
+    },
+    {
+      "id": "v16-16",
+      "lesson": 16,
+      "et": "keerama",
+      "forms": "keerama · keerata · keerab",
+      "ru": "поворачивать",
+      "en": "to turn",
+      "pos": "verb"
+    },
+    {
+      "id": "v16-17",
+      "lesson": 16,
+      "et": "abielluma",
+      "forms": "abielluma · abielluda · abiellub",
+      "ru": "жениться, выходить замуж",
+      "en": "to marry",
+      "pos": "verb"
+    },
+    {
+      "id": "v16-18",
+      "lesson": 16,
+      "et": "juhtuma",
+      "forms": "juhtuma · juhtuda · juhtub",
+      "ru": "случаться",
+      "en": "to happen",
+      "pos": "verb"
+    },
+    {
+      "id": "v16-19",
+      "lesson": 16,
+      "et": "ilmuma",
+      "forms": "ilmuma · ilmuda · ilmub",
+      "ru": "выходить (в свет), появляться",
+      "en": "to be published, appear",
+      "pos": "verb"
+    },
+    {
+      "id": "v16-20",
+      "lesson": 16,
+      "et": "uskuma",
+      "forms": "uskuma · uskuda · usub",
+      "ru": "верить",
+      "en": "to believe",
+      "pos": "verb"
+    },
+    {
+      "id": "v16-21",
+      "lesson": 16,
+      "et": "valdama",
+      "forms": "valdama · vallata · valdab",
+      "ru": "владеть (языком)",
+      "en": "to be proficient in",
+      "pos": "verb"
+    },
+    {
+      "id": "v16-22",
+      "lesson": 16,
+      "et": "trükkima",
+      "forms": "trükkima · trükkida · trükib",
+      "ru": "печатать",
+      "en": "to print",
+      "pos": "verb"
+    },
+    {
+      "id": "v16-23",
+      "lesson": 16,
+      "et": "küsima",
+      "forms": "küsima · küsida · küsib",
+      "ru": "спрашивать",
+      "en": "to ask",
+      "pos": "verb"
+    },
+    {
+      "id": "v16-24",
+      "lesson": 16,
+      "et": "paremale",
+      "forms": "paremale",
+      "ru": "направо",
+      "en": "to the right",
+      "pos": "adv"
+    },
+    {
+      "id": "v16-25",
+      "lesson": 16,
+      "et": "vasakule",
+      "forms": "vasakule",
+      "ru": "налево",
+      "en": "to the left",
+      "pos": "adv"
+    }
+  ]
+}

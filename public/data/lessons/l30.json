@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "id": "l30-talv",
+  "sourceBook": "course-a1",
+  "lessonNumber": 30,
+  "title": "Talv on saabunud!",
+  "subtitle": "Зима в Старом Таллине, Рождество (Jõulud), Масленица (Vastlapäev), покупка подарков и финал базового курса A1",
+  "location": "Рождественская Ратушная площадь, Таллин",
+  "season": "winter",
+  "assets": {
+    "background": "/assets/bg/season_winter_oldtown.png",
+    "cover": "/assets/ui/covers/l30.png",
+    "characters": {
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "boss": {
+        "name": "Peainspektor",
+        "role": "Keeleinspektor · Босс главы",
+        "accent": "#E11D48",
+        "sprites": {
+          "serious": "/assets/sprites/boss_inspector.png?v=2",
+          "neutral": "/assets/sprites/boss_inspector.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Jõulud on ukse ees · Рождество и подарки в Старом городе",
+      "setting": "На Ратушной площади сверкает рождественская ёлка (первая в Европе с 1441 года!), а друзья выбирают подарки.",
+      "background": "/assets/bg/season_winter_oldtown.png",
+      "lines": [
+        {
+          "id": "l30-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Talv algab 22. detsembril! Kas tead, et maailma esimene avalik jõulukuusk pandi üles Tallinnas juba 1441. aastal?",
+          "ru": "Зима начинается 22 декабря! Знаешь ли ты, что первая в мире публичная рождественская ёлка была установлена в Таллине ещё в 1441 году?",
+          "start": 0.0,
+          "end": 9.98,
+          "grammarNote": "pandi üles = была установлена (безличн. прош. время от üles panema).",
+          "glossary": {
+            "jõulukuusk": "рождественская ёлка",
+            "pandi üles": "была установлена"
+          },
+          "track": "/audio/tts/l30/l30-d1-01.mp3"
+        },
+        {
+          "id": "l30-d1-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Jõulud on ukse ees! Lähme poodi vanaemale kingitust otsima — näe, kui ilusad küünlad ja vahvad saunalinad!",
+          "ru": "Рождество уже на пороге! Пойдём в магазин искать подарок бабушке — смотри, какие красивые свечи и отличные банные полотенца!",
+          "start": 0.0,
+          "end": 7.81,
+          "grammarNote": "ukse ees = «на пороге / совсем скоро».",
+          "glossary": {
+            "ukse ees": "на пороге",
+            "kingitust": "подарок",
+            "küünlad": "свечи"
+          },
+          "track": "/audio/tts/l30/l30-d1-02.mp3"
+        },
+        {
+          "id": "l30-d1-03",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Jõululaupäeval käiakse saunas ja süüakse verivorste, seapraadi ja piparkooke. Vastlapäeval aga lastakse liugu ja süüakse vastlakukleid!",
+          "ru": "В сочельник ходят в сауну и едят кровяные колбаски, жаркое из свинины и имбирные пряники. А на Масленицу катаются с горки и едят булочки со взбитыми сливками!",
+          "start": 0.0,
+          "end": 10.08,
+          "grammarNote": "käiakse, süüakse, lastakse liugu — безличный залог для традиций.",
+          "glossary": {
+            "verivorste": "кровяные колбаски",
+            "piparkooke": "пряники пипаркоок",
+            "vastlakukleid": "масленичные булочки"
+          },
+          "track": "/audio/tts/l30/l30-d1-03.mp3"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Kiri Eestist · Прощальное письмо и финал курса",
+      "setting": "Подводим итог всему курсу базового курса A1 перед переходом к уровню A2–B1 (Eesti-Quest).",
+      "background": "/assets/bg/season_winter_oldtown.png",
+      "lines": [
+        {
+          "id": "l30-d2-01",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Tere, kallis sõber! Olen küll Eestist kaugel, aga ei taha unustada eesti keelt ega oma uusi sõpru.",
+          "ru": "Привет, дорогой друг! Я хоть и далеко от Эстонии, но не хочу забывать ни эстонский язык, ни своих новых друзей.",
+          "start": 0.0,
+          "end": 7.11,
+          "grammarNote": "Письмо соидеальный образец связной речи уровня A2!",
+          "glossary": {
+            "kaugel": "далеко",
+            "unustada": "забыть"
+          },
+          "track": "/audio/tts/l30/l30-d2-01.mp3"
+        },
+        {
+          "id": "l30-d2-02",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Alguses arvasin, et eestlased on külmad ja kinnised, aga tegelikult on nad soojad sõbrad, kes oskavad hästi nalja teha.",
+          "ru": "Сначала я думал(а), что эстонцы холодные и замкнутые, но на самом деле они тёплые друзья, которые умеют хорошо шутить.",
+          "start": 0.0,
+          "end": 6.95,
+          "grammarNote": "nalja tegema = шутить.",
+          "glossary": {
+            "tegelikult": "на самом деле",
+            "nalja teha": "шутить"
+          },
+          "track": "/audio/tts/l30/l30-d2-02.mp3"
+        },
+        {
+          "id": "l30-d2-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Ega talv taeva jää! Palju õnne — sa oled lõpetanud kogu \"Eesti-Quest\" kursuse! Kohtume Tartus, raamatus \"Eesti-Quest\"",
+          "ru": "Зима в небе не останется (придёт точно)! Поздравляю — ты прошёл весь курс базового курса A1! Встретимся в Тарту, в книге Eesti-Quest",
+          "start": 0.0,
+          "end": 9.43,
+          "grammarNote": "Пословица «Ega talv taeva jää!».",
+          "glossary": {
+            "taeva jääma": "остаться в небе (не наступить)"
+          },
+          "track": "/audio/tts/l30/l30-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-winter-traditions",
+      "title": "Зимние традиции и лексика Эстонии",
+      "summary": "Jõulud (Рождество: jõululaupäev, kuusepuu, verivorstid, piparkoogid, jõuluvana). Vana-aasta õhtu / Näärid (Новый год: õnne valama — лить олово на счастье). Vastlapäev (Масленица: liugu laskma — кататься с горки, vastlakuklid).",
+      "examples": [
+        {
+          "et": "Nääriõhtul valati õnne. Vastlapäeval laseme liugu!",
+          "ru": "В новогоднюю ночь гадали на олове. На Масленицу катаемся с горки!"
+        }
+      ]
+    },
+    {
+      "id": "g-mida-seda",
+      "title": "Конструкция «Чем..., тем...»: Mida..., seda...",
+      "summary": "Используется со сравнительной степенью (-m): Mida külmemad jõulud, seda palavam jaanipäev (Чем холоднее Рождество, тем жарче Яанов день). Mida rohkem harjutad, seda paremini räägid!",
+      "examples": [
+        {
+          "et": "Mida külmemad jõulud, seda palavam Jaan.",
+          "ru": "Чем холоднее Рождество, тем жарче Иванов день."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l30-ex1",
+      "kind": "choice",
+      "prompt": "В каком году на Ратушной площади Таллина была установлена первая публичная рождественская ёлка?",
+      "options": [
+        "1441",
+        "1862",
+        "1525",
+        "1918"
+      ],
+      "answer": "1441",
+      "hint": "Факт из рубрики «Huvitav teada».",
+      "explanation": "Esimene avalik jõulukuusk Tallinnas — 1441."
+    },
+    {
+      "id": "l30-ex2",
+      "kind": "choice",
+      "prompt": "Что едят в Эстонии на Vastlapäev (Масленицу) после катания с горки?",
+      "options": [
+        "vastlakuklid (булочки со сливками)",
+        "verivorstid (кровяные колбасы)",
+        "piparkoogid (пряники)",
+        "maasikakook (клубничный пирог)"
+      ],
+      "answer": "vastlakuklid (булочки со сливками)",
+      "hint": "Иллюстрация.",
+      "explanation": "vahukoorega vastlakuklid."
+    },
+    {
+      "id": "l30-ex3",
+      "kind": "fill_gap",
+      "prompt": "Закончи пословицу «Чем холоднее Рождество, тем жарче Яанов день»: «Mida külmemad jõulud, ___ palavam Jaan.»",
+      "etTemplate": "Mida külmemad jõulud, ___ palavam Jaan.",
+      "answer": "seda",
+      "accepted": [
+        "seda"
+      ],
+      "hint": "Mida..., ___...",
+      "explanation": "Mida..., seda..."
+    },
+    {
+      "id": "l30-ex4",
+      "kind": "choice",
+      "prompt": "Что означает «uisutama» среди зимних развлечений?",
+      "options": [
+        "кататься на коньках",
+        "кататься на лыжах",
+        "кататься на санках",
+        "лепить снеговика"
+      ],
+      "answer": "кататься на коньках",
+      "hint": "suusatama = на лыжах, kelgutama = на санках.",
+      "explanation": "Словарь зимних игр."
+    },
+    {
+      "id": "l30-ex5",
+      "kind": "fill_gap",
+      "prompt": "Вставь слово «шутку» (nalja): «Kas sa teed ___ või?!»",
+      "etTemplate": "Kas sa teed ___ või?!",
+      "answer": "nalja",
+      "accepted": [
+        "nalja"
+      ],
+      "hint": "nalja tegema = шутить.",
+      "explanation": "Kas sa teed nalja või!"
+    },
+    {
+      "id": "l30-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери эстонскую зимнюю пословицу:",
+      "tokens": [
+        "Ega",
+        "talv",
+        "taeva",
+        "jää!"
+      ],
+      "answer": "Ega talv taeva jää!",
+      "hint": "Зима в небе не останется.",
+      "explanation": "Пословица со.",
+      "audioTrack": "/audio/tts/l30/ex-l30-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.35
+    },
+    {
+      "id": "l30-ex7",
+      "kind": "speak",
+      "prompt": "Поздравь друзей с Рождеством и Новым годом:",
+      "answer": "Häid jõule ja head uut aastat!",
+      "hint": "Чётко произнеси õ в jõule.",
+      "explanation": "Главное зимнее поздравление Эстонии."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Хранитель базового курса A1",
+    "title": "ФИНАЛЬНЫЙ БОСС КУРСА (30 уроков!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Пять финальных раундов по зиме и всему курсу базового курса A1. Победи — и открой Акт V: Eesti-Quest (Тарту, A2–B1)!",
+    "victory": "КУРС базового курса A1 ПОЛНОСТЬЮ ПРОЙДЕН! Добро пожаловать на уровень A2–B1 в Тарту!",
+    "hp": 5,
+    "rounds": [
+      {
+        "id": "l30-b1",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «лепить снеговика»?",
+        "options": [
+          "lumememme tegema",
+          "lumesõda mängima",
+          "lund ajama",
+          "liugu laskma"
+        ],
+        "answer": "lumememme tegema",
+        "explanation": "lumememm = снеговик."
+      },
+      {
+        "id": "l30-b2",
+        "kind": "fill_gap",
+        "prompt": "Закончи фразу «кататься на лыжах» (глагол на -ma):",
+        "etTemplate": "Talvel meeldib mulle ___. (кататься на лыжах, -da)",
+        "answer": "suusatada",
+        "accepted": [
+          "suusatada",
+          "suusatama"
+        ],
+        "explanation": "suusatama -> meeldib suusatada."
+      },
+      {
+        "id": "l30-b3",
+        "kind": "choice",
+        "prompt": "Что означает «õnne valama» в новогоднюю ночь?",
+        "options": [
+          "гадать на расплавленном олове",
+          "украшать ёлку",
+          "печь пряники",
+          "кататься с горки"
+        ],
+        "answer": "гадать на расплавленном олове",
+        "explanation": "Традиция со."
+      },
+      {
+        "id": "l30-b4",
+        "kind": "choice",
+        "prompt": "Откуда открывается знаменитый вид в письме об Эстонии?",
+        "options": [
+          "С башни на горе Мунамяги (Munamägi)",
+          "С вокзала в Пярну",
+          "Из подвала в Хаапсалу",
+          "С моста в Нарве"
+        ],
+        "answer": "С башни на горе Мунамяги (Munamägi)",
+        "explanation": "Munamäe torn (высшая точка Эстонии и Балтии, 318 м)."
+      },
+      {
+        "id": "l30-b5",
+        "kind": "choice",
+        "prompt": "Как правильно сказать «Чем больше учишься, тем лучше говоришь»?",
+        "options": [
+          "Mida rohkem õpid, seda paremini räägid.",
+          "Kui rohkem õpid, siis parem räägid.",
+          "Mis rohkem õpid, see paremini räägid.",
+          "Kõige rohkem õpid, parim räägid."
+        ],
+        "answer": "Mida rohkem õpid, seda paremini räägid.",
+        "explanation": "Конструкция Mida..., seda...."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v30-01",
+      "lesson": 30,
+      "et": "jõulud",
+      "forms": "jõulud · jõulude · jõule",
+      "ru": "Рождество",
+      "en": "Christmas",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-02",
+      "lesson": 30,
+      "et": "jõululaupäev",
+      "forms": "jõululaupäev · jõululaupäeva · jõululaupäeva",
+      "ru": "сочельник (24 дек)",
+      "en": "Christmas Eve",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-03",
+      "lesson": 30,
+      "et": "jõulukuusk",
+      "forms": "jõulukuusk · jõulukuuse · jõulukuuske",
+      "ru": "рождественская ёлка",
+      "en": "Christmas tree",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-04",
+      "lesson": 30,
+      "et": "jõuluvana",
+      "forms": "jõuluvana · jõuluvana · jõuluvana",
+      "ru": "Дед Мороз, Санта",
+      "en": "Santa Claus",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-05",
+      "lesson": 30,
+      "et": "verivorst",
+      "forms": "verivorst · verivorsti · verivorsti",
+      "ru": "кровяная колбаса",
+      "en": "blood sausage",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-06",
+      "lesson": 30,
+      "et": "piparkook",
+      "forms": "piparkook · piparkoogi · piparkooki",
+      "ru": "имбирный пряник",
+      "en": "gingerbread",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-07",
+      "lesson": 30,
+      "et": "küünal",
+      "forms": "küünal · küünla · küünalt",
+      "ru": "свеча",
+      "en": "candle",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-08",
+      "lesson": 30,
+      "et": "kingitus",
+      "forms": "kingitus · kingituse · kingitust",
+      "ru": "подарок",
+      "en": "gift, present",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-09",
+      "lesson": 30,
+      "et": "näärid",
+      "forms": "näärid · nääride · nääre",
+      "ru": "Новый год (народн.)",
+      "en": "New Year",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-10",
+      "lesson": 30,
+      "et": "vastlapäev",
+      "forms": "vastlapäev · vastlapäeva · vastlapäeva",
+      "ru": "Масленица",
+      "en": "Shrove Tuesday",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-11",
+      "lesson": 30,
+      "et": "vastlakukkel",
+      "forms": "vastlakukkel · vastlakukli · vastlakuklit",
+      "ru": "масленичная булочка",
+      "en": "Shrove bun",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-12",
+      "lesson": 30,
+      "et": "lumehelbeke",
+      "forms": "lumehelbeke · lumehelbekese · lumehelbekest",
+      "ru": "снежинка",
+      "en": "snowflake",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-13",
+      "lesson": 30,
+      "et": "lumememm",
+      "forms": "lumememm · lumememme · lumememme",
+      "ru": "снеговик",
+      "en": "snowman",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-14",
+      "lesson": 30,
+      "et": "lumesõda",
+      "forms": "lumesõda · lumesõja · lumesõda",
+      "ru": "игра в снежки",
+      "en": "snowball fight",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-15",
+      "lesson": 30,
+      "et": "saunalina",
+      "forms": "saunalina · saunalina · saunalina",
+      "ru": "банное полотенце",
+      "en": "bath towel",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-16",
+      "lesson": 30,
+      "et": "salm",
+      "forms": "salm · salmi · salmi",
+      "ru": "стишок, куплет",
+      "en": "verse, rhyme",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-17",
+      "lesson": 30,
+      "et": "nali",
+      "forms": "nali · nalja · nalja",
+      "ru": "шутка",
+      "en": "joke",
+      "pos": "noun"
+    },
+    {
+      "id": "v30-18",
+      "lesson": 30,
+      "et": "avalik",
+      "forms": "avalik · avaliku · avalikku",
+      "ru": "публичный, общественный",
+      "en": "public",
+      "pos": "adj"
+    },
+    {
+      "id": "v30-19",
+      "lesson": 30,
+      "et": "kinnine",
+      "forms": "kinnine · kinnise · kinnist",
+      "ru": "замкнутый, закрытый",
+      "en": "reserved, closed",
+      "pos": "adj"
+    },
+    {
+      "id": "v30-20",
+      "lesson": 30,
+      "et": "tasa",
+      "forms": "tasa",
+      "ru": "тихо, неслышно",
+      "en": "quietly, softly",
+      "pos": "adv"
+    },
+    {
+      "id": "v30-21",
+      "lesson": 30,
+      "et": "uisutama",
+      "forms": "uisutama · uisutada · uisutab",
+      "ru": "кататься на коньках",
+      "en": "to ice-skate",
+      "pos": "verb"
+    },
+    {
+      "id": "v30-22",
+      "lesson": 30,
+      "et": "kelgutama",
+      "forms": "kelgutama · kelgutada · kelgutab",
+      "ru": "кататься на санках",
+      "en": "to sled",
+      "pos": "verb"
+    },
+    {
+      "id": "v30-23",
+      "lesson": 30,
+      "et": "suusatama",
+      "forms": "suusatama · suusatada · suusatab",
+      "ru": "кататься на лыжах",
+      "en": "to ski",
+      "pos": "verb"
+    },
+    {
+      "id": "v30-24",
+      "lesson": 30,
+      "et": "liugu laskma",
+      "forms": "liugu laskma · liugu lasta · laseb liugu",
+      "ru": "кататься с горки",
+      "en": "to slide downhill",
+      "pos": "verb"
+    }
+  ]
+}

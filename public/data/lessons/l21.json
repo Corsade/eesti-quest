@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "id": "l21-tervis",
+  "sourceBook": "course-a1",
+  "lessonNumber": 21,
+  "title": "Kuidas tervis on?",
+  "subtitle": "Здоровье, симптомы, приём у врача, наречия на -sti / -lt и прошедшее время (lihtminevik vs täisminevik)",
+  "location": "Поликлиника Таллина · Кабинет доктора Леппа",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+    "cover": "/assets/ui/covers/l21.png",
+    "characters": {
+      "lepp": {
+        "name": "Dr. Lepp",
+        "role": "Arst / Õppejõud · Врач и лектор",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/dr_lepp_neutral.png",
+          "happy": "/assets/sprites/dr_lepp_neutral.png"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l21.mp3",
+    "duration": 163.0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Tänaval ja registratuuris · Грипп и запись к врачу",
+      "setting": "Встреча на улице после болезни и звонок в регистратуру поликлиники.",
+      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "lines": [
+        {
+          "id": "l21-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Tere, Riin! Kuidas elad?",
+          "ru": "Привет, Рийн! Как поживаешь?",
+          "start": 19.54,
+          "end": 20.54,
+          "grammarNote": null,
+          "glossary": {
+            "kuidas elad": "как живёшь"
+          }
+        },
+        {
+          "id": "l21-d1-02",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Oh, ära parem küsi! Nädal aega olin gripis, palavik oli üle 40. Aga praegu on juba parem — käisin just arsti juures, ta lõpetas haiguslehe ära.",
+          "ru": "Ох, лучше не спрашивай! Неделю болела гриппом, температура была выше 40. Но сейчас уже лучше — только что была у врача, он закрыл больничный.",
+          "start": 32.54,
+          "end": 35.54,
+          "grammarNote": "gripis olema = болеть гриппом; haigusleht = больничный лист.",
+          "glossary": {
+            "gripis": "с гриппом",
+            "palavik": "температура, жар",
+            "haiguslehe": "больничный лист"
+          }
+        },
+        {
+          "id": "l21-d1-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere päevast! Kas ma saaksin numbri arsti vastuvõtule? Mu kõht valutab hirmsasti!",
+          "ru": "Добрый день! Можно мне талон на приём к врачу? У меня ужасно болит живот!",
+          "start": 0.0,
+          "end": 6.79,
+          "grammarNote": "valutama = болеть (ед.ч. valutab: pea, kõht, selg; мн.ч. valutavad: silmad, jalad).",
+          "glossary": {
+            "vastuvõtule": "на приём",
+            "kõht": "живот",
+            "valutab": "болит",
+            "hirmsasti": "ужасно"
+          },
+          "track": "/audio/tts/l21/l21-d1-03.mp3"
+        },
+        {
+          "id": "l21-d1-04",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Palun, siin on number. Kabinet 338, kolmas korrus.",
+          "ru": "Пожалуйста, вот номерок. Кабинет 338, третий этаж.",
+          "start": 0.0,
+          "end": 6.03,
+          "grammarNote": null,
+          "glossary": {
+            "kabinet": "кабинет"
+          },
+          "track": "/audio/tts/l21/l21-d1-04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Arsti kabinetis · На приёме у доктора Леппа",
+      "setting": "Доктор Лепп осматривает пациента, спрашивает про симптомы и выписывает рецепт.",
+      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "lines": [
+        {
+          "id": "l21-d2-01",
+          "speaker": "lepp",
+          "emotion": "neutral",
+          "et": "Tere hommikust! Istuge palun! Mille üle te kaebate?",
+          "ru": "Доброе утро! Садитесь, пожалуйста! На что жалуетесь?",
+          "start": 58.61,
+          "end": 60.61,
+          "grammarNote": "kaebama mille üle? = жаловаться на что-то.",
+          "glossary": {
+            "mille üle": "на что",
+            "kaebate": "жалуетесь"
+          }
+        },
+        {
+          "id": "l21-d2-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Mul on kurk haige ja köha ja nohu on ka.",
+          "ru": "У меня болит горло, и ещё кашель и насморк.",
+          "start": 60.61,
+          "end": 65.61,
+          "grammarNote": "Mul on köha / nohu / palavik / süda paha.",
+          "glossary": {
+            "kurk": "горло",
+            "köha": "кашель",
+            "nohu": "насморк"
+          }
+        },
+        {
+          "id": "l21-d2-03",
+          "speaker": "lepp",
+          "emotion": "neutral",
+          "et": "Aga kas teil palavik on? Kas teil pea ka valutab?",
+          "ru": "А температура у вас есть? Голова тоже болит?",
+          "start": 77.61,
+          "end": 79.61,
+          "grammarNote": null,
+          "glossary": {
+            "palavik": "температура"
+          }
+        },
+        {
+          "id": "l21-d2-04",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Eile õhtul oli 37,5, aga täna hommikul ma ei ole veel kraadinud. Ei, peavalu mul ei ole.",
+          "ru": "Вчера вечером было 37,5, а сегодня утром я ещё не мерил(а) температуру. Нет, головной боли у меня нет.",
+          "start": 79.61,
+          "end": 81.61,
+          "grammarNote": "kraadima = измерять температуру; ei ole kraadinud = ещё не мерил(а) (täisminevik).",
+          "glossary": {
+            "kraadinud": "измерял температуру",
+            "peavalu": "головная боль"
+          }
+        },
+        {
+          "id": "l21-d2-05",
+          "speaker": "lepp",
+          "emotion": "happy",
+          "et": "Ma kirjutan teile retsepti. Võtke üks tablett kolm korda päevas ja köharohtu üks supilusikatäis kolm korda päevas!",
+          "ru": "Я выпишу вам рецепт. Принимайте по одной таблетке три раза в день и лекарство от кашля по одной столовой ложке три раза в день!",
+          "start": 93.61,
+          "end": 97.61,
+          "grammarNote": "Hoidke oma tervist! = Берегите здоровье!",
+          "glossary": {
+            "retsepti": "рецепт",
+            "köharohtu": "лекарство от кашля",
+            "supilusikatäis": "столовая ложка"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-adverbs-sti-lt",
+      "title": "Наречия образа действия (Kuidas?): -sti и -lt",
+      "summary": "Образуются от основы omastav прилагательного + -sti или -lt: halb -> halva -> halvasti (плохо), hirmus -> hirmsa -> hirmsasti (ужасно), ilus -> ilusa -> ilusasti (красиво), aeglane -> aeglase -> aeglaselt (медленно), õnnelik -> õnneliku -> õnnelikult (счастливо). Исключение: hea -> hästi!",
+      "examples": [
+        {
+          "et": "Ma tunnen end halvasti. Mu kõht valutab hirmsasti.",
+          "ru": "Я чувствую себя плохо. У меня ужасно болит живот."
+        },
+        {
+          "et": "Rong sõidab aeglaselt. Kõik lõppes õnnelikult.",
+          "ru": "Поезд едет медленно. Всё закончилось счастливо."
+        }
+      ]
+    },
+    {
+      "id": "g-symptoms",
+      "title": "Как описать самочувствие (Mis sul viga on?)",
+      "summary": "Болит орган: Mu pea/kõht/selg/hammas/kurk valutab; Mu silmad/kõrvad/jalad valutavad. Состояние: Mul on halb olla, Mul on süda paha (тошнит), Mul käib pea ringi (кружится голова).",
+      "examples": [
+        {
+          "et": "Ma ei tunne ennast hästi. Mul käib pea ringi.",
+          "ru": "Я плохо себя чувствую. У меня кружится голова."
+        }
+      ]
+    },
+    {
+      "id": "g-past-perfect",
+      "title": "Lihtminevik (факт в прошлом) vs Täisminevik",
+      "summary": "Точный момент в прошлом: Ma jäin eile õhtul haigeks (Я заболел вчера вечером). Результат, важный сейчас: Näen, et sa oled haigeks jäänud (Вижу, ты заболел).",
+      "examples": [
+        {
+          "et": "Ma elasin sel ajal Pärnus. Nüüd olen juba kolm aastat Võrus elanud.",
+          "ru": "Я жил в то время в Пярну. Сейчас я уже три года живу в Выру."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l21-ex1",
+      "kind": "fill_gap",
+      "prompt": "Образуй наречие от «halb» (плохой): «Ma tunnen end ___.»",
+      "etTemplate": "Ma tunnen end ___.",
+      "answer": "halvasti",
+      "accepted": [
+        "halvasti"
+      ],
+      "hint": "halb -> halva + -sti.",
+      "explanation": "Таблица: halb -> halvasti."
+    },
+    {
+      "id": "l21-ex2",
+      "kind": "choice",
+      "prompt": "Что означает выражение «Mul käib pea ringi»?",
+      "options": [
+        "У меня кружится голова.",
+        "У меня болит горло.",
+        "У меня идёт кровь из носа.",
+        "Меня тошнит."
+      ],
+      "answer": "У меня кружится голова.",
+      "hint": "ringi käima = кружиться.",
+      "explanation": "Mul käib pea ringi."
+    },
+    {
+      "id": "l21-ex3",
+      "kind": "choice",
+      "prompt": "Что означает «Mul on süda paha»?",
+      "options": [
+        "Меня тошнит.",
+        "У меня сломан палец.",
+        "У меня насморк.",
+        "Я просто устал."
+      ],
+      "answer": "Меня тошнит.",
+      "hint": "Буквально «сердцу плохо».",
+      "explanation": "Mul on süda paha."
+    },
+    {
+      "id": "l21-ex4",
+      "kind": "fill_gap",
+      "prompt": "Поставь глагол valutama в нужную форму для множественного числа: «Mu silmad ___.»",
+      "etTemplate": "Mu silmad ___.",
+      "answer": "valutavad",
+      "accepted": [
+        "valutavad"
+      ],
+      "hint": "silmad — множественное число!",
+      "explanation": "Mu silmad valutavad."
+    },
+    {
+      "id": "l21-ex5",
+      "kind": "choice",
+      "prompt": "Как врач просит «Откройте рот пошире!»?",
+      "options": [
+        "Tehke suu hästi lahti!",
+        "Hingake! Ärge hingake!",
+        "Kraadige ennast!",
+        "Mõõdame vererõhku!"
+      ],
+      "answer": "Tehke suu hästi lahti!",
+      "hint": "suu = рот, lahti tegema = открывать.",
+      "explanation": "Иллюстрация."
+    },
+    {
+      "id": "l21-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери вопрос врача «На что вы жалуетесь?»:",
+      "tokens": [
+        "Mille",
+        "üle",
+        "te",
+        "kaebate?"
+      ],
+      "answer": "Mille üle te kaebate?",
+      "hint": "kaebama mille üle?",
+      "explanation": "Диалог у врача.",
+      "audioTrack": "/audio/tts/l21/ex-l21-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.51
+    },
+    {
+      "id": "l21-ex7",
+      "kind": "speak",
+      "prompt": "Пожелай другу беречь здоровье:",
+      "answer": "Hoidke oma tervist!",
+      "hint": "hoidma -> hoidke!",
+      "explanation": "Совет врача со."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Главврач Поликлиники",
+    "title": "Медосмотр без подсказок",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Назови симптомы, наречия на -sti / -lt и команды врача — и получи справку о полном здоровье!",
+    "victory": "Абсолютно здоров! Урок 21 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l21-b1",
+        "kind": "fill_gap",
+        "prompt": "Образуй наречие от «aeglane» (медленный): «Rong sõidab nii ___.»",
+        "etTemplate": "Rong sõidab nii ___.",
+        "answer": "aeglaselt",
+        "accepted": [
+          "aeglaselt"
+        ],
+        "explanation": "aeglane -> aeglase + -lt = aeglaselt."
+      },
+      {
+        "id": "l21-b2",
+        "kind": "choice",
+        "prompt": "Что означает «Mu jalg on kipsis»?",
+        "options": [
+          "Моя нога в гипсе.",
+          "У меня болит нога.",
+          "У меня мозоль на пальце.",
+          "Моя нога устала."
+        ],
+        "answer": "Моя нога в гипсе.",
+        "explanation": "Mu jalg on kipsis."
+      },
+      {
+        "id": "l21-b3",
+        "kind": "choice",
+        "prompt": "Как сказать «Измерьте температуру!»?",
+        "options": [
+          "Kraadige ennast!",
+          "Mõõdame vererõhku!",
+          "Võtan vereproovi!",
+          "Hingake sügavalt!"
+        ],
+        "answer": "Kraadige ennast!",
+        "explanation": "Kraadige ennast!"
+      },
+      {
+        "id": "l21-b4",
+        "kind": "choice",
+        "prompt": "Какая пара «прилагательное -> наречие» правильная?",
+        "options": [
+          "hea -> hästi",
+          "hea -> heasti",
+          "halb -> halbalt",
+          "soe -> soesti"
+        ],
+        "answer": "hea -> hästi",
+        "explanation": "Таблица: hea -> hästi, halb -> halvasti, soe -> soojalt."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v21-01",
+      "lesson": 21,
+      "et": "tervis",
+      "forms": "tervis · tervise · tervist",
+      "ru": "здоровье",
+      "en": "health",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-02",
+      "lesson": 21,
+      "et": "haigus",
+      "forms": "haigus · haiguse · haigust",
+      "ru": "болезнь",
+      "en": "illness",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-03",
+      "lesson": 21,
+      "et": "haigusleht",
+      "forms": "haigusleht · haiguslehe · haiguslehte",
+      "ru": "больничный лист",
+      "en": "sick leave certificate",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-04",
+      "lesson": 21,
+      "et": "gripp",
+      "forms": "gripp · gripi · grippi",
+      "ru": "грипп",
+      "en": "flu",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-05",
+      "lesson": 21,
+      "et": "palavik",
+      "forms": "palavik · palaviku · palavikku",
+      "ru": "температура, жар",
+      "en": "fever",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-06",
+      "lesson": 21,
+      "et": "köha",
+      "forms": "köha · köha · köha",
+      "ru": "кашель",
+      "en": "cough",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-07",
+      "lesson": 21,
+      "et": "nohu",
+      "forms": "nohu · nohu · nohu",
+      "ru": "насморк",
+      "en": "runny nose",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-08",
+      "lesson": 21,
+      "et": "peavalu",
+      "forms": "peavalu · peavalu · peavalu",
+      "ru": "головная боль",
+      "en": "headache",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-09",
+      "lesson": 21,
+      "et": "kurk",
+      "forms": "kurk · kurgu · kurku",
+      "ru": "горло",
+      "en": "throat",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-10",
+      "lesson": 21,
+      "et": "kõht",
+      "forms": "kõht · kõhu · kõhtu",
+      "ru": "живот",
+      "en": "stomach",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-11",
+      "lesson": 21,
+      "et": "selg",
+      "forms": "selg · selja · selga",
+      "ru": "спина",
+      "en": "back",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-12",
+      "lesson": 21,
+      "et": "hammas",
+      "forms": "hammas · hamba · hammast",
+      "ru": "зуб",
+      "en": "tooth",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-13",
+      "lesson": 21,
+      "et": "süda",
+      "forms": "süda · südame · südant",
+      "ru": "сердце",
+      "en": "heart",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-14",
+      "lesson": 21,
+      "et": "sõrm",
+      "forms": "sõrm · sõrme · sõrme",
+      "ru": "палец (руки)",
+      "en": "finger",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-15",
+      "lesson": 21,
+      "et": "varvas",
+      "forms": "varvas · varba · varvast",
+      "ru": "палец (ноги)",
+      "en": "toe",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-16",
+      "lesson": 21,
+      "et": "vererõhk",
+      "forms": "vererõhk · vererõhu · vererõhku",
+      "ru": "давление (кровяное)",
+      "en": "blood pressure",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-17",
+      "lesson": 21,
+      "et": "süst",
+      "forms": "süst · süsti · süsti",
+      "ru": "укол, инъекция",
+      "en": "injection",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-18",
+      "lesson": 21,
+      "et": "tablett",
+      "forms": "tablett · tableti · tabletti",
+      "ru": "таблетка",
+      "en": "tablet",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-19",
+      "lesson": 21,
+      "et": "vastuvõtt",
+      "forms": "vastuvõtt · vastuvõtu · vastuvõttu",
+      "ru": "приём (у врача)",
+      "en": "appointment, reception",
+      "pos": "noun"
+    },
+    {
+      "id": "v21-20",
+      "lesson": 21,
+      "et": "valutama",
+      "forms": "valutama · valutada · valutab",
+      "ru": "болеть",
+      "en": "to ache, hurt",
+      "pos": "verb"
+    },
+    {
+      "id": "v21-21",
+      "lesson": 21,
+      "et": "kaebama",
+      "forms": "kaebama · kaevata · kaebab",
+      "ru": "жаловаться",
+      "en": "to complain",
+      "pos": "verb"
+    },
+    {
+      "id": "v21-22",
+      "lesson": 21,
+      "et": "kraadima",
+      "forms": "kraadima · kraadida · kraadib",
+      "ru": "измерять температуру",
+      "en": "to take temperature",
+      "pos": "verb"
+    },
+    {
+      "id": "v21-23",
+      "lesson": 21,
+      "et": "hingama",
+      "forms": "hingama · hingata · hingab",
+      "ru": "дышать",
+      "en": "to breathe",
+      "pos": "verb"
+    },
+    {
+      "id": "v21-24",
+      "lesson": 21,
+      "et": "mõõtma",
+      "forms": "mõõtma · mõõta · mõõdab",
+      "ru": "измерять",
+      "en": "to measure",
+      "pos": "verb"
+    },
+    {
+      "id": "v21-25",
+      "lesson": 21,
+      "et": "väsinud",
+      "forms": "väsinud",
+      "ru": "уставший",
+      "en": "tired",
+      "pos": "adj"
+    },
+    {
+      "id": "v21-26",
+      "lesson": 21,
+      "et": "halvasti",
+      "forms": "halvasti",
+      "ru": "плохо",
+      "en": "badly",
+      "pos": "adv"
+    }
+  ]
+}

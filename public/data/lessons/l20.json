@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "id": "l20-kirjad",
+  "sourceBook": "course-a1",
+  "lessonNumber": 20,
+  "title": "Kirjad, teated",
+  "subtitle": "Письма и почта, полный и частичный объект (Nimetav/Omastav/Osastav), записки и глаголы с ära",
+  "location": "Главпочтамт Таллина (Peapostkontor)",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_oldtown_day.png",
+    "cover": "/assets/ui/covers/l20.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l20.mp3",
+    "duration": 114.94
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Postkontoris · Отправка письма и посылки",
+      "setting": "В почтовом отделении отправляем авиаписьмо в Германию и заказную посылку в Швецию.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l20-d1-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere päevast! Kui palju maksab kirja saatmine Saksamaale?",
+          "ru": "Добрый день! Сколько стоит отправка письма в Германию?",
+          "start": 0.0,
+          "end": 4.83,
+          "grammarNote": "saatma -> saatmine («отправка»).",
+          "glossary": {
+            "saatmine": "отправка",
+            "Saksamaale": "в Германию"
+          },
+          "track": "/audio/tts/l20/l20-d1-01.mp3"
+        },
+        {
+          "id": "l20-d1-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kas soovite saata lennupostiga või tavalise postiga?",
+          "ru": "Вы хотите отправить авиапочтой или обычной почтой?",
+          "start": 0.0,
+          "end": 4.31,
+          "grammarNote": "lennupost = авиапочта.",
+          "glossary": {
+            "lennupostiga": "авиапочтой",
+            "tavalise": "обычной"
+          },
+          "track": "/audio/tts/l20/l20-d1-02.mp3"
+        },
+        {
+          "id": "l20-d1-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Lennupostiga, palun! Ja ma tahan saata ka tähitud paki Rootsi.",
+          "ru": "Авиапочтой, пожалуйста! И я хочу отправить также заказную посылку в Швецию.",
+          "start": 0.0,
+          "end": 5.07,
+          "grammarNote": "tähitud kiri/pakk = «заказное письмо / посылка».",
+          "glossary": {
+            "tähitud": "заказной",
+            "paki": "посылку"
+          },
+          "track": "/audio/tts/l20/l20-d1-03.mp3"
+        },
+        {
+          "id": "l20-d1-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Palun kleebi mark peale ja pane kiri posti!",
+          "ru": "Пожалуйста, наклей марку и опусти письмо в почтовый ящик!",
+          "start": 0.0,
+          "end": 3.53,
+          "grammarNote": "posti panema = отправлять по почте; kleepima = наклеивать.",
+          "glossary": {
+            "kleebi": "наклей",
+            "mark": "марка",
+            "posti panema": "отправить по почте"
+          },
+          "track": "/audio/tts/l20/l20-d1-04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Teated · Записки, отмены и стихи Каплинского",
+      "setting": "Разбираем объявления на двери, задержку рейса и дружеские письма.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l20-d2-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Läksin 20 minutiks poodi. Võti on naabri juures. Mine tuppa ja tunne end nagu kodus!",
+          "ru": "Ушла на 20 минут в магазин. Ключ у соседа. Заходи в комнату и чувствуй себя как дома!",
+          "start": 0.0,
+          "end": 6.95,
+          "grammarNote": "tunne end nagu kodus = «чувствуй себя как дома».",
+          "glossary": {
+            "naabri juures": "у соседа",
+            "tunne end": "чувствуй себя"
+          },
+          "track": "/audio/tts/l20/l20-d2-01.mp3"
+        },
+        {
+          "id": "l20-d2-02",
+          "speaker": "martin",
+          "emotion": "serious",
+          "et": "Etendus jäi ära ja lend on edasi lükatud kuni kella kolmeni.",
+          "ru": "Спектакль отменился, а рейс отложен до трёх часов.",
+          "start": 0.0,
+          "end": 4.6,
+          "grammarNote": "ära jääma = отменяться; edasi lükkama = переносить/откладывать.",
+          "glossary": {
+            "etendus": "спектакль",
+            "jäi ära": "отменился",
+            "edasi lükatud": "отложен"
+          },
+          "track": "/audio/tts/l20/l20-d2-02.mp3"
+        },
+        {
+          "id": "l20-d2-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Palun tule mulle jaama vastu! Armas sõber, parimate tervitustega — Katrin.",
+          "ru": "Пожалуйста, встреть меня на вокзале! Дорогой друг, с наилучшими пожеланиями — Катрин.",
+          "start": 0.0,
+          "end": 5.98,
+          "grammarNote": "vastu tulema = «встречать (на вокзале/в аэропорту)». В деловом письме пишут: Lugupeetud... / Lugupidamisega.",
+          "glossary": {
+            "vastu tulema": "встречать",
+            "parimate tervitustega": "с наилучшими пожеланиями"
+          },
+          "track": "/audio/tts/l20/l20-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-total-partial-obj",
+      "title": "Полный vs Частичный объект",
+      "summary": "Незавершённый процесс или отрицание -> Osastav (Ma kirjutan kirja / Ma ei söö torti). Завершённое действие в утверждении -> Omastav (Ma kirjutasin kirja valmis / Ma võtsin tordi kaasa). Команда на завершение -> Nimetav (Kirjuta kiri! Söö tort ära!).",
+      "examples": [
+        {
+          "et": "Ma joon piima (процесс) -> Ma jõin piima ära (выпил всё) -> Joo piim ära! (команда)",
+          "ru": "Пью молоко -> Выпил молоко -> Выпей молоко!"
+        }
+      ]
+    },
+    {
+      "id": "g-letter-style",
+      "title": "Стиль писем: дружеское vs официальное",
+      "summary": "Другу: Armas sõber! Kallis Kati! -> Tervitab Jüri / Parimate tervitustega. Официально: Lugupeetud hr direktor! Austatud proua! -> Lugupidamisega.",
+      "examples": [
+        {
+          "et": "Lugupeetud härra direktor!... Lugupidamisega, Heiki Saal.",
+          "ru": "Уважаемый господин директор!... С уважением, Хейки Саал."
+        }
+      ]
+    },
+    {
+      "id": "g-ara-verbs",
+      "title": "Глаголы с частицами: ära jääma, edasi lükkama, vastu tulema",
+      "summary": "ära jääma (отменяться), edasi lükkama (откладывать), katki tegema (разбить/сломать), ära viima (унести), vastu tulema (прийти встретить).",
+      "examples": [
+        {
+          "et": "Palun tule mulle jaama vastu! Kes selle klaasi katki tegi?",
+          "ru": "Пожалуйста, встреть меня на вокзале! Кто разбил этот стакан?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l20-ex1",
+      "kind": "choice",
+      "prompt": "Что означает объявление «Etendus jäi ära»?",
+      "options": [
+        "Спектакль отменён.",
+        "Спектакль перенесён.",
+        "Спектакль начался.",
+        "Билеты распроданы."
+      ],
+      "answer": "Спектакль отменён.",
+      "hint": "ära jääma = не состояться.",
+      "explanation": "Etendus jäi ära."
+    },
+    {
+      "id": "l20-ex2",
+      "kind": "choice",
+      "prompt": "Какая подпись подходит для ОФИЦИАЛЬНОГО письма (Ametlik kiri)?",
+      "options": [
+        "Lugupidamisega",
+        "Tervitab Jüri",
+        "Hei!",
+        "Kallis Kati!"
+      ],
+      "answer": "Lugupidamisega",
+      "hint": "«С уважением».",
+      "explanation": "Образец: Lugupeetud... / Lugupidamisega."
+    },
+    {
+      "id": "l20-ex3",
+      "kind": "fill_gap",
+      "prompt": "Поставь «tort» в команду на завершение (Nimetav!): «Söö ___ ära!»",
+      "etTemplate": "Söö ___ ära!",
+      "answer": "tort",
+      "accepted": [
+        "tort"
+      ],
+      "hint": "В команде на полное действие — nimetav!",
+      "explanation": "Söö tort ära! / Ma võtsin tordi kaasa / Ma ei söö torti."
+    },
+    {
+      "id": "l20-ex4",
+      "kind": "fill_gap",
+      "prompt": "Попроси встретить тебя на вокзале: «Palun tule mulle jaama ___!»",
+      "etTemplate": "Palun tule mulle jaama ___!",
+      "answer": "vastu",
+      "accepted": [
+        "vastu"
+      ],
+      "hint": "vastu tulema = встречать.",
+      "explanation": "Palun tule mulle jaama vastu!"
+    },
+    {
+      "id": "l20-ex5",
+      "kind": "choice",
+      "prompt": "Что означает «tähitud kiri» на почте?",
+      "options": [
+        "заказное письмо",
+        "авиаписьмо",
+        "телеграмма",
+        "денежный перевод"
+      ],
+      "answer": "заказное письмо",
+      "hint": "tähitud = зарегистрированное/заказное.",
+      "explanation": "Диалог на почте."
+    },
+    {
+      "id": "l20-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери записку «Ключ у соседа. Чувствуй себя как дома!»:",
+      "tokens": [
+        "Võti",
+        "on",
+        "naabri",
+        "juures.",
+        "Tunne",
+        "end",
+        "nagu",
+        "kodus!"
+      ],
+      "answer": "Võti on naabri juures. Tunne end nagu kodus!",
+      "hint": "naabri juures + nagu kodus.",
+      "explanation": "Записка на двери.",
+      "audioTrack": "/audio/tts/l20/ex-l20-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 4.44
+    },
+    {
+      "id": "l20-ex7",
+      "kind": "speak",
+      "prompt": "Попроси отправить письмо завтра:",
+      "answer": "Palun pane see kiri homme posti!",
+      "hint": "posti panema = отправить по почте.",
+      "explanation": "Пример со."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Начальник Главпочтамта",
+    "title": "Тайна полного и частичного объекта",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Отличи nimetav, omastav и osastav объекта и отправь все письма без единой ошибки!",
+    "victory": "Почта доставлена вовремя! Урок 20 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l20-b1",
+        "kind": "choice",
+        "prompt": "Какая форма нужна в отрицании «Я не ем торт»?",
+        "options": [
+          "Ma ei söö torti.",
+          "Ma ei söö tort.",
+          "Ma ei söö tordi.",
+          "Ma ei söö tordis."
+        ],
+        "answer": "Ma ei söö torti.",
+        "explanation": "В отрицании объект ВСЕГДА в osastav: torti."
+      },
+      {
+        "id": "l20-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь слово «отложен» (edasi ___): «Lend on edasi ___ kuni kella kolmeni.»",
+        "etTemplate": "Lend on edasi ___ kuni kella kolmeni.",
+        "answer": "lükatud",
+        "accepted": [
+          "lükatud"
+        ],
+        "explanation": "edasi lükkama -> on edasi lükatud."
+      },
+      {
+        "id": "l20-b3",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «авиапочта»?",
+        "options": [
+          "lennupost",
+          "tähitud post",
+          "telegramm",
+          "rahakaart"
+        ],
+        "answer": "lennupost",
+        "explanation": "Lennupostiga."
+      },
+      {
+        "id": "l20-b4",
+        "kind": "choice",
+        "prompt": "Как сказать «Кто разбил этот стакан?»",
+        "options": [
+          "Kes selle klaasi katki tegi?",
+          "Kes selle klaasi ära jäi?",
+          "Kes selle klaasi edasi lükkas?",
+          "Kes selle klaasi vastu tuli?"
+        ],
+        "answer": "Kes selle klaasi katki tegi?",
+        "explanation": "katki tegema = разбить, сломать."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v20-01",
+      "lesson": 20,
+      "et": "kiri",
+      "forms": "kiri · kirja · kirja",
+      "ru": "письмо",
+      "en": "letter",
+      "pos": "noun"
+    },
+    {
+      "id": "v20-02",
+      "lesson": 20,
+      "et": "teade",
+      "forms": "teade · teate · teadet",
+      "ru": "сообщение, извещение",
+      "en": "message, notice",
+      "pos": "noun"
+    },
+    {
+      "id": "v20-03",
+      "lesson": 20,
+      "et": "paber",
+      "forms": "paber · paberi · paberit",
+      "ru": "бумага",
+      "en": "paper",
+      "pos": "noun"
+    },
+    {
+      "id": "v20-04",
+      "lesson": 20,
+      "et": "pastakas",
+      "forms": "pastakas · pastaka · pastakat",
+      "ru": "шариковая ручка",
+      "en": "ballpoint pen",
+      "pos": "noun"
+    },
+    {
+      "id": "v20-05",
+      "lesson": 20,
+      "et": "kirjakast",
+      "forms": "kirjakast · kirjakasti · kirjakasti",
+      "ru": "почтовый ящик",
+      "en": "mailbox",
+      "pos": "noun"
+    },
+    {
+      "id": "v20-06",
+      "lesson": 20,
+      "et": "lennupost",
+      "forms": "lennupost · lennuposti · lennuposti",
+      "ru": "авиапочта",
+      "en": "airmail",
+      "pos": "noun"
+    },
+    {
+      "id": "v20-07",
+      "lesson": 20,
+      "et": "tähitud",
+      "forms": "tähitud",
+      "ru": "заказной (о письме)",
+      "en": "registered",
+      "pos": "adj"
+    },
+    {
+      "id": "v20-08",
+      "lesson": 20,
+      "et": "naaber",
+      "forms": "naaber · naabri · naabrit",
+      "ru": "сосед",
+      "en": "neighbour",
+      "pos": "noun"
+    },
+    {
+      "id": "v20-09",
+      "lesson": 20,
+      "et": "etendus",
+      "forms": "etendus · etenduse · etendust",
+      "ru": "спектакль, представление",
+      "en": "performance",
+      "pos": "noun"
+    },
+    {
+      "id": "v20-10",
+      "lesson": 20,
+      "et": "lend",
+      "forms": "lend · lennu · lendu",
+      "ru": "рейс, полёт",
+      "en": "flight",
+      "pos": "noun"
+    },
+    {
+      "id": "v20-11",
+      "lesson": 20,
+      "et": "armas",
+      "forms": "armas · armsa · armsat",
+      "ru": "милый, дорогой",
+      "en": "dear",
+      "pos": "adj"
+    },
+    {
+      "id": "v20-12",
+      "lesson": 20,
+      "et": "lugupeetud",
+      "forms": "lugupeetud",
+      "ru": "уважаемый",
+      "en": "esteemed, dear (formal)",
+      "pos": "adj"
+    },
+    {
+      "id": "v20-13",
+      "lesson": 20,
+      "et": "lugupidamisega",
+      "forms": "lugupidamisega",
+      "ru": "с уважением",
+      "en": "yours sincerely",
+      "pos": "adv"
+    },
+    {
+      "id": "v20-14",
+      "lesson": 20,
+      "et": "tervitus",
+      "forms": "tervitus · tervituse · tervitust",
+      "ru": "приветствие, привет",
+      "en": "greeting",
+      "pos": "noun"
+    },
+    {
+      "id": "v20-15",
+      "lesson": 20,
+      "et": "ametlik",
+      "forms": "ametlik · ametliku · ametlikku",
+      "ru": "официальный",
+      "en": "official, formal",
+      "pos": "adj"
+    },
+    {
+      "id": "v20-16",
+      "lesson": 20,
+      "et": "kõigepealt",
+      "forms": "kõigepealt",
+      "ru": "прежде всего, сначала",
+      "en": "first of all",
+      "pos": "adv"
+    },
+    {
+      "id": "v20-17",
+      "lesson": 20,
+      "et": "saatma",
+      "forms": "saatma · saata · saadab",
+      "ru": "отправлять",
+      "en": "to send",
+      "pos": "verb"
+    },
+    {
+      "id": "v20-18",
+      "lesson": 20,
+      "et": "kleepima",
+      "forms": "kleepima · kleepida · kleebib",
+      "ru": "клеить",
+      "en": "to stick, glue",
+      "pos": "verb"
+    },
+    {
+      "id": "v20-19",
+      "lesson": 20,
+      "et": "ära jääma",
+      "forms": "ära jääma · ära jääda · jääb ära",
+      "ru": "отменяться",
+      "en": "to be cancelled",
+      "pos": "verb"
+    },
+    {
+      "id": "v20-20",
+      "lesson": 20,
+      "et": "edasi lükkama",
+      "forms": "edasi lükkama · edasi lükata · lükkab edasi",
+      "ru": "откладывать, переносить",
+      "en": "to postpone",
+      "pos": "verb"
+    },
+    {
+      "id": "v20-21",
+      "lesson": 20,
+      "et": "vastu tulema",
+      "forms": "vastu tulema · vastu tulla · tuleb vastu",
+      "ru": "встречать (кого-то)",
+      "en": "to come to meet",
+      "pos": "verb"
+    },
+    {
+      "id": "v20-22",
+      "lesson": 20,
+      "et": "katki tegema",
+      "forms": "katki tegema · katki teha · teeb katki",
+      "ru": "ломать, разбивать",
+      "en": "to break",
+      "pos": "verb"
+    },
+    {
+      "id": "v20-23",
+      "lesson": 20,
+      "et": "tellima",
+      "forms": "tellima · tellida · tellib",
+      "ru": "заказывать, подписываться",
+      "en": "to order, subscribe",
+      "pos": "verb"
+    },
+    {
+      "id": "v20-24",
+      "lesson": 20,
+      "et": "kuni",
+      "forms": "kuni",
+      "ru": "до (какого-то момента)",
+      "en": "until",
+      "pos": "prep"
+    }
+  ]
+}

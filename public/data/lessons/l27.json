@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "id": "l27-kevad",
+  "sourceBook": "course-a1",
+  "lessonNumber": 27,
+  "title": "Käes on kena kevade",
+  "subtitle": "Весна в Эстонии, национальная птица (suitsupääsuke), весенние праздники и безличный залог (Umbisikuline tegumood)",
+  "location": "Парк Кадриорг весной, Таллин",
+  "season": "spring",
+  "assets": {
+    "background": "/assets/bg/season_spring_kadriorg.png",
+    "cover": "/assets/ui/covers/l27.png",
+    "characters": {
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Kevad Eestis · Весна и её праздники",
+      "setting": "В парке Кадриорг распускаются первоцветы, а Маре рассказывает о весенних традициях Эстонии.",
+      "background": "/assets/bg/season_spring_kadriorg.png",
+      "lines": [
+        {
+          "id": "l27-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kevad algab 21. märtsil! Kevadkuud on märts, aprill ja mai. Lumi sulab ja päevad lähevad pikemaks.",
+          "ru": "Весна начинается 21 марта! Весенние месяцы — март, апрель и май. Снег тает, а дни становятся длиннее.",
+          "start": 0.0,
+          "end": 9.04,
+          "grammarNote": "lähevad pikemaks = становятся длиннее (сравнительная степень + -ks).",
+          "glossary": {
+            "kevadkuud": "весенние месяцы",
+            "sulab": "тает"
+          },
+          "track": "/audio/tts/l27/l27-d1-01.mp3"
+        },
+        {
+          "id": "l27-d1-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Milliseid kevadisi pühi Eestis peetakse?",
+          "ru": "Какие весенние праздники отмечают в Эстонии?",
+          "start": 0.0,
+          "end": 3.27,
+          "grammarNote": "peetakse — безличный залог (umbisikuline tegumood) от pidama («отмечают / празднуются»).",
+          "glossary": {
+            "pühi": "праздники",
+            "peetakse": "отмечают"
+          },
+          "track": "/audio/tts/l27/l27-d1-02.mp3"
+        },
+        {
+          "id": "l27-d1-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kevadel on lihavõtted ehk munadepühad, jüripäev 23. aprillil ja emadepäev mais. Jüripäeval tehakse tuld!",
+          "ru": "Весной бывают Пасха (праздник яиц), Юрьев день 23 апреля и День матери в мае. В Юрьев день разводят костры!",
+          "start": 0.0,
+          "end": 8.54,
+          "grammarNote": "tehakse — безличное наст. время от tegema («делают / разводят»).",
+          "glossary": {
+            "lihavõtted": "Пасха",
+            "jüripäev": "Юрьев день",
+            "tehakse": "делают"
+          },
+          "track": "/audio/tts/l27/l27-d1-03.mp3"
+        },
+        {
+          "id": "l27-d1-04",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Ja kas tead, kes on Eesti rahvuslind? See on suitsupääsuke! Ta saabub kevadel ja talvel elab Aafrikas.",
+          "ru": "А ты знаешь, какая национальная птица Эстонии? Это деревенская ласточка! Она прилетает весной, а зимой живёт в Африке.",
+          "start": 0.0,
+          "end": 7.97,
+          "grammarNote": "rahvuslind = национальная птица.",
+          "glossary": {
+            "rahvuslind": "национальная птица",
+            "suitsupääsuke": "деревенская ласточка"
+          },
+          "track": "/audio/tts/l27/l27-d1-04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Mida kevadel tehakse? · Весенние дела в саду",
+      "setting": "В саду сажают деревья, вешают скворечники и тренируют безличный залог.",
+      "background": "/assets/bg/season_spring_kadriorg.png",
+      "lines": [
+        {
+          "id": "l27-d2-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Kevadel pannakse pesakaste üles, tehakse peenraid ja istutatakse puid!",
+          "ru": "Весной вешают скворечники, делают грядки и сажают деревья!",
+          "start": 0.0,
+          "end": 5.59,
+          "grammarNote": "pannakse (кладут/вешают), tehakse (делают), istutatakse (сажают).",
+          "glossary": {
+            "pesakaste": "скворечники",
+            "peenraid": "грядки",
+            "istutatakse": "сажают"
+          },
+          "track": "/audio/tts/l27/l27-d2-01.mp3"
+        },
+        {
+          "id": "l27-d2-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Kartulid pannakse maha mai keskel. Metsas jalutatakse ja korjatakse lilli.",
+          "ru": "Картошку сажают в середине мая. В лесу гуляют и собирают цветы.",
+          "start": 0.0,
+          "end": 6.37,
+          "grammarNote": "maha panema = сажать (в землю).",
+          "glossary": {
+            "pannakse maha": "сажают в землю",
+            "korjatakse": "собирают"
+          },
+          "track": "/audio/tts/l27/l27-d2-02.mp3"
+        },
+        {
+          "id": "l27-d2-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kui kevadel näed kollast liblikat, ennustab see kuldset suve!",
+          "ru": "Если весной увидишь жёлтую бабочку, она предвещает золотое лето!",
+          "start": 0.0,
+          "end": 4.52,
+          "grammarNote": "Народная примета со.",
+          "glossary": {
+            "liblikat": "бабочку",
+            "ennustab": "предвещает"
+          },
+          "track": "/audio/tts/l27/l27-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-impersonal-present",
+      "title": "Безличный залог (Umbisikuline tegumood): Настоящее время",
+      "summary": "Когда исполнитель неизвестен или не важен («делают / говорят / поют»). Окончания: -takse / -dakse / -akse. Отрицание: ei + основа без -kse! Примеры: tehakse / ei tehta, lauldakse / ei laulda, loetakse / ei loeta, pannakse / ei panda, minnakse / ei minda, tullakse / ei tulda.",
+      "examples": [
+        {
+          "et": "Loomadele antakse leiba. Loomadele ei anta leiba.",
+          "ru": "Животным дают хлеб. Животным не дают хлеб."
+        },
+        {
+          "et": "Tööd tehakse. Raadiot kuulatakse.",
+          "ru": "Работу делают. Радио слушают."
+        }
+      ]
+    },
+    {
+      "id": "g-impersonal-past",
+      "title": "Безличный залог: Прошедшее время (-ti / -di и ei + -tud / -dud)",
+      "summary": "Утверждение: anti (дали), tehti (сделали), lauldi (пели), pandi (положили), mindi (пошли). Отрицание: ei antud, ei tehtud, ei lauldud, ei pandud, ei mindud.",
+      "examples": [
+        {
+          "et": "Loomadele anti leiba. Loomadele ei antud leiba.",
+          "ru": "Животным дали хлеб. Животным не дали хлеб."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l27-ex1",
+      "kind": "choice",
+      "prompt": "Поставь глагол «tegema» в безличный залог настоящего времени: «Jüripäeval ___ tuld.»",
+      "options": [
+        "tehakse",
+        "teeb",
+        "tehti",
+        "tehtud"
+      ],
+      "answer": "tehakse",
+      "hint": "tegema -> tehakse / ei tehta.",
+      "explanation": "Jüripäeval tehakse tuld."
+    },
+    {
+      "id": "l27-ex2",
+      "kind": "fill_gap",
+      "prompt": "Образуй отрицание безличного залога в настоящем времени от «antakse»: «Loomadele ___ leiba.»",
+      "etTemplate": "Loomadele ___ leiba.",
+      "answer": "ei anta",
+      "accepted": [
+        "ei anta"
+      ],
+      "hint": "Убери -kse и добавь ei!",
+      "explanation": "Таблица: antakse -> ei anta."
+    },
+    {
+      "id": "l27-ex3",
+      "kind": "choice",
+      "prompt": "Какая птица является национальной птицей Эстонии (Eesti rahvuslind)?",
+      "options": [
+        "suitsupääsuke (деревенская ласточка)",
+        "kuldnokk (скворец)",
+        "lõoke (жаворонок)",
+        "kägu (кукушка)"
+      ],
+      "answer": "suitsupääsuke (деревенская ласточка)",
+      "hint": "Текст.",
+      "explanation": "Suitsupääsuke on Eesti rahvuslind."
+    },
+    {
+      "id": "l27-ex4",
+      "kind": "fill_gap",
+      "prompt": "Поставь «panema» в безличное настоящее время: «Kartulid ___ maha mai keskel.»",
+      "etTemplate": "Kartulid ___ maha mai keskel.",
+      "answer": "pannakse",
+      "accepted": [
+        "pannakse"
+      ],
+      "hint": "panema -> pannakse / ei panda.",
+      "explanation": "Kartulid pannakse maha mai keskel."
+    },
+    {
+      "id": "l27-ex5",
+      "kind": "choice",
+      "prompt": "Выбери безличное ПРОШЕДШЕЕ время от «tegema» (сделали):",
+      "options": [
+        "tehti",
+        "tehakse",
+        "tegi",
+        "tegid"
+      ],
+      "answer": "tehti",
+      "hint": "tehakse (наст.) -> tehti (прош.) / ei tehtud.",
+      "explanation": "Таблица: tehti / ei tehtud."
+    },
+    {
+      "id": "l27-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери народную примету «Жёлтая бабочка предвещает золотое лето»:",
+      "tokens": [
+        "Kollane",
+        "liblikas",
+        "ennustab",
+        "kuldset",
+        "suve."
+      ],
+      "answer": "Kollane liblikas ennustab kuldset suve.",
+      "hint": "kuldne -> kuldset.",
+      "explanation": "Kollane liblikas ennustab kuldset suve.",
+      "audioTrack": "/audio/tts/l27/ex-l27-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.34
+    },
+    {
+      "id": "l27-ex7",
+      "kind": "speak",
+      "prompt": "Скажи: «Весна начинается 21 марта, снег тает!»:",
+      "answer": "Kevad algab 21. märtsil, lumi sulab!",
+      "hint": "kahekümne esimesel märtsil.",
+      "explanation": "Вступление урока 27."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Хранитель Весны",
+    "title": "Испытание безличного залога",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Освой umbisikuline tegumood в настоящем и прошедшем времени без единой подсказки!",
+    "victory": "Сад цветёт, ласточки прилетели! Урок 27 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l27-b1",
+        "kind": "choice",
+        "prompt": "Какая форма — безличное настоящее время от «minema» (идут)?",
+        "options": [
+          "minnakse",
+          "mindi",
+          "ei mindud",
+          "lähevad"
+        ],
+        "answer": "minnakse",
+        "explanation": "minema -> minnakse / ei minda / mindi / ei mindud."
+      },
+      {
+        "id": "l27-b2",
+        "kind": "fill_gap",
+        "prompt": "Образуй отрицание прошедшего безличного от «anti»: «Loomadele ___ leiba.»",
+        "etTemplate": "Loomadele ___ leiba.",
+        "answer": "ei antud",
+        "accepted": [
+          "ei antud"
+        ],
+        "explanation": "anti -> ei antud."
+      },
+      {
+        "id": "l27-b3",
+        "kind": "choice",
+        "prompt": "Какая форма — безличное настоящее время от «sööma» (едят)?",
+        "options": [
+          "süüakse",
+          "sööb",
+          "söödi",
+          "ei söödud"
+        ],
+        "answer": "süüakse",
+        "explanation": "sööma -> süüakse / ei sööda."
+      },
+      {
+        "id": "l27-b4",
+        "kind": "choice",
+        "prompt": "Что означает «lihavõtted / munadepühad»?",
+        "options": [
+          "Пасха",
+          "День матери",
+          "Юрьев день",
+          "Иванов день"
+        ],
+        "answer": "Пасха",
+        "explanation": "lihavõtted = kevadpühad = munadepühad."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v27-01",
+      "lesson": 27,
+      "et": "suitsupääsuke",
+      "forms": "suitsupääsuke · suitsupääsukese · suitsupääsukest",
+      "ru": "деревенская ласточка",
+      "en": "barn swallow",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-02",
+      "lesson": 27,
+      "et": "rahvuslind",
+      "forms": "rahvuslind · rahvuslinnu · rahvuslindu",
+      "ru": "национальная птица",
+      "en": "national bird",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-03",
+      "lesson": 27,
+      "et": "võilill",
+      "forms": "võilill · võilille · võilille",
+      "ru": "одуванчик",
+      "en": "dandelion",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-04",
+      "lesson": 27,
+      "et": "lumikelluke",
+      "forms": "lumikelluke · lumikellukese · lumikellukest",
+      "ru": "подснежник",
+      "en": "snowdrop",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-05",
+      "lesson": 27,
+      "et": "sinilill",
+      "forms": "sinilill · sinilille · sinilille",
+      "ru": "перелеска, подснежник",
+      "en": "hepatica, bluebell",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-06",
+      "lesson": 27,
+      "et": "liblikas",
+      "forms": "liblikas · liblika · liblikat",
+      "ru": "бабочка",
+      "en": "butterfly",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-07",
+      "lesson": 27,
+      "et": "kuldnokk",
+      "forms": "kuldnokk · kuldnoka · kuldnokka",
+      "ru": "скворец",
+      "en": "starling",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-08",
+      "lesson": 27,
+      "et": "lõoke",
+      "forms": "lõoke · lõokese · lõokest",
+      "ru": "жаворонок",
+      "en": "lark",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-09",
+      "lesson": 27,
+      "et": "kask",
+      "forms": "kask · kase · kaske",
+      "ru": "берёза",
+      "en": "birch",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-10",
+      "lesson": 27,
+      "et": "paju",
+      "forms": "paju · paju · paju",
+      "ru": "ива, верба",
+      "en": "willow",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-11",
+      "lesson": 27,
+      "et": "pesakast",
+      "forms": "pesakast · pesakasti · pesakasti",
+      "ru": "скворечник",
+      "en": "nest box",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-12",
+      "lesson": 27,
+      "et": "peenar",
+      "forms": "peenar · peenra · peenart",
+      "ru": "грядка, клумба",
+      "en": "garden bed",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-13",
+      "lesson": 27,
+      "et": "seeme",
+      "forms": "seeme · seemne · seemet",
+      "ru": "семя, семечко",
+      "en": "seed",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-14",
+      "lesson": 27,
+      "et": "lõke",
+      "forms": "lõke · lõkke · lõket",
+      "ru": "костёр",
+      "en": "bonfire",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-15",
+      "lesson": 27,
+      "et": "lihavõtted",
+      "forms": "lihavõtted · lihavõtete · lihavõtteid",
+      "ru": "Пасха",
+      "en": "Easter",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-16",
+      "lesson": 27,
+      "et": "jüripäev",
+      "forms": "jüripäev · jüripäeva · jüripäeva",
+      "ru": "Юрьев день (23 апреля)",
+      "en": "St George’s Day",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-17",
+      "lesson": 27,
+      "et": "emadepäev",
+      "forms": "emadepäev · emadepäeva · emadepäeva",
+      "ru": "День матери",
+      "en": "Mother’s Day",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-18",
+      "lesson": 27,
+      "et": "saba",
+      "forms": "saba · saba · saba",
+      "ru": "хвост",
+      "en": "tail",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-19",
+      "lesson": 27,
+      "et": "põld",
+      "forms": "põld · põllu · põldu",
+      "ru": "поле",
+      "en": "field",
+      "pos": "noun"
+    },
+    {
+      "id": "v27-20",
+      "lesson": 27,
+      "et": "sügav",
+      "forms": "sügav · sügava · sügavat",
+      "ru": "глубокий",
+      "en": "deep",
+      "pos": "adj"
+    },
+    {
+      "id": "v27-21",
+      "lesson": 27,
+      "et": "truu",
+      "forms": "truu · truu · truud",
+      "ru": "верный, преданный",
+      "en": "loyal, faithful",
+      "pos": "adj"
+    },
+    {
+      "id": "v27-22",
+      "lesson": 27,
+      "et": "istutama",
+      "forms": "istutama · istutada · istutab",
+      "ru": "сажать (растения)",
+      "en": "to plant",
+      "pos": "verb"
+    },
+    {
+      "id": "v27-23",
+      "lesson": 27,
+      "et": "korjama",
+      "forms": "korjama · korjata · korjab",
+      "ru": "собирать",
+      "en": "to pick, gather",
+      "pos": "verb"
+    },
+    {
+      "id": "v27-24",
+      "lesson": 27,
+      "et": "ennustama",
+      "forms": "ennustama · ennustada · ennustab",
+      "ru": "предсказывать",
+      "en": "to predict",
+      "pos": "verb"
+    },
+    {
+      "id": "v27-25",
+      "lesson": 27,
+      "et": "puhkema",
+      "forms": "puhkema · puhkeda · puhkeb",
+      "ru": "расцветать, разражаться",
+      "en": "to bloom, burst out",
+      "pos": "verb"
+    }
+  ]
+}

@@ -1,0 +1,1624 @@
+{
+  "version": 1,
+  "count": 103,
+  "grammar": [
+    {
+      "id": "l01-tere-g-olema",
+      "lessonId": "l01-tere",
+      "lessonLabel": "Урок 1 · Tere!",
+      "sourceBook": "course-a1",
+      "title": "Глагол olema (быть) и личные местоимения",
+      "summary": "В эстонском нет грамматического рода (ta = он/она). У местоимений есть полная и краткая формы: mina/ma, sina/sa, tema/ta, meie/me, teie/te, nemad/nad.",
+      "examples": [
+        {
+          "et": "Ma olen tubli. Sa oled tubli. Ta on tubli.",
+          "ru": "Я молодец. Ты молодец. Он/она молодец."
+        },
+        {
+          "et": "Me oleme tublid. Te olete tublid. Nad on tublid.",
+          "ru": "Мы / Вы / Они молодцы."
+        },
+        {
+          "et": "Ma ei ole Liisa. (ei ole = pole)",
+          "ru": "Я не Лийза."
+        }
+      ]
+    },
+    {
+      "id": "l01-tere-g-elama",
+      "lessonId": "l01-tere",
+      "lessonLabel": "Урок 1 · Tere!",
+      "sourceBook": "course-a1",
+      "title": "Спряжение глагола elama (жить) и отрицание",
+      "summary": "Личные окончания настоящего времени: -n, -d, -b, -me, -te, -vad. В отрицании (ei + основа без окончания) форма одна для всех лиц: ma/sa/ta/me/te/nad ei ela.",
+      "examples": [
+        {
+          "et": "Ma elan Tallinnas, aga ta elab Tartus.",
+          "ru": "Я живу в Таллине, а он/она живёт в Тарту."
+        },
+        {
+          "et": "Me ei ela Narvas.",
+          "ru": "Мы не живём в Нарве."
+        }
+      ]
+    },
+    {
+      "id": "l01-tere-g-kus",
+      "lessonId": "l01-tere",
+      "lessonLabel": "Урок 1 · Tere!",
+      "sourceBook": "course-a1",
+      "title": "Где? (Kus?) — окончания -s и -l",
+      "summary": "Большинство городов берут внутренний падеж -s (Tallinnas, Tartus, Põlvas), а острова и названия на -maa / -mägi берут внешний падеж -l (Saaremaal, Hiiumaal, Lasnamäel).",
+      "examples": [
+        {
+          "et": "Ma olen sündinud Haapsalus.",
+          "ru": "Я родился в Хаапсалу."
+        },
+        {
+          "et": "Ta elab Saaremaal.",
+          "ru": "Он/она живёт на Сааремаа."
+        }
+      ]
+    },
+    {
+      "id": "l01-tere-g-vowels",
+      "lessonId": "l01-tere",
+      "lessonLabel": "Урок 1 · Tere!",
+      "sourceBook": "course-a1",
+      "title": "Эстонские гласные õ, ä, ö, ü",
+      "summary": "Особые буквы эстонского алфавита различают смысл слов: õ (õhtu), ä (hästi), ö (öö), ü (üks).",
+      "examples": [
+        {
+          "et": "Õ nagu õhtu, Ä nagu hästi, Ö nagu öö, Ü nagu üks.",
+          "ru": "Õ как вечер, Ä как хорошо, Ö как ночь, Ü как один."
+        }
+      ]
+    },
+    {
+      "id": "l02-keel-g-verbs-l2",
+      "lessonId": "l02-keel",
+      "lessonLabel": "Урок 2 · Kas te räägite eesti keelt?",
+      "sourceBook": "course-a1",
+      "title": "Ключевые глаголы: rääkima, oskama, õppima, lugema",
+      "summary": "У многих глаголов в настоящем времени чередуется ступень основы: rääkima -> ma räägin, õppima -> ma õpin, lugema -> ma loen.",
+      "examples": [
+        {
+          "et": "Ma räägin eesti keelt. Nad räägivad inglise keelt.",
+          "ru": "Я говорю по-эстонски. Они говорят по-английски."
+        },
+        {
+          "et": "Ma loen head raamatut. Sa loed, ta loeb.",
+          "ru": "Я читаю хорошую книгу. Ты читаешь, он читает."
+        }
+      ]
+    },
+    {
+      "id": "l02-keel-g-kust",
+      "lessonId": "l02-keel",
+      "lessonLabel": "Урок 2 · Kas te räägite eesti keelt?",
+      "sourceBook": "course-a1",
+      "title": "Откуда? (Kust sa pärit oled?) — окончания -st и -lt",
+      "summary": "Если «где?» = -s (Eestis, Rootsis), то «откуда?» = -st (Eestist, Rootsist). Если «где?» = -l (Saksamaal, Inglismaal), то «откуда?» = -lt (Saksamaalt, Inglismaalt).",
+      "examples": [
+        {
+          "et": "Ma elan Eestis. Ma olen pärit Eestist.",
+          "ru": "Я живу в Эстонии. Я родом из Эстонии."
+        },
+        {
+          "et": "Ma elan Saksamaal. Ma olen pärit Saksamaalt.",
+          "ru": "Я живу в Германии. Я родом из Германии."
+        }
+      ]
+    },
+    {
+      "id": "l02-keel-g-imperative",
+      "lessonId": "l02-keel",
+      "lessonLabel": "Урок 2 · Kas te räägite eesti keelt?",
+      "sourceBook": "course-a1",
+      "title": "Повелительное наклонение (Ты / Вы)",
+      "summary": "На «ты»: основа 1-го лица без -n (räägi! õpi! loe!). На «вы»: основа da-инфинитива + -ge/-ke (rääkige! õppige! lugege! teadke!).",
+      "examples": [
+        {
+          "et": "Õpi eesti keelt! Õppige eesti keelt!",
+          "ru": "Учи / Учите эстонский язык!"
+        },
+        {
+          "et": "Õpetaja õpetab ja õpilane õpib.",
+          "ru": "Учитель учит, а ученик учится."
+        }
+      ]
+    },
+    {
+      "id": "l03-mitu-g-3cases",
+      "lessonId": "l03-mitu",
+      "lessonLabel": "Урок 3 · Mitu?",
+      "sourceBook": "course-a1",
+      "title": "Три главных падежа: Nimetav, Omastav, Osastav",
+      "summary": "В эстонском словаре каждое имя учится в 3 формах: Nimetav (kes? mis?), Omastav (kelle? mille? — основа всех падежей и мн.ч.), Osastav (keda? mida? — после чисел 2+, mitu и в отрицании).",
+      "examples": [
+        {
+          "et": "üks ilus tüdruk -> kaks ilusat tüdrukut -> ilusad tüdrukud",
+          "ru": "одна красивая девочка -> две красивые девочки -> красивые девочки"
+        },
+        {
+          "et": "üks punane lill -> kümme punast lille -> punased lilled",
+          "ru": "один красный цветок -> десять красных цветков -> красные цветы"
+        }
+      ]
+    },
+    {
+      "id": "l03-mitu-g-mul-on",
+      "lessonId": "l03-mitu",
+      "lessonLabel": "Урок 3 · Mitu?",
+      "sourceBook": "course-a1",
+      "title": "Обладание (Kellel on?) и отрицание (ei ole = pole)",
+      "summary": "Вместо глагола «иметь» используется «у кого есть»: mul on, sul on, tal on, meil on, teil on, neil on. В отрицании объект стоит в osastav: mul ei ole koera.",
+      "examples": [
+        {
+          "et": "Mul on hall kass. Mul ei ole koera.",
+          "ru": "У меня есть серый кот. У меня нет собаки."
+        },
+        {
+          "et": "Neil pole õde ega venda.",
+          "ru": "У них нет ни сестры, ни брата."
+        }
+      ]
+    },
+    {
+      "id": "l03-mitu-g-meeldib",
+      "lessonId": "l03-mitu",
+      "lessonLabel": "Урок 3 · Mitu?",
+      "sourceBook": "course-a1",
+      "title": "Нравится (Kellele meeldib?) и запрет (Ära / Ärge)",
+      "summary": "Кому нравится: mulle, sulle, talle, meile, teile, neile + meeldib (ед.ч.) / meeldivad (мн.ч.). Запрет: Ära loe! (на ты), Ärge lugege! (на вы).",
+      "examples": [
+        {
+          "et": "Mulle meeldib roheline, aga punased lilled meeldivad talle.",
+          "ru": "Мне нравится зелёный, а красные цветы нравятся ему/ей."
+        },
+        {
+          "et": "Vaata! / Ära vaata! Vaadake! / Ärge vaadake!",
+          "ru": "Смотри / Не смотри! Смотрите / Не смотрите!"
+        }
+      ]
+    },
+    {
+      "id": "l04-aadress-g-nums",
+      "lessonId": "l04-aadress",
+      "lessonLabel": "Урок 4 · Mis on teie aadress?",
+      "sourceBook": "course-a1",
+      "title": "Числительные 11–1000",
+      "summary": "11–19: цифра + -teist (üksteist, kaksteist). Десятки 20–90: цифра + -kümmend (kakskümmend, viiskümmend). Сотни: sada, kakssada; 1000: tuhat.",
+      "examples": [
+        {
+          "et": "17 = seitseteist, 45 = nelikümmend viis",
+          "ru": "17, 45"
+        },
+        {
+          "et": "200 = kakssada, 1000 = tuhat",
+          "ru": "200, 1000"
+        }
+      ]
+    },
+    {
+      "id": "l04-aadress-g-kelle",
+      "lessonId": "l04-aadress",
+      "lessonLabel": "Урок 4 · Mis on teie aadress?",
+      "sourceBook": "course-a1",
+      "title": "Чей? (Kelle?) — падеж Omastav",
+      "summary": "Принадлежность выражается через omastav: isa maja (дом отца), vana sõbra korter (квартира старого друга), õe telefoninumber (номер сестры).",
+      "examples": [
+        {
+          "et": "Kelle maja see on? See on minu isa maja.",
+          "ru": "Чей это дом? Это дом моего отца."
+        },
+        {
+          "et": "See on minu õe telefoninumber.",
+          "ru": "Это номер телефона моей сестры."
+        }
+      ]
+    },
+    {
+      "id": "l04-aadress-g-tallinn-districts",
+      "lessonId": "l04-aadress",
+      "lessonLabel": "Урок 4 · Mis on teie aadress?",
+      "sourceBook": "course-a1",
+      "title": "Районы Таллина: -s vs -l",
+      "summary": "Запомни районы Таллина: Kadriorus, Koplis, Kesklinnas (-s), но Lasnamäel, Mustamäel, Õismäel, Nõmmel, Pirital (-l)!",
+      "examples": [
+        {
+          "et": "Ma elan Kadriorus / Kesklinnas / Koplis.",
+          "ru": "Я живу в Кадриорге / Центре / Копли."
+        },
+        {
+          "et": "Ta elab Mustamäel / Lasnamäel / Nõmmel / Pirital.",
+          "ru": "Он/она живёт в Мустамяэ / Ласнамяэ / Нымме / Пирита."
+        }
+      ]
+    },
+    {
+      "id": "l05-kell-g-clock",
+      "lessonId": "l05-kell",
+      "lessonLabel": "Урок 5 · Mis kell on?",
+      "sourceBook": "course-a1",
+      "title": "Как называть время: täpselt, veerand, pool, kolmveerand",
+      "summary": "Как и в русском, доли часа считаются к СЛЕДУЮЩЕМУ часу: veerand viis = 4:15 (четверть пятого), pool seitse = 6:30 (полседьмого), kolmveerand üks = 12:45 (без четверти час).",
+      "examples": [
+        {
+          "et": "Kell on pool seitse (6.30).",
+          "ru": "Половина седьмого (6:30)."
+        },
+        {
+          "et": "Kell on veerand viis (4.15). Kell on kolmveerand üks (12.45).",
+          "ru": "Четверть пятого (4:15). Без четверти час (12:45)."
+        }
+      ]
+    },
+    {
+      "id": "l05-kell-g-kuhu-kus-kust",
+      "lessonId": "l05-kell",
+      "lessonLabel": "Урок 5 · Mis kell on?",
+      "sourceBook": "course-a1",
+      "title": "Триада Kuhu? / Kus? / Kust? (Куда / Где / Откуда)",
+      "summary": "Глаголы движения minema, sõitma требуют Kuhu?; olema, elama — Kus?; tulema, pärit olema — Kust?. Запомни краткие формы Kuhu: koju, kooli, linna, tundi, tööle.",
+      "examples": [
+        {
+          "et": "Tartusse -> Tartus -> Tartust; Jõgevale -> Jõgeval -> Jõgevalt",
+          "ru": "в Тарту -> в Тарту -> из Тарту; в Йыгева -> в Йыгева -> из Йыгева"
+        },
+        {
+          "et": "koju -> kodus -> kodust; tööle -> tööl -> töölt",
+          "ru": "домой -> дома -> из дома; на работу -> на работе -> с работы"
+        }
+      ]
+    },
+    {
+      "id": "l05-kell-g-minema",
+      "lessonId": "l05-kell",
+      "lessonLabel": "Урок 5 · Mis kell on?",
+      "sourceBook": "course-a1",
+      "title": "Неправильный глагол minema (идти)",
+      "summary": "В настоящем времени основа меняется на lähe-: ma lähen, sa lähed, ta läheb, me läheme, te lähete, nad lähevad. Команды: Mine! / Minge!.",
+      "examples": [
+        {
+          "et": "Ma lähen Tartusse. Me läheme tööle.",
+          "ru": "Я еду в Тарту. Мы идём на работу."
+        },
+        {
+          "et": "hommikul, päeval, õhtul, öösel",
+          "ru": "утром, днём, вечером, ночью"
+        }
+      ]
+    },
+    {
+      "id": "l06-millal-g-months-seasons",
+      "lessonId": "l06-millal",
+      "lessonLabel": "Урок 6 · Millal?",
+      "sourceBook": "course-a1",
+      "title": "Месяцы (-s) и времена года (-l)",
+      "summary": "Названия месяцев пишутся с маленькой буквы и берут -s (jaanuaris, mais, detsembris). Времена года берут -l: kevadel, suvel, sügisel, talvel.",
+      "examples": [
+        {
+          "et": "Jaanuaris sõidan Itaaliasse, aga detsembris olen kodus.",
+          "ru": "В январе еду в Италию, а в декабре я дома."
+        },
+        {
+          "et": "Kevadel linnud laulavad, talvel sajab lund.",
+          "ru": "Весной поют птицы, зимой идёт снег."
+        }
+      ]
+    },
+    {
+      "id": "l06-millal-g-kaasautlev",
+      "lessonId": "l06-millal",
+      "lessonLabel": "Урок 6 · Millal?",
+      "sourceBook": "course-a1",
+      "title": "Падеж Kaasaütlev (-ga): Kellega? Millega?",
+      "summary": "Прибавляется к основе omastav: ema -> emaga, sõber -> sõbraga, auto -> autoga, jalgratas -> jalgrattaga, lennuk -> lennukiga.",
+      "examples": [
+        {
+          "et": "Ma sõidan tööle bussi või trammiga.",
+          "ru": "Я езжу на работу на автобусе или трамвае."
+        },
+        {
+          "et": "Ta sõidab puhkusele oma emaga.",
+          "ru": "Она едет в отпуск со своей мамой."
+        }
+      ]
+    },
+    {
+      "id": "l06-millal-g-birthday",
+      "lessonId": "l06-millal",
+      "lessonLabel": "Урок 6 · Millal?",
+      "sourceBook": "course-a1",
+      "title": "Поздравления с днём рождения",
+      "summary": "õnne soovima = õnnitlema (поздравлять).",
+      "examples": [
+        {
+          "et": "Palju õnne sünnipäevaks!",
+          "ru": "С днём рождения!"
+        },
+        {
+          "et": "Soovime palju õnne ja tugevat tervist!",
+          "ru": "Желаем много счастья и крепкого здоровья!"
+        }
+      ]
+    },
+    {
+      "id": "l07-pere-g-minema-kaima",
+      "lessonId": "l07-pere",
+      "lessonLabel": "Урок 7 · Kas teil on suur pere?",
+      "sourceBook": "course-a1",
+      "title": "Minema (идти куда?) vs Käima (ходить регулярно где?)",
+      "summary": "minema обозначает движение к цели (+ Kuhu?: kooli, lasteaeda, tööle). käima обозначает регулярное посещение (+ Kus?: koolis, lasteaias, tööl).",
+      "examples": [
+        {
+          "et": "Hommikul läheb Anu lasteaeda. Ta käib juba lasteaias.",
+          "ru": "Утром Ану идёт в детсад. Она уже ходит в детсад."
+        },
+        {
+          "et": "Ma lähen tööle jalgsi. Ma käin iga päev tööl.",
+          "ru": "Я иду на работу пешком. Я каждый день хожу на работу."
+        }
+      ]
+    },
+    {
+      "id": "l07-pere-g-postpositions",
+      "lessonId": "l07-pere",
+      "lessonLabel": "Урок 7 · Kas teil on suur pere?",
+      "sourceBook": "course-a1",
+      "title": "Послелоги места: ees, taga, all, peal, ääres",
+      "summary": "Ставятся ПОСЛЕ существительного в omastav: maja ees (перед домом), maja taga (за домом), puu all (под деревом), laua peal (на столе), mere ääres (у моря).",
+      "examples": [
+        {
+          "et": "Puu all on laud. Laua peal magab suur koer.",
+          "ru": "Под деревом стоит стол. На столе спит большая собака."
+        }
+      ]
+    },
+    {
+      "id": "l07-pere-g-age",
+      "lessonId": "l07-pere",
+      "lessonLabel": "Урок 7 · Kas teil on suur pere?",
+      "sourceBook": "course-a1",
+      "title": "Как сказать возраст",
+      "summary": "Два равнозначных способа: «Andres on kümneaastane» (omastav + aastane) или «Andres on kümme aastat vana».",
+      "examples": [
+        {
+          "et": "Anu on viieaastane = Anu on viis aastat vana.",
+          "ru": "Ану пять лет."
+        }
+      ]
+    },
+    {
+      "id": "l08-tegevused-g-weekdays",
+      "lessonId": "l08-tegevused",
+      "lessonLabel": "Урок 8 · Mida sa täna teed?",
+      "sourceBook": "course-a1",
+      "title": "Дни недели и относительное время",
+      "summary": "esmaspäev, teisipäev, kolmapäev, neljapäev, reede, laupäev, pühapäev (на вопрос Millal? + -l: esmaspäeval, reedel). Линия времени: üleeile (позавчера) -> eile (вчера) -> täna (сегодня) -> homme (завтра) -> ülehomme (послезавтра).",
+      "examples": [
+        {
+          "et": "Eile oli teisipäev, täna on kolmapäev, homme on neljapäev.",
+          "ru": "Вчера был вторник, сегодня среда, завтра четверг."
+        }
+      ]
+    },
+    {
+      "id": "l08-tegevused-g-ordinals",
+      "lessonId": "l08-tegevused",
+      "lessonLabel": "Урок 8 · Mida sa täna teed?",
+      "sourceBook": "course-a1",
+      "title": "Порядковые числительные (Mitmes?) и даты",
+      "summary": "1–3 особые: esimene, teine, kolmas. Далее: основа omastav + -s (neljas, viies, kuues, seitsmes, kaheksas, üheksas, kümnes). Дата: «Täna on kolmas veebruar».",
+      "examples": [
+        {
+          "et": "24. veebruar on Eesti Vabariigi aastapäev.",
+          "ru": "24 февраля — День независимости Эстонии."
+        },
+        {
+          "et": "24. juuni on jaanipäev.",
+          "ru": "24 июня — Иванов день (Яанипяэв)."
+        }
+      ]
+    },
+    {
+      "id": "l08-tegevused-g-ma-da",
+      "lessonId": "l08-tegevused",
+      "lessonLabel": "Урок 8 · Mida sa täna teed?",
+      "sourceBook": "course-a1",
+      "title": "Два инфинитива: -ma vs -da",
+      "summary": "-ma: после pidama (должен), hakkama (начинать), minema/tulema/sõitma (движение с целью), õpetama. -da: после meeldima (нравится), oskama (уметь), armastama (любить), saama (мочь), tahtma (хотеть).",
+      "examples": [
+        {
+          "et": "Ma pean õppima. Lähme tennist mängima!",
+          "ru": "Я должен учиться. Пойдём играть в теннис!"
+        },
+        {
+          "et": "Mulle meeldib raadiot kuulata. Ta oskab tantsida.",
+          "ru": "Мне нравится слушать радио. Она умеет танцевать."
+        }
+      ]
+    },
+    {
+      "id": "l09-ametid-g-na-ks",
+      "lessonId": "l09-ametid",
+      "lessonLabel": "Урок 9 · Kellena te töötate?",
+      "sourceBook": "course-a1",
+      "title": "Падежи профессий: -na (работать кем) vs -ks (стать кем)",
+      "summary": "Оба окончания крепятся к основе omastav! Kellena sa töötad? — arstina, politseinikuna, müüjana. Kelleks sa tahad saada? — fotograafiks, bussijuhiks.",
+      "examples": [
+        {
+          "et": "Õde töötab sekretärina. Vend tahab saada fotograafiks.",
+          "ru": "Сестра работает секретарём. Брат хочет стать фотографом."
+        }
+      ]
+    },
+    {
+      "id": "l09-ametid-g-pronouns-osastav",
+      "lessonId": "l09-ametid",
+      "lessonLabel": "Урок 9 · Kellena te töötate?",
+      "sourceBook": "course-a1",
+      "title": "Личные местоимения в Osastav (Keda?)",
+      "summary": "mina -> mind, sina -> sind, tema -> teda, meie -> meid, teie -> teid, nemad -> neid. Используется после aitama, armastama, tundma, kuulma.",
+      "examples": [
+        {
+          "et": "Aita mind! Ma aitan sind! Aidake meid!",
+          "ru": "Помоги мне! Я помогу тебе! Помогите нам!"
+        }
+      ]
+    },
+    {
+      "id": "l09-ametid-g-open-closed",
+      "lessonId": "l09-ametid",
+      "lessonLabel": "Урок 9 · Kellena te töötate?",
+      "sourceBook": "course-a1",
+      "title": "Открыто / Закрыто и отрицание ei vs mitte",
+      "summary": "avatud = lahti (открыто), suletud = kinni (закрыто). Глаголы отрицаются через ei (ei ole, ei tunne), а слова без глагола — через mitte (mitte eriti, mitte kunagi, mina mitte).",
+      "examples": [
+        {
+          "et": "Kas täna on ilus ilm? — Mitte eriti.",
+          "ru": "Сегодня хорошая погода? — Не особенно."
+        }
+      ]
+    },
+    {
+      "id": "l10-toootsing-g-conditional",
+      "lessonId": "l10-toootsing",
+      "lessonLabel": "Урок 10 · Kas te otsite tööd?",
+      "sourceBook": "course-a1",
+      "title": "Условное наклонение (Tingiv kõneviis: -ks)",
+      "summary": "Выражает вежливую просьбу или желание («хотел бы»): основа наст. времени + -ks (+ личные окончания -in/-id/-ime/-ite/-id, которые часто опускаются).",
+      "examples": [
+        {
+          "et": "Ma tahaksin teiega tutvuda. Kui mul oleks aega, läheksin reisile.",
+          "ru": "Я хотел бы с вами познакомиться. Если бы у меня было время, я бы поехал в путешествие."
+        }
+      ]
+    },
+    {
+      "id": "l10-toootsing-g-siia-sinna",
+      "lessonId": "l10-toootsing",
+      "lessonLabel": "Урок 10 · Kas te otsite tööd?",
+      "sourceBook": "course-a1",
+      "title": "Сюда / Здесь / Отсюда и Туда / Там / Оттуда",
+      "summary": "Ближе к говорящему: siia (сюда) -> siin (здесь) -> siit (отсюда). Дальше: sinna (туда) -> seal (там) -> sealt (оттуда).",
+      "examples": [
+        {
+          "et": "Tule siia! Olge siin! Minge siit ära!",
+          "ru": "Иди сюда! Будьте здесь! Уходите отсюда!"
+        }
+      ]
+    },
+    {
+      "id": "l10-toootsing-g-wordform",
+      "lessonId": "l10-toootsing",
+      "lessonLabel": "Урок 10 · Kas te otsite tööd?",
+      "sourceBook": "course-a1",
+      "title": "Словообразование: -ja (деятель), -mine (процесс)",
+      "summary": "От глаголов легко образуются профессии (-ja) и процессы (-mine): ehitama -> ehitaja (строитель), ehitamine (строительство); koristama -> koristaja (уборщик).",
+      "examples": [
+        {
+          "et": "Onu Oskar on ehitaja. Maja ehitamine on raske töö.",
+          "ru": "Дядя Оскар — строитель. Строительство дома — тяжёлая работа."
+        }
+      ]
+    },
+    {
+      "id": "l11-hommik-g-dressing",
+      "lessonId": "l11-hommik",
+      "lessonLabel": "Урок 11 · Tere hommikust!",
+      "sourceBook": "course-a1",
+      "title": "Надевать одежду: selga / jalga / pähe / kaela / kätte",
+      "summary": "В эстонском важно, на какую часть тела надевают вещь: mantel/särk/kampsun -> selga; püksid/kingad -> jalga; müts/kaabu -> pähe; sall -> kaela; kindad -> kätte.",
+      "examples": [
+        {
+          "et": "Ma panen mantli selga ja mütsi pähe.",
+          "ru": "Я надеваю пальто и шапку."
+        },
+        {
+          "et": "Pane kindad kätte ja kingad jalga!",
+          "ru": "Надень перчатки и обуй туфли!"
+        }
+      ]
+    },
+    {
+      "id": "l11-hommik-g-rooms",
+      "lessonId": "l11-hommik",
+      "lessonLabel": "Урок 11 · Tere hommikust!",
+      "sourceBook": "course-a1",
+      "title": "Комнаты дома (Kuhu?): краткий sisseütlev",
+      "summary": "elutuba -> elutuppa, magamistuba -> magamistuppa, vannituba -> vannituppa, köök -> kööki, esik -> esikusse, koridor -> koridori.",
+      "examples": [
+        {
+          "et": "Ma lähen vannituppa ja siis kööki.",
+          "ru": "Я иду в ванную, а потом на кухню."
+        }
+      ]
+    },
+    {
+      "id": "l11-hommik-g-freq",
+      "lessonId": "l11-hommik",
+      "lessonLabel": "Урок 11 · Tere hommikust!",
+      "sourceBook": "course-a1",
+      "title": "Частота действий и приёмы пищи",
+      "summary": "alati (всегда) — tavaliselt (обычно) — mõnikord (иногда) — mitte kunagi (никогда). Завтракать / обедать / ужинать: hommikust / lõunat / õhtust sööma.",
+      "examples": [
+        {
+          "et": "Kus sa lõunat sööd? Millal me õhtust sööme?",
+          "ru": "Где ты обедаешь? Когда мы ужинаем?"
+        }
+      ]
+    },
+    {
+      "id": "l12-pood-g-comparative",
+      "lessonId": "l12-pood",
+      "lessonLabel": "Урок 12 · Läheme poodi",
+      "sourceBook": "course-a1",
+      "title": "Степени сравнения прилагательных (-m / kõige -m)",
+      "summary": "Сравнительная степень = omastav + -m (odav -> odavam, suur -> suurem, magus -> magusam). Превосходная = kõige + сравнительная (kõige odavam, kõige kallim). Исключение: hea -> parem -> kõige parem.",
+      "examples": [
+        {
+          "et": "Pirnid on kallimad kui õunad. Kartulid on kõige odavamad.",
+          "ru": "Груши дороже, чем яблоки. Картошка самая дешёвая."
+        },
+        {
+          "et": "Ploomid on niisama kallid kui kirsid.",
+          "ru": "Сливы такие же дорогие, как черешня."
+        }
+      ]
+    },
+    {
+      "id": "l12-pood-g-quantities",
+      "lessonId": "l12-pood",
+      "lessonLabel": "Урок 12 · Läheme poodi",
+      "sourceBook": "course-a1",
+      "title": "Упаковки, вес и «закончилось» (otsas)",
+      "summary": "pakk piima (пачка молока), pudel vett (бутылка воды), kilo kartuleid (кило картошки), 300 grammi juustu. «Закончилось»: Sidrunid on otsas / on otsa saanud.",
+      "examples": [
+        {
+          "et": "Kas teil sidruneid on? — Kahjuks on sidrunid juba otsas.",
+          "ru": "У вас есть лимоны? — К сожалению, лимоны уже закончились."
+        }
+      ]
+    },
+    {
+      "id": "l12-pood-g-timemachine-12",
+      "lessonId": "l12-pood",
+      "lessonLabel": "Урок 12 · Läheme poodi",
+      "sourceBook": "course-a1",
+      "title": "Машина времени 90-х: кроны -> евро",
+      "summary": "В оригинале курса цены в krooni (EEK). В современной Эстонии с 2011 года используется euro (1 euro, 2 eurot, 10 eurot).",
+      "examples": [
+        {
+          "et": "1998: 165 krooni -> Сегодня: kümme eurot ja viiskümmend senti.",
+          "ru": "165 крон -> 10 евро 50 центов."
+        }
+      ]
+    },
+    {
+      "id": "l13-kohvik-g-osastav-num",
+      "lessonId": "l13-kohvik",
+      "lessonLabel": "Урок 13 · Läheme kohvikusse",
+      "sourceBook": "course-a1",
+      "title": "Числительные + Ainsuse osastav (ед. ч.)",
+      "summary": "После 1 (üks) слово стоит в nimetav, а после 2, 3, 4... — всегда в ЕДИНСТВЕННОМ числе партитива (ainsuse osastav)!",
+      "examples": [
+        {
+          "et": "üks kook -> kaks kooki",
+          "ru": "одно пирожное -> два пирожных"
+        },
+        {
+          "et": "üks õlu -> kaks õlut",
+          "ru": "одно пиво -> два пива"
+        },
+        {
+          "et": "6 pirukat, 17 kohvikut, 24 tuba",
+          "ru": "6 пирожков, 17 кафе, 24 комнаты"
+        }
+      ]
+    },
+    {
+      "id": "l13-kohvik-g-mitmuse-osastav",
+      "lessonId": "l13-kohvik",
+      "lessonLabel": "Урок 13 · Läheme kohvikusse",
+      "sourceBook": "course-a1",
+      "title": "Palju / vähe + Mitmuse osastav (мн. ч.)",
+      "summary": "После palju («много») и vähe («мало») используется партитив множественного числа: окончания -sid, -id, -e, -i, -u.",
+      "examples": [
+        {
+          "et": "palju kaarte, palju kooke, palju kasse",
+          "ru": "много карт, много пирожных, много кошек"
+        },
+        {
+          "et": "palju päevi, palju koeri, palju lilli",
+          "ru": "много дней, много собак, много цветов"
+        },
+        {
+          "et": "palju laudu, palju õunu, palju sõpru",
+          "ru": "много столов, много яблок, много друзей"
+        }
+      ]
+    },
+    {
+      "id": "l13-kohvik-g-ga-ta",
+      "lessonId": "l13-kohvik",
+      "lessonLabel": "Урок 13 · Läheme kohvikusse",
+      "sourceBook": "course-a1",
+      "title": "С чем (-ga) и без чего (ilma...-ta)",
+      "summary": "При заказе кофе/чая: основа omastav + -ga («с») или ilma + основа omastav + -ta («без»).",
+      "examples": [
+        {
+          "et": "Ma joon koorega / piimaga / suhkruga kohvi.",
+          "ru": "Я пью кофе со сливками / с молоком / с сахаром."
+        },
+        {
+          "et": "Ma joon ilma suhkruta kohvi.",
+          "ru": "Я пью кофе без сахара."
+        }
+      ]
+    },
+    {
+      "id": "l13-kohvik-g-liitsonad",
+      "lessonId": "l13-kohvik",
+      "lessonLabel": "Урок 13 · Läheme kohvikusse",
+      "sourceBook": "course-a1",
+      "title": "Сложные слова (Liitsõnad)",
+      "summary": "В эстонском слова склеиваются через omastav первой части: kapsa + pirukas = kapsapirukas, rongi + pilet = rongipilet.",
+      "examples": [
+        {
+          "et": "kohupiim + kook -> kohupiimakook",
+          "ru": "творожное пирожное"
+        },
+        {
+          "et": "porgand + mahl -> porgandimahl",
+          "ru": "морковный сок"
+        }
+      ]
+    },
+    {
+      "id": "l14-kaubamaja-g-wear-triad",
+      "lessonId": "l14-kaubamaja",
+      "lessonLabel": "Урок 14 · Läheme kaubamajja",
+      "sourceBook": "course-a1",
+      "title": "Триада одежды: надеть / носить / снять",
+      "summary": "Направление (надеть/примерить) -> На себе -> Снять: selga / seljas / seljast (верх); jalga / jalas / jalast (обувь/брюки); pähe / peas / peast (шапка); kaela / kaelas / kaelast (шарф); kätte / käes / käest (перчатки).",
+      "examples": [
+        {
+          "et": "Ma panen pintsaku selga -> Mul on pintsak seljas -> Ma võtan pintsaku seljast.",
+          "ru": "Надеваю пиджак -> На мне пиджак -> Снимаю пиджак."
+        },
+        {
+          "et": "Võtke kingad jalast, enne kui tuppa astute!",
+          "ru": "Снимите обувь, прежде чем зайти в комнату!"
+        }
+      ]
+    },
+    {
+      "id": "l14-kaubamaja-g-departments",
+      "lessonId": "l14-kaubamaja",
+      "lessonLabel": "Урок 14 · Läheme kaubamajja",
+      "sourceBook": "course-a1",
+      "title": "Отделы универмага и этажи (esimesel / teisel / kolmandal korrusel)",
+      "summary": "Отделы строятся через mitmuse omastav + osakond: mänguasjade osakond (игрушки), meeste valmisriiete osakond (мужская одежда), toiduainete osakond (продукты).",
+      "examples": [
+        {
+          "et": "Mänguasjade osakond asub teisel korrusel.",
+          "ru": "Отдел игрушек находится на втором этаже."
+        }
+      ]
+    },
+    {
+      "id": "l15-kulla-g-past-tense",
+      "lessonId": "l15-kulla",
+      "lessonLabel": "Урок 15 · Läheme külla",
+      "sourceBook": "course-a1",
+      "title": "Простое прошедшее время (Lihtminevik)",
+      "summary": "Признак прошедшего времени — суффикс -si- (в 3-м лице ед.ч. просто -s): ma käisin, sa käisid, ta käis, me käisime, te käisite, nad käisid. Отрицание ОДНО для всех лиц: ei + причастие на -nud (ma/ta/nad ei käinud, ei teinud, ei olnud)!",
+      "examples": [
+        {
+          "et": "Eile ma käisin külas. Eile ma ei käinud kinos.",
+          "ru": "Вчера я ходил в гости. Вчера я не ходил в кино."
+        },
+        {
+          "et": "olema -> olin / ei olnud; tegema -> tegin / ei teinud; tulema -> tulin / ei tulnud.",
+          "ru": "быть, делать, приходить в прошедшем времени."
+        }
+      ]
+    },
+    {
+      "id": "l15-kulla-g-millest",
+      "lessonId": "l15-kulla",
+      "lessonLabel": "Урок 15 · Läheme külla",
+      "sourceBook": "course-a1",
+      "title": "Из чего? (Millest?) и меры в рецептах",
+      "summary": "Материал/ингредиенты стоят в seestütlev (-st): jahust (из муки), suhkrust (из сахара), munadest (из яиц). Меры: l (liiter), kl (klaas), spl (supilusikas), tl (teelusikas).",
+      "examples": [
+        {
+          "et": "Panin munad, jahu ja suhkru kokku ja kook oligi valmis!",
+          "ru": "Смешала яйца, муку и сахар — и пирог готов!"
+        }
+      ]
+    },
+    {
+      "id": "l15-kulla-g-kulla",
+      "lessonId": "l15-kulla",
+      "lessonLabel": "Урок 15 · Läheme külla",
+      "sourceBook": "course-a1",
+      "title": "В гости (külla) / в гостях (külas) / на праздник (-le / -l)",
+      "summary": "külla minema (идти в гости), külas käima (быть в гостях). События: sünnipäevale / sünnipäeval, peole / peol, pulma / pulmas.",
+      "examples": [
+        {
+          "et": "Me läheme sõpradele külla. Eelmisel nädalal käisime peol.",
+          "ru": "Мы идём в гости к друзьям. На прошлой неделе мы были на вечеринке."
+        }
+      ]
+    },
+    {
+      "id": "l16-meeles-g-ordinal-cases",
+      "lessonId": "l16-meeles",
+      "lessonLabel": "Урок 16 · Pea meeles!",
+      "sourceBook": "course-a1",
+      "title": "Склонение порядковых числительных (даты и этажи)",
+      "summary": "1: esimene -> esimesel; 2: teine -> teisel; 3+: основа omastav + -ndal (kolmandal, neljandal, viiendal, kümnendal, kahekümnendal). В дате окончания -l получают и число, и месяц: esimesel jaanuaril!",
+      "examples": [
+        {
+          "et": "Ma olen sündinud kahekümne esimesel aprillil.",
+          "ru": "Я родился двадцать первого апреля."
+        },
+        {
+          "et": "Mitmendal korrusel? — Seitsmendal. Mitmendas klassis? — Üheteistkümnendas.",
+          "ru": "На каком этаже? — На седьмом. В каком классе? — В одиннадцатом."
+        }
+      ]
+    },
+    {
+      "id": "l16-meeles-g-years-history",
+      "lessonId": "l16-meeles",
+      "lessonLabel": "Урок 16 · Pea meeles!",
+      "sourceBook": "course-a1",
+      "title": "Годы и история эстонского языка",
+      "summary": "В году склоняется только ПОСЛЕДНЕЕ слово: 1862. aastal (tuhande kaheksasaja kuuekümne teisel aastal). В 1525 г. вышла первая книга с эстонским текстом, в 1862 г. — эпос «Kalevipoeg», а букву õ ввёл Отто Вильгельм Мазинг!",
+      "examples": [
+        {
+          "et": "Rahvuseepos Kalevipoeg ilmus 1862. aastal.",
+          "ru": "Народный эпос «Калевипоэг» вышел в 1862 году."
+        }
+      ]
+    },
+    {
+      "id": "l17-linnas-g-modals",
+      "lessonId": "l17-linnas",
+      "lessonLabel": "Урок 17 · Võõras linnas",
+      "sourceBook": "course-a1",
+      "title": "Модальные глаголы: pidama, tahtma, võima, tohtima, saama, oskama",
+      "summary": "pidama (должен) требует -ma инфинитива; все остальные — -da инфинитива! Важно: ei tohi = «нельзя (запрещено)», ei või = «нельзя / не разрешено».",
+      "examples": [
+        {
+          "et": "Me peame töö kohe lõpetama (-ma).",
+          "ru": "Мы должны сразу закончить работу."
+        },
+        {
+          "et": "Vales kohas ei tohi parkida (-da). Juhiloata ei või autot juhtida.",
+          "ru": "В неположенном месте нельзя парковаться. Без прав нельзя водить машину."
+        }
+      ]
+    },
+    {
+      "id": "l17-linnas-g-postp-triad",
+      "lessonId": "l17-linnas",
+      "lessonLabel": "Урок 17 · Võõras linnas",
+      "sourceBook": "course-a1",
+      "title": "Триада послелогов: Kuhu / Kus / Kust",
+      "summary": "Около: juurde -> juures -> juurest. Перед: ette -> ees -> eest. За: taha -> taga -> tagant. Ставятся после слова в omastav.",
+      "examples": [
+        {
+          "et": "Keerake hotelli ette! Buss seisab hotelli ees. Buss väljub hotelli eest.",
+          "ru": "Поверните к (перед) отелю! Автобус стоит перед отелем. Автобус отправляется от (из-перед) отеля."
+        }
+      ]
+    },
+    {
+      "id": "l17-linnas-g-directions",
+      "lessonId": "l17-linnas",
+      "lessonLabel": "Урок 17 · Võõras linnas",
+      "sourceBook": "course-a1",
+      "title": "Предлоги маршрута: üle, läbi, mööda, ümber",
+      "summary": "üle (+ omastav): üle tee, üle silla, üle väljaku (через). läbi (+ omastav): läbi tunneli, läbi pargi (сквозь/через). mööda (+ osastav): mööda tänavat (вдоль улицы).",
+      "examples": [
+        {
+          "et": "Minge üle silla ja läbi pargi, siis sõitke mööda tänavat edasi!",
+          "ru": "Пройдите через мост и парк, затем поезжайте дальше по улице!"
+        }
+      ]
+    },
+    {
+      "id": "l18-hotell-g-duration-ks",
+      "lessonId": "l18-hotell",
+      "lessonLabel": "Урок 18 · Hotellis",
+      "sourceBook": "course-a1",
+      "title": "На сколько? (Kui kauaks? -ks) vs Сколько времени? (Mitu päeva?)",
+      "summary": "Запланированный срок («на два дня / на пять лет») = падеж saav на -ks: kaheks päevaks, kaheks nädalaks, viieks aastaks. Проведённое время = osastav: viis aastat, kuus päeva.",
+      "examples": [
+        {
+          "et": "Anni läheb Ameerikasse õppima viieks aastaks.",
+          "ru": "Анни едет учиться в Америку на пять лет."
+        },
+        {
+          "et": "Agnes on õppinud Ameerikas juba viis aastat.",
+          "ru": "Агнес учится в Америке уже пять лет."
+        }
+      ]
+    },
+    {
+      "id": "l18-hotell-g-room-verbs",
+      "lessonId": "l18-hotell",
+      "lessonLabel": "Урок 18 · Hotellis",
+      "sourceBook": "course-a1",
+      "title": "Двери, замки и свет",
+      "summary": "lahti keerama / tegema (открывать), kinni panema (закрывать), lukku keerama / panema (запирать на замок), põlema panema (включать свет).",
+      "examples": [
+        {
+          "et": "Pane uks lukku! Pane tuli põlema! Ära pane tuld põlema!",
+          "ru": "Запри дверь! Включи свет! Не включай свет!"
+        }
+      ]
+    },
+    {
+      "id": "l18-hotell-g-object-imperative",
+      "lessonId": "l18-hotell",
+      "lessonLabel": "Урок 18 · Hotellis",
+      "sourceBook": "course-a1",
+      "title": "Падеж дополнения в повелительном и отрицательном предложении",
+      "summary": "Утвердительное действие: Ma panen tule (omastav) põlema. Команда: Pane tuli (nimetav!) põlema! Отрицание: Ära pane tuld (osastav!) põlema!",
+      "examples": [
+        {
+          "et": "Ma võtan võtme -> Võta võti! -> Ära võta võtit!",
+          "ru": "Я беру ключ -> Возьми ключ! -> Не бери ключ!"
+        }
+      ]
+    },
+    {
+      "id": "l19-helistame-g-verb-gov-l19",
+      "lessonId": "l19-helistame",
+      "lessonLabel": "Урок 19 · Helistame",
+      "sourceBook": "course-a1",
+      "title": "Управление глаголов: küsima, vastama, tänama",
+      "summary": "küsima kellelt? (-lt): Küsi sekretärilt! vastama kellele/millele? (-le): Vasta küsimusele! tänama keda? mille eest?: Tänan teid kutse eest!",
+      "examples": [
+        {
+          "et": "Küsige infot sekretärilt! Palun vastake kirjadele!",
+          "ru": "Спросите информацию у секретаря! Пожалуйста, ответьте на письма!"
+        },
+        {
+          "et": "Tänan teid kutse eest! Tänan teda lillede eest.",
+          "ru": "Благодарю вас за приглашение! Благодарю её/его за цветы."
+        }
+      ]
+    },
+    {
+      "id": "l19-helistame-g-sisse-valja",
+      "lessonId": "l19-helistame",
+      "lessonLabel": "Урок 19 · Helistame",
+      "sourceBook": "course-a1",
+      "title": "Глагольные наречия sisse (внутрь) и välja (наружу)",
+      "summary": "sisse astuma (войти), sisse panema (вставить/положить внутрь), ülikooli sisse saama (поступить в вуз). välja nägema (выглядеть), välja tegema (угощать за свой счёт), välja tulema (сводить концы с концами / получаться).",
+      "examples": [
+        {
+          "et": "Te näete selles mantlis väga kaunis välja!",
+          "ru": "Вы выглядите в этом пальто очень красиво!"
+        },
+        {
+          "et": "Ma sain täna palka. Ma teen sulle välja!",
+          "ru": "Я сегодня получил зарплату. Я тебя угощаю!"
+        }
+      ]
+    },
+    {
+      "id": "l19-helistame-g-timemachine-19",
+      "lessonId": "l19-helistame",
+      "lessonLabel": "Урок 19 · Helistame",
+      "sourceBook": "course-a1",
+      "title": "Машина времени 90-х: таксофоны и экстренные номера",
+      "summary": "В 1998 году звонили из таксофонов по телефонной карте (telefonikaart), а экстренных номеров было четыре (001/003/004/112). Сегодня в Эстонии действует единый европейский номер экстренной помощи — 112!",
+      "examples": [
+        {
+          "et": "1998: Võtke välja telefonikaart ja sisestage kaart -> Сегодня: mobiiltelefon ja 112.",
+          "ru": "Таксофонная карта 90-х vs единый 112 сегодня."
+        }
+      ]
+    },
+    {
+      "id": "l20-kirjad-g-total-partial-obj",
+      "lessonId": "l20-kirjad",
+      "lessonLabel": "Урок 20 · Kirjad, teated",
+      "sourceBook": "course-a1",
+      "title": "Полный vs Частичный объект",
+      "summary": "Незавершённый процесс или отрицание -> Osastav (Ma kirjutan kirja / Ma ei söö torti). Завершённое действие в утверждении -> Omastav (Ma kirjutasin kirja valmis / Ma võtsin tordi kaasa). Команда на завершение -> Nimetav (Kirjuta kiri! Söö tort ära!).",
+      "examples": [
+        {
+          "et": "Ma joon piima (процесс) -> Ma jõin piima ära (выпил всё) -> Joo piim ära! (команда)",
+          "ru": "Пью молоко -> Выпил молоко -> Выпей молоко!"
+        }
+      ]
+    },
+    {
+      "id": "l20-kirjad-g-letter-style",
+      "lessonId": "l20-kirjad",
+      "lessonLabel": "Урок 20 · Kirjad, teated",
+      "sourceBook": "course-a1",
+      "title": "Стиль писем: дружеское vs официальное",
+      "summary": "Другу: Armas sõber! Kallis Kati! -> Tervitab Jüri / Parimate tervitustega. Официально: Lugupeetud hr direktor! Austatud proua! -> Lugupidamisega.",
+      "examples": [
+        {
+          "et": "Lugupeetud härra direktor!... Lugupidamisega, Heiki Saal.",
+          "ru": "Уважаемый господин директор!... С уважением, Хейки Саал."
+        }
+      ]
+    },
+    {
+      "id": "l20-kirjad-g-ara-verbs",
+      "lessonId": "l20-kirjad",
+      "lessonLabel": "Урок 20 · Kirjad, teated",
+      "sourceBook": "course-a1",
+      "title": "Глаголы с частицами: ära jääma, edasi lükkama, vastu tulema",
+      "summary": "ära jääma (отменяться), edasi lükkama (откладывать), katki tegema (разбить/сломать), ära viima (унести), vastu tulema (прийти встретить).",
+      "examples": [
+        {
+          "et": "Palun tule mulle jaama vastu! Kes selle klaasi katki tegi?",
+          "ru": "Пожалуйста, встреть меня на вокзале! Кто разбил этот стакан?"
+        }
+      ]
+    },
+    {
+      "id": "l21-tervis-g-adverbs-sti-lt",
+      "lessonId": "l21-tervis",
+      "lessonLabel": "Урок 21 · Kuidas tervis on?",
+      "sourceBook": "course-a1",
+      "title": "Наречия образа действия (Kuidas?): -sti и -lt",
+      "summary": "Образуются от основы omastav прилагательного + -sti или -lt: halb -> halva -> halvasti (плохо), hirmus -> hirmsa -> hirmsasti (ужасно), ilus -> ilusa -> ilusasti (красиво), aeglane -> aeglase -> aeglaselt (медленно), õnnelik -> õnneliku -> õnnelikult (счастливо). Исключение: hea -> hästi!",
+      "examples": [
+        {
+          "et": "Ma tunnen end halvasti. Mu kõht valutab hirmsasti.",
+          "ru": "Я чувствую себя плохо. У меня ужасно болит живот."
+        },
+        {
+          "et": "Rong sõidab aeglaselt. Kõik lõppes õnnelikult.",
+          "ru": "Поезд едет медленно. Всё закончилось счастливо."
+        }
+      ]
+    },
+    {
+      "id": "l21-tervis-g-symptoms",
+      "lessonId": "l21-tervis",
+      "lessonLabel": "Урок 21 · Kuidas tervis on?",
+      "sourceBook": "course-a1",
+      "title": "Как описать самочувствие (Mis sul viga on?)",
+      "summary": "Болит орган: Mu pea/kõht/selg/hammas/kurk valutab; Mu silmad/kõrvad/jalad valutavad. Состояние: Mul on halb olla, Mul on süda paha (тошнит), Mul käib pea ringi (кружится голова).",
+      "examples": [
+        {
+          "et": "Ma ei tunne ennast hästi. Mul käib pea ringi.",
+          "ru": "Я плохо себя чувствую. У меня кружится голова."
+        }
+      ]
+    },
+    {
+      "id": "l21-tervis-g-past-perfect",
+      "lessonId": "l21-tervis",
+      "lessonLabel": "Урок 21 · Kuidas tervis on?",
+      "sourceBook": "course-a1",
+      "title": "Lihtminevik (факт в прошлом) vs Täisminevik",
+      "summary": "Точный момент в прошлом: Ma jäin eile õhtul haigeks (Я заболел вчера вечером). Результат, важный сейчас: Näen, et sa oled haigeks jäänud (Вижу, ты заболел).",
+      "examples": [
+        {
+          "et": "Ma elasin sel ajal Pärnus. Nüüd olen juba kolm aastat Võrus elanud.",
+          "ru": "Я жил в то время в Пярну. Сейчас я уже три года живу в Выру."
+        }
+      ]
+    },
+    {
+      "id": "l22-apteek-g-enne-parast",
+      "lessonId": "l22-apteek",
+      "lessonLabel": "Урок 22 · Apteegis",
+      "sourceBook": "course-a1",
+      "title": "Предлоги ENNE (до) и PÄRAST (после) + Osastav",
+      "summary": "После enne и pärast всегда ставится osastav: enne sööki (до еды), pärast sööki (после еды), pärast kuut (после шести), enne kahte (до двух), pärast poolt kümmet (после полдесятого).",
+      "examples": [
+        {
+          "et": "Tulge pärast kuut! Võtke tablett enne sööki.",
+          "ru": "Приходите после шести! Примите таблетку до еды."
+        }
+      ]
+    },
+    {
+      "id": "l22-apteek-g-vastu",
+      "lessonId": "l22-apteek",
+      "lessonLabel": "Урок 22 · Apteegis",
+      "sourceBook": "course-a1",
+      "title": "Послелог VASTU (против / от болезни)",
+      "summary": "Ставится после omastav: peavalu vastu (от головной боли), gripi vastu (от гриппа), väsimuse vastu (от усталости), seljavalu vastu (от боли в спине).",
+      "examples": [
+        {
+          "et": "Kas teil on midagi peavalu vastu? Milline on parim ravim gripi vastu?",
+          "ru": "У вас есть что-нибудь от головной боли? Какое лучшее лекарство от гриппа?"
+        }
+      ]
+    },
+    {
+      "id": "l22-apteek-g-tooma-viima",
+      "lessonId": "l22-apteek",
+      "lessonLabel": "Урок 22 · Apteegis",
+      "sourceBook": "course-a1",
+      "title": "Tooma (приносить сюда) vs Viima (относить туда)",
+      "summary": "tooma = движение К говорящему (Palun too turult tomateid!). viima = движение ОТ говорящего (Ma viin koera jalutama / Ma viin kirja posti).",
+      "examples": [
+        {
+          "et": "Palun too mulle apteegist rohtu! Ma viin lapsed lasteaeda.",
+          "ru": "Принеси мне, пожалуйста, лекарство из аптеки! Я отвожу детей в детсад."
+        }
+      ]
+    },
+    {
+      "id": "l23-korter-g-rent-verbs",
+      "lessonId": "l23-korter",
+      "lessonLabel": "Урок 23 · Üürime korterit",
+      "sourceBook": "course-a1",
+      "title": "Сдавать и снимать жильё: üürima",
+      "summary": "Сдавать в аренду: üürile andma / välja üürima. Снимать в аренду: üürile võtma / üürima. Платить аренду: üüri maksma. Жилец / арендатор: üürnik = üüriline.",
+      "examples": [
+        {
+          "et": "Kas te annate oma korteri üürile? Me võtame selle korteri üürile.",
+          "ru": "Вы сдаёте свою квартиру? Мы снимем эту квартиру."
+        }
+      ]
+    },
+    {
+      "id": "l23-korter-g-suffixes-l23",
+      "lessonId": "l23-korter",
+      "lessonLabel": "Урок 23 · Üürime korterit",
+      "sourceBook": "course-a1",
+      "title": "Словообразовательные суффиксы: -lane, -line, -nik, -lik",
+      "summary": "-lane (национальность/житель): rootslane, linlane; -line (участник/занятие): üüriline, abiline, seeneline; -nik (профессия/роль): üürnik, aednik, mesinik, omanik; -lik (прилагательное «какой»): sõbralik, tervislik, kirjalik.",
+      "examples": [
+        {
+          "et": "Onu on mesinik ja tädi on aednik. See on väga sõbralik koer.",
+          "ru": "Дядя — пчеловод, а тётя — садовник. Это очень дружелюбная собака."
+        }
+      ]
+    },
+    {
+      "id": "l23-korter-g-miseks-vaja",
+      "lessonId": "l23-korter",
+      "lessonLabel": "Урок 23 · Üürime korterit",
+      "sourceBook": "course-a1",
+      "title": "Конструкция «Для чего нужно...»: -miseks on vaja",
+      "summary": "От глагола на -ma -> -miseks («для выполнения действия»): pesema -> pesemiseks, küpsetama -> küpsetamiseks, kirjutama -> kirjutamiseks.",
+      "examples": [
+        {
+          "et": "Pesu pesemiseks on vaja vett ja pesupulbrit.",
+          "ru": "Для стирки белья нужны вода и стиральный порошок."
+        }
+      ]
+    },
+    {
+      "id": "l24-kodu-g-postp-full-l24",
+      "lessonId": "l24-kodu",
+      "lessonLabel": "Урок 24 · Minu kodu",
+      "sourceBook": "course-a1",
+      "title": "Полная таблица послелогов места",
+      "summary": "Все 6 пространственных триад (после omastav): peale / peal / pealt (на); alla / all / alt (под); taha / taga / tagant (за); kõrvale / kõrval / kõrvalt (рядом); ette / ees / eest (перед); juurde / juures / juurest (у/к).",
+      "examples": [
+        {
+          "et": "Pane taldrik laua peale! Taldrik on laua peal. Võta taldrik laua pealt!",
+          "ru": "Поставь тарелку на стол! Тарелка на столе. Возьми тарелку со стола!"
+        }
+      ]
+    },
+    {
+      "id": "l24-kodu-g-ette-verbs",
+      "lessonId": "l24-kodu",
+      "lessonLabel": "Урок 24 · Minu kodu",
+      "sourceBook": "course-a1",
+      "title": "Глаголы с частицей ETTE",
+      "summary": "ette võtma (предпринимать), ette vaatama (остерегаться!), ette tellima (бронировать заранее), ette helistama (позвонить заранее), ette maksma (платить авансом), ette lugema (читать вслух), ette ütlema (подсказывать).",
+      "examples": [
+        {
+          "et": "Vaadake ette, siin on trepid! Helistage ette, kui tulete!",
+          "ru": "Осторожно, здесь ступеньки! Позвоните заранее, когда соберётесь прийти!"
+        }
+      ]
+    },
+    {
+      "id": "l25-juhtus-g-labi-verbs",
+      "lessonId": "l25-juhtus",
+      "lessonLabel": "Урок 25 · Mis juhtus?",
+      "sourceBook": "course-a1",
+      "title": "Магическое слово LÄBI в 10 значениях",
+      "summary": "Tund on läbi (урок кончился); Ma olen täiesti läbi (я выжат как лимон); Katus jookseb / laseb läbi (крыша протекает); Eksamil läbi kukkuma (провалить экзамен); Hästi läbi saama (ладить); Astu läbi! (загляни в гости!); Pirn on läbi põlenud (лампочка перегорела).",
+      "examples": [
+        {
+          "et": "Tund on juba läbi. Ma pean veel poest läbi minema.",
+          "ru": "Урок уже закончился. Мне ещё нужно зайти в магазин."
+        },
+        {
+          "et": "Ma kukkusin eksamil läbi. See pirn on läbi põlenud.",
+          "ru": "Я провалил экзамен. Эта лампочка перегорела."
+        }
+      ]
+    },
+    {
+      "id": "l25-juhtus-g-state-change-ks",
+      "lessonId": "l25-juhtus",
+      "lessonLabel": "Урок 25 · Mis juhtus?",
+      "sourceBook": "course-a1",
+      "title": "Переход в новое состояние (-ks) и бытовые фразы",
+      "summary": "Падеж saav (-ks) показывает результат изменения: Kõik läks pimedaks (стало темно), Radiaatorid ei lähe soojaks (батареи не нагреваются), Pese käed puhtaks! (вымой руки дочиста!).",
+      "examples": [
+        {
+          "et": "Ma pesen käed puhtaks ja keeran kraani kinni.",
+          "ru": "Я мою руки дочиста и закрываю кран."
+        }
+      ]
+    },
+    {
+      "id": "l25-juhtus-g-idioms-l25",
+      "lessonId": "l25-juhtus",
+      "lessonLabel": "Урок 25 · Mis juhtus?",
+      "sourceBook": "course-a1",
+      "title": "Эстонские идиомы урока",
+      "summary": "nahka panema = ära sööma (умять, съесть целиком); aru andma = отчитываться; oma nahka hoidma = беречь свою шкуру; Kus suitsu, seal tuld (нет дыма без огня).",
+      "examples": [
+        {
+          "et": "Lapsed panid kõik küpsised nahka!",
+          "ru": "Дети умяли всё печенье!"
+        }
+      ]
+    },
+    {
+      "id": "l26-ilm-g-weather-adj-ne",
+      "lessonId": "l26-ilm",
+      "lessonLabel": "Урок 26 · Mis ilm täna on?",
+      "sourceBook": "course-a1",
+      "title": "Прилагательные на -ne",
+      "summary": "Образуются от основы omastav + -ne: vihm -> vihmane (дождливый), tuul -> tuuline (ветреный), pilv -> pilvine (облачный), lumi -> lumine (снежный), jää -> jäine (ледяной), kuld -> kuldne (золотой), kevad -> kevadine, suvi -> suvine, sügis -> sügisene, talv -> talvine.",
+      "examples": [
+        {
+          "et": "Täna on taevas pilvine ja puhub jäine tuul.",
+          "ru": "Сегодня небо облачное и дует ледяной ветер."
+        },
+        {
+          "et": "Talvised õhtud on pikad ja pimedad, aga lumine mets on kaunis.",
+          "ru": "Зимние вечера длинные и тёмные, зато снежный лес красив."
+        }
+      ]
+    },
+    {
+      "id": "l26-ilm-g-compass-winds",
+      "lessonId": "l26-ilm",
+      "lessonLabel": "Урок 26 · Mis ilm täna on?",
+      "sourceBook": "course-a1",
+      "title": "Стороны света и ветра",
+      "summary": "põhi (север), lõuna (юг), ida (восток), lääs (запад), kirre (северо-восток), kagu (юго-восток), edel (юго-запад), loe (северо-запад). С ветром: põhjatuul, lõunatuul, idatuul, läänetuul, kirdetuul, kagutuul, edelatuul, loodetuul.",
+      "examples": [
+        {
+          "et": "Puhub lõuna- ja kagutuul kiirusega 5-10 m/s.",
+          "ru": "Дует южный и юго-восточный ветер со скоростью 5-10 м/с."
+        }
+      ]
+    },
+    {
+      "id": "l26-ilm-g-sajab-diminutive",
+      "lessonId": "l26-ilm",
+      "lessonLabel": "Урок 26 · Mis ilm täna on?",
+      "sourceBook": "course-a1",
+      "title": "Осадки (sajab + osastav) и уменьшительное -ke",
+      "summary": "sajab vihma (идёт дождь), sajab lund (идёт снег), sajab rahet (идёт град), sajab lörtsi (идёт мокрый снег). Уменьшительные: klaas -> klaasike, õun -> õunake, õde -> õeke.",
+      "examples": [
+        {
+          "et": "Kas vihma hakkab sadama? Jooksin ühe klaasikese!",
+          "ru": "Не пойдёт ли дождь? Я бы выпил стаканчик!"
+        }
+      ]
+    },
+    {
+      "id": "l27-kevad-g-impersonal-present",
+      "lessonId": "l27-kevad",
+      "lessonLabel": "Урок 27 · Käes on kena kevade",
+      "sourceBook": "course-a1",
+      "title": "Безличный залог (Umbisikuline tegumood): Настоящее время",
+      "summary": "Когда исполнитель неизвестен или не важен («делают / говорят / поют»). Окончания: -takse / -dakse / -akse. Отрицание: ei + основа без -kse! Примеры: tehakse / ei tehta, lauldakse / ei laulda, loetakse / ei loeta, pannakse / ei panda, minnakse / ei minda, tullakse / ei tulda.",
+      "examples": [
+        {
+          "et": "Loomadele antakse leiba. Loomadele ei anta leiba.",
+          "ru": "Животным дают хлеб. Животным не дают хлеб."
+        },
+        {
+          "et": "Tööd tehakse. Raadiot kuulatakse.",
+          "ru": "Работу делают. Радио слушают."
+        }
+      ]
+    },
+    {
+      "id": "l27-kevad-g-impersonal-past",
+      "lessonId": "l27-kevad",
+      "lessonLabel": "Урок 27 · Käes on kena kevade",
+      "sourceBook": "course-a1",
+      "title": "Безличный залог: Прошедшее время (-ti / -di и ei + -tud / -dud)",
+      "summary": "Утверждение: anti (дали), tehti (сделали), lauldi (пели), pandi (положили), mindi (пошли). Отрицание: ei antud, ei tehtud, ei lauldud, ei pandud, ei mindud.",
+      "examples": [
+        {
+          "et": "Loomadele anti leiba. Loomadele ei antud leiba.",
+          "ru": "Животным дали хлеб. Животным не дали хлеб."
+        }
+      ]
+    },
+    {
+      "id": "l28-suvi-g-saav-five-roles",
+      "lessonId": "l28-suvi",
+      "lessonLabel": "Урок 28 · Kätte jõudnud suvi",
+      "sourceBook": "course-a1",
+      "title": "Пять ролей падежа Saav (-ks)",
+      "summary": "1) Missuguseks? (изменение качества): Päevad muutuvad pikemaks. Värvime maja pruuniks. 2) Kui kauaks? (на какой срок): Sõidame suveks maale. 3) Kelleks? (профессия): Tahan saada juristiks. 4) Mis ajaks? (к какому сроку): Töö on homseks valmis. 5) Kui vanaks? (до какого возраста).",
+      "examples": [
+        {
+          "et": "Päevad muutuvad pikemaks ja ööd lühemaks.",
+          "ru": "Дни становятся длиннее, а ночи короче."
+        },
+        {
+          "et": "Me sõidame suveks maale ja värvime maja pruuniks.",
+          "ru": "Мы едем на лето в деревню и покрасим дом в коричневый цвет."
+        }
+      ]
+    },
+    {
+      "id": "l28-suvi-g-tu-privative",
+      "lessonId": "l28-suvi",
+      "lessonLabel": "Урок 28 · Kätte jõudnud suvi",
+      "sourceBook": "course-a1",
+      "title": "Прилагательные с суффиксом -tu",
+      "summary": "kodu -> kodutu (бездомный), töö -> töötu (безработный), õnn -> õnnetu (несчастный). Антонимы с -lik / -ne: õnnelik, kodune, sõbralik.",
+      "examples": [
+        {
+          "et": "Õnnelik vs õnnetu; tööline vs töötu.",
+          "ru": "Счастливый vs несчастный; рабочий vs безработный."
+        }
+      ]
+    },
+    {
+      "id": "l29-sugis-g-place-triads-l29",
+      "lessonId": "l29-sugis",
+      "lessonLabel": "Урок 29 · Sügis tulnud ju",
+      "sourceBook": "course-a1",
+      "title": "Триады наречий места: Kuhu / Kus / Kust",
+      "summary": "kaugele / kaugel / kaugelt (далеко); lähedale / lähedal / lähedalt (близко); sisse / sees / seest (внутри); välja / väljas / väljast (снаружи); äärde / ääres / äärest (у края); maha / maas / maast (на земле/вниз).",
+      "examples": [
+        {
+          "et": "Lase mardid sisse! Lumi on maas. Nad on lähedalt sugulased.",
+          "ru": "Впусти мартов! На земле снег. Они близкие родственники."
+        }
+      ]
+    },
+    {
+      "id": "l29-sugis-g-short-superlative",
+      "lessonId": "l29-sugis",
+      "lessonLabel": "Урок 29 · Sügis tulnud ju",
+      "sourceBook": "course-a1",
+      "title": "Краткая превосходная степень",
+      "summary": "Вместо «kõige + -m» можно использовать краткую форму: hea -> parim, suur -> suurim, väike -> väikseim, pikk -> pikim, lühike -> lühim, vana -> vanim, noor -> noorim, ilus -> ilusaim, tähtis -> tähtsaim.",
+      "examples": [
+        {
+          "et": "See on minu parim sõber ja kauneim sügis.",
+          "ru": "Это мой лучший друг и самая красивая осень."
+        }
+      ]
+    },
+    {
+      "id": "l30-talv-g-winter-traditions",
+      "lessonId": "l30-talv",
+      "lessonLabel": "Урок 30 · Talv on saabunud!",
+      "sourceBook": "course-a1",
+      "title": "Зимние традиции и лексика Эстонии",
+      "summary": "Jõulud (Рождество: jõululaupäev, kuusepuu, verivorstid, piparkoogid, jõuluvana). Vana-aasta õhtu / Näärid (Новый год: õnne valama — лить олово на счастье). Vastlapäev (Масленица: liugu laskma — кататься с горки, vastlakuklid).",
+      "examples": [
+        {
+          "et": "Nääriõhtul valati õnne. Vastlapäeval laseme liugu!",
+          "ru": "В новогоднюю ночь гадали на олове. На Масленицу катаемся с горки!"
+        }
+      ]
+    },
+    {
+      "id": "l30-talv-g-mida-seda",
+      "lessonId": "l30-talv",
+      "lessonLabel": "Урок 30 · Talv on saabunud!",
+      "sourceBook": "course-a1",
+      "title": "Конструкция «Чем..., тем...»: Mida..., seda...",
+      "summary": "Используется со сравнительной степенью (-m): Mida külmemad jõulud, seda palavam jaanipäev (Чем холоднее Рождество, тем жарче Яанов день). Mida rohkem harjutad, seda paremini räägid!",
+      "examples": [
+        {
+          "et": "Mida külmemad jõulud, seda palavam Jaan.",
+          "ru": "Чем холоднее Рождество, тем жарче Иванов день."
+        }
+      ]
+    },
+    {
+      "id": "review-harjutamine-g-act1-summary",
+      "lessonId": "review-harjutamine",
+      "lessonLabel": "Экзамен 10 · Harjutamine teeb meistriks",
+      "sourceBook": "course-a1",
+      "title": "Сводка Акта I (Уроки 6–10)",
+      "summary": "Ключевые опоры: месяцы (-s) и сезоны (-l), транспорт и спутник (-ga), -ma vs -da инфинитив, профессии (-na / -ks) и полная триада места (Kuhu / Kus / Kust).",
+      "examples": [
+        {
+          "et": "Ma lähen kinno / tuppa / aeda / panka / tööle.",
+          "ru": "Я иду в кино / комнату / сад / банк / на работу."
+        },
+        {
+          "et": "Ma pean töötama, aga mulle meeldib puhata.",
+          "ru": "Я должен работать, но мне нравится отдыхать."
+        }
+      ]
+    },
+    {
+      "id": "review-kordamine-g-questions",
+      "lessonId": "review-kordamine",
+      "lessonLabel": "Экзамен 5 · Kordamine on tarkuse ema",
+      "sourceBook": "course-a1",
+      "title": "Все 15 вопросительных слов уроков 1–5",
+      "summary": "Kes? (кто), Mis? (что), Kuhu? (куда), Kus? (где), Kust? (откуда), Kellele? (кому), Kelle? (чей), Kuidas? (как), Millal? (когда), Mitu? (сколько), Kas? (ли), Kui palju? (сколько), Kui kaua? (как долго), Mis kell? (во сколько), Kui pikk? (какой длины/роста).",
+      "examples": [
+        {
+          "et": "Kui kaua sa oled eesti keelt õppinud?",
+          "ru": "Как долго ты учишь эстонский язык?"
+        },
+        {
+          "et": "Mis kell sa hommikul üles tõused?",
+          "ru": "Во сколько ты встаёшь утром?"
+        }
+      ]
+    },
+    {
+      "id": "review-kordamine-g-short-illative",
+      "lessonId": "review-kordamine",
+      "lessonLabel": "Экзамен 5 · Kordamine on tarkuse ema",
+      "sourceBook": "course-a1",
+      "title": "Краткое направление (Kuhu?) для городов Эстонии",
+      "summary": "Многие города имеют краткую форму Kuhu?: Riia -> Riiga, Võru -> Võrru, Valga -> Valka, Haapsalu -> Haapsallu, Kuressaare -> Kuressaarde, Tallinn -> Tallinna.",
+      "examples": [
+        {
+          "et": "Rong läheb Riiga. Buss sõidab Haapsallu.",
+          "ru": "Поезд идёт в Ригу. Автобус едет в Хаапсалу."
+        }
+      ]
+    },
+    {
+      "id": "review-oppida-g-act2-summary",
+      "lessonId": "review-oppida",
+      "lessonLabel": "Экзамен 20 · Õppida pole kunagi hilja",
+      "sourceBook": "course-a1",
+      "title": "Сводка Акта II (Уроки 11–20)",
+      "summary": "Вы освоили: одежду (selga/seljas/seljast), степени сравнения (-m / kõige -m), прошедшее время (lihtminevik и ei + -nud), порядковые в падежах (esimesel mail), модальные глаголы, длительность (-ks) и полный/частичный объект.",
+      "examples": [
+        {
+          "et": "Õppida pole kunagi hilja!",
+          "ru": "Учиться никогда не поздно!"
+        }
+      ]
+    },
+    {
+      "id": "tj01-kodu-g-tj01-compound-adj",
+      "lessonId": "tj01-kodu",
+      "lessonLabel": "Акт V · Глава 1 · Külas on hea, kodus veel parem",
+      "sourceBook": "course-b1",
+      "title": "Сложные прилагательные с числительными",
+      "summary": "Число в omastav + основа + -line/-ne: viiekorruseline (пятиэтажный), kahetoaline (двухкомнатный), saja-aastane (столетний), kolmemeetrine (трёхметровый).",
+      "examples": [
+        {
+          "et": "Ma elan viiekorruselises paneelmajas kolmetoalises korteris.",
+          "ru": "Я живу в пятиэтажном панельном доме в трёхкомнатной квартире."
+        }
+      ]
+    },
+    {
+      "id": "tj01-kodu-g-tj01-tud-participle",
+      "lessonId": "tj01-kodu",
+      "lessonLabel": "Акт V · Глава 1 · Külas on hea, kodus veel parem",
+      "sourceBook": "course-b1",
+      "title": "Страдательное причастие прошедшего времени",
+      "summary": "Отвечает на вопрос milline? (какой?): ostetud (купленный), müüdud (проданный), renoveeritud (отремонтированный), makstud (оплаченный), tehtud (сделанный).",
+      "examples": [
+        {
+          "et": "Korter on renoveeritud ja kõik arved on makstud.",
+          "ru": "Квартира отремонтирована и все счета оплачены."
+        }
+      ]
+    },
+    {
+      "id": "tj02-tervis-g-tj02-millena",
+      "lessonId": "tj02-tervis",
+      "lessonLabel": "Акт V · Глава 2 · Ega haigus käi mööda puid",
+      "sourceBook": "course-b1",
+      "title": "Падеж Olev (-na) для формы лекарств",
+      "summary": "Отвечает на вопрос Millena? (в каком виде?): aerosoolina, tablettidena, siirupina, salvina, pulbrina, tilkadena, geelina.",
+      "examples": [
+        {
+          "et": "Kas soovite seda rohtu tablettidena või siirupina?",
+          "ru": "Вы хотите это лекарство в таблетках или в сиропе?"
+        }
+      ]
+    },
+    {
+      "id": "tj02-tervis-g-tj02-taisminevik",
+      "lessonId": "tj02-tervis",
+      "lessonLabel": "Акт V · Глава 2 · Ega haigus käi mööda puid",
+      "sourceBook": "course-b1",
+      "title": "Täisminevik (olema + -nud) и союзы ja / aga / kuid / et",
+      "summary": "Täisminevik: ma olen käinud / ma ei ole käinud (опыт или результат к настоящему моменту). Союзы: ja (и), aga / kuid (но/однако), et (что — всегда с запятой перед et!).",
+      "examples": [
+        {
+          "et": "Mul on selline mure, et arst ei ole veel retsepti välja kirjutanud.",
+          "ru": "У меня такая проблема, что врач ещё не выписал рецепт."
+        }
+      ]
+    },
+    {
+      "id": "tj03-sport-g-tj03-ma-mas-mast",
+      "lessonId": "tj03-sport",
+      "lessonLabel": "Акт V · Глава 3 · Ega töö jänes pole",
+      "sourceBook": "course-b1",
+      "title": "Триада инфинитива: -ma / -mas / -mast",
+      "summary": "-ma (иду делать): Ma lähen ujuma / sööma / jooksma. -mas (сейчас в процессе): Ma olen ujumas / söömas / töötamas. -mast (возвращаюсь с действия): Ma tulen ujumast / söömast / treenimast.",
+      "examples": [
+        {
+          "et": "Ma lähen trenni tegema -> Ma olen ujumas -> Ma tulen ujumast.",
+          "ru": "Иду тренироваться -> Я сейчас плаваю -> Возвращаюсь с плавания."
+        }
+      ]
+    },
+    {
+      "id": "tj04-eestlased-g-tj04-bio-verbs",
+      "lessonId": "tj04-eestlased",
+      "lessonLabel": "Акт V · Глава 4 · Ega nimi meest ei riku",
+      "sourceBook": "course-b1",
+      "title": "Глаголы биографии и творчества (B1)",
+      "summary": "sündima (родиться), õppima (учиться), looma (создавать), saavutama (достигать), esinema (выступать), pälvima (удостаиваться награды).",
+      "examples": [
+        {
+          "et": "Arvo Pärt sündis Paides ja tema muusikat esitatakse kogu maailmas.",
+          "ru": "Арво Пярт родился в Пайде, и его музыку исполняют по всему миру."
+        }
+      ]
+    },
+    {
+      "id": "tj05-riided-g-tj05-wardrobe-pairs",
+      "lessonId": "tj05-riided",
+      "lessonLabel": "Акт V · Глава 5 · Narri meest, aga mitte mehe mütsi",
+      "sourceBook": "course-b1",
+      "title": "Точные пары одежды и аксессуаров",
+      "summary": "kaabu (мужская шляпа) vs kübar (женская шляпа); ülikond (мужской костюм) vs kostüüm (женский костюм); sõrmkindad (перчатки) vs labakindad (варежки); käekell (наручные часы), käevõru (браслет), sõrmus (кольцо), kõrvarõngas (серьга), rahakott (кошелёк).",
+      "examples": [
+        {
+          "et": "Tal on seljas triiksärk ja pintsak, käes sõrmkindad ja ees prillid.",
+          "ru": "На нём рубашка и пиджак, на руках перчатки и на лице очки."
+        }
+      ]
+    },
+    {
+      "id": "tj06-reis-g-tj06-exchange",
+      "lessonId": "tj06-reis",
+      "lessonLabel": "Акт V · Глава 6 · Tasa sõuad, kaugele jõuad",
+      "sourceBook": "course-b1",
+      "title": "Обмен валюты и турпакеты",
+      "summary": "vahetada (mida?) eurosid (mille vastu?) dollarite / naelte vastu. Mida pakett sisaldab? (Что включает в себя пакет?): lend, majutus (проживание), hommikusöök, transfeer.",
+      "examples": [
+        {
+          "et": "Soovin vahetada eurosid Norra kroonide vastu. Mida see reisipakett sisaldab?",
+          "ru": "Хочу обменять евро на норвежские кроны. Что включает этот турпакет?"
+        }
+      ]
+    },
+    {
+      "id": "tj07-ilmateade-g-tj07-four-forms",
+      "lessonId": "tj07-ilmateade",
+      "lessonLabel": "Акт V · Глава 7 · Ega tali taeva jää",
+      "sourceBook": "course-b1",
+      "title": "Четыре формы безличного залога на примере LUBAMA",
+      "summary": "1) Наст. утв.: lubatakse (обещают). 2) Наст. отр.: ei lubata (не обещают). 3) Прош. утв.: lubati (обещали). 4) Прош. отр.: ei lubatud (не обещали). Аналогично: tehakse / ei tehta / tehti / ei tehtud; müüakse / ei müüda / müüdi / ei müüdud.",
+      "examples": [
+        {
+          "et": "Homseks lubatakse lund, aga eelmisel nädalal lund veel ei lubatud.",
+          "ru": "На завтра обещают снег, а на прошлой неделе снег ещё не обещали."
+        }
+      ]
+    },
+    {
+      "id": "tj08-toovestlus-g-tj08-interview",
+      "lessonId": "tj08-toovestlus",
+      "lessonLabel": "Акт V · Глава 8 · Kuidas töö, nõnda palk",
+      "sourceBook": "course-b1",
+      "title": "Анкета собеседования B1: Tööandja vs Tööotsija",
+      "summary": "Ключевые термины: tööandja (работодатель), tööotsija (соискатель), personalijuht (HR-менеджер), amet (должность), endine töökoht (прежняя работа), haridus (образование), palgasoov (ожидания по зарплате), tööaeg (рабочее время), puhkus (отпуск).",
+      "examples": [
+        {
+          "et": "Milline on teie palgasoov? Mis kell töö algab ja lõpeb?",
+          "ru": "Каковы ваши зарплатные ожидания? Во сколько работа начинается и заканчивается?"
+        }
+      ]
+    },
+    {
+      "id": "tj09-maletate-g-tj09-clauses",
+      "lessonId": "tj09-maletate",
+      "lessonLabel": "Акт V · Глава 9 · Kas te mäletate, et...?",
+      "sourceBook": "course-b1",
+      "title": "Придаточные предложения: et, sest, kui, kuna, kuigi",
+      "summary": "Перед союзами et (что), sest / kuna (потому что), kui (если/когда), kuigi (хотя) в эстонском всегда ставится запятая.",
+      "examples": [
+        {
+          "et": "Ma tean, et eesti keel on ilus, kuigi grammatika vajab harjutamist.",
+          "ru": "Я знаю, что эстонский красив, хотя грамматика требует практики."
+        }
+      ]
+    },
+    {
+      "id": "tj09-maletate-g-tj09-14cases-map",
+      "lessonId": "tj09-maletate",
+      "lessonLabel": "Акт V · Глава 9 · Kas te mäletate, et...?",
+      "sourceBook": "course-b1",
+      "title": "Карта 14 падежей (A2 -> B1 шпаргалка)",
+      "summary": "Три основы: nimetav / omastav / osastav. Внутренние: -sse / -s / -st. Внешние: -le / -l / -lt. Состояние/срок: -ks / -na. Предел/способ/отсутствие: -ni / -ta / -ga.",
+      "examples": [
+        {
+          "et": "kodu · kodu · kodu -> kodusse / kodus / kodust -> koduta / koduga.",
+          "ru": "дом -> в дом / дома / из дома -> без дома / с домом."
+        }
+      ]
+    },
+    {
+      "id": "tj10-eksam-g-tj10-tingiv",
+      "lessonId": "tj10-eksam",
+      "lessonLabel": "Акт V · Глава 10 · B1 lõpueksam",
+      "sourceBook": "course-b1",
+      "title": "Условное наклонение (Tingiv kõneviis: -ks)",
+      "summary": "Вежливые просьбы и желания: ma tahaksin / ma sooviksin / kas te võiksite / kas te saaksite. В разговорной речи окончания лиц часто опускаются: ma tahaks, me läheks.",
+      "examples": [
+        {
+          "et": "Kas te võiksite seda korrata? Ma sooviksin broneerida laua.",
+          "ru": "Не могли бы вы это повторить? Я бы хотел забронировать столик."
+        }
+      ]
+    },
+    {
+      "id": "tj10-eksam-g-tj10-nii-kui-ka",
+      "lessonId": "tj10-eksam",
+      "lessonLabel": "Акт V · Глава 10 · B1 lõpueksam",
+      "sourceBook": "course-b1",
+      "title": "Парные союзы: nii... kui ka... / kas... või... / ei... ega...",
+      "summary": "nii... kui ka... (как..., так и...); kas... või... (или..., или...); ei... ega... (ни..., ни...).",
+      "examples": [
+        {
+          "et": "Ta räägib nii eesti kui ka inglise keelt. Mul ei ole ei aega ega raha.",
+          "ru": "Он говорит как по-эстонски, так и по-английски. У меня нет ни времени, ни денег."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "schemaVersion": 1,
+  "id": "l04-aadress",
+  "sourceBook": "course-a1",
+  "lessonNumber": 4,
+  "title": "Mis on teie aadress?",
+  "subtitle": "Числительные до 1000, телефоны, адреса, районы и достопримечательности Таллина",
+  "location": "Улица Лай, Старый Таллин",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_oldtown_day.png",
+    "cover": "/assets/ui/covers/l04.png",
+    "characters": {
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Konduktor · Городской гид",
+        "accent": "#0EA5E9",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l04.mp3",
+    "duration": 148.09
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoogid 1–2 · Телефонный номер и ошибка",
+      "setting": "Кто-то ошибается номером, звоня в квартиру Рааматов.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l04-d1-01",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Vabanda, mis on sinu telefoninumber?",
+          "ru": "Извини, какой у тебя номер телефона?",
+          "start": 30.12,
+          "end": 33.04,
+          "grammarNote": "Vabanda — на «ты», Vabandage — на «вы».",
+          "glossary": {
+            "vabanda": "извини",
+            "telefoninumber": "номер телефона"
+          }
+        },
+        {
+          "id": "l04-d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Minu töötelefon on viis, üks, kaheksa, null, kolm, kuus.",
+          "ru": "Мой рабочий телефон: 518 036.",
+          "start": 33.04,
+          "end": 41.44,
+          "grammarNote": "töö + telefon = töötelefon (сложное слово).",
+          "glossary": {
+            "töötelefon": "рабочий телефон",
+            "null": "ноль"
+          }
+        },
+        {
+          "id": "l04-d1-03",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Tere päevast, kas see on Raamatu korter?",
+          "ru": "Добрый день, это квартира Раамата?",
+          "start": 47.96,
+          "end": 53.24,
+          "grammarNote": "Чья квартира? Raamatu korter (omastav).",
+          "glossary": {
+            "korter": "квартира"
+          }
+        },
+        {
+          "id": "l04-d1-04",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Vabandage, ma ei saa aru! Palun rääkige veidi aeglasemalt!",
+          "ru": "Извините, я не понимаю! Пожалуйста, говорите немного медленнее!",
+          "start": 53.24,
+          "end": 59.4,
+          "grammarNote": "aeglasemalt — «медленнее». Золотая фраза для начинающих!",
+          "glossary": {
+            "ei saa aru": "не понимаю",
+            "aeglasemalt": "медленнее"
+          }
+        },
+        {
+          "id": "l04-d1-05",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kas see on 511 898? Kas see pole siis Raamatu korter?",
+          "ru": "Это 511 898? Значит, это не квартира Раамата?",
+          "start": 68.48,
+          "end": 71.36,
+          "grammarNote": null,
+          "glossary": {
+            "pole": "не есть"
+          }
+        },
+        {
+          "id": "l04-d1-06",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Ei, teil on vale number. Teil on valeühendus.",
+          "ru": "Нет, у вас неправильный номер. Вы не туда попали.",
+          "start": 71.36,
+          "end": 74.56,
+          "grammarNote": "vale = неправильный, ложный; valeühendus = неверное соединение.",
+          "glossary": {
+            "vale": "неверный",
+            "valeühendus": "не туда попали"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoog 4 · Адрес в Таллине",
+      "setting": "Кати записывает адрес Тоомаса Тарка и рассказывает о районах Таллина.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l04-d2-01",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Mis on teie nimi?",
+          "ru": "Как ваше имя?",
+          "start": 94.32,
+          "end": 99.02,
+          "grammarNote": null,
+          "glossary": {
+            "nimi": "имя"
+          }
+        },
+        {
+          "id": "l04-d2-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Toomas Tark.",
+          "ru": "Тоомас Тарк.",
+          "start": 99.02,
+          "end": 100.9,
+          "grammarNote": null,
+          "glossary": {
+            "tark": "умный"
+          }
+        },
+        {
+          "id": "l04-d2-03",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Mis on teie aadress?",
+          "ru": "Какой у вас адрес?",
+          "start": 100.9,
+          "end": 103.22,
+          "grammarNote": "Обрати внимание на двойное aa в слове aadress.",
+          "glossary": {
+            "aadress": "адрес"
+          }
+        },
+        {
+          "id": "l04-d2-04",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Lai tänav 17.",
+          "ru": "Улица Лай, 17.",
+          "start": 103.22,
+          "end": 106.3,
+          "grammarNote": "Сокращения в адресах: tn = tänav (улица), pst = puiestee (бульвар), mnt = maantee (шоссе).",
+          "glossary": {
+            "lai": "широкий",
+            "tänav": "улица"
+          }
+        },
+        {
+          "id": "l04-d2-05",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Aga korterinumber?",
+          "ru": "А номер квартиры?",
+          "start": 106.3,
+          "end": 108.1,
+          "grammarNote": null,
+          "glossary": {
+            "korterinumber": "номер квартиры"
+          }
+        },
+        {
+          "id": "l04-d2-06",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Meil on eramaja.",
+          "ru": "У нас частный дом.",
+          "start": 108.1,
+          "end": 109.7,
+          "grammarNote": "eramaja = era (частный) + maja (дом).",
+          "glossary": {
+            "eramaja": "частный дом"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-nums",
+      "title": "Числительные 11–1000",
+      "summary": "11–19: цифра + -teist (üksteist, kaksteist). Десятки 20–90: цифра + -kümmend (kakskümmend, viiskümmend). Сотни: sada, kakssada; 1000: tuhat.",
+      "examples": [
+        {
+          "et": "17 = seitseteist, 45 = nelikümmend viis",
+          "ru": "17, 45"
+        },
+        {
+          "et": "200 = kakssada, 1000 = tuhat",
+          "ru": "200, 1000"
+        }
+      ]
+    },
+    {
+      "id": "g-kelle",
+      "title": "Чей? (Kelle?) — падеж Omastav",
+      "summary": "Принадлежность выражается через omastav: isa maja (дом отца), vana sõbra korter (квартира старого друга), õe telefoninumber (номер сестры).",
+      "examples": [
+        {
+          "et": "Kelle maja see on? See on minu isa maja.",
+          "ru": "Чей это дом? Это дом моего отца."
+        },
+        {
+          "et": "See on minu õe telefoninumber.",
+          "ru": "Это номер телефона моей сестры."
+        }
+      ]
+    },
+    {
+      "id": "g-tallinn-districts",
+      "title": "Районы Таллина: -s vs -l",
+      "summary": "Запомни районы Таллина: Kadriorus, Koplis, Kesklinnas (-s), но Lasnamäel, Mustamäel, Õismäel, Nõmmel, Pirital (-l)!",
+      "examples": [
+        {
+          "et": "Ma elan Kadriorus / Kesklinnas / Koplis.",
+          "ru": "Я живу в Кадриорге / Центре / Копли."
+        },
+        {
+          "et": "Ta elab Mustamäel / Lasnamäel / Nõmmel / Pirital.",
+          "ru": "Он/она живёт в Мустамяэ / Ласнамяэ / Нымме / Пирита."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l04-ex1",
+      "kind": "choice",
+      "prompt": "Сколько будет: «kuusteist pluss üheksa» (16 + 9)?",
+      "options": [
+        "kakskümmend viis",
+        "viisteist",
+        "kolmkümmend viis",
+        "kakskümmend neli"
+      ],
+      "answer": "kakskümmend viis",
+      "hint": "16 + 9 = 25.",
+      "explanation": "25 = kakskümmend viis."
+    },
+    {
+      "id": "l04-ex2",
+      "kind": "choice",
+      "prompt": "Как сказать «Я живу в Мустамяэ»?",
+      "options": [
+        "Ma elan Mustamäel.",
+        "Ma elan Mustamäes.",
+        "Ma elan Mustamäest.",
+        "Ma elan Mustamäele."
+      ],
+      "answer": "Ma elan Mustamäel.",
+      "hint": "Все районы на -mäe берут внешний падеж -l!",
+      "explanation": "Lasnamäel, Mustamäel, Õismäel."
+    },
+    {
+      "id": "l04-ex3",
+      "kind": "fill_gap",
+      "prompt": "Чей это номер? Поставь õde в omastav: «See on minu ___ telefoninumber.»",
+      "etTemplate": "See on minu ___ telefoninumber.",
+      "answer": "õe",
+      "accepted": [
+        "õe"
+      ],
+      "hint": "õde · õe · õde",
+      "explanation": "See on minu õe telefoninumber."
+    },
+    {
+      "id": "l04-ex4",
+      "kind": "choice",
+      "prompt": "Что означает сокращение «pst» в эстонском адресе (например, Mere pst)?",
+      "options": [
+        "puiestee (бульвар)",
+        "postkontor (почта)",
+        "peatus (остановка)",
+        "plats (площадь)"
+      ],
+      "answer": "puiestee (бульвар)",
+      "hint": "tn = tänav, mnt = maantee, pst =...",
+      "explanation": "pst = puiestee."
+    },
+    {
+      "id": "l04-ex5",
+      "kind": "listen_build",
+      "prompt": "Собери спасительную фразу «Пожалуйста, говорите немного медленнее!»:",
+      "tokens": [
+        "Palun",
+        "rääkige",
+        "veidi",
+        "aeglasemalt!"
+      ],
+      "answer": "Palun rääkige veidi aeglasemalt!",
+      "hint": "aeglasemalt = медленнее.",
+      "explanation": "Диалог 2.",
+      "audioTrack": "/audio/tts/l04/ex-l04-ex5.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.03
+    },
+    {
+      "id": "l04-ex6",
+      "kind": "choice",
+      "prompt": "Что такое «Raekoda» в Старом Таллине?",
+      "options": [
+        "Ратуша",
+        "Замок Тоомпеа",
+        "Ворота Виру",
+        "Церковь Олевисте"
+      ],
+      "answer": "Ратуша",
+      "hint": "Raekoja plats = Ратушная площадь.",
+      "explanation": "№3 Raekoda, №4 Raekoja plats."
+    },
+    {
+      "id": "l04-ex7",
+      "kind": "speak",
+      "prompt": "Спроси вежливо адрес собеседника:",
+      "answer": "Vabandage, mis on teie aadress?",
+      "hint": "Чётко протяни aa в aadress.",
+      "explanation": "Заглавная фраза 4-го урока."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Почтальон Старого города",
+    "title": "Проверка адресов и районов Таллина",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Почтальон не отдаст посылку, пока ты не назовёшь числа, адреса и районы Таллина без подсказок!",
+    "victory": "Посылка доставлена точно по адресу! Урок 4 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l04-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «Я живу в Кадриорге»?",
+        "options": [
+          "Ma elan Kadriorus.",
+          "Ma elan Kadriorul.",
+          "Ma elan Kadriorgis.",
+          "Ma elan Kadriorgus."
+        ],
+        "answer": "Ma elan Kadriorus.",
+        "explanation": "Kadriorg -> Kadriorus."
+      },
+      {
+        "id": "l04-b2",
+        "kind": "fill_gap",
+        "prompt": "Напиши число 18 по-эстонски:",
+        "etTemplate": "18 = ___",
+        "answer": "kaheksateist",
+        "accepted": [
+          "kaheksateist"
+        ],
+        "explanation": "kaheksa + teist = kaheksateist."
+      },
+      {
+        "id": "l04-b3",
+        "kind": "choice",
+        "prompt": "Выбери правильную форму osastav от слова «tänav» (улица):",
+        "options": [
+          "tänavat",
+          "tänava",
+          "tänavit",
+          "tänavad"
+        ],
+        "answer": "tänavat",
+        "explanation": "Таблица Ainsuse osastav: tänav -> tänavat."
+      },
+      {
+        "id": "l04-b4",
+        "kind": "choice",
+        "prompt": "Что означает «Meil on eramaja»?",
+        "options": [
+          "У нас частный дом.",
+          "У нас новая квартира.",
+          "У нас неверный номер.",
+          "У нас есть телефон."
+        ],
+        "answer": "У нас частный дом.",
+        "explanation": "Диалог 4."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v04-01",
+      "lesson": 4,
+      "et": "aadress",
+      "forms": "aadress · aadressi · aadressi",
+      "ru": "адрес",
+      "en": "address",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-02",
+      "lesson": 4,
+      "et": "tänav",
+      "forms": "tänav · tänava · tänavat",
+      "ru": "улица",
+      "en": "street",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-03",
+      "lesson": 4,
+      "et": "puiestee",
+      "forms": "puiestee · puiestee · puiesteed",
+      "ru": "бульвар, проспект",
+      "en": "avenue",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-04",
+      "lesson": 4,
+      "et": "maantee",
+      "forms": "maantee · maantee · maanteed",
+      "ru": "шоссе",
+      "en": "highway",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-05",
+      "lesson": 4,
+      "et": "maja",
+      "forms": "maja · maja · maja",
+      "ru": "дом",
+      "en": "house",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-06",
+      "lesson": 4,
+      "et": "eramaja",
+      "forms": "eramaja · eramaja · eramaja",
+      "ru": "частный дом",
+      "en": "detached house",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-07",
+      "lesson": 4,
+      "et": "korter",
+      "forms": "korter · korteri · korterit",
+      "ru": "квартира",
+      "en": "apartment",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-08",
+      "lesson": 4,
+      "et": "number",
+      "forms": "number · numbri · numbrit",
+      "ru": "номер, цифра",
+      "en": "number",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-09",
+      "lesson": 4,
+      "et": "telefon",
+      "forms": "telefon · telefoni · telefoni",
+      "ru": "телефон",
+      "en": "telephone",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-10",
+      "lesson": 4,
+      "et": "vale",
+      "forms": "vale · vale · valet",
+      "ru": "неправильный, ложный",
+      "en": "wrong",
+      "pos": "adj"
+    },
+    {
+      "id": "v04-11",
+      "lesson": 4,
+      "et": "õige",
+      "forms": "õige · õige · õiget",
+      "ru": "правильный, верный",
+      "en": "correct",
+      "pos": "adj"
+    },
+    {
+      "id": "v04-12",
+      "lesson": 4,
+      "et": "vastus",
+      "forms": "vastus · vastuse · vastust",
+      "ru": "ответ",
+      "en": "answer",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-13",
+      "lesson": 4,
+      "et": "aeglasemalt",
+      "forms": "aeglasemalt",
+      "ru": "медленнее",
+      "en": "more slowly",
+      "pos": "adv"
+    },
+    {
+      "id": "v04-14",
+      "lesson": 4,
+      "et": "ümbrik",
+      "forms": "ümbrik · ümbriku · ümbrikut",
+      "ru": "конверт",
+      "en": "envelope",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-15",
+      "lesson": 4,
+      "et": "mark",
+      "forms": "mark · margi · marki",
+      "ru": "почтовая марка",
+      "en": "stamp",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-16",
+      "lesson": 4,
+      "et": "raekoda",
+      "forms": "raekoda · raekoja · raekoda",
+      "ru": "ратуша",
+      "en": "town hall",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-17",
+      "lesson": 4,
+      "et": "plats",
+      "forms": "plats · platsi · platsi",
+      "ru": "площадь",
+      "en": "square",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-18",
+      "lesson": 4,
+      "et": "loss",
+      "forms": "loss · lossi · lossi",
+      "ru": "замок, дворец",
+      "en": "castle, palace",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-19",
+      "lesson": 4,
+      "et": "kirik",
+      "forms": "kirik · kiriku · kirikut",
+      "ru": "церковь",
+      "en": "church",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-20",
+      "lesson": 4,
+      "et": "värav",
+      "forms": "värav · värava · väravat",
+      "ru": "ворота",
+      "en": "gate",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-21",
+      "lesson": 4,
+      "et": "kodu",
+      "forms": "kodu · kodu · kodu",
+      "ru": "дом (очаг)",
+      "en": "home",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-22",
+      "lesson": 4,
+      "et": "inimene",
+      "forms": "inimene · inimese · inimest",
+      "ru": "человек",
+      "en": "person",
+      "pos": "noun"
+    },
+    {
+      "id": "v04-23",
+      "lesson": 4,
+      "et": "null",
+      "forms": "null · nulli · nulli",
+      "ru": "ноль",
+      "en": "zero",
+      "pos": "num"
+    },
+    {
+      "id": "v04-24",
+      "lesson": 4,
+      "et": "kakskümmend",
+      "forms": "kakskümmend · kahekümne · kahtkümmend",
+      "ru": "двадцать",
+      "en": "twenty",
+      "pos": "num"
+    },
+    {
+      "id": "v04-25",
+      "lesson": 4,
+      "et": "sada",
+      "forms": "sada · saja · sada",
+      "ru": "сто",
+      "en": "hundred",
+      "pos": "num"
+    },
+    {
+      "id": "v04-26",
+      "lesson": 4,
+      "et": "tuhat",
+      "forms": "tuhat · tuhande · tuhat",
+      "ru": "тысяча",
+      "en": "thousand",
+      "pos": "num"
+    }
+  ]
+}

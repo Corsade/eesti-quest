@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "id": "tj08-toovestlus",
+  "sourceBook": "course-b1",
+  "lessonNumber": 8,
+  "title": "Kuidas töö, nõnda palk",
+  "subtitle": "Акт V · Глава VIII: карьера, образование, собеседование в Tartu Kaubamaja (Töövestlus)",
+  "location": "Тартуский универмаг (Tartu Kaubamaja) · Кабинет HR",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_classroom_office.png",
+    "cover": "/assets/ui/covers/tj08.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "boss": {
+        "name": "Peainspektor",
+        "role": "Keeleinspektor · Босс главы",
+        "accent": "#E11D48",
+        "sprites": {
+          "serious": "/assets/sprites/boss_inspector.png?v=2",
+          "neutral": "/assets/sprites/boss_inspector.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Vaikust! Töövestlus! · Собеседование в Tartu Kaubamaja",
+      "setting": "Ролевая игра из Eesti-Quest: начальник отдела кадров (personalijuht) проводит собеседование с кандидатом.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "tj08-d1-01",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Tere tulemast Tartu kaubamaja töövestlusele! Öelge palun, mis haridus teil on ja mis oli teie endine töökoht?",
+          "ru": "Добро пожаловать на собеседование в Тартуский универмаг! Скажите, пожалуйста, какое у вас образование и каким было ваше прежнее место работы?",
+          "start": 0.0,
+          "end": 7.78,
+          "grammarNote": "töövestlus = собеседование; endine töökoht = прежнее место работы.",
+          "glossary": {
+            "töövestlusele": "на собеседование",
+            "haridus": "образование",
+            "endine töökoht": "прежнее место работы"
+          },
+          "track": "/audio/tts/tj08/tj08-d1-01.mp3"
+        },
+        {
+          "id": "tj08-d1-02",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Mul on kõrgharidus ja ma töötasin varem süsteemiadministraatorina. Valdan eesti, vene ja inglise keelt.",
+          "ru": "У меня высшее образование, и раньше я работал(а) системным администратором. Я владею эстонским, русским и английским языками.",
+          "start": 0.0,
+          "end": 7.05,
+          "grammarNote": "valdama (mida?) = владеть (языком/навыком).",
+          "glossary": {
+            "kõrgharidus": "высшее образование",
+            "valdan": "владею"
+          },
+          "track": "/audio/tts/tj08/tj08-d1-02.mp3"
+        },
+        {
+          "id": "tj08-d1-03",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Suurepärane! Milline on teie palgasoov ja millal saaksite tööle asuda?",
+          "ru": "Прекрасно! Каковы ваши ожидания по зарплате и когда вы смогли бы приступить к работе?",
+          "start": 0.0,
+          "end": 5.96,
+          "grammarNote": "palgasoov = зарплатные ожидания; tööle asuma = приступать к работе.",
+          "glossary": {
+            "palgasoov": "ожидания по зарплате",
+            "tööle asuda": "приступить к работе"
+          },
+          "track": "/audio/tts/tj08/tj08-d1-03.mp3"
+        },
+        {
+          "id": "tj08-d1-04",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Ma võin alustada uue kuu alguses! Kuidas töö, nõnda palk — ma olen valmis õppima ja arenema!",
+          "ru": "Я могу начать в начале нового месяца! Какова работа, такова и оплата — я готов(а) учиться и развиваться!",
+          "start": 0.0,
+          "end": 7.78,
+          "grammarNote": "Пословица-заголовок финала «Kuidas töö, nõnda palk».",
+          "glossary": {
+            "arenema": "развиваться"
+          },
+          "track": "/audio/tts/tj08/tj08-d1-04.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tj08-interview",
+      "title": "Анкета собеседования B1: Tööandja vs Tööotsija",
+      "summary": "Ключевые термины: tööandja (работодатель), tööotsija (соискатель), personalijuht (HR-менеджер), amet (должность), endine töökoht (прежняя работа), haridus (образование), palgasoov (ожидания по зарплате), tööaeg (рабочее время), puhkus (отпуск).",
+      "examples": [
+        {
+          "et": "Milline on teie palgasoov? Mis kell töö algab ja lõpeb?",
+          "ru": "Каковы ваши зарплатные ожидания? Во сколько работа начинается и заканчивается?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tj08-ex1",
+      "kind": "choice",
+      "prompt": "Кто такой «personalijuht»?",
+      "options": [
+        "руководитель отдела кадров (HR)",
+        "соискатель работы",
+        "бухгалтер",
+        "продавец"
+      ],
+      "answer": "руководитель отдела кадров (HR)",
+      "hint": "personal + juht.",
+      "explanation": "Упражнение 25."
+    },
+    {
+      "id": "tj08-ex2",
+      "kind": "choice",
+      "prompt": "Чем отличаются «tööandja» и «tööotsija»?",
+      "options": [
+        "tööandja = работодатель, tööotsija = соискатель",
+        "tööandja = соискатель, tööotsija = работодатель",
+        "tööandja = коллега, tööotsija = клиент",
+        "tööandja = начальник, tööotsija = стажёр"
+      ],
+      "answer": "tööandja = работодатель, tööotsija = соискатель",
+      "hint": "andja (дающий) vs otsija (ищущий).",
+      "explanation": "Диаграмма собеседования."
+    },
+    {
+      "id": "tj08-ex3",
+      "kind": "fill_gap",
+      "prompt": "Вставь слово «ожидания по зарплате» (palk -> palga + soov): «Milline on teie ___?»",
+      "etTemplate": "Milline on teie ___?",
+      "answer": "palgasoov",
+      "accepted": [
+        "palgasoov"
+      ],
+      "hint": "Одно сложное слово.",
+      "explanation": "Таблица кандидата."
+    },
+    {
+      "id": "tj08-ex4",
+      "kind": "choice",
+      "prompt": "Что означает «kõrgharidus»?",
+      "options": [
+        "высшее образование",
+        "среднее образование",
+        "начальное образование",
+        "профессиональное образование"
+      ],
+      "answer": "высшее образование",
+      "hint": "kõrge + haridus.",
+      "explanation": "Раздел 2: Mis haridus teil on?"
+    },
+    {
+      "id": "tj08-ex5",
+      "kind": "speak",
+      "prompt": "Представься на собеседовании: «У меня высшее образование, и я владею эстонским языком»:",
+      "answer": "Mul on kõrgharidus ja ma valdan eesti keelt.",
+      "hint": "valdama -> ma valdan.",
+      "explanation": "Готовая фраза для реального собеседования в Эстонии."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Директор Eesti-Quest",
+    "title": "ГРАНД-ФИНАЛ «EESTI-QUEST» (A1 -> B1!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Пять финальных вопросов на собеседовании B1. Пройди их — и ты официально прошёл оба курса: базового курса A1 и Eesti-Quest",
+    "victory": "ПАРАД ПОБЕДЫ! ТЫ ПРОШЁЛ ВЕСЬ EESTI-QUEST — 30 УРОКОВ базового курса A1, 3 ЭКЗАМЕНА И 8 ГЛАВ Eesti-Quest PALJU ÕNNE!",
+    "hp": 5,
+    "rounds": [
+      {
+        "id": "tj08-b1",
+        "kind": "choice",
+        "prompt": "Что означает «endine töökoht» в резюме?",
+        "options": [
+          "прежнее место работы",
+          "будущее место работы",
+          "рабочее время",
+          "семейное положение"
+        ],
+        "answer": "прежнее место работы",
+        "explanation": "."
+      },
+      {
+        "id": "tj08-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь слово «собеседование» (töö + vestlus): «Vaikust! ___!»",
+        "etTemplate": "Vaikust! ___!",
+        "answer": "Töövestlus",
+        "accepted": [
+          "Töövestlus",
+          "töövestlus"
+        ],
+        "explanation": "Заголовок раздела 3."
+      },
+      {
+        "id": "tj08-b3",
+        "kind": "choice",
+        "prompt": "Что означает «perekonnaseis» в анкете?",
+        "options": [
+          "семейное положение",
+          "место жительства",
+          "образование",
+          "гражданство"
+        ],
+        "answer": "семейное положение",
+        "explanation": "Облачко вопросов."
+      },
+      {
+        "id": "tj08-b4",
+        "kind": "choice",
+        "prompt": "Как сказать «приступить к работе»?",
+        "options": [
+          "tööle asuma",
+          "tööst loobuma",
+          "tööd otsima",
+          "puhkusele jääma"
+        ],
+        "answer": "tööle asuma",
+        "explanation": "Деловая лексика B1."
+      },
+      {
+        "id": "tj08-b5",
+        "kind": "choice",
+        "prompt": "Переведи пословицу «Kuidas töö, nõnda palk»:",
+        "options": [
+          "Какова работа, такова и оплата.",
+          "Тише едешь — дальше будешь.",
+          "Учиться никогда не поздно.",
+          "В гостях хорошо, а дома лучше."
+        ],
+        "answer": "Какова работа, такова и оплата.",
+        "explanation": "Заголовок раздела VIII."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vtj8-01",
+      "lesson": 8,
+      "et": "töövestlus",
+      "forms": "töövestlus · töövestluse · töövestlust",
+      "ru": "собеседование",
+      "en": "job interview",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-02",
+      "lesson": 8,
+      "et": "personalijuht",
+      "forms": "personalijuht · personalijuhi · personalijuhti",
+      "ru": "HR-менеджер, начальник кадров",
+      "en": "HR manager",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-03",
+      "lesson": 8,
+      "et": "tööandja",
+      "forms": "tööandja · tööandja · tööandjat",
+      "ru": "работодатель",
+      "en": "employer",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-04",
+      "lesson": 8,
+      "et": "tööotsija",
+      "forms": "tööotsija · tööotsija · tööotsijat",
+      "ru": "соискатель",
+      "en": "job seeker",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-05",
+      "lesson": 8,
+      "et": "palgasoov",
+      "forms": "palgasoov · palgasoovi · palgasoovi",
+      "ru": "ожидания по зарплате",
+      "en": "salary expectation",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-06",
+      "lesson": 8,
+      "et": "kõrgharidus",
+      "forms": "kõrgharidus · kõrghariduse · kõrgharidust",
+      "ru": "высшее образование",
+      "en": "higher education",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-07",
+      "lesson": 8,
+      "et": "keskharidus",
+      "forms": "keskharidus · keskhariduse · keskharidust",
+      "ru": "среднее образование",
+      "en": "secondary education",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-08",
+      "lesson": 8,
+      "et": "perekonnaseis",
+      "forms": "perekonnaseis · perekonnaseisu · perekonnaseisu",
+      "ru": "семейное положение",
+      "en": "marital status",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-09",
+      "lesson": 8,
+      "et": "tööaeg",
+      "forms": "tööaeg · tööaja · tööaega",
+      "ru": "рабочее время",
+      "en": "working hours",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-10",
+      "lesson": 8,
+      "et": "kogemus",
+      "forms": "kogemus · kogemuse · kogemust",
+      "ru": "опыт",
+      "en": "experience",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-11",
+      "lesson": 8,
+      "et": "endine",
+      "forms": "endine · endise · endist",
+      "ru": "бывший, прежний",
+      "en": "former, previous",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj8-12",
+      "lesson": 8,
+      "et": "valdama",
+      "forms": "valdama · vallata · valdab",
+      "ru": "владеть (языком/навыком)",
+      "en": "to master, speak fluently",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj8-13",
+      "lesson": 8,
+      "et": "arenema",
+      "forms": "arenema · areneda · areneb",
+      "ru": "развиваться",
+      "en": "to develop, grow",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj8-14",
+      "lesson": 8,
+      "et": "nõnda",
+      "forms": "nõnda",
+      "ru": "так, таким образом",
+      "en": "thus, so",
+      "pos": "adv"
+    },
+    {
+      "id": "vtj8-15",
+      "lesson": 8,
+      "et": "amet",
+      "forms": "amet · ameti · ametit",
+      "ru": "должность, профессия",
+      "en": "position, office",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj8-16",
+      "lesson": 8,
+      "et": "kandidaat",
+      "forms": "kandidaat · kandidaadi · kandidaati",
+      "ru": "кандидат",
+      "en": "candidate",
+      "pos": "noun"
+    }
+  ]
+}

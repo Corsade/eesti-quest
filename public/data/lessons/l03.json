@@ -1,0 +1,701 @@
+{
+  "schemaVersion": 1,
+  "id": "l03-mitu",
+  "sourceBook": "course-a1",
+  "lessonNumber": 3,
+  "title": "Mitu?",
+  "subtitle": "Числительные 1–10, цвета, 3 падежа (nimetav, omastav, osastav), mul on и mulle meeldib",
+  "location": "Цветочный рынок у Вируских ворот",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_oldtown_day.png",
+    "cover": "/assets/ui/covers/l03.png",
+    "characters": {
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l03.mp3",
+    "duration": 105.25
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Семья и братья-сёстры",
+      "setting": "У Вируских ворот Кати спрашивает Мартина о его семье.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l03-d1-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Tiit, mitu õde-venda sul on?",
+          "ru": "Тийт, сколько у тебя братьев и сестёр?",
+          "start": 26.34,
+          "end": 28.34,
+          "grammarNote": "После mitu («сколько?») существительное стоит в ainsuse osastav: mitu õde, mitu venda.",
+          "glossary": {
+            "mitu": "сколько",
+            "õde": "сестра",
+            "vend": "брат",
+            "sul on": "у тебя есть"
+          }
+        },
+        {
+          "id": "l03-d1-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Mul on kaks venda.",
+          "ru": "У меня два брата.",
+          "start": 28.34,
+          "end": 30.34,
+          "grammarNote": "После числительных 2, 3, 4... всегда ainsuse osastav: kaks venda (vend · venna · venda).",
+          "glossary": {
+            "mul on": "у меня есть",
+            "kaks": "два",
+            "venda": "брата (osastav)"
+          }
+        },
+        {
+          "id": "l03-d1-03",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Kus sinu vennad elavad?",
+          "ru": "Где живут твои братья?",
+          "start": 30.34,
+          "end": 32.34,
+          "grammarNote": "Множественное число (mitmuse nimetav) образуется от omastav + -d: vend -> venna -> vennad.",
+          "glossary": {
+            "vennad": "братья",
+            "elavad": "живут"
+          }
+        },
+        {
+          "id": "l03-d1-04",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Viljandimaal Võrtsjärve ääres.",
+          "ru": "В Вильяндимаа, на берегу озера Выртсъярв.",
+          "start": 32.34,
+          "end": 35.34,
+          "grammarNote": "ääres = «у края, на берегу» (требует omastav: Võrtsjärve ääres).",
+          "glossary": {
+            "ääres": "у, на берегу"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 2–3 · Любимые цвета и цветы",
+      "setting": "У цветочных рядов Кати и Маре выбирают букеты.",
+      "background": "/assets/bg/tallinn_oldtown_day.png",
+      "lines": [
+        {
+          "id": "l03-d2-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Mis värv sulle meeldib?",
+          "ru": "Какой цвет тебе нравится?",
+          "start": 39.34,
+          "end": 42.34,
+          "grammarNote": "kellele meeldib? («кому нравится?»): mulle, sulle, talle, meile, teile, neile.",
+          "glossary": {
+            "värv": "цвет",
+            "sulle": "тебе",
+            "meeldib": "нравится"
+          }
+        },
+        {
+          "id": "l03-d2-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Kollane. Aga sulle?",
+          "ru": "Жёлтый. А тебе?",
+          "start": 44.34,
+          "end": 45.34,
+          "grammarNote": null,
+          "glossary": {
+            "kollane": "жёлтый"
+          }
+        },
+        {
+          "id": "l03-d2-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Mulle meeldib roheline. See on minu lemmikvärv.",
+          "ru": "Мне нравится зелёный. Это мой любимый цвет.",
+          "start": 45.34,
+          "end": 48.34,
+          "grammarNote": "lemmikvärv = lemmik + värv («любимый цвет»).",
+          "glossary": {
+            "roheline": "зелёный",
+            "lemmikvärv": "любимый цвет"
+          }
+        },
+        {
+          "id": "l03-d2-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Mis värvi lilled sulle meeldivad?",
+          "ru": "Какого цвета цветы тебе нравятся?",
+          "start": 50.34,
+          "end": 58.21,
+          "grammarNote": "Во множественном числе глагол согласуется: lilled meeldivad.",
+          "glossary": {
+            "lilled": "цветы",
+            "meeldivad": "нравятся (мн.ч.)"
+          }
+        },
+        {
+          "id": "l03-d2-05",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Minu lemmiklilled on valged.",
+          "ru": "Мои любимые цветы — белые.",
+          "start": 58.21,
+          "end": 61.21,
+          "grammarNote": null,
+          "glossary": {
+            "valged": "белые"
+          }
+        },
+        {
+          "id": "l03-d2-06",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Aga mulle meeldivad punased. Punane on armastuse värv.",
+          "ru": "А мне нравятся красные. Красный — цвет любви.",
+          "start": 64.21,
+          "end": 68.21,
+          "grammarNote": "armastuse — omastav от armastus («любовь»).",
+          "glossary": {
+            "punased": "красные",
+            "armastuse": "любви"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-3cases",
+      "title": "Три главных падежа: Nimetav, Omastav, Osastav",
+      "summary": "В эстонском словаре каждое имя учится в 3 формах: Nimetav (kes? mis?), Omastav (kelle? mille? — основа всех падежей и мн.ч.), Osastav (keda? mida? — после чисел 2+, mitu и в отрицании).",
+      "examples": [
+        {
+          "et": "üks ilus tüdruk -> kaks ilusat tüdrukut -> ilusad tüdrukud",
+          "ru": "одна красивая девочка -> две красивые девочки -> красивые девочки"
+        },
+        {
+          "et": "üks punane lill -> kümme punast lille -> punased lilled",
+          "ru": "один красный цветок -> десять красных цветков -> красные цветы"
+        }
+      ]
+    },
+    {
+      "id": "g-mul-on",
+      "title": "Обладание (Kellel on?) и отрицание (ei ole = pole)",
+      "summary": "Вместо глагола «иметь» используется «у кого есть»: mul on, sul on, tal on, meil on, teil on, neil on. В отрицании объект стоит в osastav: mul ei ole koera.",
+      "examples": [
+        {
+          "et": "Mul on hall kass. Mul ei ole koera.",
+          "ru": "У меня есть серый кот. У меня нет собаки."
+        },
+        {
+          "et": "Neil pole õde ega venda.",
+          "ru": "У них нет ни сестры, ни брата."
+        }
+      ]
+    },
+    {
+      "id": "g-meeldib",
+      "title": "Нравится (Kellele meeldib?) и запрет (Ära / Ärge)",
+      "summary": "Кому нравится: mulle, sulle, talle, meile, teile, neile + meeldib (ед.ч.) / meeldivad (мн.ч.). Запрет: Ära loe! (на ты), Ärge lugege! (на вы).",
+      "examples": [
+        {
+          "et": "Mulle meeldib roheline, aga punased lilled meeldivad talle.",
+          "ru": "Мне нравится зелёный, а красные цветы нравятся ему/ей."
+        },
+        {
+          "et": "Vaata! / Ära vaata! Vaadake! / Ärge vaadake!",
+          "ru": "Смотри / Не смотри! Смотрите / Не смотрите!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l03-ex1",
+      "kind": "choice",
+      "prompt": "Как сказать «семь красивых девочек»?",
+      "options": [
+        "seitse ilusat tüdrukut",
+        "seitse ilus tüdruk",
+        "seitse ilusad tüdrukud",
+        "seitse ilusa tüdruku"
+      ],
+      "answer": "seitse ilusat tüdrukut",
+      "hint": "После числительных 2+ и прилагательное, и существительное в ainsuse osastav!",
+      "explanation": "seitse ilusat tüdrukut."
+    },
+    {
+      "id": "l03-ex2",
+      "kind": "fill_gap",
+      "prompt": "Поставь глагол meeldima в верное число: «Mulle ___ valged kassid.»",
+      "etTemplate": "Mulle ___ valged kassid.",
+      "answer": "meeldivad",
+      "accepted": [
+        "meeldivad"
+      ],
+      "hint": "valged kassid — множественное число!",
+      "explanation": "Mulle meeldivad valged kassid."
+    },
+    {
+      "id": "l03-ex3",
+      "kind": "fill_gap",
+      "prompt": "Вставь притяжательное местоимение: «Mul on kolm õde. Mis ___ nimed on?»",
+      "etTemplate": "Mul on kolm õde. Mis ___ nimed on?",
+      "answer": "nende",
+      "accepted": [
+        "nende"
+      ],
+      "hint": "«их» = nende.",
+      "explanation": "Ключ: Mis nende nimed on?"
+    },
+    {
+      "id": "l03-ex4",
+      "kind": "choice",
+      "prompt": "Как сказать «У них нет собаки»?",
+      "options": [
+        "Neil ei ole koera.",
+        "Neil ei ole koer.",
+        "Nad ei ole koera.",
+        "Neile ei ole koera."
+      ],
+      "answer": "Neil ei ole koera.",
+      "hint": "kellel? (neil) + ei ole + osastav (koera).",
+      "explanation": "Meil/Neil ei ole koera."
+    },
+    {
+      "id": "l03-ex5",
+      "kind": "choice",
+      "prompt": "Как образовать вежливый запрет «Не читайте!»?",
+      "options": [
+        "Ärge lugege!",
+        "Ära lugege!",
+        "Ärge loe!",
+        "Ei lugege!"
+      ],
+      "answer": "Ärge lugege!",
+      "hint": "На «вы»: Ärge + основа -ge.",
+      "explanation": "Lugege! / Ärge lugege!."
+    },
+    {
+      "id": "l03-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери фразу «Мне нравится зелёный. Это мой любимый цвет.»:",
+      "tokens": [
+        "Mulle",
+        "meeldib",
+        "roheline.",
+        "See",
+        "on",
+        "minu",
+        "lemmikvärv."
+      ],
+      "answer": "Mulle meeldib roheline. See on minu lemmikvärv.",
+      "hint": "Mulle meeldib + цвет.",
+      "explanation": "Диалог 2.",
+      "audioTrack": "/audio/tts/l03/ex-l03-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 4.05
+    },
+    {
+      "id": "l03-ex7",
+      "kind": "speak",
+      "prompt": "Спроси у друга, сколько у него братьев и сестёр:",
+      "answer": "Mitu õde-venda sul on?",
+      "hint": "Обрати внимание на õ в õde.",
+      "explanation": "Диалог 1."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Хранитель Цветов",
+    "title": "Испытание 3 падежей (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Хранитель требует точно назвать числа, цвета и формы падежа osastav без шпаргалок!",
+    "victory": "Блестяще! Три главных падежа и цвета покорены. Урок 3 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l03-b1",
+        "kind": "choice",
+        "prompt": "Выбери верный перевод «десять красных цветков»:",
+        "options": [
+          "kümme punast lille",
+          "kümme punane lill",
+          "kümme punased lilled",
+          "kümme punase lille"
+        ],
+        "answer": "kümme punast lille",
+        "explanation": "kümme punast lille."
+      },
+      {
+        "id": "l03-b2",
+        "kind": "fill_gap",
+        "prompt": "Преобразуй во мн.ч.: «See on minu raamat» -> «Need on minu ___.»",
+        "etTemplate": "Need on minu ___.",
+        "answer": "raamatud",
+        "accepted": [
+          "raamatud"
+        ],
+        "explanation": "raamat · raamatu -> raamatud."
+      },
+      {
+        "id": "l03-b3",
+        "kind": "choice",
+        "prompt": "Как сказать «Мне нравится утро»?",
+        "options": [
+          "Mulle meeldib hommik.",
+          "Mul meeldib hommik.",
+          "Mina meeldib hommik.",
+          "Mulle meeldivad hommik."
+        ],
+        "answer": "Mulle meeldib hommik.",
+        "explanation": "Kellele meeldib? Mulle meeldib hommik."
+      },
+      {
+        "id": "l03-b4",
+        "kind": "fill_gap",
+        "prompt": "Вставь отрицательную команду на «ты»: «___ kõnni ta peal!» (Не ходи!)",
+        "etTemplate": "___ kõnni ta peal!",
+        "answer": "Ära",
+        "accepted": [
+          "Ära",
+          "ära"
+        ],
+        "explanation": "Стихотворение Hando Runnel «Vari»: Ära sina kõnni ta peal!"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v03-01",
+      "lesson": 3,
+      "et": "üks",
+      "forms": "üks · ühe · üht",
+      "ru": "один",
+      "en": "one",
+      "pos": "num"
+    },
+    {
+      "id": "v03-02",
+      "lesson": 3,
+      "et": "kaks",
+      "forms": "kaks · kahe · kaht",
+      "ru": "два",
+      "en": "two",
+      "pos": "num"
+    },
+    {
+      "id": "v03-03",
+      "lesson": 3,
+      "et": "kolm",
+      "forms": "kolm · kolme · kolme",
+      "ru": "три",
+      "en": "three",
+      "pos": "num"
+    },
+    {
+      "id": "v03-04",
+      "lesson": 3,
+      "et": "neli",
+      "forms": "neli · nelja · nelja",
+      "ru": "четыре",
+      "en": "four",
+      "pos": "num"
+    },
+    {
+      "id": "v03-05",
+      "lesson": 3,
+      "et": "viis",
+      "forms": "viis · viie · viit",
+      "ru": "пять",
+      "en": "five",
+      "pos": "num"
+    },
+    {
+      "id": "v03-06",
+      "lesson": 3,
+      "et": "kuus",
+      "forms": "kuus · kuue · kuut",
+      "ru": "шесть",
+      "en": "six",
+      "pos": "num"
+    },
+    {
+      "id": "v03-07",
+      "lesson": 3,
+      "et": "seitse",
+      "forms": "seitse · seitsme · seitset",
+      "ru": "семь",
+      "en": "seven",
+      "pos": "num"
+    },
+    {
+      "id": "v03-08",
+      "lesson": 3,
+      "et": "kaheksa",
+      "forms": "kaheksa · kaheksa · kaheksat",
+      "ru": "восемь",
+      "en": "eight",
+      "pos": "num"
+    },
+    {
+      "id": "v03-09",
+      "lesson": 3,
+      "et": "üheksa",
+      "forms": "üheksa · üheksa · üheksat",
+      "ru": "девять",
+      "en": "nine",
+      "pos": "num"
+    },
+    {
+      "id": "v03-10",
+      "lesson": 3,
+      "et": "kümme",
+      "forms": "kümme · kümne · kümmet",
+      "ru": "десять",
+      "en": "ten",
+      "pos": "num"
+    },
+    {
+      "id": "v03-11",
+      "lesson": 3,
+      "et": "mitu",
+      "forms": "mitu · mitme · mitut",
+      "ru": "сколько",
+      "en": "how many",
+      "pos": "pron"
+    },
+    {
+      "id": "v03-12",
+      "lesson": 3,
+      "et": "värv",
+      "forms": "värv · värvi · värvi",
+      "ru": "цвет",
+      "en": "colour",
+      "pos": "noun"
+    },
+    {
+      "id": "v03-13",
+      "lesson": 3,
+      "et": "must",
+      "forms": "must · musta · musta",
+      "ru": "чёрный",
+      "en": "black",
+      "pos": "adj"
+    },
+    {
+      "id": "v03-14",
+      "lesson": 3,
+      "et": "valge",
+      "forms": "valge · valge · valget",
+      "ru": "белый",
+      "en": "white",
+      "pos": "adj"
+    },
+    {
+      "id": "v03-15",
+      "lesson": 3,
+      "et": "hall",
+      "forms": "hall · halli · halli",
+      "ru": "серый",
+      "en": "grey",
+      "pos": "adj"
+    },
+    {
+      "id": "v03-16",
+      "lesson": 3,
+      "et": "kollane",
+      "forms": "kollane · kollase · kollast",
+      "ru": "жёлтый",
+      "en": "yellow",
+      "pos": "adj"
+    },
+    {
+      "id": "v03-17",
+      "lesson": 3,
+      "et": "pruun",
+      "forms": "pruun · pruuni · pruuni",
+      "ru": "коричневый",
+      "en": "brown",
+      "pos": "adj"
+    },
+    {
+      "id": "v03-18",
+      "lesson": 3,
+      "et": "roheline",
+      "forms": "roheline · rohelise · rohelist",
+      "ru": "зелёный",
+      "en": "green",
+      "pos": "adj"
+    },
+    {
+      "id": "v03-19",
+      "lesson": 3,
+      "et": "sinine",
+      "forms": "sinine · sinise · sinist",
+      "ru": "синий",
+      "en": "blue",
+      "pos": "adj"
+    },
+    {
+      "id": "v03-20",
+      "lesson": 3,
+      "et": "punane",
+      "forms": "punane · punase · punast",
+      "ru": "красный",
+      "en": "red",
+      "pos": "adj"
+    },
+    {
+      "id": "v03-21",
+      "lesson": 3,
+      "et": "kass",
+      "forms": "kass · kassi · kassi",
+      "ru": "кот, кошка",
+      "en": "cat",
+      "pos": "noun"
+    },
+    {
+      "id": "v03-22",
+      "lesson": 3,
+      "et": "koer",
+      "forms": "koer · koera · koera",
+      "ru": "собака",
+      "en": "dog",
+      "pos": "noun"
+    },
+    {
+      "id": "v03-23",
+      "lesson": 3,
+      "et": "lill",
+      "forms": "lill · lille · lille",
+      "ru": "цветок",
+      "en": "flower",
+      "pos": "noun"
+    },
+    {
+      "id": "v03-24",
+      "lesson": 3,
+      "et": "õde",
+      "forms": "õde · õe · õde",
+      "ru": "сестра",
+      "en": "sister",
+      "pos": "noun"
+    },
+    {
+      "id": "v03-25",
+      "lesson": 3,
+      "et": "vend",
+      "forms": "vend · venna · venda",
+      "ru": "брат",
+      "en": "brother",
+      "pos": "noun"
+    },
+    {
+      "id": "v03-26",
+      "lesson": 3,
+      "et": "meeldima",
+      "forms": "meeldima · meeldida · meeldib",
+      "ru": "нравиться",
+      "en": "to like",
+      "pos": "verb"
+    },
+    {
+      "id": "v03-27",
+      "lesson": 3,
+      "et": "vaatama",
+      "forms": "vaatama · vaadata · vaatab",
+      "ru": "смотреть",
+      "en": "to look",
+      "pos": "verb"
+    },
+    {
+      "id": "v03-28",
+      "lesson": 3,
+      "et": "tüdruk",
+      "forms": "tüdruk · tüdruku · tüdrukut",
+      "ru": "девочка",
+      "en": "girl",
+      "pos": "noun"
+    },
+    {
+      "id": "v03-29",
+      "lesson": 3,
+      "et": "poiss",
+      "forms": "poiss · poisi · poissi",
+      "ru": "мальчик",
+      "en": "boy",
+      "pos": "noun"
+    },
+    {
+      "id": "v03-30",
+      "lesson": 3,
+      "et": "lemmikvärv",
+      "forms": "lemmikvärv · lemmikvärvi · lemmikvärvi",
+      "ru": "любимый цвет",
+      "en": "favourite colour",
+      "pos": "noun"
+    }
+  ]
+}

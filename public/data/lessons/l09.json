@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "id": "l09-ametid",
+  "sourceBook": "course-a1",
+  "lessonNumber": 9,
+  "title": "Kellena te töötate?",
+  "subtitle": "Профессии, падежи -na (кем?) и -ks (кем стать?), местоимения mind/sind/teda, часы работы",
+  "location": "Бизнес-центр и клиника в Таллине",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_classroom_office.png",
+    "cover": "/assets/ui/covers/l09.png",
+    "characters": {
+      "lepp": {
+        "name": "Dr. Lepp",
+        "role": "Arst / Õppejõud · Врач и лектор",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/dr_lepp_neutral.png",
+          "happy": "/assets/sprites/dr_lepp_neutral.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l09.mp3",
+    "duration": 96.89
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoogid 1–2 · Кем вы работаете?",
+      "setting": "Доктор Лепп и Мартин рассказывают о своих профессиях.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "l09-d1-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage, kellena te töötate?",
+          "ru": "Извините, кем вы работаете?",
+          "start": 26.19,
+          "end": 35.19,
+          "grammarNote": "Kellena? (падеж olev на -na) = «в качестве кого? кем?».",
+          "glossary": {
+            "kellena": "кем (в качестве кого)",
+            "töötate": "работаете"
+          }
+        },
+        {
+          "id": "l09-d1-02",
+          "speaker": "lepp",
+          "emotion": "happy",
+          "et": "Ma töötan arstina. Ja kellena töötab teie abikaasa?",
+          "ru": "Я работаю врачом. А кем работает ваш супруг / ваша супруга?",
+          "start": 45.14,
+          "end": 48.14,
+          "grammarNote": "arst -> omastav arsti + -na = arstina.",
+          "glossary": {
+            "arstina": "врачом"
+          }
+        },
+        {
+          "id": "l09-d1-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tema on fotograaf.",
+          "ru": "Он/она фотограф.",
+          "start": 45.14,
+          "end": 48.14,
+          "grammarNote": "С глаголом olema (on) профессия стоит в nimetav: ta on fotograaf.",
+          "glossary": {
+            "fotograaf": "фотограф"
+          }
+        },
+        {
+          "id": "l09-d1-04",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kus sa praegu töötad? Kellena sa töötad?",
+          "ru": "Где ты сейчас работаешь? Кем ты работаешь?",
+          "start": 0.0,
+          "end": 4.34,
+          "grammarNote": null,
+          "glossary": {
+            "praegu": "сейчас"
+          },
+          "track": "/audio/tts/l09/l09-d1-04.mp3"
+        },
+        {
+          "id": "l09-d1-05",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Ma töötan ühes firmas raamatupidajana. Arvuti aitab mind.",
+          "ru": "Я работаю в одной фирме бухгалтером. Компьютер помогает мне.",
+          "start": 55.14,
+          "end": 59.14,
+          "grammarNote": "aitama + osastav (keda?): mind, sind, teda, meid, teid, neid.",
+          "glossary": {
+            "raamatupidajana": "бухгалтером",
+            "arvuti": "компьютер",
+            "mind": "мне/меня (osastav)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Jutt · Семья Тыну и часы работы",
+      "setting": "Кто где работает и когда открыты магазины и почта.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "l09-d2-01",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Minu isa on taksojuht ja ema on juuksur. Minu õde töötab sekretärina ja vend politseinikuna.",
+          "ru": "Мой папа таксист, а мама парикмахер. Моя сестра работает секретарём, а брат полицейским.",
+          "start": 0.0,
+          "end": 6.95,
+          "grammarNote": "politseinik -> politseiniku + -na = politseinikuna.",
+          "glossary": {
+            "juuksur": "парикмахер",
+            "politseinikuna": "полицейским"
+          },
+          "track": "/audio/tts/l09/l09-d2-01.mp3"
+        },
+        {
+          "id": "l09-d2-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Aga kelleks sina tahad saada?",
+          "ru": "А кем ты хочешь стать?",
+          "start": 74.14,
+          "end": 77.14,
+          "grammarNote": "Kelleks? (падеж saav на -ks) = «кем стать?».",
+          "glossary": {
+            "kelleks": "кем (стать)",
+            "saada": "стать"
+          }
+        },
+        {
+          "id": "l09-d2-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Mina tahan saada bussijuhiks!",
+          "ru": "Я хочу стать водителем автобуса!",
+          "start": 77.14,
+          "end": 81.14,
+          "grammarNote": "bussijuht -> omastav bussijuhi + -ks = bussijuhiks.",
+          "glossary": {
+            "bussijuhiks": "водителем автобуса"
+          }
+        },
+        {
+          "id": "l09-d2-04",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kauplus on avatud ja lahti, aga pühapäeval on see suletud ja kinni.",
+          "ru": "Магазин открыт, но в воскресенье он закрыт.",
+          "start": 0.0,
+          "end": 4.55,
+          "grammarNote": "on avatud = on lahti (открыто); on suletud = on kinni (закрыто).",
+          "glossary": {
+            "avatud": "открыто",
+            "lahti": "открыто",
+            "suletud": "закрыто",
+            "kinni": "закрыто"
+          },
+          "track": "/audio/tts/l09/l09-d2-04.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-na-ks",
+      "title": "Падежи профессий: -na (работать кем) vs -ks (стать кем)",
+      "summary": "Оба окончания крепятся к основе omastav! Kellena sa töötad? — arstina, politseinikuna, müüjana. Kelleks sa tahad saada? — fotograafiks, bussijuhiks.",
+      "examples": [
+        {
+          "et": "Õde töötab sekretärina. Vend tahab saada fotograafiks.",
+          "ru": "Сестра работает секретарём. Брат хочет стать фотографом."
+        }
+      ]
+    },
+    {
+      "id": "g-pronouns-osastav",
+      "title": "Личные местоимения в Osastav (Keda?)",
+      "summary": "mina -> mind, sina -> sind, tema -> teda, meie -> meid, teie -> teid, nemad -> neid. Используется после aitama, armastama, tundma, kuulma.",
+      "examples": [
+        {
+          "et": "Aita mind! Ma aitan sind! Aidake meid!",
+          "ru": "Помоги мне! Я помогу тебе! Помогите нам!"
+        }
+      ]
+    },
+    {
+      "id": "g-open-closed",
+      "title": "Открыто / Закрыто и отрицание ei vs mitte",
+      "summary": "avatud = lahti (открыто), suletud = kinni (закрыто). Глаголы отрицаются через ei (ei ole, ei tunne), а слова без глагола — через mitte (mitte eriti, mitte kunagi, mina mitte).",
+      "examples": [
+        {
+          "et": "Kas täna on ilus ilm? — Mitte eriti.",
+          "ru": "Сегодня хорошая погода? — Не особенно."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l09-ex1",
+      "kind": "fill_gap",
+      "prompt": "Поставь «arst» в падеж -na («кем?»): «Ma töötan ___.»",
+      "etTemplate": "Ma töötan ___.",
+      "answer": "arstina",
+      "accepted": [
+        "arstina"
+      ],
+      "hint": "arst · arsti + -na.",
+      "explanation": "Диалог 1: Ma töötan arstina."
+    },
+    {
+      "id": "l09-ex2",
+      "kind": "fill_gap",
+      "prompt": "Поставь «fotograaf» в падеж -ks («кем стать?»): «Ta tahab saada ___.»",
+      "etTemplate": "Ta tahab saada ___.",
+      "answer": "fotograafiks",
+      "accepted": [
+        "fotograafiks"
+      ],
+      "hint": "fotograaf · fotograafi + -ks.",
+      "explanation": "Kelleks? — Fotograafiks."
+    },
+    {
+      "id": "l09-ex3",
+      "kind": "choice",
+      "prompt": "Выбери верную форму местоимения: «Arvuti aitab ___.» (мне / меня)",
+      "options": [
+        "mind",
+        "minu",
+        "mulle",
+        "mina"
+      ],
+      "answer": "mind",
+      "hint": "aitama требует Keda? (osastav).",
+      "explanation": "Arvuti aitab mind."
+    },
+    {
+      "id": "l09-ex4",
+      "kind": "choice",
+      "prompt": "Где работает «hambaarst» (стоматолог)?",
+      "options": [
+        "polikliinikus",
+        "postkontoris",
+        "autoteeninduses",
+        "restoranis"
+      ],
+      "answer": "polikliinikus",
+      "hint": "hambaarst = зубной врач.",
+      "explanation": "Hambaarst töötab polikliinikus."
+    },
+    {
+      "id": "l09-ex5",
+      "kind": "choice",
+      "prompt": "Какая пара синонимов означает «закрыто»?",
+      "options": [
+        "suletud = kinni",
+        "avatud = lahti",
+        "avatud = kinni",
+        "suletud = lahti"
+      ],
+      "answer": "suletud = kinni",
+      "hint": "avatud = lahti (открыто).",
+      "explanation": "Вывески."
+    },
+    {
+      "id": "l09-ex6",
+      "kind": "choice",
+      "prompt": "Как сказать «Никогда» в ответе «Oled sa Viinis käinud?»",
+      "options": [
+        "Ei, mitte kunagi.",
+        "Ei, ei kunagi.",
+        "Mitte ole.",
+        "Ei, kunagi."
+      ],
+      "answer": "Ei, mitte kunagi.",
+      "hint": "Без глагола используется mitte!",
+      "explanation": "Ei, mitte kunagi."
+    },
+    {
+      "id": "l09-ex7",
+      "kind": "speak",
+      "prompt": "Спроси вежливо, кем работает собеседник:",
+      "answer": "Vabandage, kellena te töötate?",
+      "hint": "Чётко протяни öö в töötate.",
+      "explanation": "Заглавная фраза 9-го урока."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Глава Отдела Кадров",
+    "title": "Собеседование по профессиям (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Назови профессии, места работы и падежи -na / -ks без единой осечки!",
+    "victory": "Кадры проверены! Урок 9 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l09-b1",
+        "kind": "fill_gap",
+        "prompt": "Поставь «müüja» в -na: «Vanaema töötab kaubamajas ___.»",
+        "etTemplate": "Vanaema töötab kaubamajas ___.",
+        "answer": "müüjana",
+        "accepted": [
+          "müüjana"
+        ],
+        "explanation": "müüja -> müüjana."
+      },
+      {
+        "id": "l09-b2",
+        "kind": "choice",
+        "prompt": "Как сказать «Помогите нам!»?",
+        "options": [
+          "Aidake meid!",
+          "Aidake meile!",
+          "Aidake meie!",
+          "Aita meid!"
+        ],
+        "answer": "Aidake meid!",
+        "explanation": "Aidake meid!"
+      },
+      {
+        "id": "l09-b3",
+        "kind": "choice",
+        "prompt": "Что означает эстонская пословица «Kuidas töö, nõnda palk»?",
+        "options": [
+          "Какова работа, такова и зарплата.",
+          "Утро вечера мудренее.",
+          "Повторение — мать учения.",
+          "Друг познаётся в беде."
+        ],
+        "answer": "Какова работа, такова и зарплата.",
+        "explanation": "Пословица со."
+      },
+      {
+        "id": "l09-b4",
+        "kind": "fill_gap",
+        "prompt": "Вставь нужную форму «он хочет стать полицейским»: «Ta tahab saada ___.»",
+        "etTemplate": "Ta tahab saada ___.",
+        "answer": "politseinikuks",
+        "accepted": [
+          "politseinikuks"
+        ],
+        "explanation": "politseinik · politseiniku + -ks = politseinikuks."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v09-01",
+      "lesson": 9,
+      "et": "arst",
+      "forms": "arst · arsti · arsti",
+      "ru": "врач",
+      "en": "doctor",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-02",
+      "lesson": 9,
+      "et": "hambaarst",
+      "forms": "hambaarst · hambaarsti · hambaarsti",
+      "ru": "стоматолог",
+      "en": "dentist",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-03",
+      "lesson": 9,
+      "et": "fotograaf",
+      "forms": "fotograaf · fotograafi · fotograafi",
+      "ru": "фотограф",
+      "en": "photographer",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-04",
+      "lesson": 9,
+      "et": "raamatupidaja",
+      "forms": "raamatupidaja · raamatupidaja · raamatupidajat",
+      "ru": "бухгалтер",
+      "en": "accountant",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-05",
+      "lesson": 9,
+      "et": "mehaanik",
+      "forms": "mehaanik · mehaaniku · mehaanikut",
+      "ru": "механик",
+      "en": "mechanic",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-06",
+      "lesson": 9,
+      "et": "postiljon",
+      "forms": "postiljon · postiljoni · postiljoni",
+      "ru": "почтальон",
+      "en": "postman",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-07",
+      "lesson": 9,
+      "et": "sekretär",
+      "forms": "sekretär · sekretäri · sekretäri",
+      "ru": "секретарь",
+      "en": "secretary",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-08",
+      "lesson": 9,
+      "et": "ettekandja",
+      "forms": "ettekandja · ettekandja · ettekandjat",
+      "ru": "официантка",
+      "en": "waitress",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-09",
+      "lesson": 9,
+      "et": "kelner",
+      "forms": "kelner · kelneri · kelnerit",
+      "ru": "официант",
+      "en": "waiter",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-10",
+      "lesson": 9,
+      "et": "juuksur",
+      "forms": "juuksur · juuksuri · juuksurit",
+      "ru": "парикмахер",
+      "en": "hairdresser",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-11",
+      "lesson": 9,
+      "et": "bussijuht",
+      "forms": "bussijuht · bussijuhi · bussijuhti",
+      "ru": "водитель автобуса",
+      "en": "bus driver",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-12",
+      "lesson": 9,
+      "et": "politseinik",
+      "forms": "politseinik · politseiniku · politseinikku",
+      "ru": "полицейский",
+      "en": "police officer",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-13",
+      "lesson": 9,
+      "et": "müüja",
+      "forms": "müüja · müüja · müüjat",
+      "ru": "продавец",
+      "en": "salesperson",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-14",
+      "lesson": 9,
+      "et": "haigla",
+      "forms": "haigla · haigla · haiglat",
+      "ru": "больница",
+      "en": "hospital",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-15",
+      "lesson": 9,
+      "et": "polikliinik",
+      "forms": "polikliinik · polikliiniku · polikliinikut",
+      "ru": "поликлиника",
+      "en": "polyclinic",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-16",
+      "lesson": 9,
+      "et": "büroo",
+      "forms": "büroo · büroo · bürood",
+      "ru": "офис, бюро",
+      "en": "office",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-17",
+      "lesson": 9,
+      "et": "kauplus",
+      "forms": "kauplus · kaupluse · kauplust",
+      "ru": "магазин",
+      "en": "shop",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-18",
+      "lesson": 9,
+      "et": "postkontor",
+      "forms": "postkontor · postkontori · postkontorit",
+      "ru": "почтовое отделение",
+      "en": "post office",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-19",
+      "lesson": 9,
+      "et": "arvuti",
+      "forms": "arvuti · arvuti · arvutit",
+      "ru": "компьютер",
+      "en": "computer",
+      "pos": "noun"
+    },
+    {
+      "id": "v09-20",
+      "lesson": 9,
+      "et": "aitama",
+      "forms": "aitama · aidata · aitab",
+      "ru": "помогать",
+      "en": "to help",
+      "pos": "verb"
+    },
+    {
+      "id": "v09-21",
+      "lesson": 9,
+      "et": "tundma",
+      "forms": "tundma · tunda · tunneb",
+      "ru": "знать (человека), чувствовать",
+      "en": "to know, feel",
+      "pos": "verb"
+    },
+    {
+      "id": "v09-22",
+      "lesson": 9,
+      "et": "avatud",
+      "forms": "avatud",
+      "ru": "открыт",
+      "en": "open",
+      "pos": "adj"
+    },
+    {
+      "id": "v09-23",
+      "lesson": 9,
+      "et": "suletud",
+      "forms": "suletud",
+      "ru": "закрыт",
+      "en": "closed",
+      "pos": "adj"
+    },
+    {
+      "id": "v09-24",
+      "lesson": 9,
+      "et": "lahti",
+      "forms": "lahti",
+      "ru": "открыто",
+      "en": "open",
+      "pos": "adv"
+    },
+    {
+      "id": "v09-25",
+      "lesson": 9,
+      "et": "kinni",
+      "forms": "kinni",
+      "ru": "закрыто",
+      "en": "closed",
+      "pos": "adv"
+    },
+    {
+      "id": "v09-26",
+      "lesson": 9,
+      "et": "palk",
+      "forms": "palk · palga · palka",
+      "ru": "зарплата",
+      "en": "salary",
+      "pos": "noun"
+    }
+  ]
+}

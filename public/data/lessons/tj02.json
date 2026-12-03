@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "id": "tj02-tervis",
+  "sourceBook": "course-b1",
+  "lessonNumber": 2,
+  "title": "Ega haigus käi mööda puid",
+  "subtitle": "Акт V · Глава II: дигирецепт, формы лекарств (-na), запись в поликлинике, isikukood и täisminevik (olema + -nud)",
+  "location": "Стоматологическая клиника Тынисмяэ и аптека",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+    "cover": "/assets/ui/covers/tj02.png",
+    "characters": {
+      "lepp": {
+        "name": "Dr. Lepp",
+        "role": "Arst / Õppejõud · Врач и лектор",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/dr_lepp_neutral.png",
+          "happy": "/assets/sprites/dr_lepp_neutral.png"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Registratuuris · Личный код, дигирецепт и запись к врачу",
+      "setting": "Реальный эстонский опыт A2–B1: называем isikukood, проверяем запись и оплачиваем visiiditasu картой.",
+      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "lines": [
+        {
+          "id": "tj02-d1-01",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Tere! Teie isikukood, palun? Kas teil on mõni dokument kaasas?",
+          "ru": "Здравствуйте! Ваш личный код, пожалуйста? У вас есть какой-нибудь документ с собой?",
+          "start": 0.0,
+          "end": 6.32,
+          "grammarNote": "isikukood = 11-значный личный код в Эстонии.",
+          "glossary": {
+            "isikukood": "личный код",
+            "kaasas": "с собой"
+          },
+          "track": "/audio/tts/tj02/tj02-d1-01.mp3"
+        },
+        {
+          "id": "tj02-d1-02",
+          "speaker": "martin",
+          "emotion": "thinking",
+          "et": "Kahjuks mul pole ID-kaarti kaasas, aga ma tean isikukoodi peast! Mul oli aeg silmaarsti juurde.",
+          "ru": "К сожалению, у меня нет с собой ID-карты, но я знаю личный код наизусть! У меня была запись к окулисту.",
+          "start": 0.0,
+          "end": 7.16,
+          "grammarNote": "peast teadma = знать наизусть; meelde tulema = вспоминаться.",
+          "glossary": {
+            "peast teadma": "знать наизусть",
+            "silmaarsti": "окулиста"
+          },
+          "track": "/audio/tts/tj02/tj02-d1-02.mp3"
+        },
+        {
+          "id": "tj02-d1-03",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Arvuti näitab, et uus tasuline aeg on pakkuda 3 nädala pärast. Visiiditasu on 14 eurot. Kas maksate kaardiga?",
+          "ru": "Компьютер показывает, что новое платное время есть через 3 недели. Плата за визит — 14 евро. Будете платить картой?",
+          "start": 0.0,
+          "end": 8.75,
+          "grammarNote": "visiiditasu = плата за визит; tasuline = платный.",
+          "glossary": {
+            "tasuline": "платный",
+            "visiiditasu": "плата за визит"
+          },
+          "track": "/audio/tts/tj02/tj02-d1-03.mp3"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Digiretsept · В аптеке: формы лекарств на -na",
+      "setting": "Получаем лекарство по цифровому рецепту и выбираем форму — таблетки, сироп или аэрозоль.",
+      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "lines": [
+        {
+          "id": "tj02-d2-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere! Arst on mulle digiretsepti välja kirjutanud. Ja on teil midagi kurguvalu vastu — aerosoolina või imemistablettidena?",
+          "ru": "Здравствуйте! Врач выписал мне дигирецепт. И есть ли у вас что-нибудь от боли в горле — в виде аэрозоля или таблеток для рассасывания?",
+          "start": 0.0,
+          "end": 9.59,
+          "grammarNote": "on välja kirjutanud = täisminevik (выписал, результат актуален); -na (millena?) = в виде чего.",
+          "glossary": {
+            "digiretsepti": "дигирецепт",
+            "aerosoolina": "в виде аэрозоля",
+            "imemistablettidena": "в виде леденцов/таблеток для рассасывания"
+          },
+          "track": "/audio/tts/tj02/tj02-d2-01.mp3"
+        },
+        {
+          "id": "tj02-d2-02",
+          "speaker": "lepp",
+          "emotion": "happy",
+          "et": "Jah, meil on seda siirupina, pulbrina ja geelina ka. Palun esitage dokument ja saate ravimi kohe kätte!",
+          "ru": "Да, у нас оно есть также в виде сиропа, порошка и геля. Пожалуйста, предъявите документ, и вы сразу получите лекарство!",
+          "start": 0.0,
+          "end": 9.06,
+          "grammarNote": "esitama = предъявлять; kätte saama = получить на руки.",
+          "glossary": {
+            "esitage": "предъявите",
+            "geelina": "в виде геля"
+          },
+          "track": "/audio/tts/tj02/tj02-d2-02.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tj02-millena",
+      "title": "Падеж Olev (-na) для формы лекарств",
+      "summary": "Отвечает на вопрос Millena? (в каком виде?): aerosoolina, tablettidena, siirupina, salvina, pulbrina, tilkadena, geelina.",
+      "examples": [
+        {
+          "et": "Kas soovite seda rohtu tablettidena või siirupina?",
+          "ru": "Вы хотите это лекарство в таблетках или в сиропе?"
+        }
+      ]
+    },
+    {
+      "id": "g-tj02-taisminevik",
+      "title": "Täisminevik (olema + -nud) и союзы ja / aga / kuid / et",
+      "summary": "Täisminevik: ma olen käinud / ma ei ole käinud (опыт или результат к настоящему моменту). Союзы: ja (и), aga / kuid (но/однако), et (что — всегда с запятой перед et!).",
+      "examples": [
+        {
+          "et": "Mul on selline mure, et arst ei ole veel retsepti välja kirjutanud.",
+          "ru": "У меня такая проблема, что врач ещё не выписал рецепт."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tj02-ex1",
+      "kind": "choice",
+      "prompt": "Как сказать «в виде капель» (tilgad -> Millena?)?",
+      "options": [
+        "tilkadena",
+        "tilkadele",
+        "tilkadest",
+        "tilkadega"
+      ],
+      "answer": "tilkadena",
+      "hint": "Падеж olev (-na).",
+      "explanation": "tilkadena, tablettidena, salvina, geelina."
+    },
+    {
+      "id": "tj02-ex2",
+      "kind": "fill_gap",
+      "prompt": "Вставь слово «наизусть» (___ teadma): «Ma ei tea isikukoodi ___.»",
+      "etTemplate": "Ma ei tea isikukoodi ___.",
+      "answer": "peast",
+      "accepted": [
+        "peast"
+      ],
+      "hint": "Словарь.",
+      "explanation": "peast teadma = знать наизусть."
+    },
+    {
+      "id": "tj02-ex3",
+      "kind": "choice",
+      "prompt": "Что означает «Tulge nelja paiku»?",
+      "options": [
+        "Приходите около четырёх.",
+        "Приходите ровно в четыре.",
+        "Приходите до четырёх.",
+        "Приходите на четыре дня."
+      ],
+      "answer": "Приходите около четырёх.",
+      "hint": "omastav + paiku.",
+      "explanation": "lõuna / nelja paiku = около обеда / четырёх."
+    },
+    {
+      "id": "tj02-ex4",
+      "kind": "fill_gap",
+      "prompt": "Поставь «käima» в täisminevik: «Kas te olete kunagi hambaarsti juures ___?»",
+      "etTemplate": "Kas te olete kunagi hambaarsti juures ___?",
+      "answer": "käinud",
+      "accepted": [
+        "käinud"
+      ],
+      "hint": "olema + -nud.",
+      "explanation": "Раздел 10: Täisminevik."
+    },
+    {
+      "id": "tj02-ex5",
+      "kind": "choice",
+      "prompt": "Что означает глагол «välja kirjutama» в контексте врача?",
+      "options": [
+        "выписывать (рецепт)",
+        "проверять документ",
+        "записываться на приём",
+        "оплачивать картой"
+      ],
+      "answer": "выписывать (рецепт)",
+      "hint": "digiretsepti välja kirjutama.",
+      "explanation": "Словарь."
+    },
+    {
+      "id": "tj02-ex6",
+      "kind": "speak",
+      "prompt": "Спроси в регистратуре: «А можно ли у вас заплатить картой?»:",
+      "answer": "Kas teil kaardiga saab ka maksta?",
+      "hint": "kaart -> kaardiga.",
+      "explanation": "Диалог 2."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Главврач Тынисмяэ",
+    "title": "Экзамен по дигирецепту и täisminevik",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Пройди регистратуру, аптеку и täisminevik без единой ошибки!",
+    "victory": "Раздел II Eesti-Quest пройден!",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "tj02-b1",
+        "kind": "choice",
+        "prompt": "Что означает «kõõmašampoon»?",
+        "options": [
+          "шампунь от перхоти",
+          "крем для рук",
+          "зубная паста",
+          "сироп от кашля"
+        ],
+        "answer": "шампунь от перхоти",
+        "explanation": "kõõmašampoon."
+      },
+      {
+        "id": "tj02-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь слово «вспомниться» (___ tulema): «Ei tule ___!»",
+        "etTemplate": "Hmh, ei tule ___!",
+        "answer": "meelde",
+        "accepted": [
+          "meelde"
+        ],
+        "explanation": "meelde tulema."
+      },
+      {
+        "id": "tj02-b3",
+        "kind": "choice",
+        "prompt": "Как сказать «у меня такая проблема, что...»?",
+        "options": [
+          "Mul on selline mure, et...",
+          "Mul on selline mure, kuid...",
+          "Mul on selline mure, aga...",
+          "Mul on selline mure, või..."
+        ],
+        "answer": "Mul on selline mure, et...",
+        "explanation": "Раздел 9: Mul on selline mure, et..."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vtj2-01",
+      "lesson": 2,
+      "et": "digiretsept",
+      "forms": "digiretsept · digiretsepti · digiretsepti",
+      "ru": "цифровой рецепт",
+      "en": "digital prescription",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-02",
+      "lesson": 2,
+      "et": "isikukood",
+      "forms": "isikukood · isikukoodi · isikukoodi",
+      "ru": "личный код",
+      "en": "personal ID code",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-03",
+      "lesson": 2,
+      "et": "visiiditasu",
+      "forms": "visiiditasu · visiiditasu · visiiditasu",
+      "ru": "плата за визит",
+      "en": "visit fee",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-04",
+      "lesson": 2,
+      "et": "hambaarst",
+      "forms": "hambaarst · hambaarsti · hambaarsti",
+      "ru": "стоматолог",
+      "en": "dentist",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-05",
+      "lesson": 2,
+      "et": "silmaarst",
+      "forms": "silmaarst · silmaarsti · silmaarsti",
+      "ru": "окулист",
+      "en": "eye doctor",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-06",
+      "lesson": 2,
+      "et": "kirurg",
+      "forms": "kirurg · kirurgi · kirurgi",
+      "ru": "хирург",
+      "en": "surgeon",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-07",
+      "lesson": 2,
+      "et": "siirup",
+      "forms": "siirup · siirupi · siirupit",
+      "ru": "сироп",
+      "en": "syrup",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-08",
+      "lesson": 2,
+      "et": "geel",
+      "forms": "geel · geeli · geeli",
+      "ru": "гель",
+      "en": "gel",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-09",
+      "lesson": 2,
+      "et": "mure",
+      "forms": "mure · mure · muret",
+      "ru": "забота, проблема",
+      "en": "worry, problem",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-10",
+      "lesson": 2,
+      "et": "vahe",
+      "forms": "vahe · vahe · vahet",
+      "ru": "разница, промежуток",
+      "en": "difference",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-11",
+      "lesson": 2,
+      "et": "tasuline",
+      "forms": "tasuline · tasulise · tasulist",
+      "ru": "платный",
+      "en": "paid, fee-based",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj2-12",
+      "lesson": 2,
+      "et": "esitama",
+      "forms": "esitama · esitada · esitab",
+      "ru": "предъявлять, представлять",
+      "en": "to present, submit",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj2-13",
+      "lesson": 2,
+      "et": "paiku",
+      "forms": "paiku",
+      "ru": "около (по времени)",
+      "en": "around (time)",
+      "pos": "postp"
+    },
+    {
+      "id": "vtj2-14",
+      "lesson": 2,
+      "et": "kuid",
+      "forms": "kuid",
+      "ru": "однако, но",
+      "en": "however, but",
+      "pos": "conj"
+    },
+    {
+      "id": "vtj2-15",
+      "lesson": 2,
+      "et": "analüüs",
+      "forms": "analüüs · analüüsi · analüüsi",
+      "ru": "анализ",
+      "en": "medical test",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj2-16",
+      "lesson": 2,
+      "et": "uuring",
+      "forms": "uuring · uuringu · uuringut",
+      "ru": "обследование, исследование",
+      "en": "examination, study",
+      "pos": "noun"
+    }
+  ]
+}

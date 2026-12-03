@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "id": "l12-pood",
+  "sourceBook": "course-a1",
+  "lessonNumber": 12,
+  "title": "Läheme poodi",
+  "subtitle": "Продукты, рынок, степени сравнения прилагательных (-m / kõige -m) и «Машина времени» 90-х",
+  "location": "Продуктовый магазин и рынок Балтийского вокзала",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_supermarket.png",
+    "cover": "/assets/ui/covers/l12.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l12.mp3",
+    "duration": 138.92
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · В продуктовом магазине",
+      "setting": "Маре за прилавком, а ты покупаешь продукты по списку.",
+      "background": "/assets/bg/tallinn_supermarket.png",
+      "lines": [
+        {
+          "id": "l12-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Mida teile?",
+          "ru": "Что вам подать?",
+          "start": 26.04,
+          "end": 29.04,
+          "grammarNote": null,
+          "glossary": {
+            "mida teile": "что вам"
+          }
+        },
+        {
+          "id": "l12-d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Palun mulle üks leib, üks sai, pakk piima ja 300 grammi juustu!",
+          "ru": "Мне, пожалуйста, один чёрный хлеб, один белый, пачку молока и 300 граммов сыра!",
+          "start": 19.04,
+          "end": 26.04,
+          "grammarNote": "После мер веса и упаковки (pakk, pudel, kilo, gramm) всегда ainsuse osastav: pakk piima, 300 grammi juustu.",
+          "glossary": {
+            "leib": "чёрный хлеб",
+            "sai": "белый хлеб",
+            "pakk": "пачка",
+            "juustu": "сыра"
+          }
+        },
+        {
+          "id": "l12-d1-03",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Palun, ja mida veel?",
+          "ru": "Пожалуйста, и что ещё?",
+          "start": 37.04,
+          "end": 39.04,
+          "grammarNote": null,
+          "glossary": {
+            "veel": "ещё"
+          }
+        },
+        {
+          "id": "l12-d1-04",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Kaks pudelit mineraalvett ja pakk mahla. Palun apelsinimahla!",
+          "ru": "Две бутылки минеральной воды и пачку сока. Пожалуйста, апельсинового сока!",
+          "start": 29.04,
+          "end": 33.04,
+          "grammarNote": "mineraalvesi -> mineraalvett (osastav).",
+          "glossary": {
+            "pudelit": "бутылки",
+            "apelsinimahla": "апельсинового сока"
+          }
+        },
+        {
+          "id": "l12-d1-05",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Palun! Kas see on kõik? Kokku 165 krooni palun.",
+          "ru": "Пожалуйста! Это всё? Итого 165 крон, пожалуйста. (Машина времени 90-х: сегодня ~10.50 eurot!)",
+          "start": 39.04,
+          "end": 42.04,
+          "grammarNote": "Машина времени 90-х: 165 krooni (EEK) -> сегодня в Эстонии платят в eurot (EUR).",
+          "glossary": {
+            "kokku": "всего, итого",
+            "kõik": "всё"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 2–3 · На рынке (картофель, груши и черешня)",
+      "setting": "Сравниваем цены и сладость фруктов на рынке.",
+      "background": "/assets/bg/tallinn_supermarket.png",
+      "lines": [
+        {
+          "id": "l12-d2-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Oi, kui ilusad kartulid teil on! Mis need maksavad?",
+          "ru": "Ой, какая красивая у вас картошка! Сколько она стоит?",
+          "start": 56.83,
+          "end": 66.46,
+          "grammarNote": "kartulid — мн.ч., поэтому глагол во мн.ч.: maksavad.",
+          "glossary": {
+            "kartulid": "картофель"
+          }
+        },
+        {
+          "id": "l12-d2-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Viis krooni kilo. Ei ole üldse kallis! Kevadel on see tavaline hind.",
+          "ru": "Пять крон за килограмм. Совсем не дорого! Весной это обычная цена.",
+          "start": 70.46,
+          "end": 74.46,
+          "grammarNote": "kallis (дорогой) <-> odav (дешёвый).",
+          "glossary": {
+            "kallis": "дорогой",
+            "hind": "цена"
+          }
+        },
+        {
+          "id": "l12-d2-03",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Öelge palun, missugused pirnid on paremad, kas kollased või punased?",
+          "ru": "Скажите, пожалуйста, какие груши лучше — жёлтые или красные?",
+          "start": 92.7,
+          "end": 100.86,
+          "grammarNote": "hea -> parem -> kõige parem (хороший -> лучше -> лучший).",
+          "glossary": {
+            "pirnid": "груши",
+            "paremad": "лучше (мн.ч.)"
+          }
+        },
+        {
+          "id": "l12-d2-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kollased. Need on küll kallimad, aga magusamad.",
+          "ru": "Жёлтые. Они хоть и дороже, но слаще.",
+          "start": 106.86,
+          "end": 109.86,
+          "grammarNote": "Сравнительная степень: omastav + -m (kallis -> kalli -> kallim; magus -> magusa -> magusam).",
+          "glossary": {
+            "kallimad": "дороже",
+            "magusamad": "слаще"
+          }
+        },
+        {
+          "id": "l12-d2-05",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Siis ma võtan ühe kilo. Andke mulle palun veel pool kilo tomateid ja mõned apelsinid!",
+          "ru": "Тогда я возьму один килограмм. Дайте мне, пожалуйста, ещё полкило помидоров и несколько апельсинов!",
+          "start": 112.86,
+          "end": 118.86,
+          "grammarNote": "andma -> andke! («дайте!»); võtma -> ma võtan («я возьму»).",
+          "glossary": {
+            "võtan": "возьму",
+            "andke": "дайте",
+            "tomateid": "помидоров"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-comparative",
+      "title": "Степени сравнения прилагательных (-m / kõige -m)",
+      "summary": "Сравнительная степень = omastav + -m (odav -> odavam, suur -> suurem, magus -> magusam). Превосходная = kõige + сравнительная (kõige odavam, kõige kallim). Исключение: hea -> parem -> kõige parem.",
+      "examples": [
+        {
+          "et": "Pirnid on kallimad kui õunad. Kartulid on kõige odavamad.",
+          "ru": "Груши дороже, чем яблоки. Картошка самая дешёвая."
+        },
+        {
+          "et": "Ploomid on niisama kallid kui kirsid.",
+          "ru": "Сливы такие же дорогие, как черешня."
+        }
+      ]
+    },
+    {
+      "id": "g-quantities",
+      "title": "Упаковки, вес и «закончилось» (otsas)",
+      "summary": "pakk piima (пачка молока), pudel vett (бутылка воды), kilo kartuleid (кило картошки), 300 grammi juustu. «Закончилось»: Sidrunid on otsas / on otsa saanud.",
+      "examples": [
+        {
+          "et": "Kas teil sidruneid on? — Kahjuks on sidrunid juba otsas.",
+          "ru": "У вас есть лимоны? — К сожалению, лимоны уже закончились."
+        }
+      ]
+    },
+    {
+      "id": "g-timemachine-12",
+      "title": "Машина времени 90-х: кроны -> евро",
+      "summary": "В оригинале курса цены в krooni (EEK). В современной Эстонии с 2011 года используется euro (1 euro, 2 eurot, 10 eurot).",
+      "examples": [
+        {
+          "et": "1998: 165 krooni -> Сегодня: kümme eurot ja viiskümmend senti.",
+          "ru": "165 крон -> 10 евро 50 центов."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l12-ex1",
+      "kind": "choice",
+      "prompt": "Выбери правильную сравнительную степень от «hea» (хороший):",
+      "options": [
+        "parem",
+        "heam",
+        "heaim",
+        "rohkem"
+      ],
+      "answer": "parem",
+      "hint": "Исключение из таблицы!",
+      "explanation": "hea -> parem -> kõige parem."
+    },
+    {
+      "id": "l12-ex2",
+      "kind": "fill_gap",
+      "prompt": "Образуй сравнительную степень от «magus» (сладкий): «Kollased pirnid on ___.» (мн.ч.)",
+      "etTemplate": "Kollased pirnid on ___.",
+      "answer": "magusamad",
+      "accepted": [
+        "magusamad"
+      ],
+      "hint": "magus -> magusa -> magusam -> мн.ч. + -d.",
+      "explanation": "Диалог 3: Need on küll kallimad, aga magusamad."
+    },
+    {
+      "id": "l12-ex3",
+      "kind": "choice",
+      "prompt": "Как попросить «300 граммов сыра» (juust)?",
+      "options": [
+        "300 grammi juustu",
+        "300 grammi juust",
+        "300 grammi juustud",
+        "300 gramm juustu"
+      ],
+      "answer": "300 grammi juustu",
+      "hint": "juust · juustu · juustu.",
+      "explanation": "Диалог 1."
+    },
+    {
+      "id": "l12-ex4",
+      "kind": "choice",
+      "prompt": "Что означает фраза продавца «Sidrunid on juba otsas»?",
+      "options": [
+        "Лимоны уже закончились.",
+        "Лимоны очень дешёвые.",
+        "Лимоны на верхней полке.",
+        "Лимоны самые сладкие."
+      ],
+      "answer": "Лимоны уже закончились.",
+      "hint": "otsas = на исходе, распродано.",
+      "explanation": "Sidrunid on otsas / otsa saanud."
+    },
+    {
+      "id": "l12-ex5",
+      "kind": "fill_gap",
+      "prompt": "Обнови цену из 90-х на современные евро (osastav после 12): «See maksab kaksteist ___.»",
+      "etTemplate": "See maksab kaksteist ___.",
+      "answer": "eurot",
+      "accepted": [
+        "eurot"
+      ],
+      "hint": "euro · euro · eurot.",
+      "explanation": "После числительных > 1 всегда eurot!"
+    },
+    {
+      "id": "l12-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери вопрос «Сколько это всего стоит?»:",
+      "tokens": [
+        "Mis",
+        "see",
+        "kokku",
+        "maksab?"
+      ],
+      "answer": "Mis see kokku maksab?",
+      "hint": "kokku = итого, всего.",
+      "explanation": "Диалог 1.",
+      "audioTrack": "/audio/tts/l12/ex-l12-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.4
+    },
+    {
+      "id": "l12-ex7",
+      "kind": "speak",
+      "prompt": "Попроси на рынке три килограмма картошки:",
+      "answer": "Hästi, andke mulle siis kolm kilo.",
+      "hint": "Чётко произнеси ä в hästi.",
+      "explanation": "Диалог 2."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Директор Рынка",
+    "title": "Торг на рынке без подсказок",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Сравни цены, закажи правильный вес и не попадись на «otsas»!",
+    "victory": "Корзина полна свежих продуктов по лучшей цене! Урок 12 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l12-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «самый дешёвый» от odav?",
+        "options": [
+          "kõige odavam",
+          "kõige odav",
+          "odavaim kui",
+          "rohkem odav"
+        ],
+        "answer": "kõige odavam",
+        "explanation": "odav -> odavam -> kõige odavam."
+      },
+      {
+        "id": "l12-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь слово «чем» в сравнении: «Pirnid on kallimad ___ õunad.»",
+        "etTemplate": "Pirnid on kallimad ___ õunad.",
+        "answer": "kui",
+        "accepted": [
+          "kui"
+        ],
+        "explanation": "kallimad kui õunad."
+      },
+      {
+        "id": "l12-b3",
+        "kind": "choice",
+        "prompt": "Какая форма сравнительной степени от «lühike» (короткий)?",
+        "options": [
+          "lühem",
+          "lühikem",
+          "lühikesem",
+          "vähem"
+        ],
+        "answer": "lühem",
+        "explanation": "Таблица: lühike -> lühem -> kõige lühem."
+      },
+      {
+        "id": "l12-b4",
+        "kind": "choice",
+        "prompt": "В чём разница между «leib» и «sai» в Эстонии?",
+        "options": [
+          "leib = ржаной/чёрный хлеб, sai = пшеничный/белый хлеб",
+          "leib = белый, sai = чёрный",
+          "оба слова означают булочку",
+          "leib = сыр, sai = масло"
+        ],
+        "answer": "leib = ржаной/чёрный хлеб, sai = пшеничный/белый хлеб",
+        "explanation": "Классика эстонского стола."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v12-01",
+      "lesson": 12,
+      "et": "pood",
+      "forms": "pood · poe · poodi",
+      "ru": "магазин",
+      "en": "shop",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-02",
+      "lesson": 12,
+      "et": "turg",
+      "forms": "turg · turu · turgu",
+      "ru": "рынок",
+      "en": "market",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-03",
+      "lesson": 12,
+      "et": "leib",
+      "forms": "leib · leiva · leiba",
+      "ru": "чёрный/ржаной хлеб",
+      "en": "rye bread",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-04",
+      "lesson": 12,
+      "et": "sai",
+      "forms": "sai · saia · saia",
+      "ru": "белый хлеб, булка",
+      "en": "white bread",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-05",
+      "lesson": 12,
+      "et": "piim",
+      "forms": "piim · piima · piima",
+      "ru": "молоко",
+      "en": "milk",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-06",
+      "lesson": 12,
+      "et": "juust",
+      "forms": "juust · juustu · juustu",
+      "ru": "сыр",
+      "en": "cheese",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-07",
+      "lesson": 12,
+      "et": "või",
+      "forms": "või · või · võid",
+      "ru": "сливочное масло",
+      "en": "butter",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-08",
+      "lesson": 12,
+      "et": "hapukoor",
+      "forms": "hapukoor · hapukoore · hapukoort",
+      "ru": "сметана",
+      "en": "sour cream",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-09",
+      "lesson": 12,
+      "et": "kohupiim",
+      "forms": "kohupiim · kohupiima · kohupiima",
+      "ru": "творог",
+      "en": "curd cheese",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-10",
+      "lesson": 12,
+      "et": "liha",
+      "forms": "liha · liha · liha",
+      "ru": "мясо",
+      "en": "meat",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-11",
+      "lesson": 12,
+      "et": "kala",
+      "forms": "kala · kala · kala",
+      "ru": "рыба",
+      "en": "fish",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-12",
+      "lesson": 12,
+      "et": "kana",
+      "forms": "kana · kana · kana",
+      "ru": "курица",
+      "en": "chicken",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-13",
+      "lesson": 12,
+      "et": "kartul",
+      "forms": "kartul · kartuli · kartulit",
+      "ru": "картофель",
+      "en": "potato",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-14",
+      "lesson": 12,
+      "et": "tomat",
+      "forms": "tomat · tomati · tomatit",
+      "ru": "помидор",
+      "en": "tomato",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-15",
+      "lesson": 12,
+      "et": "kurk",
+      "forms": "kurk · kurgi · kurki",
+      "ru": "огурец",
+      "en": "cucumber",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-16",
+      "lesson": 12,
+      "et": "porgand",
+      "forms": "porgand · porgandi · porgandit",
+      "ru": "морковь",
+      "en": "carrot",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-17",
+      "lesson": 12,
+      "et": "sibul",
+      "forms": "sibul · sibula · sibulat",
+      "ru": "лук",
+      "en": "onion",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-18",
+      "lesson": 12,
+      "et": "õun",
+      "forms": "õun · õuna · õuna",
+      "ru": "яблоко",
+      "en": "apple",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-19",
+      "lesson": 12,
+      "et": "pirn",
+      "forms": "pirn · pirni · pirni",
+      "ru": "груша",
+      "en": "pear",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-20",
+      "lesson": 12,
+      "et": "kirss",
+      "forms": "kirss · kirsi · kirssi",
+      "ru": "вишня, черешня",
+      "en": "cherry",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-21",
+      "lesson": 12,
+      "et": "sidrun",
+      "forms": "sidrun · sidruni · sidrunit",
+      "ru": "лимон",
+      "en": "lemon",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-22",
+      "lesson": 12,
+      "et": "kallis",
+      "forms": "kallis · kalli · kallist",
+      "ru": "дорогой",
+      "en": "expensive",
+      "pos": "adj"
+    },
+    {
+      "id": "v12-23",
+      "lesson": 12,
+      "et": "odav",
+      "forms": "odav · odava · odavat",
+      "ru": "дешёвый",
+      "en": "cheap",
+      "pos": "adj"
+    },
+    {
+      "id": "v12-24",
+      "lesson": 12,
+      "et": "magus",
+      "forms": "magus · magusa · magusat",
+      "ru": "сладкий",
+      "en": "sweet",
+      "pos": "adj"
+    },
+    {
+      "id": "v12-25",
+      "lesson": 12,
+      "et": "hind",
+      "forms": "hind · hinna · hinda",
+      "ru": "цена",
+      "en": "price",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-26",
+      "lesson": 12,
+      "et": "pakk",
+      "forms": "pakk · paki · pakki",
+      "ru": "пачка, пакет",
+      "en": "pack",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-27",
+      "lesson": 12,
+      "et": "pudel",
+      "forms": "pudel · pudeli · pudelit",
+      "ru": "бутылка",
+      "en": "bottle",
+      "pos": "noun"
+    },
+    {
+      "id": "v12-28",
+      "lesson": 12,
+      "et": "otsas",
+      "forms": "otsas",
+      "ru": "закончилось, распродано",
+      "en": "sold out",
+      "pos": "adv"
+    }
+  ]
+}

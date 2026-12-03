@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "id": "tj05-riided",
+  "sourceBook": "course-b1",
+  "lessonNumber": 5,
+  "title": "Narri meest, aga mitte mehe mütsi",
+  "subtitle": "Акт V · Глава V: подробный словарь одежды и аксессуаров (kaabu/kübar, sõrmkindad/labakindad) и советы в бутике",
+  "location": "Бутик и универмаг в центре Тарту",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_supermarket.png",
+    "cover": "/assets/ui/covers/tj05.png?v=4",
+    "characters": {
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Mis teil täna seljas on? · Стиль, одежда и аксессуары",
+      "setting": "Подбираем наряд на приём и отличаем тонкости гардероба: kaabu vs kübar, sõrmkindad vs labakindad.",
+      "background": "/assets/bg/tallinn_supermarket.png",
+      "lines": [
+        {
+          "id": "tj05-d1-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere! Kas te oskate mulle midagi pidulikku soovitada? Mul on nädalavahetusel vastuvõtt.",
+          "ru": "Здравствуйте! Можете посоветовать мне что-нибудь нарядное? У меня в выходные приём.",
+          "start": 0.0,
+          "end": 6.69,
+          "grammarNote": "Kas te oskate midagi soovitada? — заголовок раздела 2.",
+          "glossary": {
+            "pidulikku": "нарядного, праздничного",
+            "soovitada": "посоветовать"
+          },
+          "track": "/audio/tts/tj05/tj05-d1-01.mp3"
+        },
+        {
+          "id": "tj05-d1-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Meestele sobivad hästi ülikond, valge triiksärk, viigipüksid ja lips. Naistele aga stiilne kostüüm või kleit ja ilusad kõrvarõngad!",
+          "ru": "Мужчинам отлично подойдут костюм, белая рубашка, брюки со стрелками и галстук. А женщинам — стильный костюм или платье и красивые серьги!",
+          "start": 0.0,
+          "end": 9.59,
+          "grammarNote": "ülikond (мужской костюм) vs kostüüm (женский костюм); triiksärk = классическая рубашка.",
+          "glossary": {
+            "triiksärk": "классическая рубашка",
+            "viigipüksid": "брюки со стрелками",
+            "kõrvarõngad": "серьги"
+          },
+          "track": "/audio/tts/tj05/tj05-d1-02.mp3"
+        },
+        {
+          "id": "tj05-d1-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Aga igapäevaseks kandmiseks eelistan ma pusa, teksasid ja mugavaid botaseid — ning talvel sooje labakindaid!",
+          "ru": "А на каждый день я предпочитаю худи, джинсы и удобные кроссовки — а зимой тёплые варежки!",
+          "start": 0.0,
+          "end": 7.76,
+          "grammarNote": "sõrmkindad (перчатки — с пальцами) vs labakindad (варежки).",
+          "glossary": {
+            "pusa": "толстовка, худи",
+            "botaseid": "кроссовки",
+            "labakindaid": "варежки"
+          },
+          "track": "/audio/tts/tj05/tj05-d1-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tj05-wardrobe-pairs",
+      "title": "Точные пары одежды и аксессуаров",
+      "summary": "kaabu (мужская шляпа) vs kübar (женская шляпа); ülikond (мужской костюм) vs kostüüm (женский костюм); sõrmkindad (перчатки) vs labakindad (варежки); käekell (наручные часы), käevõru (браслет), sõrmus (кольцо), kõrvarõngas (серьга), rahakott (кошелёк).",
+      "examples": [
+        {
+          "et": "Tal on seljas triiksärk ja pintsak, käes sõrmkindad ja ees prillid.",
+          "ru": "На нём рубашка и пиджак, на руках перчатки и на лице очки."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tj05-ex1",
+      "kind": "choice",
+      "prompt": "Чем отличаются «sõrmkindad» от «labakindad»?",
+      "options": [
+        "sõrmkindad = перчатки, labakindad = варежки",
+        "sõrmkindad = носки, labakindad = колготки",
+        "sõrmkindad = ботинки, labakindad = кроссовки",
+        "sõrmkindad = шарф, labakindad = шапка"
+      ],
+      "answer": "sõrmkindad = перчатки, labakindad = варежки",
+      "hint": "sõrm = палец.",
+      "explanation": "Список одежды."
+    },
+    {
+      "id": "tj05-ex2",
+      "kind": "choice",
+      "prompt": "Что означает «rahakott»?",
+      "options": [
+        "кошелёк",
+        "женская сумочка",
+        "ремень",
+        "браслет"
+      ],
+      "answer": "кошелёк",
+      "hint": "raha (деньги) + kott (сумка/мешок).",
+      "explanation": "Словарь аксессуаров."
+    },
+    {
+      "id": "tj05-ex3",
+      "kind": "fill_gap",
+      "prompt": "Вставь слово «кольцо» (от sõrm — палец): «ilus kuldne ___»",
+      "etTemplate": "ilus kuldne ___",
+      "answer": "sõrmus",
+      "accepted": [
+        "sõrmus"
+      ],
+      "hint": "sõrm ->...",
+      "explanation": "sõrmus = кольцо."
+    },
+    {
+      "id": "tj05-ex4",
+      "kind": "choice",
+      "prompt": "Какое слово означает «мужская шляпа» (в отличие от женской kübar)?",
+      "options": [
+        "kaabu",
+        "müts",
+        "pusa",
+        "vest"
+      ],
+      "answer": "kaabu",
+      "hint": "kaabu (муж.) vs kübar (жен.).",
+      "explanation": "."
+    },
+    {
+      "id": "tj05-ex5",
+      "kind": "speak",
+      "prompt": "Попроси продавца: «Вы не могли бы что-нибудь посоветовать?»:",
+      "answer": "Kas te oskate midagi soovitada?",
+      "hint": "oskama + -da.",
+      "explanation": "Заголовок раздела 2."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Стилист Тарту",
+    "title": "Дресс-код B1 (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Назови все нюансы гардероба и аксессуаров без единой ошибки!",
+    "victory": "Безупречный стиль! Раздел V Eesti-Quest пройден!",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "tj05-b1",
+        "kind": "choice",
+        "prompt": "Что такое «viigipüksid»?",
+        "options": [
+          "классические брюки со стрелками",
+          "спортивные штаны",
+          "шорты",
+          "колготки"
+        ],
+        "answer": "классические брюки со стрелками",
+        "explanation": "."
+      },
+      {
+        "id": "tj05-b2",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «браслет»?",
+        "options": [
+          "käevõru",
+          "käekell",
+          "kõrvarõngas",
+          "käekott"
+        ],
+        "answer": "käevõru",
+        "explanation": "käsi (рука) + võru (обод/кольцо) —."
+      },
+      {
+        "id": "tj05-b3",
+        "kind": "fill_gap",
+        "prompt": "Вставь слово «толстовка / свитшот» (4 буквы): «soe ___»",
+        "etTemplate": "soe ___",
+        "answer": "pusa",
+        "accepted": [
+          "pusa"
+        ],
+        "explanation": "pusa."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vtj5-01",
+      "lesson": 5,
+      "et": "kaabu",
+      "forms": "kaabu · kaabu · kaabut",
+      "ru": "шляпа (мужская)",
+      "en": "men’s hat",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-02",
+      "lesson": 5,
+      "et": "kübar",
+      "forms": "kübar · kübara · kübarat",
+      "ru": "шляпа (женская)",
+      "en": "women’s hat",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-03",
+      "lesson": 5,
+      "et": "viigipüksid",
+      "forms": "viigipüksid · viigipükste · viigipükse",
+      "ru": "брюки со стрелками",
+      "en": "dress trousers",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-04",
+      "lesson": 5,
+      "et": "triiksärk",
+      "forms": "triiksärk · triiksärgi · triiksärki",
+      "ru": "классическая рубашка",
+      "en": "dress shirt",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-05",
+      "lesson": 5,
+      "et": "pusa",
+      "forms": "pusa · pusa · pusa",
+      "ru": "толстовка, худи",
+      "en": "sweatshirt, hoodie",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-06",
+      "lesson": 5,
+      "et": "pintsak",
+      "forms": "pintsak · pintsaku · pintsakut",
+      "ru": "пиджак",
+      "en": "suit jacket",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-07",
+      "lesson": 5,
+      "et": "botased",
+      "forms": "botased · botaste · botaseid",
+      "ru": "кроссовки",
+      "en": "sneakers, trainers",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-08",
+      "lesson": 5,
+      "et": "sõrmkindad",
+      "forms": "sõrmkindad · sõrmkinnaste · sõrmkindaid",
+      "ru": "перчатки",
+      "en": "gloves",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-09",
+      "lesson": 5,
+      "et": "labakindad",
+      "forms": "labakindad · labakinnaste · labakindaid",
+      "ru": "варежки",
+      "en": "mittens",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-10",
+      "lesson": 5,
+      "et": "käevõru",
+      "forms": "käevõru · käevõru · käevõru",
+      "ru": "браслет",
+      "en": "bracelet",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-11",
+      "lesson": 5,
+      "et": "sõrmus",
+      "forms": "sõrmus · sõrmuse · sõrmust",
+      "ru": "кольцо",
+      "en": "ring",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-12",
+      "lesson": 5,
+      "et": "kõrvarõngas",
+      "forms": "kõrvarõngas · kõrvarõnga · kõrvarõngast",
+      "ru": "серьга",
+      "en": "earring",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-13",
+      "lesson": 5,
+      "et": "rahakott",
+      "forms": "rahakott · rahakoti · rahakotti",
+      "ru": "кошелёк",
+      "en": "wallet",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-14",
+      "lesson": 5,
+      "et": "vöö",
+      "forms": "vöö · vöö · vööd",
+      "ru": "пояс, ремень",
+      "en": "belt",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-15",
+      "lesson": 5,
+      "et": "rihm",
+      "forms": "rihm · rihma · rihma",
+      "ru": "ремень",
+      "en": "strap, belt",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj5-16",
+      "lesson": 5,
+      "et": "vest",
+      "forms": "vest · vesti · vesti",
+      "ru": "жилет",
+      "en": "waistcoat, vest",
+      "pos": "noun"
+    }
+  ]
+}

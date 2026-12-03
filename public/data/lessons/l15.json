@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 1,
+  "id": "l15-kulla",
+  "sourceBook": "course-a1",
+  "lessonNumber": 15,
+  "title": "Läheme külla",
+  "subtitle": "В гостях, угощение и рецепт пирога, прошедшее время (Lihtminevik: -sin/-sid/-s и ei + -nud)",
+  "location": "Гостиная друзей в Таллине",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/estonian_home_living.png",
+    "cover": "/assets/ui/covers/l15.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l15.mp3",
+    "duration": 224.42
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Готовимся к приходу гостей",
+      "setting": "Маре и Мартин решают, что приготовить к приходу друзей.",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "l15-d1-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Ega sa ei ole unustanud, et homme tulevad meile külalised?",
+          "ru": "Ты ведь не забыла, что завтра к нам придут гости?",
+          "start": 16.21,
+          "end": 19.81,
+          "grammarNote": "Ega sa ei ole... — мягкий вопрос с сомнением («Ты ведь не...?»).",
+          "glossary": {
+            "unustanud": "забыла",
+            "külalised": "гости"
+          }
+        },
+        {
+          "id": "l15-d1-02",
+          "speaker": "mare",
+          "emotion": "thinking",
+          "et": "Ei ole, aga ma ei tea, mida neile pakkuda!",
+          "ru": "Нет, но я не знаю, чем их угостить!",
+          "start": 19.81,
+          "end": 22.65,
+          "grammarNote": "pakkuma = предлагать, угощать.",
+          "glossary": {
+            "neile": "им",
+            "pakkuda": "предложить"
+          }
+        },
+        {
+          "id": "l15-d1-03",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Ma arvan, et sa võiksid teha maasikakooki, see tuleb sul nii hästi välja!",
+          "ru": "Я думаю, ты могла бы испечь клубничный пирог — он у тебя так хорошо получается!",
+          "start": 22.65,
+          "end": 25.73,
+          "grammarNote": "välja tulema = «получаться, удаваться».",
+          "glossary": {
+            "maasikakooki": "клубничный пирог",
+            "tuleb välja": "получается"
+          }
+        },
+        {
+          "id": "l15-d1-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Aga midagi soolast peaks ka olema. Teeme suitsukala- või seenesalatit! Oled nõus?",
+          "ru": "Но что-нибудь солёное тоже должно быть. Сделаем салат с копчёной рыбой или грибами! Согласен?",
+          "start": 28.25,
+          "end": 32.09,
+          "grammarNote": "nõus olema = быть согласным.",
+          "glossary": {
+            "soolast": "солёного",
+            "seenesalatit": "грибной салат",
+            "nõus": "согласен"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 2–3 · Гости пришли! За столом",
+      "setting": "Звенит звонок — гости приносят цветы, пробуют салаты и фирменный пирог.",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "l15-d2-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Tere õhtust, tulge sisse! Võtke mantlid ära ja astuge edasi!",
+          "ru": "Добрый вечер, заходите! Снимайте пальто и проходите!",
+          "start": 61.37,
+          "end": 64.93,
+          "grammarNote": "sisse tulema (войти), ära võtma (снять), edasi astuma (пройти дальше).",
+          "glossary": {
+            "tulge sisse": "заходите",
+            "astuge edasi": "проходите"
+          }
+        },
+        {
+          "id": "l15-d2-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Vabandage, et me hiljaks jäime! Palun, siin on sulle lilled ja mõned väikesed koogid!",
+          "ru": "Извините, что мы опоздали! Пожалуйста, вот тебе цветы и пирожные!",
+          "start": 75.57,
+          "end": 79.13,
+          "grammarNote": "jäime — простое прошедшее время (lihtminevik) от jääma.",
+          "glossary": {
+            "hiljaks jäime": "мы опоздали",
+            "koogid": "пирожные"
+          }
+        },
+        {
+          "id": "l15-d2-03",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Pererahva terviseks! Palun proovige seenesalatit ja suitsukalasalatit!",
+          "ru": "За здоровье хозяев! Пожалуйста, попробуйте грибной и рыбный салат!",
+          "start": 103.7,
+          "end": 106.42,
+          "grammarNote": "Terviseks! = «За здоровье!» / «На здоровье!».",
+          "glossary": {
+            "pererahva": "хозяев дома",
+            "terviseks": "за здоровье"
+          }
+        },
+        {
+          "id": "l15-d2-04",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Oi, kui maitsev! Millest sa selle koogi tegid? Kas sa mulle ka retsepti annad?",
+          "ru": "Ой, как вкусно! Из чего ты сделала этот пирог? Дашь мне тоже рецепт?",
+          "start": 0.0,
+          "end": 5.96,
+          "grammarNote": "Millest? (-st) = «Из чего?»: jahust, suhkrust, munadest.",
+          "glossary": {
+            "maitsev": "вкусный",
+            "millest": "из чего",
+            "tegid": "сделала"
+          },
+          "track": "/audio/tts/l15/l15-d2-04.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-past-tense",
+      "title": "Простое прошедшее время (Lihtminevik)",
+      "summary": "Признак прошедшего времени — суффикс -si- (в 3-м лице ед.ч. просто -s): ma käisin, sa käisid, ta käis, me käisime, te käisite, nad käisid. Отрицание ОДНО для всех лиц: ei + причастие на -nud (ma/ta/nad ei käinud, ei teinud, ei olnud)!",
+      "examples": [
+        {
+          "et": "Eile ma käisin külas. Eile ma ei käinud kinos.",
+          "ru": "Вчера я ходил в гости. Вчера я не ходил в кино."
+        },
+        {
+          "et": "olema -> olin / ei olnud; tegema -> tegin / ei teinud; tulema -> tulin / ei tulnud.",
+          "ru": "быть, делать, приходить в прошедшем времени."
+        }
+      ]
+    },
+    {
+      "id": "g-millest",
+      "title": "Из чего? (Millest?) и меры в рецептах",
+      "summary": "Материал/ингредиенты стоят в seestütlev (-st): jahust (из муки), suhkrust (из сахара), munadest (из яиц). Меры: l (liiter), kl (klaas), spl (supilusikas), tl (teelusikas).",
+      "examples": [
+        {
+          "et": "Panin munad, jahu ja suhkru kokku ja kook oligi valmis!",
+          "ru": "Смешала яйца, муку и сахар — и пирог готов!"
+        }
+      ]
+    },
+    {
+      "id": "g-kulla",
+      "title": "В гости (külla) / в гостях (külas) / на праздник (-le / -l)",
+      "summary": "külla minema (идти в гости), külas käima (быть в гостях). События: sünnipäevale / sünnipäeval, peole / peol, pulma / pulmas.",
+      "examples": [
+        {
+          "et": "Me läheme sõpradele külla. Eelmisel nädalal käisime peol.",
+          "ru": "Мы идём в гости к друзьям. На прошлой неделе мы были на вечеринке."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l15-ex1",
+      "kind": "fill_gap",
+      "prompt": "Поставь глагол käima в прошедшее время (1-е лицо): «Eile ma ___ külas.»",
+      "etTemplate": "Eile ma ___ külas.",
+      "answer": "käisin",
+      "accepted": [
+        "käisin"
+      ],
+      "hint": "käi + -sin.",
+      "explanation": "Eile ma käisin külas."
+    },
+    {
+      "id": "l15-ex2",
+      "kind": "fill_gap",
+      "prompt": "Поставь глагол käima в отрицательное прошедшее время: «Eile ma ___ kinos.»",
+      "etTemplate": "Eile ma ___ kinos.",
+      "answer": "ei käinud",
+      "accepted": [
+        "ei käinud"
+      ],
+      "hint": "ei + причастие на -nud!",
+      "explanation": "Отрицание в lihtminevik: ei + -nud (ei käinud)."
+    },
+    {
+      "id": "l15-ex3",
+      "kind": "choice",
+      "prompt": "«Из чего ты испекла пирог?» — выбери верные формы (-st):",
+      "options": [
+        "Jahust, suhkrust, munadest.",
+        "Jahu, suhkur, munad.",
+        "Jahus, suhkrus, munades.",
+        "Jahuga, suhkruga, munadega."
+      ],
+      "answer": "Jahust, suhkrust, munadest.",
+      "hint": "Millest? = -st.",
+      "explanation": "Jahust, suhkrust, munadest."
+    },
+    {
+      "id": "l15-ex4",
+      "kind": "choice",
+      "prompt": "Что означает «Pane porgandid potti -> Porgandid on ___»?",
+      "options": [
+        "potis",
+        "potti",
+        "potist",
+        "potil"
+      ],
+      "answer": "potis",
+      "hint": "Kuhu? potti -> Kus? potis.",
+      "explanation": "Таблица контейнеров."
+    },
+    {
+      "id": "l15-ex5",
+      "kind": "fill_gap",
+      "prompt": "Переведи в прошедшее время: «Me elame Tallinnas» -> «Me ___ Tallinnas.»",
+      "etTemplate": "Me ___ Tallinnas.",
+      "answer": "elasime",
+      "accepted": [
+        "elasime"
+      ],
+      "hint": "ela + -sime.",
+      "explanation": "Harjutus 2.1: Me elasime Tallinnas."
+    },
+    {
+      "id": "l15-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери приветствие хозяев «Снимайте пальто и проходите!»:",
+      "tokens": [
+        "Võtke",
+        "mantlid",
+        "ära",
+        "ja",
+        "astuge",
+        "edasi!"
+      ],
+      "answer": "Võtke mantlid ära ja astuge edasi!",
+      "hint": "ära võtma + edasi astuma.",
+      "explanation": "Диалог 2.",
+      "audioTrack": "/audio/tts/l15/ex-l15-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.13
+    },
+    {
+      "id": "l15-ex7",
+      "kind": "speak",
+      "prompt": "Произнеси тост и похвали салат:",
+      "answer": "Pererahva terviseks! Seenesalat on väga maitsev!",
+      "hint": "Чётко произнеси ä в väga.",
+      "explanation": "Диалог 3."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Шеф-повар Приёма",
+    "title": "Испытание прошедшего времени (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Проверь свои знания прошедшего времени (lihtminevik) и рецепта клубничного пирога!",
+    "victory": "Гости в восторге, пирог удался на славу! Урок 15 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l15-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «Он не видел» (nägema в отр. прош. времени)?",
+        "options": [
+          "Ta ei näinud.",
+          "Ta ei nägi.",
+          "Ta ei nägis.",
+          "Ta ei näenud."
+        ],
+        "answer": "Ta ei näinud.",
+        "explanation": "Таблица: nägema -> nägin / ei näinud."
+      },
+      {
+        "id": "l15-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь «olema» в прошедшее время «они были»: «Nad ___ peol.»",
+        "etTemplate": "Nad ___ peol.",
+        "answer": "olid",
+        "accepted": [
+          "olid"
+        ],
+        "explanation": "olema -> olin, olid, oli, olime, olite, olid."
+      },
+      {
+        "id": "l15-b3",
+        "kind": "choice",
+        "prompt": "Что означает «See kook tuleb sul nii hästi välja!»?",
+        "options": [
+          "Этот пирог у тебя так хорошо получается!",
+          "Этот пирог нужно вынуть из духовки!",
+          "Этот пирог закончился!",
+          "Я пойду за пирогом!"
+        ],
+        "answer": "Этот пирог у тебя так хорошо получается!",
+        "explanation": "välja tulema = удаваться, получаться."
+      },
+      {
+        "id": "l15-b4",
+        "kind": "fill_gap",
+        "prompt": "Вставь пропущенное слово: «Nädal ___ käis ta kohvikus.» (неделю назад)",
+        "etTemplate": "Nädal ___ käis ta kohvikus.",
+        "answer": "tagasi",
+        "accepted": [
+          "tagasi"
+        ],
+        "explanation": "nädal tagasi, kaks tundi tagasi."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v15-01",
+      "lesson": 15,
+      "et": "külaline",
+      "forms": "külaline · külalise · külalist",
+      "ru": "гость",
+      "en": "guest",
+      "pos": "noun"
+    },
+    {
+      "id": "v15-02",
+      "lesson": 15,
+      "et": "külla",
+      "forms": "külla",
+      "ru": "в гости",
+      "en": "for a visit",
+      "pos": "adv"
+    },
+    {
+      "id": "v15-03",
+      "lesson": 15,
+      "et": "pererahvas",
+      "forms": "pererahvas · pererahva · pererahvast",
+      "ru": "хозяева дома",
+      "en": "hosts",
+      "pos": "noun"
+    },
+    {
+      "id": "v15-04",
+      "lesson": 15,
+      "et": "maasikas",
+      "forms": "maasikas · maasika · maasikat",
+      "ru": "клубника",
+      "en": "strawberry",
+      "pos": "noun"
+    },
+    {
+      "id": "v15-05",
+      "lesson": 15,
+      "et": "seen",
+      "forms": "seen · seene · seent",
+      "ru": "гриб",
+      "en": "mushroom",
+      "pos": "noun"
+    },
+    {
+      "id": "v15-06",
+      "lesson": 15,
+      "et": "salat",
+      "forms": "salat · salati · salatit",
+      "ru": "салат",
+      "en": "salad",
+      "pos": "noun"
+    },
+    {
+      "id": "v15-07",
+      "lesson": 15,
+      "et": "jahu",
+      "forms": "jahu · jahu · jahu",
+      "ru": "мука",
+      "en": "flour",
+      "pos": "noun"
+    },
+    {
+      "id": "v15-08",
+      "lesson": 15,
+      "et": "muna",
+      "forms": "muna · muna · muna",
+      "ru": "яйцо",
+      "en": "egg",
+      "pos": "noun"
+    },
+    {
+      "id": "v15-09",
+      "lesson": 15,
+      "et": "retsept",
+      "forms": "retsept · retsepti · retsepti",
+      "ru": "рецепт",
+      "en": "recipe",
+      "pos": "noun"
+    },
+    {
+      "id": "v15-10",
+      "lesson": 15,
+      "et": "maitsev",
+      "forms": "maitsev · maitsva · maitsvat",
+      "ru": "вкусный",
+      "en": "delicious",
+      "pos": "adj"
+    },
+    {
+      "id": "v15-11",
+      "lesson": 15,
+      "et": "soolane",
+      "forms": "soolane · soolase · soolast",
+      "ru": "солёный",
+      "en": "salty, savoury",
+      "pos": "adj"
+    },
+    {
+      "id": "v15-12",
+      "lesson": 15,
+      "et": "lihtne",
+      "forms": "lihtne · lihtsa · lihtsat",
+      "ru": "простой",
+      "en": "simple",
+      "pos": "adj"
+    },
+    {
+      "id": "v15-13",
+      "lesson": 15,
+      "et": "valmis",
+      "forms": "valmis",
+      "ru": "готовый",
+      "en": "ready",
+      "pos": "adj"
+    },
+    {
+      "id": "v15-14",
+      "lesson": 15,
+      "et": "kaunis",
+      "forms": "kaunis · kauni · kaunist",
+      "ru": "прекрасный, красивый",
+      "en": "lovely",
+      "pos": "adj"
+    },
+    {
+      "id": "v15-15",
+      "lesson": 15,
+      "et": "pidu",
+      "forms": "pidu · peo · pidu",
+      "ru": "праздник, вечеринка",
+      "en": "party",
+      "pos": "noun"
+    },
+    {
+      "id": "v15-16",
+      "lesson": 15,
+      "et": "pulm",
+      "forms": "pulm · pulma · pulma",
+      "ru": "свадьба",
+      "en": "wedding",
+      "pos": "noun"
+    },
+    {
+      "id": "v15-17",
+      "lesson": 15,
+      "et": "unustama",
+      "forms": "unustama · unustada · unustab",
+      "ru": "забывать",
+      "en": "to forget",
+      "pos": "verb"
+    },
+    {
+      "id": "v15-18",
+      "lesson": 15,
+      "et": "küpsetama",
+      "forms": "küpsetama · küpsetada · küpsetab",
+      "ru": "печь",
+      "en": "to bake",
+      "pos": "verb"
+    },
+    {
+      "id": "v15-19",
+      "lesson": 15,
+      "et": "segama",
+      "forms": "segama · segada · segab",
+      "ru": "перемешивать",
+      "en": "to mix",
+      "pos": "verb"
+    },
+    {
+      "id": "v15-20",
+      "lesson": 15,
+      "et": "lisama",
+      "forms": "lisama · lisada · lisab",
+      "ru": "добавлять",
+      "en": "to add",
+      "pos": "verb"
+    },
+    {
+      "id": "v15-21",
+      "lesson": 15,
+      "et": "valama",
+      "forms": "valama · valada · valab",
+      "ru": "наливать",
+      "en": "to pour",
+      "pos": "verb"
+    },
+    {
+      "id": "v15-22",
+      "lesson": 15,
+      "et": "leidma",
+      "forms": "leidma · leida · leiab",
+      "ru": "находить",
+      "en": "to find",
+      "pos": "verb"
+    },
+    {
+      "id": "v15-23",
+      "lesson": 15,
+      "et": "astuma",
+      "forms": "astuma · astuda · astub",
+      "ru": "шагать, входить",
+      "en": "to step",
+      "pos": "verb"
+    },
+    {
+      "id": "v15-24",
+      "lesson": 15,
+      "et": "nägema",
+      "forms": "nägema · näha · näeb",
+      "ru": "видеть",
+      "en": "to see",
+      "pos": "verb"
+    },
+    {
+      "id": "v15-25",
+      "lesson": 15,
+      "et": "maitsma",
+      "forms": "maitsma · maista · maitseb",
+      "ru": "быть вкусным, пробовать",
+      "en": "to taste",
+      "pos": "verb"
+    },
+    {
+      "id": "v15-26",
+      "lesson": 15,
+      "et": "tagasi",
+      "forms": "tagasi",
+      "ru": "назад",
+      "en": "ago, back",
+      "pos": "adv"
+    }
+  ]
+}

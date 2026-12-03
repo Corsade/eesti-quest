@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "tj07-ilmateade",
+  "sourceBook": "course-b1",
+  "lessonNumber": 7,
+  "title": "Ega tali taeva jää",
+  "subtitle": "Акт V · Глава VII: расширенный безличный залог (lubatakse / ei lubata / lubati / ei lubatud) и прогноз погоды B1",
+  "location": "Метеостанция и набережная Таллина",
+  "season": "winter",
+  "assets": {
+    "background": "/assets/bg/season_winter_oldtown.png",
+    "cover": "/assets/ui/covers/tj07.png",
+    "characters": {
+      "juri": {
+        "name": "Jüri",
+        "role": "Konduktor · Городской гид",
+        "accent": "#0EA5E9",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Homseks lubatakse vihma · Безличный залог в прогнозе погоды",
+      "setting": "Сравниваем, что обещали синоптики вчера (lubati) и что прогнозируют на завтра (lubatakse).",
+      "background": "/assets/bg/season_winter_oldtown.png",
+      "lines": [
+        {
+          "id": "tj07-d1-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Täna on ilus ilm — hurraa! Eile ju lubati lörtsi ja tugevat tuult, aga vihma ei sadanudki!",
+          "ru": "Сегодня прекрасная погода — ура! Вчера ведь обещали мокрый снег и сильный ветер, а дождь так и не пошёл!",
+          "start": 0.0,
+          "end": 7.34,
+          "grammarNote": "lubati = обещали (безличн. прош. вр. от lubama).",
+          "glossary": {
+            "lubati": "обещали (безличн.)",
+            "hurraa": "ура"
+          },
+          "track": "/audio/tts/tj07/tj07-d1-01.mp3"
+        },
+        {
+          "id": "tj07-d1-02",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Aga homseks lubatakse vihma ja nädalavahetuseks pakast. Päikest kahjuks ei lubata.",
+          "ru": "Зато на завтра обещают дождь, а на выходные мороз. Солнца, к сожалению, не обещают.",
+          "start": 0.0,
+          "end": 6.69,
+          "grammarNote": "lubatakse (обещают) / ei lubata (не обещают); homseks = на завтра (-ks!).",
+          "glossary": {
+            "lubatakse": "обещают",
+            "ei lubata": "не обещают",
+            "pakast": "мороза"
+          },
+          "track": "/audio/tts/tj07/tj07-d1-02.mp3"
+        },
+        {
+          "id": "tj07-d1-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Ega tali taeva jää! Külma ilma ei tasu karta, kui soojad riided on seljas.",
+          "ru": "Зима в небе не останется! Холодной погоды не стоит бояться, если надета тёплая одежда.",
+          "start": 0.0,
+          "end": 5.51,
+          "grammarNote": "ei tasu + -da = «не стоит (чего-то делать)».",
+          "glossary": {
+            "tali": "зима (поэт./нар.)",
+            "ei tasu": "не стоит"
+          },
+          "track": "/audio/tts/tj07/tj07-d1-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tj07-four-forms",
+      "title": "Четыре формы безличного залога на примере LUBAMA",
+      "summary": "1) Наст. утв.: lubatakse (обещают). 2) Наст. отр.: ei lubata (не обещают). 3) Прош. утв.: lubati (обещали). 4) Прош. отр.: ei lubatud (не обещали). Аналогично: tehakse / ei tehta / tehti / ei tehtud; müüakse / ei müüda / müüdi / ei müüdud.",
+      "examples": [
+        {
+          "et": "Homseks lubatakse lund, aga eelmisel nädalal lund veel ei lubatud.",
+          "ru": "На завтра обещают снег, а на прошлой неделе снег ещё не обещали."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tj07-ex1",
+      "kind": "fill_gap",
+      "prompt": "Поставь «lubama» в отрицательное ПРОШЕДШЕЕ безличное: «Eile tormi ___.»",
+      "etTemplate": "Eile tormi ___.",
+      "answer": "ei lubatud",
+      "accepted": [
+        "ei lubatud"
+      ],
+      "hint": "lubati -> ei...",
+      "explanation": "Lubatakse, ei lubata, lubati, ei lubatud."
+    },
+    {
+      "id": "tj07-ex2",
+      "kind": "fill_gap",
+      "prompt": "Поставь «homme» в «на завтра» (-ks): «___ lubatakse vihma.»",
+      "etTemplate": "___ lubatakse vihma.",
+      "answer": "Homseks",
+      "accepted": [
+        "Homseks",
+        "homseks"
+      ],
+      "hint": "Заголовок раздела 3.",
+      "explanation": "Homseks lubatakse vihma."
+    },
+    {
+      "id": "tj07-ex3",
+      "kind": "choice",
+      "prompt": "Какая из четырёх форм означает «не обещают (сейчас)»?",
+      "options": [
+        "ei lubata",
+        "ei lubatud",
+        "lubatakse",
+        "lubati"
+      ],
+      "answer": "ei lubata",
+      "hint": "Настоящее время, отрицание.",
+      "explanation": "lubatakse <-> ei lubata."
+    },
+    {
+      "id": "tj07-ex4",
+      "kind": "choice",
+      "prompt": "Что такое «pakane»?",
+      "options": [
+        "сильный мороз",
+        "оттепель",
+        "радуга",
+        "роса"
+      ],
+      "answer": "сильный мороз",
+      "hint": "Зимнее явление.",
+      "explanation": "pakane = мороз, стужа."
+    },
+    {
+      "id": "tj07-ex5",
+      "kind": "speak",
+      "prompt": "Скажи: «На завтра обещают дождь, а солнца не обещают»:",
+      "answer": "Homseks lubatakse vihma, aga päikest ei lubata.",
+      "hint": "lubatakse / ei lubata.",
+      "explanation": "Ключевая конструкция раздела VII."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Главный Метеоролог",
+    "title": "Четыре формы безличного залога",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Выдай точный прогноз во всех четырёх формах umbisikuline tegumood!",
+    "victory": "Раздел VII Eesti-Quest пройден! Остался финальный экзамен!",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "tj07-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «вчера обещали снег» (безлично)?",
+        "options": [
+          "Eile lubati lund.",
+          "Eile lubatakse lund.",
+          "Eile ei lubata lund.",
+          "Eile lubab lund."
+        ],
+        "answer": "Eile lubati lund.",
+        "explanation": "Прошедшее время: lubati."
+      },
+      {
+        "id": "tj07-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь «müüma» в безличное наст. вр.: «Siin ___ sooje kindaid.»",
+        "etTemplate": "Siin ___ sooje kindaid.",
+        "answer": "müüakse",
+        "accepted": [
+          "müüakse"
+        ],
+        "explanation": "müüma -> müüakse / ei müüda / müüdi / ei müüdud."
+      },
+      {
+        "id": "tj07-b3",
+        "kind": "choice",
+        "prompt": "Что означает конструкция «ei tasu karta»?",
+        "options": [
+          "не стоит бояться",
+          "нельзя бояться",
+          "не нужно платить",
+          "не хочется ждать"
+        ],
+        "answer": "не стоит бояться",
+        "explanation": "tasuma = стоить (усилий)."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vtj7-01",
+      "lesson": 7,
+      "et": "tali",
+      "forms": "tali · talve · talve",
+      "ru": "зима (народн.)",
+      "en": "winter (poetic)",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj7-02",
+      "lesson": 7,
+      "et": "pakane",
+      "forms": "pakane · pakase · pakast",
+      "ru": "мороз, стужа",
+      "en": "severe frost",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj7-03",
+      "lesson": 7,
+      "et": "sula",
+      "forms": "sula · sula · sula",
+      "ru": "оттепель",
+      "en": "thaw",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj7-04",
+      "lesson": 7,
+      "et": "vikerkaar",
+      "forms": "vikerkaar · vikerkaare · vikerkaart",
+      "ru": "радуга",
+      "en": "rainbow",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj7-05",
+      "lesson": 7,
+      "et": "tormihoiatus",
+      "forms": "tormihoiatus · tormihoiatuse · tormihoiatust",
+      "ru": "штормовое предупреждение",
+      "en": "storm warning",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj7-06",
+      "lesson": 7,
+      "et": "ennustus",
+      "forms": "ennustus · ennustuse · ennustust",
+      "ru": "прогноз, предсказание",
+      "en": "forecast, prediction",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj7-07",
+      "lesson": 7,
+      "et": "pilvisus",
+      "forms": "pilvisus · pilvisuse · pilvisust",
+      "ru": "облачность",
+      "en": "cloudiness",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj7-08",
+      "lesson": 7,
+      "et": "sademed",
+      "forms": "sademed · sademete · sademeid",
+      "ru": "осадки",
+      "en": "precipitation",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj7-09",
+      "lesson": 7,
+      "et": "tasuma",
+      "forms": "tasuma · tasuda · tasub",
+      "ru": "стоить (усилий), оплачивать",
+      "en": "to be worth, pay",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj7-10",
+      "lesson": 7,
+      "et": "hoiatama",
+      "forms": "hoiatama · hoiatada · hoiatab",
+      "ru": "предупреждать",
+      "en": "to warn",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj7-11",
+      "lesson": 7,
+      "et": "homseks",
+      "forms": "homseks",
+      "ru": "на завтра",
+      "en": "for tomorrow",
+      "pos": "adv"
+    },
+    {
+      "id": "vtj7-12",
+      "lesson": 7,
+      "et": "sajune",
+      "forms": "sajune · sajuse · sajust",
+      "ru": "дождливый, с осадками",
+      "en": "rainy, wet",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj7-13",
+      "lesson": 7,
+      "et": "päikesepaisteline",
+      "forms": "päikesepaisteline · päikesepaistelise · päikesepaistelist",
+      "ru": "солнечный",
+      "en": "sunny",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj7-14",
+      "lesson": 7,
+      "et": "tormine",
+      "forms": "tormine · tormise · tormist",
+      "ru": "штормовой",
+      "en": "stormy",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj7-15",
+      "lesson": 7,
+      "et": "pilvitu",
+      "forms": "pilvitu · pilvitu · pilvitut",
+      "ru": "безоблачный",
+      "en": "cloudless",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj7-16",
+      "lesson": 7,
+      "et": "lubama",
+      "forms": "lubama · lubada · lubab",
+      "ru": "обещать, прогнозировать",
+      "en": "to promise, forecast",
+      "pos": "verb"
+    }
+  ]
+}

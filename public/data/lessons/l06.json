@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "id": "l06-millal",
+  "sourceBook": "course-a1",
+  "lessonNumber": 6,
+  "title": "Millal?",
+  "subtitle": "Месяцы, времена года, дни рождения, транспорт и падеж -ga (kellega / millega)",
+  "location": "Таллинский офис и трамвайная линия",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_classroom_office.png",
+    "cover": "/assets/ui/covers/l06.png",
+    "characters": {
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l06.mp3",
+    "duration": 92.19
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Как ты добираешься на работу?",
+      "setting": "Кати и Мартин обсуждают утреннюю дорогу на работу и транспорт.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "l06-d1-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Kuidas sa hommikul tööle lähed?",
+          "ru": "Как ты утром добираешься на работу?",
+          "start": 22.84,
+          "end": 25.16,
+          "grammarNote": "hommikul = утром, tööle = на работу.",
+          "glossary": {
+            "hommikul": "утром",
+            "tööle": "на работу"
+          }
+        },
+        {
+          "id": "l06-d1-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Tavaliselt jala, aga kui mul on kiire, siis sõidan bussi või trammiga.",
+          "ru": "Обычно пешком, но если я тороплюсь, то еду на автобусе или трамвае.",
+          "start": 26.68,
+          "end": 30.88,
+          "grammarNote": "jala = jalgsi («пешком»). При однородных словах окончание -ga ставится у последнего: bussi või trammiga.",
+          "glossary": {
+            "tavaliselt": "обычно",
+            "jala": "пешком",
+            "kiire": "спешка, быстро",
+            "trammiga": "на трамвае"
+          }
+        },
+        {
+          "id": "l06-d1-03",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Aga õhtul koju?",
+          "ru": "А вечером домой?",
+          "start": 30.88,
+          "end": 32.92,
+          "grammarNote": null,
+          "glossary": {
+            "õhtul": "вечером",
+            "koju": "домой"
+          }
+        },
+        {
+          "id": "l06-d1-04",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Koju lähen ma alati jalgsi.",
+          "ru": "Домой я всегда иду пешком.",
+          "start": 32.92,
+          "end": 36.12,
+          "grammarNote": "jalgsi = jala. Обрати внимание на обратный порядок слов после «Koju»: lähen ma.",
+          "glossary": {
+            "alati": "всегда",
+            "jalgsi": "пешком"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 2–3 · Отпуск и путешествия",
+      "setting": "Маре и Кати планируют летний отпуск во Франции и Норвегии.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "l06-d2-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Millal sul puhkus on?",
+          "ru": "Когда у тебя отпуск?",
+          "start": 38.84,
+          "end": 44.42,
+          "grammarNote": "puhkus — «отпуск, отдых».",
+          "glossary": {
+            "millal": "когда",
+            "puhkus": "отпуск"
+          }
+        },
+        {
+          "id": "l06-d2-02",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Juulis.",
+          "ru": "В июле.",
+          "start": 44.42,
+          "end": 45.7,
+          "grammarNote": "Месяцы на вопрос Millal? берут окончание -s: jaanuaris, juulis, oktoobris.",
+          "glossary": {
+            "juulis": "в июле"
+          }
+        },
+        {
+          "id": "l06-d2-03",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kuhu sa siis sõidad? Ja kellega sa sõidad?",
+          "ru": "Куда ты тогда поедешь? И с кем ты поедешь?",
+          "start": 49.06,
+          "end": 51.46,
+          "grammarNote": "kellega? = «с кем?», millega? = «на чём / чем?».",
+          "glossary": {
+            "kellega": "с кем",
+            "sõidad": "поедешь"
+          }
+        },
+        {
+          "id": "l06-d2-04",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Prantsusmaale. Oma sõbraga.",
+          "ru": "Во Францию. Со своим другом.",
+          "start": 51.46,
+          "end": 53.02,
+          "grammarNote": "sõber -> omastav sõbra + -ga = sõbraga.",
+          "glossary": {
+            "Prantsusmaale": "во Францию",
+            "sõbraga": "с другом"
+          }
+        },
+        {
+          "id": "l06-d2-05",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Ma sõidan puhkusele Norrasse. Nüüd lähen Põhja-Norrasse.",
+          "ru": "Я еду в отпуск в Норвегию. Теперь поеду в Северную Норвегию.",
+          "start": 56.82,
+          "end": 61.62,
+          "grammarNote": "puhkusele = «в отпуск» (-le).",
+          "glossary": {
+            "puhkusele": "в отпуск",
+            "Norrasse": "в Норвегию"
+          }
+        },
+        {
+          "id": "l06-d2-06",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Oi, kui tore! Soovin sulle head reisi!",
+          "ru": "Ой, как здорово! Желаю тебе хорошей поездки!",
+          "start": 70.18,
+          "end": 72.34,
+          "grammarNote": "soovima + osastav: head reisi! palju õnne!",
+          "glossary": {
+            "tore": "здорово, славно",
+            "head reisi": "хорошей поездки"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-months-seasons",
+      "title": "Месяцы (-s) и времена года (-l)",
+      "summary": "Названия месяцев пишутся с маленькой буквы и берут -s (jaanuaris, mais, detsembris). Времена года берут -l: kevadel, suvel, sügisel, talvel.",
+      "examples": [
+        {
+          "et": "Jaanuaris sõidan Itaaliasse, aga detsembris olen kodus.",
+          "ru": "В январе еду в Италию, а в декабре я дома."
+        },
+        {
+          "et": "Kevadel linnud laulavad, talvel sajab lund.",
+          "ru": "Весной поют птицы, зимой идёт снег."
+        }
+      ]
+    },
+    {
+      "id": "g-kaasautlev",
+      "title": "Падеж Kaasaütlev (-ga): Kellega? Millega?",
+      "summary": "Прибавляется к основе omastav: ema -> emaga, sõber -> sõbraga, auto -> autoga, jalgratas -> jalgrattaga, lennuk -> lennukiga.",
+      "examples": [
+        {
+          "et": "Ma sõidan tööle bussi või trammiga.",
+          "ru": "Я езжу на работу на автобусе или трамвае."
+        },
+        {
+          "et": "Ta sõidab puhkusele oma emaga.",
+          "ru": "Она едет в отпуск со своей мамой."
+        }
+      ]
+    },
+    {
+      "id": "g-birthday",
+      "title": "Поздравления с днём рождения",
+      "summary": "õnne soovima = õnnitlema (поздравлять).",
+      "examples": [
+        {
+          "et": "Palju õnne sünnipäevaks!",
+          "ru": "С днём рождения!"
+        },
+        {
+          "et": "Soovime palju õnne ja tugevat tervist!",
+          "ru": "Желаем много счастья и крепкого здоровья!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l06-ex1",
+      "kind": "choice",
+      "prompt": "Как сказать «осенью» (Millal?)?",
+      "options": [
+        "sügisel",
+        "sügises",
+        "sügiselt",
+        "sügisest"
+      ],
+      "answer": "sügisel",
+      "hint": "Времена года берут окончание -l.",
+      "explanation": "kevadel, suvel, sügisel, talvel."
+    },
+    {
+      "id": "l06-ex2",
+      "kind": "fill_gap",
+      "prompt": "Поставь «jalgratas» (велосипед) в форму «на велосипеде» (-ga): «Me sõidame ___.»",
+      "etTemplate": "Me sõidame ___.",
+      "answer": "jalgrattaga",
+      "accepted": [
+        "jalgrattaga"
+      ],
+      "hint": "jalgratas -> omastav jalgratta + -ga.",
+      "explanation": "Me sõidame jalgrattaga!"
+    },
+    {
+      "id": "l06-ex3",
+      "kind": "choice",
+      "prompt": "Как поздравить «С днём рождения!»?",
+      "options": [
+        "Palju õnne sünnipäevaks!",
+        "Head reisi!",
+        "Pole tänu väärt!",
+        "Tere hommikust!"
+      ],
+      "answer": "Palju õnne sünnipäevaks!",
+      "hint": "sünnipäev = день рождения.",
+      "explanation": "Открытки со."
+    },
+    {
+      "id": "l06-ex4",
+      "kind": "fill_gap",
+      "prompt": "Переведи «в мае» (mai + -s): «___ sõidan ma Lätti.»",
+      "etTemplate": "___ sõidan ma Lätti.",
+      "answer": "Mais",
+      "accepted": [
+        "Mais",
+        "mais"
+      ],
+      "hint": "Месяцы берут -s.",
+      "explanation": "Mais sõidan ma Lätti."
+    },
+    {
+      "id": "l06-ex5",
+      "kind": "choice",
+      "prompt": "Какой вопрос означает «С кем?»?",
+      "options": [
+        "Kellega?",
+        "Millega?",
+        "Kellele?",
+        "Kellel?"
+      ],
+      "answer": "Kellega?",
+      "hint": "kelle + ga.",
+      "explanation": "Kellega sa sõidad?."
+    },
+    {
+      "id": "l06-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери фразу «Домой я всегда иду пешком»:",
+      "tokens": [
+        "Koju",
+        "lähen",
+        "ma",
+        "alati",
+        "jalgsi."
+      ],
+      "answer": "Koju lähen ma alati jalgsi.",
+      "hint": "jalgsi = jala.",
+      "explanation": "Диалог 1.",
+      "audioTrack": "/audio/tts/l06/ex-l06-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.66
+    },
+    {
+      "id": "l06-ex7",
+      "kind": "speak",
+      "prompt": "Произнеси поздравление с днём рождения:",
+      "answer": "Palju õnne sünnipäevaks!",
+      "hint": "Чётко произнеси õ и ü.",
+      "explanation": "Главное поздравление урока 6."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Контролёр Транспорта",
+    "title": "Проверка маршрутов и месяцев (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Назови месяцы, времена года и транспорт в падеже -ga без единой подсказки!",
+    "victory": "Проездной продлён на весь год! Урок 6 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l06-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «на самолёте» (lennuk)?",
+        "options": [
+          "lennukiga",
+          "lennukga",
+          "lennukis",
+          "lennukile"
+        ],
+        "answer": "lennukiga",
+        "explanation": "lennuk · lennuki + -ga = lennukiga."
+      },
+      {
+        "id": "l06-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь sõitma в форму «они едут»: «Nad ___ laevaga.»",
+        "etTemplate": "Nad ___ laevaga.",
+        "answer": "sõidavad",
+        "accepted": [
+          "sõidavad"
+        ],
+        "explanation": "sõitma -> sõidan, sõidad, sõidab, sõidame, sõidate, sõidavad."
+      },
+      {
+        "id": "l06-b3",
+        "kind": "choice",
+        "prompt": "Как сказать «в начале января»?",
+        "options": [
+          "jaanuari alguses",
+          "jaanuaris algus",
+          "jaanuaril alguses",
+          "jaanuari lõpus"
+        ],
+        "answer": "jaanuari alguses",
+        "explanation": "jaanuari alguses / keskel / lõpus."
+      },
+      {
+        "id": "l06-b4",
+        "kind": "fill_gap",
+        "prompt": "Переведи «Не уходи отсюда!»: «Ära mine siit ___!»",
+        "etTemplate": "Ära mine siit ___!",
+        "answer": "ära",
+        "accepted": [
+          "ära"
+        ],
+        "explanation": "Ära mine siit ära!"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v06-01",
+      "lesson": 6,
+      "et": "aasta",
+      "forms": "aasta · aasta · aastat",
+      "ru": "год",
+      "en": "year",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-02",
+      "lesson": 6,
+      "et": "kuu",
+      "forms": "kuu · kuu · kuud",
+      "ru": "месяц, луна",
+      "en": "month, moon",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-03",
+      "lesson": 6,
+      "et": "nädal",
+      "forms": "nädal · nädala · nädalat",
+      "ru": "неделя",
+      "en": "week",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-04",
+      "lesson": 6,
+      "et": "jaanuar",
+      "forms": "jaanuar · jaanuari · jaanuari",
+      "ru": "январь",
+      "en": "January",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-05",
+      "lesson": 6,
+      "et": "veebruar",
+      "forms": "veebruar · veebruari · veebruari",
+      "ru": "февраль",
+      "en": "February",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-06",
+      "lesson": 6,
+      "et": "märts",
+      "forms": "märts · märtsi · märtsi",
+      "ru": "март",
+      "en": "March",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-07",
+      "lesson": 6,
+      "et": "aprill",
+      "forms": "aprill · aprilli · aprilli",
+      "ru": "апрель",
+      "en": "April",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-08",
+      "lesson": 6,
+      "et": "mai",
+      "forms": "mai · mai · maid",
+      "ru": "май",
+      "en": "May",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-09",
+      "lesson": 6,
+      "et": "juuni",
+      "forms": "juuni · juuni · juunit",
+      "ru": "июнь",
+      "en": "June",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-10",
+      "lesson": 6,
+      "et": "juuli",
+      "forms": "juuli · juuli · juulit",
+      "ru": "июль",
+      "en": "July",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-11",
+      "lesson": 6,
+      "et": "august",
+      "forms": "august · augusti · augustit",
+      "ru": "август",
+      "en": "August",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-12",
+      "lesson": 6,
+      "et": "september",
+      "forms": "september · septembri · septembrit",
+      "ru": "сентябрь",
+      "en": "September",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-13",
+      "lesson": 6,
+      "et": "oktoober",
+      "forms": "oktoober · oktoobri · oktoobrit",
+      "ru": "октябрь",
+      "en": "October",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-14",
+      "lesson": 6,
+      "et": "november",
+      "forms": "november · novembri · novembrit",
+      "ru": "ноябрь",
+      "en": "November",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-15",
+      "lesson": 6,
+      "et": "detsember",
+      "forms": "detsember · detsembri · detsembrit",
+      "ru": "декабрь",
+      "en": "December",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-16",
+      "lesson": 6,
+      "et": "kevad",
+      "forms": "kevad · kevade · kevadet",
+      "ru": "весна",
+      "en": "spring",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-17",
+      "lesson": 6,
+      "et": "suvi",
+      "forms": "suvi · suve · suve",
+      "ru": "лето",
+      "en": "summer",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-18",
+      "lesson": 6,
+      "et": "sügis",
+      "forms": "sügis · sügise · sügist",
+      "ru": "осень",
+      "en": "autumn",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-19",
+      "lesson": 6,
+      "et": "talv",
+      "forms": "talv · talve · talve",
+      "ru": "зима",
+      "en": "winter",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-20",
+      "lesson": 6,
+      "et": "sünnipäev",
+      "forms": "sünnipäev · sünnipäeva · sünnipäeva",
+      "ru": "день рождения",
+      "en": "birthday",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-21",
+      "lesson": 6,
+      "et": "puhkus",
+      "forms": "puhkus · puhkuse · puhkust",
+      "ru": "отпуск, отдых",
+      "en": "vacation",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-22",
+      "lesson": 6,
+      "et": "lennuk",
+      "forms": "lennuk · lennuki · lennukit",
+      "ru": "самолёт",
+      "en": "airplane",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-23",
+      "lesson": 6,
+      "et": "laev",
+      "forms": "laev · laeva · laeva",
+      "ru": "корабль, паром",
+      "en": "ship",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-24",
+      "lesson": 6,
+      "et": "jalgratas",
+      "forms": "jalgratas · jalgratta · jalgratast",
+      "ru": "велосипед",
+      "en": "bicycle",
+      "pos": "noun"
+    },
+    {
+      "id": "v06-25",
+      "lesson": 6,
+      "et": "jalgsi",
+      "forms": "jalgsi",
+      "ru": "пешком",
+      "en": "on foot",
+      "pos": "adv"
+    },
+    {
+      "id": "v06-26",
+      "lesson": 6,
+      "et": "puhkama",
+      "forms": "puhkama · puhata · puhkab",
+      "ru": "отдыхать",
+      "en": "to rest",
+      "pos": "verb"
+    },
+    {
+      "id": "v06-27",
+      "lesson": 6,
+      "et": "algama",
+      "forms": "algama · alata · algab",
+      "ru": "начинаться",
+      "en": "to begin",
+      "pos": "verb"
+    },
+    {
+      "id": "v06-28",
+      "lesson": 6,
+      "et": "lõppema",
+      "forms": "lõppema · lõppeda · lõpeb",
+      "ru": "заканчиваться",
+      "en": "to end",
+      "pos": "verb"
+    }
+  ]
+}

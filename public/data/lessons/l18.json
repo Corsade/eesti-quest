@@ -1,0 +1,642 @@
+{
+  "schemaVersion": 1,
+  "id": "l18-hotell",
+  "sourceBook": "course-a1",
+  "lessonNumber": 18,
+  "title": "Hotellis",
+  "subtitle": "Такси, заселение и бронь в отеле, анкета, длительность (-ks: kaheks päevaks) и действия в номере",
+  "location": "Pargi Hotell, Таллин",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_hotel_lobby.png",
+    "cover": "/assets/ui/covers/l18.png",
+    "characters": {
+      "juri": {
+        "name": "Jüri",
+        "role": "Konduktor · Городской гид",
+        "accent": "#0EA5E9",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l18.mp3",
+    "duration": 214.41
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoogid 1–2 · Дорога до отеля и такси",
+      "setting": "Уже стемнело — вместо автобуса № 22 садимся в такси до Pargi Hotell.",
+      "background": "/assets/bg/tallinn_hotel_lobby.png",
+      "lines": [
+        {
+          "id": "l18-d1-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage palun, kus asub Pargi hotell? Kas ma pean järgmises peatuses maha minema?",
+          "ru": "Извините, пожалуйста, где находится отель «Парги»? Мне нужно выходить на следующей остановке?",
+          "start": 17.66,
+          "end": 20.86,
+          "grammarNote": "maha minema = выходить из транспорта; peale minema = садиться в транспорт.",
+          "glossary": {
+            "maha minema": "выходить (из транспорта)",
+            "peatuses": "на остановке"
+          }
+        },
+        {
+          "id": "l18-d1-02",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Te peate maha minema Metsa peatuses. Aga praegu on juba pime — võtke parem takso!",
+          "ru": "Вам нужно выйти на остановке «Метса». Но сейчас уже темно — возьмите лучше такси!",
+          "start": 0.0,
+          "end": 6.32,
+          "grammarNote": "pime = «темно, тёмный».",
+          "glossary": {
+            "pime": "тёмный, темно",
+            "takso": "такси"
+          },
+          "track": "/audio/tts/l18/l18-d1-02.mp3"
+        },
+        {
+          "id": "l18-d1-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere õhtust! Pargi hotelli, palun.",
+          "ru": "Добрый вечер! В отель «Парги», пожалуйста.",
+          "start": 20.86,
+          "end": 25.86,
+          "grammarNote": null,
+          "glossary": {
+            "hotelli": "в отель"
+          }
+        },
+        {
+          "id": "l18-d1-04",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Olemegi kohal! Arve on 75 krooni. Siin on 25 krooni tagasi.",
+          "ru": "Мы на месте! Счёт — 75 крон. Вот 25 крон сдачи. (Машина времени 90-х: сегодня ~10 eurot!)",
+          "start": 0.0,
+          "end": 7.03,
+          "grammarNote": "tagasi = «назад / сдача».",
+          "glossary": {
+            "arve": "счёт",
+            "tagasi": "обратно, сдача"
+          },
+          "track": "/audio/tts/l18/l18-d1-04.mp3"
+        },
+        {
+          "id": "l18-d1-05",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Vabandage, kas ma võiksin saada kviitungi? Aitäh, head õhtut!",
+          "ru": "Извините, можно мне получить квитанцию? Спасибо, доброго вечера!",
+          "start": 17.66,
+          "end": 20.86,
+          "grammarNote": "kviitung -> kviitungi (omastav как целое дополнение).",
+          "glossary": {
+            "kviitungi": "квитанцию"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoog 3 · Заселение на ресепшене",
+      "setting": "В холле Pargi Hotell администратор проверяет бронь и выдаёт ключ от номера 709.",
+      "background": "/assets/bg/tallinn_hotel_lobby.png",
+      "lines": [
+        {
+          "id": "l18-d2-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Tere õhtust! Kas ma saan teid aidata?",
+          "ru": "Добрый вечер! Могу ли я вам помочь?",
+          "start": 0.0,
+          "end": 4.02,
+          "grammarNote": null,
+          "glossary": {
+            "aidata": "помочь"
+          },
+          "track": "/audio/tts/l18/l18-d2-01.mp3"
+        },
+        {
+          "id": "l18-d2-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Tere! Mul on tuba reserveeritud. Minu nimi on Madis Saaremäe.",
+          "ru": "Здравствуйте! У меня забронирован номер. Меня зовут Мадис Сааремяэ.",
+          "start": 44.9,
+          "end": 47.9,
+          "grammarNote": "reserveerima = kinni panema («бронировать»).",
+          "glossary": {
+            "reserveeritud": "забронирован"
+          }
+        },
+        {
+          "id": "l18-d2-03",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Jaa, teil on ühekohaline tuba kaheks päevaks. Hind on 600 krooni öö.",
+          "ru": "Да, у вас одноместный номер на два дня. Цена — 600 крон за ночь.",
+          "start": 0.0,
+          "end": 5.8,
+          "grammarNote": "kaheks päevaks = «на два дня» (падеж -ks для запланированного срока!).",
+          "glossary": {
+            "ühekohaline": "одноместный",
+            "kaheks päevaks": "на два дня"
+          },
+          "track": "/audio/tts/l18/l18-d2-03.mp3"
+        },
+        {
+          "id": "l18-d2-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Palun täitke registreerimiskaart! Siin on teie võti, tuba number 709 seitsmendal korrusel.",
+          "ru": "Пожалуйста, заполните регистрационную карту! Вот ваш ключ, номер 709 на седьмом этаже.",
+          "start": 0.0,
+          "end": 7.42,
+          "grammarNote": "täitma -> täitke! («заполните!»).",
+          "glossary": {
+            "registreerimiskaart": "регистрационная карта",
+            "võti": "ключ"
+          },
+          "track": "/audio/tts/l18/l18-d2-04.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-duration-ks",
+      "title": "На сколько? (Kui kauaks? -ks) vs Сколько времени? (Mitu päeva?)",
+      "summary": "Запланированный срок («на два дня / на пять лет») = падеж saav на -ks: kaheks päevaks, kaheks nädalaks, viieks aastaks. Проведённое время = osastav: viis aastat, kuus päeva.",
+      "examples": [
+        {
+          "et": "Anni läheb Ameerikasse õppima viieks aastaks.",
+          "ru": "Анни едет учиться в Америку на пять лет."
+        },
+        {
+          "et": "Agnes on õppinud Ameerikas juba viis aastat.",
+          "ru": "Агнес учится в Америке уже пять лет."
+        }
+      ]
+    },
+    {
+      "id": "g-room-verbs",
+      "title": "Двери, замки и свет",
+      "summary": "lahti keerama / tegema (открывать), kinni panema (закрывать), lukku keerama / panema (запирать на замок), põlema panema (включать свет).",
+      "examples": [
+        {
+          "et": "Pane uks lukku! Pane tuli põlema! Ära pane tuld põlema!",
+          "ru": "Запри дверь! Включи свет! Не включай свет!"
+        }
+      ]
+    },
+    {
+      "id": "g-object-imperative",
+      "title": "Падеж дополнения в повелительном и отрицательном предложении",
+      "summary": "Утвердительное действие: Ma panen tule (omastav) põlema. Команда: Pane tuli (nimetav!) põlema! Отрицание: Ära pane tuld (osastav!) põlema!",
+      "examples": [
+        {
+          "et": "Ma võtan võtme -> Võta võti! -> Ära võta võtit!",
+          "ru": "Я беру ключ -> Возьми ключ! -> Не бери ключ!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l18-ex1",
+      "kind": "choice",
+      "prompt": "«На сколько дней ты едешь?» — «На шесть дней» (Mitmeks päevaks?):",
+      "options": [
+        "Kuueks päevaks.",
+        "Kuus päeva.",
+        "Kuuendal päeval.",
+        "Kuuest päevast."
+      ],
+      "answer": "Kuueks päevaks.",
+      "hint": "Запланированный срок берёт -ks у обоих слов!",
+      "explanation": "Mitmeks päevaks? — Kuueks päevaks."
+    },
+    {
+      "id": "l18-ex2",
+      "kind": "fill_gap",
+      "prompt": "Закончи команду «Запри дверь на замок!»: «Keera uks ___!»",
+      "etTemplate": "Keera uks ___!",
+      "answer": "lukku",
+      "accepted": [
+        "lukku"
+      ],
+      "hint": "lukk -> lukku.",
+      "explanation": "Keera uks lukku! / Pane uks lukku!"
+    },
+    {
+      "id": "l18-ex3",
+      "kind": "choice",
+      "prompt": "Что означает глагол «maha minema» в автобусе или трамвае?",
+      "options": [
+        "выходить на остановке",
+        "садиться в транспорт",
+        "покупать билет",
+        "ехать быстрее"
+      ],
+      "answer": "выходить на остановке",
+      "hint": "maha minema <-> peale minema.",
+      "explanation": "Ma pean järgmises peatuses maha minema."
+    },
+    {
+      "id": "l18-ex4",
+      "kind": "fill_gap",
+      "prompt": "Выбери правильный инфинитив (-ma/-da): «Siiri läheb Saksamaale saksa keelt ___.» (õppima)",
+      "etTemplate": "Siiri läheb Saksamaale saksa keelt ___.",
+      "answer": "õppima",
+      "accepted": [
+        "õppima"
+      ],
+      "hint": "После глагола движения läheb всегда -ma!",
+      "explanation": "Harjutus 2.3: läheb... õppima."
+    },
+    {
+      "id": "l18-ex5",
+      "kind": "choice",
+      "prompt": "Какое поле в анкете отеля означает «гражданство»?",
+      "options": [
+        "Kodakondsus",
+        "Perekonnanimi",
+        "Allkiri",
+        "Tasumisviis"
+      ],
+      "answer": "Kodakondsus",
+      "hint": "Registreerimiskaart.",
+      "explanation": "Kodakondsus = citizenship."
+    },
+    {
+      "id": "l18-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери просьбу к таксисту «Можно мне получить квитанцию?»:",
+      "tokens": [
+        "Vabandage,",
+        "kas",
+        "ma",
+        "võiksin",
+        "saada",
+        "kviitungi?"
+      ],
+      "answer": "Vabandage, kas ma võiksin saada kviitungi?",
+      "hint": "võiksin saada + kviitungi.",
+      "explanation": "Диалог 2.",
+      "audioTrack": "/audio/tts/l18/ex-l18-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.5
+    },
+    {
+      "id": "l18-ex7",
+      "kind": "speak",
+      "prompt": "Скажи на ресепшене: «Здравствуйте! У меня забронирован номер»:",
+      "answer": "Tere! Mul on tuba reserveeritud.",
+      "hint": "reserveeritud = забронирован.",
+      "explanation": "Диалог 3."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Управляющий Отелем",
+    "title": "Заселение VIP-гостя (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Забронируй номер, заполни анкету и проверь падежи длительности без единой ошибки!",
+    "victory": "Ключ от люкса ваш! Урок 18 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l18-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «двухместный номер»?",
+        "options": [
+          "kahekohaline tuba",
+          "ühekohaline tuba",
+          "kolmekohaline tuba",
+          "kaks tuba"
+        ],
+        "answer": "kahekohaline tuba",
+        "explanation": "Прейскурант: kahekohaline tuba."
+      },
+      {
+        "id": "l18-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь «на две недели» (kaks nädalat -> -ks): «Ma jään siia ___ nädalaks.»",
+        "etTemplate": "Ma jään siia ___ nädalaks.",
+        "answer": "kaheks",
+        "accepted": [
+          "kaheks"
+        ],
+        "explanation": "Kaheks nädalaks."
+      },
+      {
+        "id": "l18-b3",
+        "kind": "choice",
+        "prompt": "Как сказать «Не включай свет!»?",
+        "options": [
+          "Ära pane tuld põlema!",
+          "Ära pane tuli põlema!",
+          "Ära pane tule põlema!",
+          "Ei pane tuld põlema!"
+        ],
+        "answer": "Ära pane tuld põlema!",
+        "explanation": "В отрицании дополнение стоит в osastav: tuli -> tuld."
+      },
+      {
+        "id": "l18-b4",
+        "kind": "choice",
+        "prompt": "Что означает «Tasumisviis» на регистрационной карте?",
+        "options": [
+          "способ оплаты",
+          "дата выезда",
+          "подпись",
+          "место работы"
+        ],
+        "answer": "способ оплаты",
+        "explanation": "Tasumisviis (krediitkaart / sularaha)."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v18-01",
+      "lesson": 18,
+      "et": "hotell",
+      "forms": "hotell · hotelli · hotelli",
+      "ru": "отель, гостиница",
+      "en": "hotel",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-02",
+      "lesson": 18,
+      "et": "administraator",
+      "forms": "administraator · administraatori · administraatorit",
+      "ru": "администратор",
+      "en": "receptionist",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-03",
+      "lesson": 18,
+      "et": "võti",
+      "forms": "võti · võtme · võtit",
+      "ru": "ключ",
+      "en": "key",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-04",
+      "lesson": 18,
+      "et": "kohver",
+      "forms": "kohver · kohvri · kohvrit",
+      "ru": "чемодан",
+      "en": "suitcase",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-05",
+      "lesson": 18,
+      "et": "lift",
+      "forms": "lift · lifti · lifti",
+      "ru": "лифт",
+      "en": "elevator",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-06",
+      "lesson": 18,
+      "et": "arve",
+      "forms": "arve · arve · arvet",
+      "ru": "счёт",
+      "en": "bill",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-07",
+      "lesson": 18,
+      "et": "kviitung",
+      "forms": "kviitung · kviitungi · kviitungit",
+      "ru": "квитанция, чек",
+      "en": "receipt",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-08",
+      "lesson": 18,
+      "et": "ühekohaline",
+      "forms": "ühekohaline · ühekohalise · ühekohalist",
+      "ru": "одноместный",
+      "en": "single (room)",
+      "pos": "adj"
+    },
+    {
+      "id": "v18-09",
+      "lesson": 18,
+      "et": "kahekohaline",
+      "forms": "kahekohaline · kahekohalise · kahekohalist",
+      "ru": "двухместный",
+      "en": "double (room)",
+      "pos": "adj"
+    },
+    {
+      "id": "v18-10",
+      "lesson": 18,
+      "et": "saun",
+      "forms": "saun · sauna · sauna",
+      "ru": "сауна, баня",
+      "en": "sauna",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-11",
+      "lesson": 18,
+      "et": "bassein",
+      "forms": "bassein · basseini · basseini",
+      "ru": "бассейн",
+      "en": "swimming pool",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-12",
+      "lesson": 18,
+      "et": "pass",
+      "forms": "pass · passi · passi",
+      "ru": "паспорт",
+      "en": "passport",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-13",
+      "lesson": 18,
+      "et": "kodakondsus",
+      "forms": "kodakondsus · kodakondsuse · kodakondsust",
+      "ru": "гражданство",
+      "en": "citizenship",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-14",
+      "lesson": 18,
+      "et": "allkiri",
+      "forms": "allkiri · allkirja · allkirja",
+      "ru": "подпись",
+      "en": "signature",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-15",
+      "lesson": 18,
+      "et": "tasumisviis",
+      "forms": "tasumisviis · tasumisviisi · tasumisviisi",
+      "ru": "способ оплаты",
+      "en": "payment method",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-16",
+      "lesson": 18,
+      "et": "sularaha",
+      "forms": "sularaha · sularaha · sularaha",
+      "ru": "наличные деньги",
+      "en": "cash",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-17",
+      "lesson": 18,
+      "et": "teenus",
+      "forms": "teenus · teenuse · teenust",
+      "ru": "услуга",
+      "en": "service",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-18",
+      "lesson": 18,
+      "et": "ekskursioon",
+      "forms": "ekskursioon · ekskursiooni · ekskursiooni",
+      "ru": "экскурсия",
+      "en": "excursion",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-19",
+      "lesson": 18,
+      "et": "giid",
+      "forms": "giid · giidi · giidi",
+      "ru": "гид",
+      "en": "tour guide",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-20",
+      "lesson": 18,
+      "et": "lukk",
+      "forms": "lukk · luku · lukku",
+      "ru": "замок",
+      "en": "lock",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-21",
+      "lesson": 18,
+      "et": "tuli",
+      "forms": "tuli · tule · tuld",
+      "ru": "свет, огонь",
+      "en": "light, fire",
+      "pos": "noun"
+    },
+    {
+      "id": "v18-22",
+      "lesson": 18,
+      "et": "pime",
+      "forms": "pime · pimeda · pimedat",
+      "ru": "тёмный",
+      "en": "dark",
+      "pos": "adj"
+    },
+    {
+      "id": "v18-23",
+      "lesson": 18,
+      "et": "selge",
+      "forms": "selge · selge · selget",
+      "ru": "ясный, понятный",
+      "en": "clear",
+      "pos": "adj"
+    },
+    {
+      "id": "v18-24",
+      "lesson": 18,
+      "et": "ruttu",
+      "forms": "ruttu",
+      "ru": "быстро, живо",
+      "en": "quickly",
+      "pos": "adv"
+    },
+    {
+      "id": "v18-25",
+      "lesson": 18,
+      "et": "reserveerima",
+      "forms": "reserveerima · reserveerida · reserveerib",
+      "ru": "бронировать",
+      "en": "to reserve",
+      "pos": "verb"
+    },
+    {
+      "id": "v18-26",
+      "lesson": 18,
+      "et": "täitma",
+      "forms": "täitma · täita · täidab",
+      "ru": "заполнять, выполнять",
+      "en": "to fill in",
+      "pos": "verb"
+    }
+  ]
+}

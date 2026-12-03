@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "id": "tj01-kodu",
+  "sourceBook": "course-b1",
+  "lessonNumber": 1,
+  "title": "Külas on hea, kodus veel parem",
+  "subtitle": "Акт V · Глава I: жильё в Тарту (Annelinn), сложные прилагательные, причастия ostetud/müüdud и приём гостей",
+  "location": "Тарту · Район Аннелинн и университетский кампус",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tartu_campus.png",
+    "cover": "/assets/ui/covers/tj01.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Perekond Mets kolib lahku · Выбор квартиры в Тарту",
+      "setting": "В Тарту разбираем реальные объявления о продаже квартир для семьи Метс.",
+      "background": "/assets/bg/tartu_campus.png",
+      "lines": [
+        {
+          "id": "tj01-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Eesti-Quest Tere tulemast Tartusse! Täna aitame perekond Metsal uue kodu leida.",
+          "ru": "Здравствуй снова! Добро пожаловать в Тарту! Сегодня поможем семье Метс найти новое жильё.",
+          "start": 0.0,
+          "end": 6.06,
+          "grammarNote": "Eesti-Quest — название курса уровня A2-B1.",
+          "glossary": {
+            "tere jälle": "здравствуй снова",
+            "tere tulemast": "добро пожаловать"
+          },
+          "track": "/audio/tts/tj01/tj01-d1-01.mp3"
+        },
+        {
+          "id": "tj01-d1-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Vaata seda kuulutust: Annelinnas on müüa kolmetoaline korter viiekorruselises paneelmajas, üldpind 64 ruutmeetrit.",
+          "ru": "Посмотри это объявление: в Аннелинне продаётся трёхкомнатная квартира в пятиэтажном панельном доме, общая площадь 64 кв. метра.",
+          "start": 0.0,
+          "end": 8.78,
+          "grammarNote": "viiekorruseline (пятиэтажный), kolmetoaline (трёхкомнатная) — сложные прилагательные на -line.",
+          "glossary": {
+            "paneelmajas": "в панельном доме",
+            "üldpind": "общая площадь"
+          },
+          "track": "/audio/tts/tj01/tj01-d1-02.mp3"
+        },
+        {
+          "id": "tj01-d1-03",
+          "speaker": "kati",
+          "emotion": "thinking",
+          "et": "Ma arvan, et see renoveeritud kahetoaline korter esimesel korrusel kivimajas sobib rohkem vanaema Leilale ja vanaisa Aadule!",
+          "ru": "Я думаю, что эта отремонтированная двухкомнатная квартира на первом этаже в каменном доме больше подходит бабушке Лейле и дедушке Ааду!",
+          "start": 0.0,
+          "end": 7.92,
+          "grammarNote": "esimesel korrusel (на первом этаже); renoveeritud (отремонтированный — страд. причастие -tud).",
+          "glossary": {
+            "renoveeritud": "отремонтированный",
+            "sobib": "подходит"
+          },
+          "track": "/audio/tts/tj01/tj01-d1-03.mp3"
+        },
+        {
+          "id": "tj01-d1-04",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Aga üliõpilasele Esterile sobib väike ühetoaline korter Kristiines — kuigi see on remonti vajav!",
+          "ru": "А студентке Эстер подойдёт маленькая однокомнатная квартира в Кристийне — хотя она и требует ремонта!",
+          "start": 0.0,
+          "end": 7.44,
+          "grammarNote": "remonti vajav = требующий ремонта.",
+          "glossary": {
+            "remonti vajav": "требующий ремонта"
+          },
+          "track": "/audio/tts/tj01/tj01-d1-04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Pererahva terviseks! · Новоселье и гости",
+      "setting": "Квартира куплена и обустроена — встречаем гостей с тостом за хозяев!",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "tj01-d2-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Appi, külalised on kohe kohal! Kas korter on juba korras ja arved makstud?",
+          "ru": "Караул, гости вот-вот придут! Квартира уже в порядке и счета оплачены?",
+          "start": 0.0,
+          "end": 5.85,
+          "grammarNote": "makstud, ostetud, müüdud, renoveeritud — причастия на -tud/-dud.",
+          "glossary": {
+            "külalised": "гости",
+            "makstud": "оплачены"
+          },
+          "track": "/audio/tts/tj01/tj01-d2-01.mp3"
+        },
+        {
+          "id": "tj01-d2-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kõik on ostetud ja valmis! Uus korter tundub nii avar ja valgusküllane — harjume siin ruttu ära!",
+          "ru": "Всё куплено и готово! Новая квартира кажется такой просторной и светлой — мы здесь быстро освоимся!",
+          "start": 0.0,
+          "end": 7.52,
+          "grammarNote": "tunduma = казаться; harjuma = привыкать.",
+          "glossary": {
+            "avar": "просторный",
+            "tundub": "кажется",
+            "harjume": "привыкнем"
+          },
+          "track": "/audio/tts/tj01/tj01-d2-02.mp3"
+        },
+        {
+          "id": "tj01-d2-03",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Pererahva terviseks! Külas on hea, kodus veel parem!",
+          "ru": "За здоровье хозяев! В гостях хорошо, а дома ещё лучше!",
+          "start": 0.0,
+          "end": 4.94,
+          "grammarNote": "Пословица-заголовок раздела I.",
+          "glossary": {
+            "pererahva terviseks": "за здоровье хозяев"
+          },
+          "track": "/audio/tts/tj01/tj01-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tj01-compound-adj",
+      "title": "Сложные прилагательные с числительными",
+      "summary": "Число в omastav + основа + -line/-ne: viiekorruseline (пятиэтажный), kahetoaline (двухкомнатный), saja-aastane (столетний), kolmemeetrine (трёхметровый).",
+      "examples": [
+        {
+          "et": "Ma elan viiekorruselises paneelmajas kolmetoalises korteris.",
+          "ru": "Я живу в пятиэтажном панельном доме в трёхкомнатной квартире."
+        }
+      ]
+    },
+    {
+      "id": "g-tj01-tud-participle",
+      "title": "Страдательное причастие прошедшего времени",
+      "summary": "Отвечает на вопрос milline? (какой?): ostetud (купленный), müüdud (проданный), renoveeritud (отремонтированный), makstud (оплаченный), tehtud (сделанный).",
+      "examples": [
+        {
+          "et": "Korter on renoveeritud ja kõik arved on makstud.",
+          "ru": "Квартира отремонтирована и все счета оплачены."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tj01-ex1",
+      "kind": "choice",
+      "prompt": "Как сказать «пятиэтажный панельный дом»?",
+      "options": [
+        "viiekorruseline paneelmaja",
+        "viiskorruseline paneelmaja",
+        "viiekorruselised paneelmaja",
+        "viies korrus paneelmaja"
+      ],
+      "answer": "viiekorruseline paneelmaja",
+      "hint": "viis -> omastav viie + korruseline.",
+      "explanation": "viiekorruseline, kahetoaline, saja-aastane."
+    },
+    {
+      "id": "tj01-ex2",
+      "kind": "fill_gap",
+      "prompt": "Поставь «uus maja» в падеж millena? (-na): «uue ___»",
+      "etTemplate": "millena? uue ___",
+      "answer": "majana",
+      "accepted": [
+        "majana"
+      ],
+      "hint": "Только существительное берёт -na, прилагательное остаётся в omastav!",
+      "explanation": "Упражнение 3: millena? uue majana."
+    },
+    {
+      "id": "tj01-ex3",
+      "kind": "choice",
+      "prompt": "Что означает «remonti vajav» в объявлении о продаже квартиры?",
+      "options": [
+        "требует ремонта",
+        "сделан санитарный ремонт",
+        "полностью отремонтирована",
+        "новостройка"
+      ],
+      "answer": "требует ремонта",
+      "hint": "vajama = нуждаться.",
+      "explanation": "Объявление b."
+    },
+    {
+      "id": "tj01-ex4",
+      "kind": "choice",
+      "prompt": "Выбери пару «купленный — проданный» (-tud/-dud):",
+      "options": [
+        "ostetud — müüdud",
+        "ostnud — müünud",
+        "ostma — müüma",
+        "ostan — müün"
+      ],
+      "answer": "ostetud — müüdud",
+      "hint": "Заголовок раздела 7.",
+      "explanation": "Ostetud... müüdud..."
+    },
+    {
+      "id": "tj01-ex5",
+      "kind": "fill_gap",
+      "prompt": "Закончи пословицу «В гостях хорошо, а дома ещё лучше»: «Külas on hea, kodus veel ___.»",
+      "etTemplate": "Külas on hea, kodus veel ___.",
+      "answer": "parem",
+      "accepted": [
+        "parem"
+      ],
+      "hint": "hea ->...",
+      "explanation": "Название раздела I."
+    },
+    {
+      "id": "tj01-ex6",
+      "kind": "speak",
+      "prompt": "Произнеси тост за здоровье хозяев дома:",
+      "answer": "Pererahva terviseks!",
+      "hint": "pererahvas -> omastav pererahva.",
+      "explanation": "Раздел 11."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Тартуский Маклер",
+    "title": "Сделка в Аннелинне (A2–B1)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Проверь сложные прилагательные, объявления о недвижимости и причастия на -tud/-dud!",
+    "victory": "Раздел I Eesti-Quest пройден! Добро пожаловать в Тарту!",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "tj01-b1",
+        "kind": "choice",
+        "prompt": "Что означает «üldpind» в объявлении о квартире?",
+        "options": [
+          "общая площадь",
+          "месячный платёж",
+          "форма собственности",
+          "год постройки"
+        ],
+        "answer": "общая площадь",
+        "explanation": "Üldpind: 64 m2."
+      },
+      {
+        "id": "tj01-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь слово «просторный» (антоним kitsas): «Suur ___ maja.»",
+        "etTemplate": "Suur ___ maja.",
+        "answer": "avar",
+        "accepted": [
+          "avar"
+        ],
+        "explanation": "suur avar maja <-> väike kitsas maja."
+      },
+      {
+        "id": "tj01-b3",
+        "kind": "choice",
+        "prompt": "Что означает «kuumakse»?",
+        "options": [
+          "ежемесячный платёж",
+          "коммунальный счёт",
+          "цена за квадратный метр",
+          "залог"
+        ],
+        "answer": "ежемесячный платёж",
+        "explanation": "Selle objekti kuumakse 296."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vtj1-01",
+      "lesson": 1,
+      "et": "paneelmaja",
+      "forms": "paneelmaja · paneelmaja · paneelmaja",
+      "ru": "панельный дом",
+      "en": "panel apartment building",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj1-02",
+      "lesson": 1,
+      "et": "puumaja",
+      "forms": "puumaja · puumaja · puumaja",
+      "ru": "деревянный дом",
+      "en": "wooden house",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj1-03",
+      "lesson": 1,
+      "et": "üldpind",
+      "forms": "üldpind · üldpinna · üldpinda",
+      "ru": "общая площадь",
+      "en": "total area",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj1-04",
+      "lesson": 1,
+      "et": "tehing",
+      "forms": "tehing · tehingu · tehingut",
+      "ru": "сделка",
+      "en": "transaction, deal",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj1-05",
+      "lesson": 1,
+      "et": "seisukord",
+      "forms": "seisukord · seisukorra · seisukorda",
+      "ru": "состояние",
+      "en": "condition",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj1-06",
+      "lesson": 1,
+      "et": "kuumakse",
+      "forms": "kuumakse · kuumakse · kuumakset",
+      "ru": "ежемесячный платёж",
+      "en": "monthly payment",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj1-07",
+      "lesson": 1,
+      "et": "pererahvas",
+      "forms": "pererahvas · pererahva · pererahvast",
+      "ru": "хозяева дома",
+      "en": "host family",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj1-08",
+      "lesson": 1,
+      "et": "avar",
+      "forms": "avar · avara · avarat",
+      "ru": "просторный",
+      "en": "spacious",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj1-09",
+      "lesson": 1,
+      "et": "kitsas",
+      "forms": "kitsas · kitsa · kitsast",
+      "ru": "тесный, узкий",
+      "en": "cramped, narrow",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj1-10",
+      "lesson": 1,
+      "et": "renoveeritud",
+      "forms": "renoveeritud",
+      "ru": "отремонтированный",
+      "en": "renovated",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj1-11",
+      "lesson": 1,
+      "et": "viiekorruseline",
+      "forms": "viiekorruseline · viiekorruselise · viiekorruselist",
+      "ru": "пятиэтажный",
+      "en": "five-storey",
+      "pos": "adj"
+    },
+    {
+      "id": "vtj1-12",
+      "lesson": 1,
+      "et": "tunduma",
+      "forms": "tunduma · tunduda · tundub",
+      "ru": "казаться",
+      "en": "to seem",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj1-13",
+      "lesson": 1,
+      "et": "harjuma",
+      "forms": "harjuma · harjuda · harjub",
+      "ru": "привыкать",
+      "en": "to get used to",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj1-14",
+      "lesson": 1,
+      "et": "liiga",
+      "forms": "liiga",
+      "ru": "слишком",
+      "en": "too (much)",
+      "pos": "adv"
+    },
+    {
+      "id": "vtj1-15",
+      "lesson": 1,
+      "et": "korteriomand",
+      "forms": "korteriomand · korteriomandi · korteriomandit",
+      "ru": "квартирная собственность",
+      "en": "apartment ownership",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj1-16",
+      "lesson": 1,
+      "et": "gaasipliit",
+      "forms": "gaasipliit · gaasipliidi · gaasipliiti",
+      "ru": "газовая плита",
+      "en": "gas stove",
+      "pos": "noun"
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "id": "review-kordamine",
+  "sourceBook": "course-a1",
+  "lessonNumber": 5,
+  "title": "Kordamine on tarkuse ema",
+  "subtitle": "Промежуточный экзамен 1 (Уроки 1–5): знакомство, языки, падежи, адреса и расписание",
+  "location": "Экзаменационный зал Таллинской гимназии",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/estonia_exam_hall.png",
+    "cover": "/assets/ui/covers/review-kordamine.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "boss": {
+        "name": "Peainspektor",
+        "role": "Keeleinspektor · Босс главы",
+        "accent": "#E11D48",
+        "sprites": {
+          "serious": "/assets/sprites/boss_inspector.png?v=2",
+          "neutral": "/assets/sprites/boss_inspector.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/review_kordamine.mp3",
+    "duration": 79.49
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Экзамен · Диалог Ану, Рийны и Клауса",
+      "setting": "В экзаменационном зале Ану знакомит Рийну со своим другом Клаусом из Германии.",
+      "background": "/assets/bg/estonia_exam_hall.png",
+      "lines": [
+        {
+          "id": "rk-d1-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Riina, palun saa tuttavaks. See on minu sõber Klaus.",
+          "ru": "Рийна, познакомься, пожалуйста. Это мой друг Клаус.",
+          "start": 12.05,
+          "end": 15.61,
+          "grammarNote": "saa tuttavaks — повелительное наклонение на «ты» от tuttavaks saama.",
+          "glossary": {
+            "sõber": "друг"
+          }
+        },
+        {
+          "id": "rk-d1-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Väga meeldiv! Minu nimi on Riina.",
+          "ru": "Очень приятно! Меня зовут Рийна.",
+          "start": 15.61,
+          "end": 18.45,
+          "grammarNote": null,
+          "glossary": {
+            "väga meeldiv": "очень приятно"
+          }
+        },
+        {
+          "id": "rk-d1-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Klaus on pärit Saksamaalt, aga ta ema on eestlane.",
+          "ru": "Клаус родом из Германии, но его мама эстонка.",
+          "start": 19.81,
+          "end": 24.53,
+          "grammarNote": "Saksamaalt = «из Германии» (-lt).",
+          "glossary": {
+            "Saksamaalt": "из Германии",
+            "eestlane": "эстонка/эстонец"
+          }
+        },
+        {
+          "id": "rk-d1-04",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kas teie ema on õpetanud teile eesti keelt?",
+          "ru": "Ваша мама учила вас эстонскому языку?",
+          "start": 24.53,
+          "end": 27.61,
+          "grammarNote": "teile (кому?) + eesti keelt (чему?).",
+          "glossary": {
+            "õpetanud": "обучала",
+            "teile": "вам"
+          }
+        },
+        {
+          "id": "rk-d1-05",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Jaa. Minu ema ja vanaema räägivad kodus eesti keelt. Ma õpin siin Eestis iga päev.",
+          "ru": "Да. Мои мама и бабушка говорят дома по-эстонски. Я учусь здесь, в Эстонии, каждый день.",
+          "start": 27.61,
+          "end": 33.49,
+          "grammarNote": "iga päev = «каждый день».",
+          "glossary": {
+            "kodus": "дома",
+            "iga päev": "каждый день"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Экзамен · Покупка билетов",
+      "setting": "Вторая часть зачёта — покупка билетов на поезд в Ригу и экспресс-автобус в Пярну.",
+      "background": "/assets/bg/estonia_exam_hall.png",
+      "lines": [
+        {
+          "id": "rk-d2-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage, millal läheb järgmine rong Riiga?",
+          "ru": "Извините, когда идёт следующий поезд в Ригу?",
+          "start": 47.46,
+          "end": 57.22,
+          "grammarNote": "Riia -> Riiga (краткий sisseütlev «в Ригу»).",
+          "glossary": {
+            "Riiga": "в Ригу"
+          }
+        },
+        {
+          "id": "rk-d2-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Kell 9.30. See sõidab seitse ja pool tundi. Pilet maksab 180 krooni.",
+          "ru": "В 9:30. Он едет семь с половиной часов. Билет стоит 180 крон.",
+          "start": 0.0,
+          "end": 7.58,
+          "grammarNote": "seitse ja pool tundi (osastav!).",
+          "glossary": {
+            "sõidab": "едет",
+            "tundi": "часов"
+          },
+          "track": "/audio/tts/review-kordamine/rk-d2-02.mp3"
+        },
+        {
+          "id": "rk-d2-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Vabandage, millal läheb järgmine buss Pärnusse? Kas see on kiirbuss?",
+          "ru": "Извините, когда идёт следующий автобус в Пярну? Это экспресс?",
+          "start": 0.0,
+          "end": 5.83,
+          "grammarNote": "kiirbuss = kiir + buss (экспресс-автобус).",
+          "glossary": {
+            "kiirbuss": "экспресс-автобус",
+            "Pärnusse": "в Пярну"
+          },
+          "track": "/audio/tts/review-kordamine/rk-d2-03.mp3"
+        },
+        {
+          "id": "rk-d2-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Jaa, see sõidab täpselt kaks tundi. Palun kolm piletit, 96 krooni.",
+          "ru": "Да, он едет ровно два часа. Пожалуйста, три билета, 96 крон.",
+          "start": 62.74,
+          "end": 64.66,
+          "grammarNote": "kolm piletit (osastav после 3).",
+          "glossary": {
+            "kolm piletit": "три билета"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-questions",
+      "title": "Все 15 вопросительных слов уроков 1–5",
+      "summary": "Kes? (кто), Mis? (что), Kuhu? (куда), Kus? (где), Kust? (откуда), Kellele? (кому), Kelle? (чей), Kuidas? (как), Millal? (когда), Mitu? (сколько), Kas? (ли), Kui palju? (сколько), Kui kaua? (как долго), Mis kell? (во сколько), Kui pikk? (какой длины/роста).",
+      "examples": [
+        {
+          "et": "Kui kaua sa oled eesti keelt õppinud?",
+          "ru": "Как долго ты учишь эстонский язык?"
+        },
+        {
+          "et": "Mis kell sa hommikul üles tõused?",
+          "ru": "Во сколько ты встаёшь утром?"
+        }
+      ]
+    },
+    {
+      "id": "g-short-illative",
+      "title": "Краткое направление (Kuhu?) для городов Эстонии",
+      "summary": "Многие города имеют краткую форму Kuhu?: Riia -> Riiga, Võru -> Võrru, Valga -> Valka, Haapsalu -> Haapsallu, Kuressaare -> Kuressaarde, Tallinn -> Tallinna.",
+      "examples": [
+        {
+          "et": "Rong läheb Riiga. Buss sõidab Haapsallu.",
+          "ru": "Поезд идёт в Ригу. Автобус едет в Хаапсалу."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rk-ex1",
+      "kind": "choice",
+      "prompt": "Какое вопросительное слово означает «Как долго?»?",
+      "options": [
+        "Kui kaua?",
+        "Kui palju?",
+        "Mitu?",
+        "Millal?"
+      ],
+      "answer": "Kui kaua?",
+      "hint": "kaua = долго.",
+      "explanation": "Список вопросов: Kui kaua?"
+    },
+    {
+      "id": "rk-ex2",
+      "kind": "choice",
+      "prompt": "Как сказать «три билета»?",
+      "options": [
+        "kolm piletit",
+        "kolm pilet",
+        "kolm piletid",
+        "kolm pileti"
+      ],
+      "answer": "kolm piletit",
+      "hint": "pilet · pileti · piletit.",
+      "explanation": "Диалог со: Palun kolm piletit."
+    },
+    {
+      "id": "rk-ex3",
+      "kind": "fill_gap",
+      "prompt": "Вставь форму «в Ригу»: «Millal läheb järgmine rong ___?»",
+      "etTemplate": "Millal läheb järgmine rong ___?",
+      "answer": "Riiga",
+      "accepted": [
+        "Riiga"
+      ],
+      "hint": "Riia -> Riiga.",
+      "explanation": "järgmine rong Riiga."
+    },
+    {
+      "id": "rk-ex4",
+      "kind": "choice",
+      "prompt": "Какой вопрос задать, чтобы узнать, откуда человек родом?",
+      "options": [
+        "Kust sa pärit oled?",
+        "Kus sa pärit oled?",
+        "Kuhu sa pärit oled?",
+        "Kelle sa pärit oled?"
+      ],
+      "answer": "Kust sa pärit oled?",
+      "hint": "Kust? = откуда.",
+      "explanation": "Вопрос №3."
+    },
+    {
+      "id": "rk-ex5",
+      "kind": "fill_gap",
+      "prompt": "Вставь глагол: «Mulle ___ eesti keel.» (нравится)",
+      "etTemplate": "Mulle ___ eesti keel.",
+      "answer": "meeldib",
+      "accepted": [
+        "meeldib"
+      ],
+      "hint": "eesti keel — единственное число.",
+      "explanation": "Овал: Mulle meeldib eesti keel."
+    },
+    {
+      "id": "rk-ex6",
+      "kind": "speak",
+      "prompt": "Произнеси девиз повторения: «Повторение — мать учения»:",
+      "answer": "Kordamine on tarkuse ema.",
+      "hint": "Ударение в эстонском всегда на первый слог.",
+      "explanation": "Заголовок раздела."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Комиссия Акта I",
+    "title": "Итоговый зачёт по урокам 1–5",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Пять раундов без подсказок по всему материалу уроков 1–5. Покажи, что фундамент A1 железобетонный!",
+    "victory": "Зачёт сдан! Первый экзамен Kordamine пройден — открывай Акт I (уроки 6–10)!",
+    "hp": 5,
+    "rounds": [
+      {
+        "id": "rk-b1",
+        "kind": "choice",
+        "prompt": "«Я живу в Нарве, но родился на Хийумаа»:",
+        "options": [
+          "Ma elan Narvas, aga olen sündinud Hiiumaal.",
+          "Ma elan Narval, aga olen sündinud Hiiumaas.",
+          "Ma elan Narvas, aga olen sündinud Hiiumaas.",
+          "Ma elan Narvast, aga olen sündinud Hiiumaalt."
+        ],
+        "answer": "Ma elan Narvas, aga olen sündinud Hiiumaal.",
+        "explanation": "Город -> -s (Narvas), остров -> -l (Hiiumaal)."
+      },
+      {
+        "id": "rk-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь нужную форму «читать»: «Nad ___ raamatut.»",
+        "etTemplate": "Nad ___ raamatut.",
+        "answer": "loevad",
+        "accepted": [
+          "loevad"
+        ],
+        "explanation": "lugema -> loen, loed, loeb, loeme, loete, loevad."
+      },
+      {
+        "id": "rk-b3",
+        "kind": "choice",
+        "prompt": "Как сказать «четыре зелёные тетради»?",
+        "options": [
+          "neli rohelist vihikut",
+          "neli roheline vihik",
+          "neli rohelised vihikud",
+          "neli rohelise vihiku"
+        ],
+        "answer": "neli rohelist vihikut",
+        "explanation": "После 4 -> ainsuse osastav."
+      },
+      {
+        "id": "rk-b4",
+        "kind": "fill_gap",
+        "prompt": "Напиши «в Пярну» (Kuhu?): «Buss läheb ___.»",
+        "etTemplate": "Buss läheb ___.",
+        "answer": "Pärnusse",
+        "accepted": [
+          "Pärnusse"
+        ],
+        "explanation": "Pärnu -> Pärnusse."
+      },
+      {
+        "id": "rk-b5",
+        "kind": "choice",
+        "prompt": "Какой вопрос означает «Чей?»?",
+        "options": [
+          "Kelle?",
+          "Kellele?",
+          "Kellel?",
+          "Kes?"
+        ],
+        "answer": "Kelle?",
+        "explanation": "Kelle? = чей (omastav от kes)."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vrk-01",
+      "lesson": 5,
+      "et": "kordamine",
+      "forms": "kordamine · kordamise · kordamist",
+      "ru": "повторение",
+      "en": "review, repetition",
+      "pos": "noun"
+    },
+    {
+      "id": "vrk-02",
+      "lesson": 5,
+      "et": "tarkus",
+      "forms": "tarkus · tarkuse · tarkust",
+      "ru": "мудрость",
+      "en": "wisdom",
+      "pos": "noun"
+    },
+    {
+      "id": "vrk-03",
+      "lesson": 5,
+      "et": "sõber",
+      "forms": "sõber · sõbra · sõpra",
+      "ru": "друг",
+      "en": "friend",
+      "pos": "noun"
+    },
+    {
+      "id": "vrk-04",
+      "lesson": 5,
+      "et": "kiirbuss",
+      "forms": "kiirbuss · kiirbussi · kiirbussi",
+      "ru": "экспресс-автобус",
+      "en": "express bus",
+      "pos": "noun"
+    },
+    {
+      "id": "vrk-05",
+      "lesson": 5,
+      "et": "kui kaua",
+      "forms": "kui kaua",
+      "ru": "как долго",
+      "en": "how long",
+      "pos": "phrase"
+    },
+    {
+      "id": "vrk-06",
+      "lesson": 5,
+      "et": "kui palju",
+      "forms": "kui palju",
+      "ru": "сколько",
+      "en": "how much",
+      "pos": "phrase"
+    },
+    {
+      "id": "vrk-07",
+      "lesson": 5,
+      "et": "kui pikk",
+      "forms": "kui pikk",
+      "ru": "какой длины/роста",
+      "en": "how long/tall",
+      "pos": "phrase"
+    },
+    {
+      "id": "vrk-08",
+      "lesson": 5,
+      "et": "iga päev",
+      "forms": "iga päev",
+      "ru": "каждый день",
+      "en": "every day",
+      "pos": "phrase"
+    },
+    {
+      "id": "vrk-09",
+      "lesson": 5,
+      "et": "siin",
+      "forms": "siin",
+      "ru": "здесь",
+      "en": "here",
+      "pos": "adv"
+    },
+    {
+      "id": "vrk-10",
+      "lesson": 5,
+      "et": "kodus",
+      "forms": "kodus",
+      "ru": "дома",
+      "en": "at home",
+      "pos": "adv"
+    },
+    {
+      "id": "vrk-11",
+      "lesson": 5,
+      "et": "kelle",
+      "forms": "kelle",
+      "ru": "чей, кого",
+      "en": "whose",
+      "pos": "pron"
+    },
+    {
+      "id": "vrk-12",
+      "lesson": 5,
+      "et": "kellele",
+      "forms": "kellele",
+      "ru": "кому",
+      "en": "to whom",
+      "pos": "pron"
+    },
+    {
+      "id": "vrk-13",
+      "lesson": 5,
+      "et": "kellel",
+      "forms": "kellel",
+      "ru": "у кого",
+      "en": "who has",
+      "pos": "pron"
+    },
+    {
+      "id": "vrk-14",
+      "lesson": 5,
+      "et": "kes",
+      "forms": "kes · kelle · keda",
+      "ru": "кто",
+      "en": "who",
+      "pos": "pron"
+    },
+    {
+      "id": "vrk-15",
+      "lesson": 5,
+      "et": "mis",
+      "forms": "mis · mille · mida",
+      "ru": "что",
+      "en": "what",
+      "pos": "pron"
+    },
+    {
+      "id": "vrk-16",
+      "lesson": 5,
+      "et": "toimuma",
+      "forms": "toimuma · toimuda · toimub",
+      "ru": "происходить",
+      "en": "to take place",
+      "pos": "verb"
+    },
+    {
+      "id": "vrk-17",
+      "lesson": 5,
+      "et": "ema",
+      "forms": "ema · ema · ema",
+      "ru": "мама",
+      "en": "mother",
+      "pos": "noun"
+    },
+    {
+      "id": "vrk-18",
+      "lesson": 5,
+      "et": "isa",
+      "forms": "isa · isa · isa",
+      "ru": "папа",
+      "en": "father",
+      "pos": "noun"
+    }
+  ]
+}

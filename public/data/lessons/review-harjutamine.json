@@ -1,0 +1,438 @@
+{
+  "schemaVersion": 1,
+  "id": "review-harjutamine",
+  "sourceBook": "course-a1",
+  "lessonNumber": 10,
+  "title": "Harjutamine teeb meistriks",
+  "subtitle": "Промежуточный экзамен 2 (Уроки 6–10): месяцы, семья, -ma/-da, профессии и таблица падежей места",
+  "location": "Большой экзаменационный зал Акта I",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/estonia_exam_hall.png",
+    "cover": "/assets/ui/covers/review-harjutamine.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "lepp": {
+        "name": "Dr. Lepp",
+        "role": "Arst / Õppejõud · Врач и лектор",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/dr_lepp_neutral.png",
+          "happy": "/assets/sprites/dr_lepp_neutral.png"
+        }
+      },
+      "boss": {
+        "name": "Peainspektor",
+        "role": "Keeleinspektor · Босс главы",
+        "accent": "#E11D48",
+        "sprites": {
+          "serious": "/assets/sprites/boss_inspector.png?v=2",
+          "neutral": "/assets/sprites/boss_inspector.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/review_harjutamine.mp3",
+    "duration": 140.75
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Экзамен Акта I · Собеседование на переводчика",
+      "setting": "Итоговый диалог-проверка Акта I: профессии, языки, расписание и планы.",
+      "background": "/assets/bg/estonia_exam_hall.png",
+      "lines": [
+        {
+          "id": "rh-d1-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere päevast! Kas teil on tööd pakkuda? Kas te vajate tõlki?",
+          "ru": "Добрый день! У вас есть работа? Вам нужен переводчик?",
+          "start": 16.03,
+          "end": 22.15,
+          "grammarNote": "tööd pakkuda = предложить работу (-da инфинитив).",
+          "glossary": {
+            "pakkuda": "предложить",
+            "tõlki": "переводчика"
+          }
+        },
+        {
+          "id": "rh-d1-02",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Kellena te tahaksite töötada? Kas te olete varem tõlgina töötanud?",
+          "ru": "Кем бы вы хотели работать? Вы раньше работали переводчиком?",
+          "start": 22.15,
+          "end": 27.67,
+          "grammarNote": "tahaksite + -da (töötada); tõlgina (-na).",
+          "glossary": {
+            "tõlgina": "переводчиком"
+          }
+        },
+        {
+          "id": "rh-d1-03",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Ma räägin eesti, vene ja inglise keelt. Ma tahaksin teie büroos töötada.",
+          "ru": "Я говорю по-эстонски, по-русски и по-английски. Я хотел бы работать в вашем офисе.",
+          "start": 22.15,
+          "end": 27.67,
+          "grammarNote": "büroos = «в офисе».",
+          "glossary": {
+            "büroos": "в офисе"
+          }
+        },
+        {
+          "id": "rh-d1-04",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Suurepärane! Kas te saate homme kell kümme meie büroosse tulla?",
+          "ru": "Прекрасно! Вы можете прийти завтра в десять в наш офис?",
+          "start": 16.03,
+          "end": 22.15,
+          "grammarNote": "saate + tulla (-da инфинитив); büroosse (Kuhu?).",
+          "glossary": {
+            "büroosse": "в офис",
+            "tulla": "прийти"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-act1-summary",
+      "title": "Сводка Акта I (Уроки 6–10)",
+      "summary": "Ключевые опоры: месяцы (-s) и сезоны (-l), транспорт и спутник (-ga), -ma vs -da инфинитив, профессии (-na / -ks) и полная триада места (Kuhu / Kus / Kust).",
+      "examples": [
+        {
+          "et": "Ma lähen kinno / tuppa / aeda / panka / tööle.",
+          "ru": "Я иду в кино / комнату / сад / банк / на работу."
+        },
+        {
+          "et": "Ma pean töötama, aga mulle meeldib puhata.",
+          "ru": "Я должен работать, но мне нравится отдыхать."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rh-ex1",
+      "kind": "choice",
+      "prompt": "Выбери верную пару «глагол -> существительное»: vastama -> vastus, küsima -> ___",
+      "options": [
+        "küsimus",
+        "küsija",
+        "küsitud",
+        "küsi"
+      ],
+      "answer": "küsimus",
+      "hint": "вопрос по-эстонски.",
+      "explanation": "vastama — vastus, küsima — küsimus."
+    },
+    {
+      "id": "rh-ex2",
+      "kind": "fill_gap",
+      "prompt": "Вставь нужную форму «в офис» (büroo -> Kuhu?): «Tulge homme meie ___.»",
+      "etTemplate": "Tulge homme meie ___.",
+      "answer": "büroosse",
+      "accepted": [
+        "büroosse"
+      ],
+      "hint": "büroo + -sse.",
+      "explanation": "büroosse."
+    },
+    {
+      "id": "rh-ex3",
+      "kind": "choice",
+      "prompt": "Какой инфинитив нужен после «Kas te saate...?»",
+      "options": [
+        "tulla (-da)",
+        "tulema (-ma)",
+        "tulen",
+        "tuleb"
+      ],
+      "answer": "tulla (-da)",
+      "hint": "saama + -da инфинитив.",
+      "explanation": "Kas te saate tulla?."
+    },
+    {
+      "id": "rh-ex4",
+      "kind": "choice",
+      "prompt": "«Мой брат работает врачом, а я хочу стать журналистом»:",
+      "options": [
+        "Mu vend töötab arstina, aga ma tahan saada ajakirjanikuks.",
+        "Mu vend töötab arstiks, aga ma tahan saada ajakirjanikuna.",
+        "Mu vend töötab arst, aga ma tahan saada ajakirjanik.",
+        "Mu vend töötab arstiga, aga ma tahan saada ajakirjanikuks."
+      ],
+      "answer": "Mu vend töötab arstina, aga ma tahan saada ajakirjanikuks.",
+      "hint": "работать кем = -na, стать кем = -ks.",
+      "explanation": "arstina (-na) / ajakirjanikuks (-ks)."
+    },
+    {
+      "id": "rh-ex5",
+      "kind": "speak",
+      "prompt": "Произнеси пословицу: «Практика делает мастером»:",
+      "answer": "Harjutamine teeb meistriks.",
+      "hint": "meistriks — падеж -ks («мастером»).",
+      "explanation": "Название 2-го экзамена."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Мастер Акта I",
+    "title": "Финальный босс Акта I (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Пять раундов по всем темам уроков 6–10! Победи — и откроется Акт II: Город и покупки!",
+    "victory": "АКТ I ЗАВЕРШЁН! Ты уверенно владеешь базой эстонского A1!",
+    "hp": 5,
+    "rounds": [
+      {
+        "id": "rh-b1",
+        "kind": "choice",
+        "prompt": "Выбери верную форму: «Я еду в Литву в следующий понедельник»:",
+        "options": [
+          "Ma sõidan järgmisel esmaspäeval Leetu.",
+          "Ma sõidan järgmises esmaspäevas Leedus.",
+          "Ma sõidan järgmisel esmaspäeval Leedust.",
+          "Ma sõidan järgmisele esmaspäevale Leetu."
+        ],
+        "answer": "Ma sõidan järgmisel esmaspäeval Leetu.",
+        "explanation": "järgmisel esmaspäeval + Leetu (Kuhu?)."
+      },
+      {
+        "id": "rh-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь слово «сад» (aed) в краткий sisseütlev (Kuhu?): «Lähme ___!»",
+        "etTemplate": "Lähme ___!",
+        "answer": "aeda",
+        "accepted": [
+          "aeda"
+        ],
+        "explanation": "aed -> aeda / aias / aiast."
+      },
+      {
+        "id": "rh-b3",
+        "kind": "choice",
+        "prompt": "Какой глагол требует -ma инфинитива?",
+        "options": [
+          "pidama (должен)",
+          "meeldima (нравится)",
+          "oskama (уметь)",
+          "saama (мочь)"
+        ],
+        "answer": "pidama (должен)",
+        "explanation": "Ma pean õppima (-ma)."
+      },
+      {
+        "id": "rh-b4",
+        "kind": "fill_gap",
+        "prompt": "Переведи «оттуда» (sinna / seal / ___):",
+        "etTemplate": "sinna -> seal -> ___",
+        "answer": "sealt",
+        "accepted": [
+          "sealt"
+        ],
+        "explanation": "sinna, seal, sealt."
+      },
+      {
+        "id": "rh-b5",
+        "kind": "choice",
+        "prompt": "Как сказать «Он ходит в школу каждый день»?",
+        "options": [
+          "Ta käib iga päev koolis.",
+          "Ta käib iga päev kooli.",
+          "Ta läheb iga päev koolis.",
+          "Ta käib iga päev koolist."
+        ],
+        "answer": "Ta käib iga päev koolis.",
+        "explanation": "käima + Kus? (koolis)."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vrh-01",
+      "lesson": 10,
+      "et": "harjutamine",
+      "forms": "harjutamine · harjutamise · harjutamist",
+      "ru": "практика, тренировка",
+      "en": "practice",
+      "pos": "noun"
+    },
+    {
+      "id": "vrh-02",
+      "lesson": 10,
+      "et": "meister",
+      "forms": "meister · meistri · meistrit",
+      "ru": "мастер",
+      "en": "master",
+      "pos": "noun"
+    },
+    {
+      "id": "vrh-03",
+      "lesson": 10,
+      "et": "küsimus",
+      "forms": "küsimus · küsimuse · küsimust",
+      "ru": "вопрос",
+      "en": "question",
+      "pos": "noun"
+    },
+    {
+      "id": "vrh-04",
+      "lesson": 10,
+      "et": "võõrkeel",
+      "forms": "võõrkeel · võõrkeele · võõrkeelt",
+      "ru": "иностранный язык",
+      "en": "foreign language",
+      "pos": "noun"
+    },
+    {
+      "id": "vrh-05",
+      "lesson": 10,
+      "et": "sünniaasta",
+      "forms": "sünniaasta · sünniaasta · sünniaastat",
+      "ru": "год рождения",
+      "en": "year of birth",
+      "pos": "noun"
+    },
+    {
+      "id": "vrh-06",
+      "lesson": 10,
+      "et": "töökoht",
+      "forms": "töökoht · töökoha · töökohta",
+      "ru": "место работы",
+      "en": "workplace",
+      "pos": "noun"
+    },
+    {
+      "id": "vrh-07",
+      "lesson": 10,
+      "et": "ehitus",
+      "forms": "ehitus · ehituse · ehitust",
+      "ru": "стройка",
+      "en": "construction",
+      "pos": "noun"
+    },
+    {
+      "id": "vrh-08",
+      "lesson": 10,
+      "et": "lõpp",
+      "forms": "lõpp · lõpu · lõppu",
+      "ru": "конец",
+      "en": "end",
+      "pos": "noun"
+    },
+    {
+      "id": "vrh-09",
+      "lesson": 10,
+      "et": "algus",
+      "forms": "algus · alguse · algust",
+      "ru": "начало",
+      "en": "beginning",
+      "pos": "noun"
+    },
+    {
+      "id": "vrh-10",
+      "lesson": 10,
+      "et": "keskel",
+      "forms": "keskel",
+      "ru": "в середине",
+      "en": "in the middle",
+      "pos": "postp"
+    },
+    {
+      "id": "vrh-11",
+      "lesson": 10,
+      "et": "hommikuti",
+      "forms": "hommikuti",
+      "ru": "по утрам",
+      "en": "in the mornings",
+      "pos": "adv"
+    },
+    {
+      "id": "vrh-12",
+      "lesson": 10,
+      "et": "õhtuti",
+      "forms": "õhtuti",
+      "ru": "по вечерам",
+      "en": "in the evenings",
+      "pos": "adv"
+    },
+    {
+      "id": "vrh-13",
+      "lesson": 10,
+      "et": "suurepärane",
+      "forms": "suurepärane · suurepärase · suurepärast",
+      "ru": "прекрасный, отличный",
+      "en": "wonderful",
+      "pos": "adj"
+    },
+    {
+      "id": "vrh-14",
+      "lesson": 10,
+      "et": "sealt",
+      "forms": "sealt",
+      "ru": "оттуда",
+      "en": "from there",
+      "pos": "adv"
+    },
+    {
+      "id": "vrh-15",
+      "lesson": 10,
+      "et": "siit",
+      "forms": "siit",
+      "ru": "отсюда",
+      "en": "from here",
+      "pos": "adv"
+    },
+    {
+      "id": "vrh-16",
+      "lesson": 10,
+      "et": "lähemalt",
+      "forms": "lähemalt",
+      "ru": "поближе, подробнее",
+      "en": "more closely",
+      "pos": "adv"
+    }
+  ]
+}

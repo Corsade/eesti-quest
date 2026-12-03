@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "id": "l28-suvi",
+  "sourceBook": "course-a1",
+  "lessonNumber": 28,
+  "title": "Kätte jõudnud suvi",
+  "subtitle": "Лето в Эстонии, Яанов день (Jaanipäev), цветок папоротника, планы на отпуск и все роли падежа -ks",
+  "location": "Белая ночь и костёр Яанова дня у моря",
+  "season": "summer",
+  "assets": {
+    "background": "/assets/bg/season_summer_jaanipaev.png",
+    "cover": "/assets/ui/covers/l28.png",
+    "characters": {
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Jaanipäev · Белая ночь и костёр у моря",
+      "setting": "Вечер 23 июня: солнце почти не садится, на поляне пылает jaanilõke и скрипят деревенские качели.",
+      "background": "/assets/bg/season_summer_jaanipaev.png",
+      "lines": [
+        {
+          "id": "l28-d1-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Suvi algab 22. juunil ja kõige tähtsam suvepäev on jaanipäev 24. juunil!",
+          "ru": "Лето начинается 22 июня, а самый важный летний день — Яанов день 24 июня!",
+          "start": 0.0,
+          "end": 6.97,
+          "grammarNote": "jaanipäev = Иванов день / Яанов день; jaaniõhtu = вечер 23 июня.",
+          "glossary": {
+            "jaanipäev": "Яанов день",
+            "tähtsam": "важнейший"
+          },
+          "track": "/audio/tts/l28/l28-d1-01.mp3"
+        },
+        {
+          "id": "l28-d1-02",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Vaata, päike tõuseb juba kell 5.43 ja loojub alles kell 22.59! Jaanilõke põleb kogu öö!",
+          "ru": "Смотри, солнце встаёт уже в 5:43, а садится только в 22:59! Яанов костёр горит всю ночь!",
+          "start": 0.0,
+          "end": 9.35,
+          "grammarNote": "loojuma = looja minema (садиться — о солнце).",
+          "glossary": {
+            "tõuseb": "встаёт",
+            "loojub": "садится",
+            "jaanilõke": "Яанов костёр"
+          },
+          "track": "/audio/tts/l28/l28-d1-02.mp3"
+        },
+        {
+          "id": "l28-d1-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Jaaniööl otsitakse metsast sõnajalaõit — kes selle leiab, saab õnnelikuks!",
+          "ru": "В Яанову ночь в лесу ищут цветок папоротника — кто его найдёт, станет счастливым!",
+          "start": 0.0,
+          "end": 5.83,
+          "grammarNote": "otsitakse (безличн. «ищут»); saab õnnelikuks (-ks = стать каким).",
+          "glossary": {
+            "sõnajalaõit": "цветок папоротника",
+            "õnnelikuks": "счастливым"
+          },
+          "track": "/audio/tts/l28/l28-d1-03.mp3"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Suvepuhkus · Планы на летний отпуск",
+      "setting": "Друзья делятся планами: Лахемаа, Сааремаа, ягоды, сенокос и море.",
+      "background": "/assets/bg/season_summer_jaanipaev.png",
+      "lines": [
+        {
+          "id": "l28-d2-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kuidas ja kus te oma suvepuhkuse veedate?",
+          "ru": "Как и где вы проведёте свой летний отпуск?",
+          "start": 0.0,
+          "end": 3.47,
+          "grammarNote": "veetma -> veedate («проводите время»).",
+          "glossary": {
+            "suvepuhkuse": "летний отпуск",
+            "veedate": "проводите"
+          },
+          "track": "/audio/tts/l28/l28-d2-01.mp3"
+        },
+        {
+          "id": "l28-d2-02",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Me sõidame suveks maale Lahemaale! Käin kalal, naudin loodust ja värvime oma maja pruuniks.",
+          "ru": "Мы уезжаем на лето за город в Лахемаа! Буду ходить на рыбалку, наслаждаться природой, и мы покрасим наш дом в коричневый цвет.",
+          "start": 0.0,
+          "end": 6.84,
+          "grammarNote": "suveks (на лето), pruuniks (в коричневый) — две роли падежа saav (-ks)!",
+          "glossary": {
+            "suveks": "на лето",
+            "käin kalal": "хожу на рыбалку",
+            "pruuniks": "в коричневый"
+          },
+          "track": "/audio/tts/l28/l28-d2-02.mp3"
+        },
+        {
+          "id": "l28-d2-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Mina sõidan Saaremaale ja Kihnu! Päike teeb maasikad punaseks ja suvi on täis päikest ning merekohinat.",
+          "ru": "А я поеду на Сааремаа и Кихну! Солнце делает клубнику красной, а лето полно солнца и шума моря.",
+          "start": 0.0,
+          "end": 7.63,
+          "grammarNote": "teeb punaseks = делает красным.",
+          "glossary": {
+            "Saaremaale": "на Сааремаа",
+            "punaseks": "красным"
+          },
+          "track": "/audio/tts/l28/l28-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-saav-five-roles",
+      "title": "Пять ролей падежа Saav (-ks)",
+      "summary": "1) Missuguseks? (изменение качества): Päevad muutuvad pikemaks. Värvime maja pruuniks. 2) Kui kauaks? (на какой срок): Sõidame suveks maale. 3) Kelleks? (профессия): Tahan saada juristiks. 4) Mis ajaks? (к какому сроку): Töö on homseks valmis. 5) Kui vanaks? (до какого возраста).",
+      "examples": [
+        {
+          "et": "Päevad muutuvad pikemaks ja ööd lühemaks.",
+          "ru": "Дни становятся длиннее, а ночи короче."
+        },
+        {
+          "et": "Me sõidame suveks maale ja värvime maja pruuniks.",
+          "ru": "Мы едем на лето в деревню и покрасим дом в коричневый цвет."
+        }
+      ]
+    },
+    {
+      "id": "g-tu-privative",
+      "title": "Прилагательные с суффиксом -tu",
+      "summary": "kodu -> kodutu (бездомный), töö -> töötu (безработный), õnn -> õnnetu (несчастный). Антонимы с -lik / -ne: õnnelik, kodune, sõbralik.",
+      "examples": [
+        {
+          "et": "Õnnelik vs õnnetu; tööline vs töötu.",
+          "ru": "Счастливый vs несчастный; рабочий vs безработный."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l28-ex1",
+      "kind": "fill_gap",
+      "prompt": "Поставь «pruun» в падеж результата (-ks): «Me värvime oma maja ___.»",
+      "etTemplate": "Me värvime oma maja ___.",
+      "answer": "pruuniks",
+      "accepted": [
+        "pruuniks"
+      ],
+      "hint": "pruun · pruuni + -ks.",
+      "explanation": "Me värvime oma maja pruuniks."
+    },
+    {
+      "id": "l28-ex2",
+      "kind": "choice",
+      "prompt": "Что ищут в лесу в Яанову ночь (23–24 июня) по эстонской традиции?",
+      "options": [
+        "sõnajalaõit (цветок папоротника)",
+        "lumikellukest (подснежник)",
+        "kõrvitsat (тыкву)",
+        "kuusepuud (ёлку)"
+      ],
+      "answer": "sõnajalaõit (цветок папоротника)",
+      "hint": "sõnajalg = папоротник, õis = цветок.",
+      "explanation": "sõnajalaõis."
+    },
+    {
+      "id": "l28-ex3",
+      "kind": "choice",
+      "prompt": "Какой синоним у глагола «loojuma» (заходить — о солнце)?",
+      "options": [
+        "looja minema",
+        "üles tõusma",
+        "maha jääma",
+        "välja tulema"
+      ],
+      "answer": "looja minema",
+      "hint": "Заметка.",
+      "explanation": "loojuma = looja minema."
+    },
+    {
+      "id": "l28-ex4",
+      "kind": "choice",
+      "prompt": "Как по-эстонски «безработный»?",
+      "options": [
+        "töötu",
+        "tööline",
+        "tööle",
+        "töökas"
+      ],
+      "answer": "töötu",
+      "hint": "Суффикс отсутствия -tu.",
+      "explanation": "Harjutus 2: töötu."
+    },
+    {
+      "id": "l28-ex5",
+      "kind": "fill_gap",
+      "prompt": "Поставь «suvi» в форму «на лето» (-ks): «Me sõidame ___ maale.»",
+      "etTemplate": "Me sõidame ___ maale.",
+      "answer": "suveks",
+      "accepted": [
+        "suveks"
+      ],
+      "hint": "suvi -> suve + -ks.",
+      "explanation": "Me sõidame suveks maale."
+    },
+    {
+      "id": "l28-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери фразу «Дни становятся длиннее, а ночи короче»:",
+      "tokens": [
+        "Päevad",
+        "muutuvad",
+        "pikemaks",
+        "ja",
+        "ööd",
+        "lühemaks."
+      ],
+      "answer": "Päevad muutuvad pikemaks ja ööd lühemaks.",
+      "hint": "pikemaks / lühemaks.",
+      "explanation": "Грамматическая таблица.",
+      "audioTrack": "/audio/tts/l28/ex-l28-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.29
+    },
+    {
+      "id": "l28-ex7",
+      "kind": "speak",
+      "prompt": "Спроси друга: «Как и где ты проведёшь свой летний отпуск?»:",
+      "answer": "Kuidas ja kus sa oma suvepuhkuse veedad?",
+      "hint": "veetma -> sa veedad.",
+      "explanation": "Вопрос уличного опроса со."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Хранитель Белой Ночи",
+    "title": "Прыжок через Яанов костёр",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Пройди испытания Яанова дня и пяти значений падежа -ks без подсказок!",
+    "victory": "Цветок папоротника найден! Урок 28 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l28-b1",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «качели» (обязательный атрибут Яанова дня)?",
+        "options": [
+          "kiik",
+          "lõke",
+          "hein",
+          "rand"
+        ],
+        "answer": "kiik",
+        "explanation": "Иллюстрация: kiik, kiigeplats."
+      },
+      {
+        "id": "l28-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь «punane» в -ks: «Päike teeb maasikad ___.»",
+        "etTemplate": "Päike teeb maasikad ___.",
+        "answer": "punaseks",
+        "accepted": [
+          "punaseks"
+        ],
+        "explanation": "punane -> punase + -ks = punaseks."
+      },
+      {
+        "id": "l28-b3",
+        "kind": "choice",
+        "prompt": "Что означает «kodutu»?",
+        "options": [
+          "бездомный",
+          "домашний",
+          "уютный",
+          "родной"
+        ],
+        "answer": "бездомный",
+        "explanation": "kodu + -tu = kodutu."
+      },
+      {
+        "id": "l28-b4",
+        "kind": "choice",
+        "prompt": "Когда отмечают Jaanipäev в Эстонии?",
+        "options": [
+          "24 июня",
+          "22 июня",
+          "23 апреля",
+          "10 ноября"
+        ],
+        "answer": "24 июня",
+        "explanation": "jaanipäev on 24. juunil."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v28-01",
+      "lesson": 28,
+      "et": "jaanipäev",
+      "forms": "jaanipäev · jaanipäeva · jaanipäeva",
+      "ru": "Яанов день (24 июня)",
+      "en": "Midsummer Day",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-02",
+      "lesson": 28,
+      "et": "jaanilõke",
+      "forms": "jaanilõke · jaanilõkke · jaanilõket",
+      "ru": "Яанов костёр",
+      "en": "Midsummer bonfire",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-03",
+      "lesson": 28,
+      "et": "sõnajalaõis",
+      "forms": "sõnajalaõis · sõnajalaõie · sõnajalaõit",
+      "ru": "цветок папоротника",
+      "en": "fern flower",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-04",
+      "lesson": 28,
+      "et": "kiik",
+      "forms": "kiik · kiige · kiike",
+      "ru": "качели",
+      "en": "swing",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-05",
+      "lesson": 28,
+      "et": "suvepuhkus",
+      "forms": "suvepuhkus · suvepuhkuse · suvepuhkust",
+      "ru": "летний отпуск",
+      "en": "summer holiday",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-06",
+      "lesson": 28,
+      "et": "loodus",
+      "forms": "loodus · looduse · loodust",
+      "ru": "природа",
+      "en": "nature",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-07",
+      "lesson": 28,
+      "et": "rand",
+      "forms": "rand · ranna · randa",
+      "ru": "пляж, берег",
+      "en": "beach, shore",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-08",
+      "lesson": 28,
+      "et": "laine",
+      "forms": "laine · laine · lainet",
+      "ru": "волна",
+      "en": "wave",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-09",
+      "lesson": 28,
+      "et": "hein",
+      "forms": "hein · heina · heina",
+      "ru": "сено, трава",
+      "en": "hay, grass",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-10",
+      "lesson": 28,
+      "et": "lõhn",
+      "forms": "lõhn · lõhna · lõhna",
+      "ru": "запах, аромат",
+      "en": "scent, smell",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-11",
+      "lesson": 28,
+      "et": "sirel",
+      "forms": "sirel · sireli · sirelit",
+      "ru": "сирень",
+      "en": "lilac",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-12",
+      "lesson": 28,
+      "et": "lehm",
+      "forms": "lehm · lehma · lehma",
+      "ru": "корова",
+      "en": "cow",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-13",
+      "lesson": 28,
+      "et": "lammas",
+      "forms": "lammas · lamba · lammast",
+      "ru": "овца",
+      "en": "sheep",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-14",
+      "lesson": 28,
+      "et": "siga",
+      "forms": "siga · sea · siga",
+      "ru": "свинья",
+      "en": "pig",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-15",
+      "lesson": 28,
+      "et": "päevitaja",
+      "forms": "päevitaja · päevitaja · päevitajat",
+      "ru": "загорающий",
+      "en": "sunbather",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-16",
+      "lesson": 28,
+      "et": "ujuja",
+      "forms": "ujuja · ujuja · ujujat",
+      "ru": "пловец",
+      "en": "swimmer",
+      "pos": "noun"
+    },
+    {
+      "id": "v28-17",
+      "lesson": 28,
+      "et": "läbimärg",
+      "forms": "läbimärg · läbimärja · läbimärga",
+      "ru": "промокший насквозь",
+      "en": "soaked through",
+      "pos": "adj"
+    },
+    {
+      "id": "v28-18",
+      "lesson": 28,
+      "et": "töötu",
+      "forms": "töötu · töötu · töötut",
+      "ru": "безработный",
+      "en": "unemployed",
+      "pos": "adj"
+    },
+    {
+      "id": "v28-19",
+      "lesson": 28,
+      "et": "kodutu",
+      "forms": "kodutu · kodutu · kodutut",
+      "ru": "бездомный",
+      "en": "homeless",
+      "pos": "adj"
+    },
+    {
+      "id": "v28-20",
+      "lesson": 28,
+      "et": "õnnetu",
+      "forms": "õnnetu · õnnetu · õnnetut",
+      "ru": "несчастный",
+      "en": "unhappy",
+      "pos": "adj"
+    },
+    {
+      "id": "v28-21",
+      "lesson": 28,
+      "et": "värviline",
+      "forms": "värviline · värvilise · värvilist",
+      "ru": "разноцветный",
+      "en": "colourful",
+      "pos": "adj"
+    },
+    {
+      "id": "v28-22",
+      "lesson": 28,
+      "et": "loojuma",
+      "forms": "loojuma · loojuda · loojub",
+      "ru": "заходить (о солнце)",
+      "en": "to set (sun)",
+      "pos": "verb"
+    },
+    {
+      "id": "v28-23",
+      "lesson": 28,
+      "et": "tõusma",
+      "forms": "tõusma · tõusta · tõuseb",
+      "ru": "вставать, восходить",
+      "en": "to rise",
+      "pos": "verb"
+    },
+    {
+      "id": "v28-24",
+      "lesson": 28,
+      "et": "veetma",
+      "forms": "veetma · veeta · veedab",
+      "ru": "проводить (время)",
+      "en": "to spend (time)",
+      "pos": "verb"
+    },
+    {
+      "id": "v28-25",
+      "lesson": 28,
+      "et": "nautima",
+      "forms": "nautima · nautida · naudib",
+      "ru": "наслаждаться",
+      "en": "to enjoy",
+      "pos": "verb"
+    }
+  ]
+}

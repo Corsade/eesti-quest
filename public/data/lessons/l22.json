@@ -1,0 +1,642 @@
+{
+  "schemaVersion": 1,
+  "id": "l22-apteek",
+  "sourceBook": "course-a1",
+  "lessonNumber": 22,
+  "title": "Apteegis",
+  "subtitle": "В аптеке, лекарства (... vastu), enne/pärast + osastav, витамины, tooma vs viima",
+  "location": "Аптека в Старом Таллине (Raeapteek)",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+    "cover": "/assets/ui/covers/l22.png",
+    "characters": {
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "lepp": {
+        "name": "Dr. Lepp",
+        "role": "Arst / Õppejõud · Врач и лектор",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/dr_lepp_neutral.png",
+          "happy": "/assets/sprites/dr_lepp_neutral.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      },
+      "juri": {
+        "name": "Jüri",
+        "role": "Konduktor · Городской гид",
+        "accent": "#0EA5E9",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l22.mp3",
+    "duration": 164.26
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoogid 1–2 · По рецепту и при боли в спине",
+      "setting": "В аптеке заказываем микстуру по рецепту и спрашиваем совет при боли в спине.",
+      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "lines": [
+        {
+          "id": "l22-d1-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere päevast! Siin on köharohu retsept. Kas ma saaksin selle veel täna kätte?",
+          "ru": "Добрый день! Вот рецепт на лекарство от кашля. Могу я получить его ещё сегодня?",
+          "start": 13.59,
+          "end": 19.11,
+          "grammarNote": "kätte saama = получить на руки.",
+          "glossary": {
+            "kätte saama": "получить на руки"
+          }
+        },
+        {
+          "id": "l22-d1-02",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "No hea küll, tulge pärast kuut! Makske palun kassasse, rohu saate kätte kassatšekiga.",
+          "ru": "Ну ладно, приходите после шести! Оплатите, пожалуйста, в кассу, лекарство получите по чеку.",
+          "start": 35.11,
+          "end": 40.11,
+          "grammarNote": "pärast / enne + osastav: pärast kuut, pärast sööki, enne kahte.",
+          "glossary": {
+            "pärast kuut": "после шести",
+            "kassatšekiga": "по кассовому чеку"
+          }
+        },
+        {
+          "id": "l22-d1-03",
+          "speaker": "player",
+          "emotion": "thinking",
+          "et": "Vabandage, aga ma ei saa aru, kui palju seda tuleb võtta.",
+          "ru": "Извините, но я не понимаю, сколько его нужно принимать.",
+          "start": 40.11,
+          "end": 45.11,
+          "grammarNote": "tuleb + -da инфинитив = «нужно / следует».",
+          "glossary": {
+            "tuleb võtta": "следует принимать"
+          }
+        },
+        {
+          "id": "l22-d1-04",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Arst on kirjutanud, et üks supilusikatäis kolm korda päevas pärast sööki.",
+          "ru": "Врач написал: одна столовая ложка три раза в день после еды.",
+          "start": 45.11,
+          "end": 51.11,
+          "grammarNote": null,
+          "glossary": {
+            "pärast sööki": "после еды"
+          }
+        },
+        {
+          "id": "l22-d1-05",
+          "speaker": "martin",
+          "emotion": "serious",
+          "et": "Tere, kas te võiksite mulle soovitada midagi seljavalu vastu? Ma kukkusin eile tänaval.",
+          "ru": "Здравствуйте, не посоветуете что-нибудь от боли в спине? Я вчера упал на улице.",
+          "start": 58.55,
+          "end": 65.55,
+          "grammarNote": "midagi... vastu = «что-нибудь от (против) чего-то».",
+          "glossary": {
+            "soovitada": "посоветовать",
+            "seljavalu vastu": "от боли в спине"
+          }
+        },
+        {
+          "id": "l22-d1-06",
+          "speaker": "juri",
+          "emotion": "serious",
+          "et": "Siis peate küll arsti juurde minema! Rohud siin ei aita, seal võib midagi tõsist olla.",
+          "ru": "Тогда вам точно нужно идти к врачу! Лекарства тут не помогут, там может быть что-то серьёзное.",
+          "start": 73.55,
+          "end": 77.55,
+          "grammarNote": "tõsine = серьёзный.",
+          "glossary": {
+            "rohud": "лекарства",
+            "tõsist": "серьёзного"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 3–4 · Витамины, бинты и пирамида питания",
+      "setting": "Покупаем аспирин, бинты и витамины от усталости.",
+      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "lines": [
+        {
+          "id": "l22-d2-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Ma palun aspiriini, nohusalvi ja C-vitamiini. Ja ma võtaksin sidet ka — ühe laia ja ühe kitsa!",
+          "ru": "Мне, пожалуйста, аспирин, мазь от насморка и витамин C. И ещё я возьму бинт — один широкий и один узкий!",
+          "start": 89.19,
+          "end": 93.19,
+          "grammarNote": "side · sideme · sidet («бинт»).",
+          "glossary": {
+            "nohusalvi": "мазь от насморка",
+            "sidet": "бинта"
+          }
+        },
+        {
+          "id": "l22-d2-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Kas te soovite ehk veel midagi? Väsimuse vastu aitavad ju vitamiinid — üks kuni kaks tükki päevas!",
+          "ru": "Желаете ещё что-нибудь? От усталости ведь помогают витамины — от одной до двух штук в день!",
+          "start": 111.19,
+          "end": 117.37,
+          "grammarNote": "väsimus -> väsimuse vastu («от усталости»).",
+          "glossary": {
+            "väsimuse vastu": "от усталости",
+            "tükki": "штуки"
+          }
+        },
+        {
+          "id": "l22-d2-03",
+          "speaker": "lepp",
+          "emotion": "happy",
+          "et": "Sööge rohkem puu- ja juurvilja ning vähem magusat! Sinu tervis on sinu kõige suurem rikkus.",
+          "ru": "Ешьте больше фруктов и овощей и меньше сладкого! Твоё здоровье — твоё главное богатство.",
+          "start": 0.0,
+          "end": 6.53,
+          "grammarNote": "ravim = arstirohi (лекарство).",
+          "glossary": {
+            "juurvilja": "овощей",
+            "rikkus": "богатство"
+          },
+          "track": "/audio/tts/l22/l22-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-enne-parast",
+      "title": "Предлоги ENNE (до) и PÄRAST (после) + Osastav",
+      "summary": "После enne и pärast всегда ставится osastav: enne sööki (до еды), pärast sööki (после еды), pärast kuut (после шести), enne kahte (до двух), pärast poolt kümmet (после полдесятого).",
+      "examples": [
+        {
+          "et": "Tulge pärast kuut! Võtke tablett enne sööki.",
+          "ru": "Приходите после шести! Примите таблетку до еды."
+        }
+      ]
+    },
+    {
+      "id": "g-vastu",
+      "title": "Послелог VASTU (против / от болезни)",
+      "summary": "Ставится после omastav: peavalu vastu (от головной боли), gripi vastu (от гриппа), väsimuse vastu (от усталости), seljavalu vastu (от боли в спине).",
+      "examples": [
+        {
+          "et": "Kas teil on midagi peavalu vastu? Milline on parim ravim gripi vastu?",
+          "ru": "У вас есть что-нибудь от головной боли? Какое лучшее лекарство от гриппа?"
+        }
+      ]
+    },
+    {
+      "id": "g-tooma-viima",
+      "title": "Tooma (приносить сюда) vs Viima (относить туда)",
+      "summary": "tooma = движение К говорящему (Palun too turult tomateid!). viima = движение ОТ говорящего (Ma viin koera jalutama / Ma viin kirja posti).",
+      "examples": [
+        {
+          "et": "Palun too mulle apteegist rohtu! Ma viin lapsed lasteaeda.",
+          "ru": "Принеси мне, пожалуйста, лекарство из аптеки! Я отвожу детей в детсад."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l22-ex1",
+      "kind": "choice",
+      "prompt": "Как сказать «Приходите после шести!» (pärast + osastav)?",
+      "options": [
+        "Tulge pärast kuut!",
+        "Tulge pärast kuus!",
+        "Tulge pärast kuue!",
+        "Tulge pärast kuuendal!"
+      ],
+      "answer": "Tulge pärast kuut!",
+      "hint": "Таблица ENNE / PÄRAST.",
+      "explanation": "kuus -> osastav kuut: pärast kuut!"
+    },
+    {
+      "id": "l22-ex2",
+      "kind": "fill_gap",
+      "prompt": "Вставь послелог «от / против»: «Kas teil on midagi peavalu ___?»",
+      "etTemplate": "Kas teil on midagi peavalu ___?",
+      "answer": "vastu",
+      "accepted": [
+        "vastu"
+      ],
+      "hint": "omastav +...",
+      "explanation": "Диалог 4: midagi peavalu vastu."
+    },
+    {
+      "id": "l22-ex3",
+      "kind": "choice",
+      "prompt": "Что означает слово «söödav» из семейства sööma?",
+      "options": [
+        "съедобный",
+        "столовая",
+        "еда",
+        "едок"
+      ],
+      "answer": "съедобный",
+      "hint": "Need marjad ei ole söödavad.",
+      "explanation": "söök (еда), söökla (столовая), sööja (едок), söödav (съедобный)."
+    },
+    {
+      "id": "l22-ex4",
+      "kind": "choice",
+      "prompt": "Выбери верный глагол (tooma или viima): «Palun ___ turult tomateid ja kurke!» (принеси)",
+      "options": [
+        "too",
+        "vii",
+        "tooma",
+        "viima"
+      ],
+      "answer": "too",
+      "hint": "Движение к говорящему = tooma.",
+      "explanation": "Harjutus 7: Palun too turult tomateid ja kurke!"
+    },
+    {
+      "id": "l22-ex5",
+      "kind": "fill_gap",
+      "prompt": "Чем чаще всего лечатся от гриппа в уличном опросе (мёд и чеснок: mesi ja ___)?",
+      "etTemplate": "mesi ja ___",
+      "answer": "küüslauk",
+      "accepted": [
+        "küüslauk"
+      ],
+      "hint": "Иллюстрация.",
+      "explanation": "mesi (мёд) и küüslauk (чеснок)."
+    },
+    {
+      "id": "l22-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери вопрос в аптеке «Сколько таблеток в пачке?»:",
+      "tokens": [
+        "Mitu",
+        "tabletti",
+        "pakis",
+        "on?"
+      ],
+      "answer": "Mitu tabletti pakis on?",
+      "hint": "Mitu + ainsuse osastav.",
+      "explanation": "Диалог 4.",
+      "audioTrack": "/audio/tts/l22/ex-l22-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.8
+    },
+    {
+      "id": "l22-ex7",
+      "kind": "speak",
+      "prompt": "Спроси у аптекаря: «У вас есть что-нибудь от головной боли?»:",
+      "answer": "Kas teil on midagi peavalu vastu?",
+      "hint": "peavalu vastu.",
+      "explanation": "Ключевая фраза урока 22."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Главный Провизор",
+    "title": "Рецептурный экзамен (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Назови лекарства, формы времени после enne/pärast и не перепутай tooma с viima!",
+    "victory": "Аптечка укомплектована на все случаи жизни! Урок 22 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l22-b1",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «обезболивающее»?",
+        "options": [
+          "valuvaigisti",
+          "kraadiklaas",
+          "plaaster",
+          "süstal"
+        ],
+        "answer": "valuvaigisti",
+        "explanation": "valu (боль) + vaigisti (успокоитель) —."
+      },
+      {
+        "id": "l22-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь «söök» в osastav после pärast: «Võtke rohtu pärast ___.»",
+        "etTemplate": "Võtke rohtu pärast ___.",
+        "answer": "sööki",
+        "accepted": [
+          "sööki"
+        ],
+        "explanation": "söök · söögi · sööki: pärast sööki."
+      },
+      {
+        "id": "l22-b3",
+        "kind": "choice",
+        "prompt": "Что означает «kraadiklaas»?",
+        "options": [
+          "градусник / термометр",
+          "шприц",
+          "вата",
+          "капли"
+        ],
+        "answer": "градусник / термометр",
+        "explanation": "Иллюстрация."
+      },
+      {
+        "id": "l22-b4",
+        "kind": "choice",
+        "prompt": "Какой синоним у слова «ravim»?",
+        "options": [
+          "arstirohi",
+          "kassatšekk",
+          "väsimus",
+          "söökla"
+        ],
+        "answer": "arstirohi",
+        "explanation": "ravim = arstirohi."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v22-01",
+      "lesson": 22,
+      "et": "apteek",
+      "forms": "apteek · apteegi · apteeki",
+      "ru": "аптека",
+      "en": "pharmacy",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-02",
+      "lesson": 22,
+      "et": "ravim",
+      "forms": "ravim · ravimi · ravimit",
+      "ru": "лекарство",
+      "en": "medicine",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-03",
+      "lesson": 22,
+      "et": "arstirohi",
+      "forms": "arstirohi · arstirohu · arstirohtu",
+      "ru": "лекарство, снадобье",
+      "en": "remedy, medicine",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-04",
+      "lesson": 22,
+      "et": "valuvaigisti",
+      "forms": "valuvaigisti · valuvaigisti · valuvaigistit",
+      "ru": "обезболивающее",
+      "en": "painkiller",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-05",
+      "lesson": 22,
+      "et": "side",
+      "forms": "side · sideme · sidet",
+      "ru": "бинт, повязка",
+      "en": "bandage",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-06",
+      "lesson": 22,
+      "et": "tilgad",
+      "forms": "tilgad · tilkade · tilku",
+      "ru": "капли",
+      "en": "drops",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-07",
+      "lesson": 22,
+      "et": "salv",
+      "forms": "salv · salvi · salvi",
+      "ru": "мазь",
+      "en": "ointment",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-08",
+      "lesson": 22,
+      "et": "kreem",
+      "forms": "kreem · kreemi · kreemi",
+      "ru": "крем",
+      "en": "cream",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-09",
+      "lesson": 22,
+      "et": "pulber",
+      "forms": "pulber · pulbri · pulbrit",
+      "ru": "порошок",
+      "en": "powder",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-10",
+      "lesson": 22,
+      "et": "plaaster",
+      "forms": "plaaster · plaastri · plaastrit",
+      "ru": "пластырь",
+      "en": "plaster",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-11",
+      "lesson": 22,
+      "et": "kraadiklaas",
+      "forms": "kraadiklaas · kraadiklaasi · kraadiklaasi",
+      "ru": "градусник",
+      "en": "thermometer",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-12",
+      "lesson": 22,
+      "et": "süstal",
+      "forms": "süstal · süstla · süstalt",
+      "ru": "шприц",
+      "en": "syringe",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-13",
+      "lesson": 22,
+      "et": "vatt",
+      "forms": "vatt · vati · vatti",
+      "ru": "вата",
+      "en": "cotton wool",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-14",
+      "lesson": 22,
+      "et": "vitamiin",
+      "forms": "vitamiin · vitamiini · vitamiini",
+      "ru": "витамин",
+      "en": "vitamin",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-15",
+      "lesson": 22,
+      "et": "kassatšekk",
+      "forms": "kassatšekk · kassatšeki · kassatšekki",
+      "ru": "кассовый чек",
+      "en": "receipt",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-16",
+      "lesson": 22,
+      "et": "väsimus",
+      "forms": "väsimus · väsimuse · väsimust",
+      "ru": "усталость",
+      "en": "fatigue",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-17",
+      "lesson": 22,
+      "et": "mesi",
+      "forms": "mesi · mee · mett",
+      "ru": "мёд",
+      "en": "honey",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-18",
+      "lesson": 22,
+      "et": "küüslauk",
+      "forms": "küüslauk · küüslaugu · küüslauku",
+      "ru": "чеснок",
+      "en": "garlic",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-19",
+      "lesson": 22,
+      "et": "söökla",
+      "forms": "söökla · söökla · sööklat",
+      "ru": "столовая",
+      "en": "canteen",
+      "pos": "noun"
+    },
+    {
+      "id": "v22-20",
+      "lesson": 22,
+      "et": "söödav",
+      "forms": "söödav · söödava · söödavat",
+      "ru": "съедобный",
+      "en": "edible",
+      "pos": "adj"
+    },
+    {
+      "id": "v22-21",
+      "lesson": 22,
+      "et": "tõsine",
+      "forms": "tõsine · tõsise · tõsist",
+      "ru": "серьёзный",
+      "en": "serious",
+      "pos": "adj"
+    },
+    {
+      "id": "v22-22",
+      "lesson": 22,
+      "et": "kasulik",
+      "forms": "kasulik · kasuliku · kasulikku",
+      "ru": "полезный",
+      "en": "useful, healthy",
+      "pos": "adj"
+    },
+    {
+      "id": "v22-23",
+      "lesson": 22,
+      "et": "soovitama",
+      "forms": "soovitama · soovitada · soovitab",
+      "ru": "рекомендовать",
+      "en": "to recommend",
+      "pos": "verb"
+    },
+    {
+      "id": "v22-24",
+      "lesson": 22,
+      "et": "kukkuma",
+      "forms": "kukkuma · kukkuda · kukub",
+      "ru": "падать",
+      "en": "to fall",
+      "pos": "verb"
+    },
+    {
+      "id": "v22-25",
+      "lesson": 22,
+      "et": "kartma",
+      "forms": "kartma · karta · kardab",
+      "ru": "бояться",
+      "en": "to fear",
+      "pos": "verb"
+    },
+    {
+      "id": "v22-26",
+      "lesson": 22,
+      "et": "viima",
+      "forms": "viima · viia · viib",
+      "ru": "относить, отвозить",
+      "en": "to take away",
+      "pos": "verb"
+    }
+  ]
+}

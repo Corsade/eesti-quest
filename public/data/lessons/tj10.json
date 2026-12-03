@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "id": "tj10-eksam",
+  "sourceBook": "course-b1",
+  "lessonNumber": 10,
+  "title": "B1 lõpueksam",
+  "subtitle": "Финальный экзамен B1: условное наклонение (-ks), повелительное, безличный залог и практические ситуации Эстонии",
+  "location": "Экзаменационный зал Тартуского университета",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/estonia_exam_hall.png",
+    "cover": "/assets/ui/covers/tj10.png",
+    "characters": {
+      "lepp": {
+        "name": "Dr. Lepp",
+        "role": "Arst / Õppejõud · Врач и лектор",
+        "accent": "#10B981",
+        "sprites": {
+          "neutral": "/assets/sprites/dr_lepp_neutral.png",
+          "happy": "/assets/sprites/dr_lepp_neutral.png"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "boss": {
+        "name": "Peainspektor",
+        "role": "Keeleinspektor · Босс главы",
+        "accent": "#E11D48",
+        "sprites": {
+          "serious": "/assets/sprites/boss_inspector.png?v=2",
+          "neutral": "/assets/sprites/boss_inspector.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "B1-taseme lõpueksam · Финальное испытание",
+      "setting": "В актовом зале Тартуского университета доктор Лепп и Маре принимают итоговый зачёт уровня B1.",
+      "background": "/assets/bg/estonia_exam_hall.png",
+      "lines": [
+        {
+          "id": "tj10-d1-01",
+          "speaker": "lepp",
+          "emotion": "happy",
+          "et": "Tere tulemast B1-taseme lõpueksamile! Kui sa selle läbid, võid julgelt öelda, et saad Eestis igas olukorras hakkama.",
+          "ru": "Добро пожаловать на выпускной экзамен уровня B1! Если ты его пройдёшь, можешь смело сказать, что справишься в Эстонии в любой ситуации.",
+          "start": 0.0,
+          "end": 8.65,
+          "grammarNote": "hakkama saama = справляться; läbima = проходить (экзамен/курс).",
+          "glossary": {
+            "lõpueksamile": "на выпускной экзамен",
+            "hakkama saama": "справляться"
+          },
+          "track": "/audio/tts/tj10/tj10-d1-01.mp3"
+        },
+        {
+          "id": "tj10-d1-02",
+          "speaker": "player",
+          "emotion": "happy",
+          "et": "Ma sooviksin tänada kõiki õpetajaid! Tänu sellele kursusele ma oskan nüüd nii rääkida kui ka kirjutada.",
+          "ru": "Я хотел(а) бы поблагодарить всех учителей! Благодаря этому курсу я теперь умею и говорить, и писать.",
+          "start": 0.0,
+          "end": 7.21,
+          "grammarNote": "sooviksin = условное наклонение (tingiv kõneviis на -ks); nii... kui ka... = как..., так и...",
+          "glossary": {
+            "sooviksin": "хотел бы",
+            "tänu": "благодаря"
+          },
+          "track": "/audio/tts/tj10/tj10-d1-02.mp3"
+        },
+        {
+          "id": "tj10-d1-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Sinu tulemus on suurepärane! Soovime sulle palju edu ja kohtumiseni uutes seiklustes!",
+          "ru": "Твой результат превосходен! Желаем тебе больших успехов и до встречи в новых приключениях!",
+          "start": 0.0,
+          "end": 6.48,
+          "grammarNote": "Palju edu! = Больших успехов!",
+          "glossary": {
+            "edu": "успех",
+            "seiklustes": "в приключениях"
+          },
+          "track": "/audio/tts/tj10/tj10-d1-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tj10-tingiv",
+      "title": "Условное наклонение (Tingiv kõneviis: -ks)",
+      "summary": "Вежливые просьбы и желания: ma tahaksin / ma sooviksin / kas te võiksite / kas te saaksite. В разговорной речи окончания лиц часто опускаются: ma tahaks, me läheks.",
+      "examples": [
+        {
+          "et": "Kas te võiksite seda korrata? Ma sooviksin broneerida laua.",
+          "ru": "Не могли бы вы это повторить? Я бы хотел забронировать столик."
+        }
+      ]
+    },
+    {
+      "id": "g-tj10-nii-kui-ka",
+      "title": "Парные союзы: nii... kui ka... / kas... või... / ei... ega...",
+      "summary": "nii... kui ka... (как..., так и...); kas... või... (или..., или...); ei... ega... (ни..., ни...).",
+      "examples": [
+        {
+          "et": "Ta räägib nii eesti kui ka inglise keelt. Mul ei ole ei aega ega raha.",
+          "ru": "Он говорит как по-эстонски, так и по-английски. У меня нет ни времени, ни денег."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tj10-ex1",
+      "kind": "choice",
+      "prompt": "Что означает выражение «hakkama saama»?",
+      "options": [
+        "справляться (с задачей)",
+        "начинать работу",
+        "бронировать билет",
+        "сдавать квартиру"
+      ],
+      "answer": "справляться (с задачей)",
+      "hint": "Ma saan hakkama!",
+      "explanation": "Одна из самых частых идиом эстонского языка."
+    },
+    {
+      "id": "tj10-ex2",
+      "kind": "fill_gap",
+      "prompt": "Закончи парный союз «как..., так и...»: «Ta oskab ___ rääkida kui ka kirjutada.»",
+      "etTemplate": "Ta oskab ___ rääkida kui ka kirjutada.",
+      "answer": "nii",
+      "accepted": [
+        "nii"
+      ],
+      "hint": "___... kui ka...",
+      "explanation": "Парный союз nii... kui ka..."
+    },
+    {
+      "id": "tj10-ex3",
+      "kind": "choice",
+      "prompt": "Как вежливо сказать «Не могли бы вы повторить?»:",
+      "options": [
+        "Kas te võiksite korrata?",
+        "Kas te kordate kohe?",
+        "Korda veel!",
+        "Ärge korrake!"
+      ],
+      "answer": "Kas te võiksite korrata?",
+      "hint": "Условное наклонение на -ks.",
+      "explanation": "võima -> võiksite + -da."
+    },
+    {
+      "id": "tj10-ex4",
+      "kind": "fill_gap",
+      "prompt": "Закончи отрицательную пару «ни..., ни...»: «Mul pole ei aega ___ raha.»",
+      "etTemplate": "Mul pole ei aega ___ raha.",
+      "answer": "ega",
+      "accepted": [
+        "ega"
+      ],
+      "hint": "ei... ___...",
+      "explanation": "Парный союз ei... ega..."
+    },
+    {
+      "id": "tj10-ex5",
+      "kind": "speak",
+      "prompt": "Скажи уверенно: «Я справляюсь по-эстонски в любой ситуации!»:",
+      "answer": "Ma saan eesti keeles igas olukorras hakkama!",
+      "hint": "olukord -> igas olukorras.",
+      "explanation": "Девиз выпускника B1!"
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Ректор B1",
+    "title": "ВЫПУСКНОЙ ЭКЗАМЕН B1 (Финал!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Пять финальных вопросов по всему курсу B1 — докажи, что ты готов к реальной Эстонии!",
+    "victory": "ДИПЛОМ B1 ПОЛУЧЕН! ВСЕ 43 ГЛАВЫ EESTI-QUEST ПРОЙДЕНЫ! PALJU ÕNNE!",
+    "hp": 5,
+    "rounds": [
+      {
+        "id": "tj10-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «благодаря тебе» (tänu + kellele?)?",
+        "options": [
+          "tänu sulle",
+          "tänu sind",
+          "tänu sinuga",
+          "tänu sinust"
+        ],
+        "answer": "tänu sulle",
+        "explanation": "Предлог tänu требует alaleütlev (-le)."
+      },
+      {
+        "id": "tj10-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь «хотел бы» (soovima, усл. накл.): «Ma ___ broneerida laua.»",
+        "etTemplate": "Ma ___ broneerida laua.",
+        "answer": "sooviksin",
+        "accepted": [
+          "sooviksin",
+          "sooviks"
+        ],
+        "explanation": "soovima -> sooviksin / sooviks."
+      },
+      {
+        "id": "tj10-b3",
+        "kind": "choice",
+        "prompt": "Что означает «tööleht» в конце курса?",
+        "options": [
+          "рабочий лист",
+          "словарь",
+          "ответы",
+          "содержание"
+        ],
+        "answer": "рабочий лист",
+        "explanation": "Töölehed."
+      },
+      {
+        "id": "tj10-b4",
+        "kind": "choice",
+        "prompt": "Что означает «sisukord» в начале курса?",
+        "options": [
+          "оглавление / содержание",
+          "словарь",
+          "предисловие",
+          "ответы"
+        ],
+        "answer": "оглавление / содержание",
+        "explanation": "sisu (содержание) + kord (порядок)."
+      },
+      {
+        "id": "tj10-b5",
+        "kind": "choice",
+        "prompt": "Как пожелать «Удачи / успехов!» перед экзаменом?",
+        "options": [
+          "Palju edu!",
+          "Head isu!",
+          "Head ööd!",
+          "Tere tulemast!"
+        ],
+        "answer": "Palju edu!",
+        "explanation": "edu = успех."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vtj10-01",
+      "lesson": 10,
+      "et": "lõpueksam",
+      "forms": "lõpueksam · lõpueksami · lõpueksamit",
+      "ru": "выпускной экзамен",
+      "en": "final exam",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj10-02",
+      "lesson": 10,
+      "et": "sisukord",
+      "forms": "sisukord · sisukorra · sisukorda",
+      "ru": "оглавление, содержание",
+      "en": "table of contents",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj10-03",
+      "lesson": 10,
+      "et": "sõnastik",
+      "forms": "sõnastik · sõnastiku · sõnastikku",
+      "ru": "словарь",
+      "en": "dictionary, glossary",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj10-04",
+      "lesson": 10,
+      "et": "tööleht",
+      "forms": "tööleht · töölehe · töölehte",
+      "ru": "рабочий лист",
+      "en": "worksheet",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj10-05",
+      "lesson": 10,
+      "et": "vastus",
+      "forms": "vastus · vastuse · vastust",
+      "ru": "ответ",
+      "en": "answer",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj10-06",
+      "lesson": 10,
+      "et": "olukord",
+      "forms": "olukord · olukorra · olukorda",
+      "ru": "ситуация, положение",
+      "en": "situation",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj10-07",
+      "lesson": 10,
+      "et": "seiklus",
+      "forms": "seiklus · seikluse · seiklust",
+      "ru": "приключение",
+      "en": "adventure",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj10-08",
+      "lesson": 10,
+      "et": "edu",
+      "forms": "edu · edu · edu",
+      "ru": "успех",
+      "en": "success",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj10-09",
+      "lesson": 10,
+      "et": "diplom",
+      "forms": "diplom · diplomi · diplomit",
+      "ru": "диплом",
+      "en": "diploma",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj10-10",
+      "lesson": 10,
+      "et": "julgelt",
+      "forms": "julgelt",
+      "ru": "смело",
+      "en": "boldly, confidently",
+      "pos": "adv"
+    },
+    {
+      "id": "vtj10-11",
+      "lesson": 10,
+      "et": "läbima",
+      "forms": "läbima · läbida · läbib",
+      "ru": "проходить (курс/тест)",
+      "en": "to pass, complete",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj10-12",
+      "lesson": 10,
+      "et": "kordama",
+      "forms": "kordama · korrata · kordab",
+      "ru": "повторять",
+      "en": "to repeat, review",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj10-13",
+      "lesson": 10,
+      "et": "hakkama saama",
+      "forms": "hakkama saama · hakkama saada · saab hakkama",
+      "ru": "справляться",
+      "en": "to manage, cope",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj10-14",
+      "lesson": 10,
+      "et": "tänu",
+      "forms": "tänu",
+      "ru": "благодаря (+ -le)",
+      "en": "thanks to",
+      "pos": "prep"
+    },
+    {
+      "id": "vtj10-15",
+      "lesson": 10,
+      "et": "ega",
+      "forms": "ega",
+      "ru": "и не, ни",
+      "en": "nor, neither",
+      "pos": "conj"
+    }
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "id": "l23-korter",
+  "sourceBook": "course-a1",
+  "lessonNumber": 23,
+  "title": "Üürime korterit",
+  "subtitle": "Аренда и покупка жилья, части дома, словообразование (-lane/-line/-nik/-lik) и соседи",
+  "location": "Квартира в аренду на Päikese puiestee, Таллин",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_apartment_rent.png",
+    "cover": "/assets/ui/covers/l23.png",
+    "characters": {
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l23.mp3",
+    "duration": 101.43
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Звонок по объявлению об аренде",
+      "setting": "Расспрашиваем арендодателя о мебели, технике, транспорте и стоимости аренды.",
+      "background": "/assets/bg/tallinn_apartment_rent.png",
+      "lines": [
+        {
+          "id": "l23-d1-01",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere õhtust! Ma helistan ajalehekuulutuse peale. Kas teil on korter üürile anda?",
+          "ru": "Добрый вечер! Я звоню по объявлению в газете. Вы сдаёте квартиру в аренду?",
+          "start": 24.18,
+          "end": 29.18,
+          "grammarNote": "üürile andma = välja üürima (сдавать); üürile võtma (снимать).",
+          "glossary": {
+            "üürile anda": "сдать в аренду"
+          }
+        },
+        {
+          "id": "l23-d1-02",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Jaa, nii see on. Kas te olete huvitatud? Mis teid huvitab?",
+          "ru": "Да, именно так. Вы заинтересованы? Что вас интересует?",
+          "start": 29.18,
+          "end": 32.18,
+          "grammarNote": "huvitatud olema = быть заинтересованным.",
+          "glossary": {
+            "huvitatud": "заинтересованный"
+          }
+        },
+        {
+          "id": "l23-d1-03",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Mind huvitab kõigepealt, kas korter on möbleeritud? Aga kuidas on kodumasinatega?",
+          "ru": "Меня прежде всего интересует, меблирована ли квартира? А как с бытовой техникой?",
+          "start": 40.18,
+          "end": 44.18,
+          "grammarNote": "kodumasinad = бытовая техника.",
+          "glossary": {
+            "möbleeritud": "меблированный",
+            "kodumasinatega": "с бытовой техникой"
+          }
+        },
+        {
+          "id": "l23-d1-04",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Seal on mõned mööbliesemed: kušett, laud, paar tooli. Kodumasinatest on ainult elektripliit, aga ühendus kesklinnaga on väga hea!",
+          "ru": "Там есть немного мебели: кушетка, стол, пара стульев. Из техники только электроплита, зато сообщение с центром очень хорошее!",
+          "start": 44.18,
+          "end": 50.18,
+          "grammarNote": "ühendus kesklinnaga = транспортное сообщение с центром.",
+          "glossary": {
+            "elektripliit": "электроплита",
+            "ühendus": "сообщение, связь"
+          }
+        },
+        {
+          "id": "l23-d1-05",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Aitäh! Ja veel viimane küsimus: kui suur on üür?",
+          "ru": "Спасибо! И последний вопрос: какова арендная плата?",
+          "start": 59.18,
+          "end": 63.18,
+          "grammarNote": null,
+          "glossary": {
+            "üür": "арендная плата"
+          }
+        },
+        {
+          "id": "l23-d1-06",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "2000 krooni kuus. Võite kohe sisse kolida — aga tulge ise vaatama, sest oma silm on kuningas!",
+          "ru": "2000 крон в месяц (Машина времени 90-х: сегодня ~550 eurot!). Можете сразу въезжать — но приходите посмотреть сами, ведь лучше один раз увидеть!",
+          "start": 84.18,
+          "end": 87.18,
+          "grammarNote": "sisse kolima = въезжать в жильё; «Oma silm on kuningas!» = пословица «Свой глаз — король».",
+          "glossary": {
+            "sisse kolida": "въехать",
+            "kuningas": "король"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Päikese pst 3 · Дом Реэт и её соседи",
+      "setting": "Реэт показывает свой трёхэтажный каменный дом и рассказывает о дружных соседях.",
+      "background": "/assets/bg/tallinn_apartment_rent.png",
+      "lines": [
+        {
+          "id": "l23-d2-01",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Mina olen Reet Rootsi. Ma elan Päikese puiesteel kolmekorruselises kivimajas, teisel korrusel.",
+          "ru": "Я Реэт Роотси. Я живу на бульваре Пяйкезе в трёхэтажном каменном доме, на втором этаже.",
+          "start": 24.18,
+          "end": 29.18,
+          "grammarNote": "kolmekorruseline = трёхэтажный; kivimaja = каменный дом.",
+          "glossary": {
+            "puiesteel": "на бульваре",
+            "kivimajas": "в каменном доме"
+          }
+        },
+        {
+          "id": "l23-d2-02",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Mul on väike kahetoaline korter ja palju naabreid. Ma saan nendega kõigiga hästi läbi!",
+          "ru": "У меня маленькая двухкомнатная квартира и много соседей. Я со всеми ними отлично лажу!",
+          "start": 0.0,
+          "end": 6.74,
+          "grammarNote": "hästi läbi saama = хорошо ладить.",
+          "glossary": {
+            "kahetoaline": "двухкомнатная",
+            "läbi saama": "ладить"
+          },
+          "track": "/audio/tts/l23/l23-d2-02.mp3"
+        },
+        {
+          "id": "l23-d2-03",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Härra Sepal on käsil remont ja ta värvib seina, aga härra Nurk kütab ahju.",
+          "ru": "У господина Сеппа идёт ремонт, и он красит стену, а господин Нурк топит печь.",
+          "start": 0.0,
+          "end": 5.28,
+          "grammarNote": "ahiküte (печное отопление) vs keskküte (центральное отопление).",
+          "glossary": {
+            "remont": "ремонт",
+            "kütab ahju": "топит печь"
+          },
+          "track": "/audio/tts/l23/l23-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-rent-verbs",
+      "title": "Сдавать и снимать жильё: üürima",
+      "summary": "Сдавать в аренду: üürile andma / välja üürima. Снимать в аренду: üürile võtma / üürima. Платить аренду: üüri maksma. Жилец / арендатор: üürnik = üüriline.",
+      "examples": [
+        {
+          "et": "Kas te annate oma korteri üürile? Me võtame selle korteri üürile.",
+          "ru": "Вы сдаёте свою квартиру? Мы снимем эту квартиру."
+        }
+      ]
+    },
+    {
+      "id": "g-suffixes-l23",
+      "title": "Словообразовательные суффиксы: -lane, -line, -nik, -lik",
+      "summary": "-lane (национальность/житель): rootslane, linlane; -line (участник/занятие): üüriline, abiline, seeneline; -nik (профессия/роль): üürnik, aednik, mesinik, omanik; -lik (прилагательное «какой»): sõbralik, tervislik, kirjalik.",
+      "examples": [
+        {
+          "et": "Onu on mesinik ja tädi on aednik. See on väga sõbralik koer.",
+          "ru": "Дядя — пчеловод, а тётя — садовник. Это очень дружелюбная собака."
+        }
+      ]
+    },
+    {
+      "id": "g-miseks-vaja",
+      "title": "Конструкция «Для чего нужно...»: -miseks on vaja",
+      "summary": "От глагола на -ma -> -miseks («для выполнения действия»): pesema -> pesemiseks, küpsetama -> küpsetamiseks, kirjutama -> kirjutamiseks.",
+      "examples": [
+        {
+          "et": "Pesu pesemiseks on vaja vett ja pesupulbrit.",
+          "ru": "Для стирки белья нужны вода и стиральный порошок."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l23-ex1",
+      "kind": "choice",
+      "prompt": "Как сказать «Мы снимем эту квартиру»?",
+      "options": [
+        "Me võtame selle korteri üürile.",
+        "Me anname selle korteri üürile.",
+        "Me üürime selle korteri välja.",
+        "Me kolime välja."
+      ],
+      "answer": "Me võtame selle korteri üürile.",
+      "hint": "üürile võtma = снимать; üürile andma = сдавать.",
+      "explanation": "üürile võtma vs üürile andma."
+    },
+    {
+      "id": "l23-ex2",
+      "kind": "fill_gap",
+      "prompt": "Допиши суффикс (-lane/-line/-nik/-lik): «Õhtuti ei ole tervis___ palju süüa.»",
+      "etTemplate": "Õhtuti ei ole tervis___ palju süüa.",
+      "answer": "lik",
+      "accepted": [
+        "lik",
+        "tervislik"
+      ],
+      "hint": "Прилагательное «полезный для здоровья».",
+      "explanation": "tervislik (полезный для здоровья)."
+    },
+    {
+      "id": "l23-ex3",
+      "kind": "choice",
+      "prompt": "Объявление: «Üürnikel palume vee ja kütte eest tasuda iga kuu 15ndaks kuupäevaks.» Что это значит?",
+      "options": [
+        "Счёт нужно оплатить до 15-го числа каждого месяца.",
+        "Оплатить можно только ровно 15-го числа.",
+        "Нужно платить дважды в месяц.",
+        "Арендаторы не платят за отопление."
+      ],
+      "answer": "Счёт нужно оплатить до 15-го числа каждого месяца.",
+      "hint": "15ndaks kuupäevaks = к 15-му числу.",
+      "explanation": "Тест на понимание со: вариант 4."
+    },
+    {
+      "id": "l23-ex4",
+      "kind": "choice",
+      "prompt": "Что означает слово «lagi» в схеме дома?",
+      "options": [
+        "потолок",
+        "пол",
+        "крыша",
+        "чердак"
+      ],
+      "answer": "потолок",
+      "hint": "lagi · lae · lage; пол = põrand, крыша = katus.",
+      "explanation": "Схема дома."
+    },
+    {
+      "id": "l23-ex5",
+      "kind": "fill_gap",
+      "prompt": "Закончи эстонскую пословицу «Свой глаз — король»: «Oma silm on ___!»",
+      "etTemplate": "Oma silm on ___!",
+      "answer": "kuningas",
+      "accepted": [
+        "kuningas"
+      ],
+      "hint": "Диалог 1, последняя реплика.",
+      "explanation": "Oma silm on kuningas!"
+    },
+    {
+      "id": "l23-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери вопрос «Как ты ладишь со своими соседями?»:",
+      "tokens": [
+        "Kuidas",
+        "sa",
+        "oma",
+        "naabritega",
+        "läbi",
+        "saad?"
+      ],
+      "answer": "Kuidas sa oma naabritega läbi saad?",
+      "hint": "läbi saama = ладить.",
+      "explanation": "Полезные вопросы.",
+      "audioTrack": "/audio/tts/l23/ex-l23-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.13
+    },
+    {
+      "id": "l23-ex7",
+      "kind": "speak",
+      "prompt": "Спроси по телефону: «Вы сдаёте квартиру? Какова арендная плата?»:",
+      "answer": "Kas teil on korter üürile anda? Kui suur on üür?",
+      "hint": "üür — долгий звук üü.",
+      "explanation": "Диалог 1."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Маклер Недвижимости",
+    "title": "Договор аренды (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Проверь объявления, части дома и суффиксы — и получи ключи от новой квартиры!",
+    "victory": "Ключи у тебя! С новосельем! Урок 23 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l23-b1",
+        "kind": "choice",
+        "prompt": "Что означает в объявлении «ahiküte»?",
+        "options": [
+          "печное отопление",
+          "центральное отопление",
+          "солнечная сторона",
+          "отдельный санузел"
+        ],
+        "answer": "печное отопление",
+        "explanation": "ahi (печь) + küte (отопление)."
+      },
+      {
+        "id": "l23-b2",
+        "kind": "fill_gap",
+        "prompt": "Поставь слово «владелец» (oma + -nik): «Kes on selle firma ___?»",
+        "etTemplate": "Kes on selle firma ___?",
+        "answer": "omanik",
+        "accepted": [
+          "omanik"
+        ],
+        "explanation": "omanik."
+      },
+      {
+        "id": "l23-b3",
+        "kind": "choice",
+        "prompt": "Какой синоним у слова «oluline»?",
+        "options": [
+          "tähtis",
+          "mugav",
+          "odav",
+          "vaikne"
+        ],
+        "answer": "tähtis",
+        "explanation": "oluline = tähtis (важный)."
+      },
+      {
+        "id": "l23-b4",
+        "kind": "choice",
+        "prompt": "Что означает «päikesepoolne korter»?",
+        "options": [
+          "квартира на солнечной стороне",
+          "квартира с балконом",
+          "квартира с гаражом",
+          "квартира в центре"
+        ],
+        "answer": "квартира на солнечной стороне",
+        "explanation": "päike (солнце) + poolne (сторонний) —."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v23-01",
+      "lesson": 23,
+      "et": "üür",
+      "forms": "üür · üüri · üüri",
+      "ru": "арендная плата",
+      "en": "rent",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-02",
+      "lesson": 23,
+      "et": "üürnik",
+      "forms": "üürnik · üürniku · üürnikku",
+      "ru": "арендатор, жилец",
+      "en": "tenant",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-03",
+      "lesson": 23,
+      "et": "omanik",
+      "forms": "omanik · omaniku · omanikku",
+      "ru": "владелец, собственник",
+      "en": "owner",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-04",
+      "lesson": 23,
+      "et": "kinnisvara",
+      "forms": "kinnisvara · kinnisvara · kinnisvara",
+      "ru": "недвижимость",
+      "en": "real estate",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-05",
+      "lesson": 23,
+      "et": "katus",
+      "forms": "katus · katuse · katust",
+      "ru": "крыша",
+      "en": "roof",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-06",
+      "lesson": 23,
+      "et": "lagi",
+      "forms": "lagi · lae · lage",
+      "ru": "потолок",
+      "en": "ceiling",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-07",
+      "lesson": 23,
+      "et": "põrand",
+      "forms": "põrand · põranda · põrandat",
+      "ru": "пол",
+      "en": "floor",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-08",
+      "lesson": 23,
+      "et": "sein",
+      "forms": "sein · seina · seina",
+      "ru": "стена",
+      "en": "wall",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-09",
+      "lesson": 23,
+      "et": "rõdu",
+      "forms": "rõdu · rõdu · rõdu",
+      "ru": "балкон",
+      "en": "balcony",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-10",
+      "lesson": 23,
+      "et": "korsten",
+      "forms": "korsten · korstna · korstnat",
+      "ru": "дымоход, труба",
+      "en": "chimney",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-11",
+      "lesson": 23,
+      "et": "kelder",
+      "forms": "kelder · keldri · keldrit",
+      "ru": "подвал, погреб",
+      "en": "basement",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-12",
+      "lesson": 23,
+      "et": "garaaž",
+      "forms": "garaaž · garaaži · garaaži",
+      "ru": "гараж",
+      "en": "garage",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-13",
+      "lesson": 23,
+      "et": "trepikoda",
+      "forms": "trepikoda · trepikoja · trepikoda",
+      "ru": "подъезд",
+      "en": "stairwell",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-14",
+      "lesson": 23,
+      "et": "keskküte",
+      "forms": "keskküte · keskkütte · keskkütet",
+      "ru": "центральное отопление",
+      "en": "central heating",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-15",
+      "lesson": 23,
+      "et": "ahiküte",
+      "forms": "ahiküte · ahikütte · ahikütet",
+      "ru": "печное отопление",
+      "en": "stove heating",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-16",
+      "lesson": 23,
+      "et": "eramaja",
+      "forms": "eramaja · eramaja · eramaja",
+      "ru": "частный дом",
+      "en": "detached house",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-17",
+      "lesson": 23,
+      "et": "asukoht",
+      "forms": "asukoht · asukoha · asukohta",
+      "ru": "местоположение",
+      "en": "location",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-18",
+      "lesson": 23,
+      "et": "ühendus",
+      "forms": "ühendus · ühenduse · ühendust",
+      "ru": "сообщение, связь",
+      "en": "connection",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-19",
+      "lesson": 23,
+      "et": "remont",
+      "forms": "remont · remondi · remonti",
+      "ru": "ремонт",
+      "en": "renovation",
+      "pos": "noun"
+    },
+    {
+      "id": "v23-20",
+      "lesson": 23,
+      "et": "möbleeritud",
+      "forms": "möbleeritud",
+      "ru": "меблированный",
+      "en": "furnished",
+      "pos": "adj"
+    },
+    {
+      "id": "v23-21",
+      "lesson": 23,
+      "et": "mugav",
+      "forms": "mugav · mugava · mugavat",
+      "ru": "удобный, уютный",
+      "en": "comfortable",
+      "pos": "adj"
+    },
+    {
+      "id": "v23-22",
+      "lesson": 23,
+      "et": "oluline",
+      "forms": "oluline · olulise · olulist",
+      "ru": "важный, существенный",
+      "en": "important",
+      "pos": "adj"
+    },
+    {
+      "id": "v23-23",
+      "lesson": 23,
+      "et": "üürima",
+      "forms": "üürima · üürida · üürib",
+      "ru": "снимать/сдавать в аренду",
+      "en": "to rent",
+      "pos": "verb"
+    },
+    {
+      "id": "v23-24",
+      "lesson": 23,
+      "et": "kolima",
+      "forms": "kolima · kolida · kolib",
+      "ru": "переезжать",
+      "en": "to move house",
+      "pos": "verb"
+    },
+    {
+      "id": "v23-25",
+      "lesson": 23,
+      "et": "kütma",
+      "forms": "kütma · kütta · kütab",
+      "ru": "топить (печь)",
+      "en": "to heat",
+      "pos": "verb"
+    },
+    {
+      "id": "v23-26",
+      "lesson": 23,
+      "et": "värvima",
+      "forms": "värvima · värvida · värvib",
+      "ru": "красить",
+      "en": "to paint",
+      "pos": "verb"
+    }
+  ]
+}

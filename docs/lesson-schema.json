@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://eesti-quest.local/schemas/lesson.v1.json",
+  "title": "Eesti-Quest Lesson Schema v1",
+  "type": "object",
+  "required": ["schemaVersion", "id", "sourceBook", "lessonNumber", "title", "subtitle", "location", "assets", "audio", "scenes", "grammar", "exercises", "boss", "vocab"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "sourceBook": { "type": "string", "enum": ["course-a1", "course-b1"] },
+    "lessonNumber": { "type": "integer", "minimum": 1 },
+    "pages": { "type": "array", "items": { "type": "integer" } },
+    "title": { "type": "string" },
+    "subtitle": { "type": "string" },
+    "location": { "type": "string" },
+    "season": { "type": ["string", "null"], "enum": ["spring", "summer", "autumn", "winter", null] },
+    "assets": {
+      "type": "object",
+      "required": ["background", "cover", "characters"],
+      "properties": {
+        "background": { "type": "string" },
+        "cover": { "type": "string" },
+        "characters": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["name", "role", "sprites"],
+            "properties": {
+              "name": { "type": "string" },
+              "role": { "type": "string" },
+              "accent": { "type": "string" },
+              "sprites": {
+                "type": "object",
+                "additionalProperties": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "required": ["track"],
+      "properties": {
+        "track": { "type": "string" },
+        "duration": { "type": "number" }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "setting", "lines"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "setting": { "type": "string" },
+          "background": { "type": "string" },
+          "lines": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "speaker", "emotion", "et", "ru"],
+              "properties": {
+                "id": { "type": "string" },
+                "speaker": { "type": "string" },
+                "emotion": { "type": "string" },
+                "et": { "type": "string" },
+                "ru": { "type": "string" },
+                "start": { "type": ["number", "null"] },
+                "end": { "type": ["number", "null"] },
+                "grammarNote": { "type": ["string", "null"] },
+                "glossary": {
+                  "type": "object",
+                  "additionalProperties": { "type": "string" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "grammar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "summary", "examples"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "summary": { "type": "string" },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["et", "ru"],
+              "properties": {
+                "et": { "type": "string" },
+                "ru": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "exercises": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "prompt", "answer"],
+        "properties": {
+          "id": { "type": "string" },
+          "kind": { "type": "string", "enum": ["listen_build", "fill_gap", "choice", "compound", "speak", "fix_error"] },
+          "prompt": { "type": "string" },
+          "etTemplate": { "type": "string" },
+          "audioStart": { "type": ["number", "null"] },
+          "audioEnd": { "type": ["number", "null"] },
+          "options": { "type": "array", "items": { "type": "string" } },
+          "tokens": { "type": "array", "items": { "type": "string" } },
+          "answer": { "type": "string" },
+          "accepted": { "type": "array", "items": { "type": "string" } },
+          "hint": { "type": "string" },
+          "explanation": { "type": "string" }
+        }
+      }
+    },
+    "boss": {
+      "type": "object",
+      "required": ["name", "title", "sprite", "intro", "victory", "hp", "rounds"],
+      "properties": {
+        "name": { "type": "string" },
+        "title": { "type": "string" },
+        "sprite": { "type": "string" },
+        "intro": { "type": "string" },
+        "victory": { "type": "string" },
+        "hp": { "type": "integer", "minimum": 1 },
+        "rounds": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "kind", "prompt", "answer"],
+            "properties": {
+              "id": { "type": "string" },
+              "kind": { "type": "string", "enum": ["choice", "fill_gap", "listen_build", "speak"] },
+              "prompt": { "type": "string" },
+              "etTemplate": { "type": "string" },
+              "audioStart": { "type": ["number", "null"] },
+              "audioEnd": { "type": ["number", "null"] },
+              "options": { "type": "array", "items": { "type": "string" } },
+              "tokens": { "type": "array", "items": { "type": "string" } },
+              "answer": { "type": "string" },
+              "accepted": { "type": "array", "items": { "type": "string" } },
+              "explanation": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "vocab": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "lesson", "et", "ru", "en"],
+        "properties": {
+          "id": { "type": "string" },
+          "lesson": { "type": "integer" },
+          "et": { "type": "string" },
+          "forms": { "type": "string" },
+          "ru": { "type": "string" },
+          "en": { "type": "string" },
+          "pos": { "type": "string" },
+          "example": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "tj03-sport",
+  "sourceBook": "course-b1",
+  "lessonNumber": 3,
+  "title": "Ega töö jänes pole",
+  "subtitle": "Акт V · Глава III: хобби и спорт (tugitoolisportlane), наречия частоты и формы -ma / -mas / -mast",
+  "location": "Спортивный комплекс и набережная Эмайыги, Тарту",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tartu_campus.png",
+    "cover": "/assets/ui/covers/tj03.png?v=2",
+    "characters": {
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "",
+    "duration": 0
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Tugitoolisportlane · Спорт, хобби и форма -mas",
+      "setting": "Обсуждаем любимые виды спорта, тренировки и разницу между активным спортсменом и диванным болельщиком.",
+      "background": "/assets/bg/tartu_campus.png",
+      "lines": [
+        {
+          "id": "tj03-d1-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Millega sa vabal ajal tegeled? Kas sa käid kuskil trennis?",
+          "ru": "Чем ты занимаешься в свободное время? Ты ходишь на какие-нибудь тренировки?",
+          "start": 0.0,
+          "end": 4.36,
+          "grammarNote": "tegelema millega? (-ga).",
+          "glossary": {
+            "tegeled": "занимаешься",
+            "trennis": "на тренировке"
+          },
+          "track": "/audio/tts/tj03/tj03-d1-01.mp3"
+        },
+        {
+          "id": "tj03-d1-02",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Ausalt öeldes olen ma pigem tugitoolisportlane! Mulle meeldib telekast vaadata jalgpalli, kettaheidet ja iluuisutamist.",
+          "ru": "Честно говоря, я скорее диванный спортсмен (болельщик)! Мне нравится смотреть по телевизору футбол, метание диска и фигурное катание.",
+          "start": 0.0,
+          "end": 8.31,
+          "grammarNote": "tugitoolisportlane = «диванный спортсмен».",
+          "glossary": {
+            "tugitoolisportlane": "диванный болельщик",
+            "kettaheidet": "метание диска",
+            "iluuisutamist": "фигурное катание"
+          },
+          "track": "/audio/tts/tj03/tj03-d1-02.mp3"
+        },
+        {
+          "id": "tj03-d1-03",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Aga mina tulen just ujumast! Homme lähen jooksma, sest tahan end vormis hoida.",
+          "ru": "А я как раз иду с плавания! Завтра пойду бегать, потому что хочу держать себя в форме.",
+          "start": 0.0,
+          "end": 5.69,
+          "grammarNote": "lähen jooksma (-ma = куда), olen ujumas (-mas = в процессе), tulen ujumast (-mast = откуда после занятия).",
+          "glossary": {
+            "ujumast": "с плавания",
+            "vormis hoida": "держать в форме"
+          },
+          "track": "/audio/tts/tj03/tj03-d1-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-tj03-ma-mas-mast",
+      "title": "Триада инфинитива: -ma / -mas / -mast",
+      "summary": "-ma (иду делать): Ma lähen ujuma / sööma / jooksma. -mas (сейчас в процессе): Ma olen ujumas / söömas / töötamas. -mast (возвращаюсь с действия): Ma tulen ujumast / söömast / treenimast.",
+      "examples": [
+        {
+          "et": "Ma lähen trenni tegema -> Ma olen ujumas -> Ma tulen ujumast.",
+          "ru": "Иду тренироваться -> Я сейчас плаваю -> Возвращаюсь с плавания."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tj03-ex1",
+      "kind": "fill_gap",
+      "prompt": "Поставь «ujuma» в форму «возвращаюсь с плавания» (-mast): «Ma tulen just ___.»",
+      "etTemplate": "Ma tulen just ___.",
+      "answer": "ujumast",
+      "accepted": [
+        "ujumast"
+      ],
+      "hint": "ujuma -> ujumas ->...",
+      "explanation": "Триада -ma / -mas / -mast."
+    },
+    {
+      "id": "tj03-ex2",
+      "kind": "choice",
+      "prompt": "Кто такой «tugitoolisportlane»?",
+      "options": [
+        "болельщик, смотрящий спорт с дивана",
+        "профессиональный теннисист",
+        "вратарь футбольной команды",
+        "марафонец"
+      ],
+      "answer": "болельщик, смотрящий спорт с дивана",
+      "hint": "tugitool (кресло) + sportlane.",
+      "explanation": "Раздел 4."
+    },
+    {
+      "id": "tj03-ex3",
+      "kind": "choice",
+      "prompt": "Кто такой «väravavaht» в футболе?",
+      "options": [
+        "вратарь",
+        "нападающий",
+        "судья",
+        "тренер"
+      ],
+      "answer": "вратарь",
+      "hint": "värav (ворота) + vaht (страж).",
+      "explanation": "Словарь спорта."
+    },
+    {
+      "id": "tj03-ex4",
+      "kind": "fill_gap",
+      "prompt": "Поставь «sööma» в форму «сейчас ест» (-mas): «Ta on praegu ___.»",
+      "etTemplate": "Ta on praegu ___.",
+      "answer": "söömas",
+      "accepted": [
+        "söömas"
+      ],
+      "hint": "olema + -mas.",
+      "explanation": "-ma / -mas / -mast."
+    },
+    {
+      "id": "tj03-ex5",
+      "kind": "speak",
+      "prompt": "Спроси друга: «Как ты держишь себя в форме?»:",
+      "answer": "Kuidas sa ennast vormis hoiad?",
+      "hint": "hoidma -> sa hoiad.",
+      "explanation": "Вопрос 16 из упражнения 34."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Главный Тренер",
+    "title": "Олимпийский зачёт по -ma / -mas / -mast",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Не перепутай -ma, -mas и -mast и назови виды спорта!",
+    "victory": "Золотая медаль! Раздел III Eesti-Quest пройден!",
+    "hp": 3,
+    "rounds": [
+      {
+        "id": "tj03-b1",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «фигурное катание»?",
+        "options": [
+          "iluuisutamine",
+          "kettaheide",
+          "maratonijooks",
+          "spordisaade"
+        ],
+        "answer": "iluuisutamine",
+        "explanation": "ilu (красота) + uisutamine (катание на коньках)."
+      },
+      {
+        "id": "tj03-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь «jooksma» в -mas: «Kus Kati on? — Ta on pargis ___.»",
+        "etTemplate": "Ta on pargis ___.",
+        "answer": "jooksmas",
+        "accepted": [
+          "jooksmas"
+        ],
+        "explanation": "olema + -mas."
+      },
+      {
+        "id": "tj03-b3",
+        "kind": "choice",
+        "prompt": "Что означает пословица «Ega töö jänes pole, et eest ära jookseb»?",
+        "options": [
+          "Работа не волк (букв. не заяц), в лес не убежит.",
+          "Тише едешь — дальше будешь.",
+          "По одёжке встречают.",
+          "В гостях хорошо, а дома лучше."
+        ],
+        "answer": "Работа не волк (букв. не заяц), в лес не убежит.",
+        "explanation": "Название раздела III."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "vtj3-01",
+      "lesson": 3,
+      "et": "lemmiktegevus",
+      "forms": "lemmiktegevus · lemmiktegevuse · lemmiktegevust",
+      "ru": "любимое занятие",
+      "en": "favourite activity",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-02",
+      "lesson": 3,
+      "et": "tugitoolisportlane",
+      "forms": "tugitoolisportlane · tugitoolisportlase · tugitoolisportlast",
+      "ru": "диванный болельщик",
+      "en": "armchair sports fan",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-03",
+      "lesson": 3,
+      "et": "spordiala",
+      "forms": "spordiala · spordiala · spordiala",
+      "ru": "вид спорта",
+      "en": "sport discipline",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-04",
+      "lesson": 3,
+      "et": "spordisaade",
+      "forms": "spordisaade · spordisaate · spordisaadet",
+      "ru": "спортивная передача",
+      "en": "sports broadcast",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-05",
+      "lesson": 3,
+      "et": "kettaheide",
+      "forms": "kettaheide · kettaheite · kettaheidet",
+      "ru": "метание диска",
+      "en": "discus throw",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-06",
+      "lesson": 3,
+      "et": "iluuisutamine",
+      "forms": "iluuisutamine · iluuisutamise · iluuisutamist",
+      "ru": "фигурное катание",
+      "en": "figure skating",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-07",
+      "lesson": 3,
+      "et": "jalgpallur",
+      "forms": "jalgpallur · jalgpalluri · jalgpallurit",
+      "ru": "футболист",
+      "en": "footballer",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-08",
+      "lesson": 3,
+      "et": "väravavaht",
+      "forms": "väravavaht · väravavahi · väravavahti",
+      "ru": "вратарь",
+      "en": "goalkeeper",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-09",
+      "lesson": 3,
+      "et": "tippsportlane",
+      "forms": "tippsportlane · tippsportlase · tippsportlast",
+      "ru": "топ-спортсмен",
+      "en": "top athlete",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-10",
+      "lesson": 3,
+      "et": "lapsepõlv",
+      "forms": "lapsepõlv · lapsepõlve · lapsepõlve",
+      "ru": "детство",
+      "en": "childhood",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-11",
+      "lesson": 3,
+      "et": "võitma",
+      "forms": "võitma · võita · võidab",
+      "ru": "побеждать, выигрывать",
+      "en": "to win",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj3-12",
+      "lesson": 3,
+      "et": "kaotama",
+      "forms": "kaotama · kaotada · kaotab",
+      "ru": "проигрывать, терять",
+      "en": "to lose",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj3-13",
+      "lesson": 3,
+      "et": "sundima",
+      "forms": "sundima · sundida · sunnib",
+      "ru": "заставлять",
+      "en": "to force",
+      "pos": "verb"
+    },
+    {
+      "id": "vtj3-14",
+      "lesson": 3,
+      "et": "mõnikord",
+      "forms": "mõnikord",
+      "ru": "иногда",
+      "en": "sometimes",
+      "pos": "adv"
+    },
+    {
+      "id": "vtj3-15",
+      "lesson": 3,
+      "et": "tennisist",
+      "forms": "tennisist · tennisisti · tennisisti",
+      "ru": "теннисист",
+      "en": "tennis player",
+      "pos": "noun"
+    },
+    {
+      "id": "vtj3-16",
+      "lesson": 3,
+      "et": "maratonijooks",
+      "forms": "maratonijooks · maratonijooksu · maratonijooksu",
+      "ru": "марафонский бег",
+      "en": "marathon run",
+      "pos": "noun"
+    }
+  ]
+}

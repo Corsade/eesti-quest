@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "id": "l25-juhtus",
+  "sourceBook": "course-a1",
+  "lessonNumber": 25,
+  "title": "Mis juhtus?",
+  "subtitle": "Бытовые аварии, электрик и сантехник, смена состояния (-ks), все значения LÄBI и идиомы",
+  "location": "Квартира во время шторма · Вызов мастеров",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_apartment_rent.png",
+    "cover": "/assets/ui/covers/l25.png",
+    "characters": {
+      "juri": {
+        "name": "Jüri",
+        "role": "Konduktor · Городской гид",
+        "accent": "#0EA5E9",
+        "sprites": {
+          "neutral": "/assets/sprites/juri_neutral.png?v=2",
+          "happy": "/assets/sprites/juri_happy.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l25.mp3",
+    "duration": 111.73
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Вызов электрика после бури",
+      "setting": "После вечернего шторма во всём доме погас свет — пришёл электрик Юри.",
+      "background": "/assets/bg/tallinn_apartment_rent.png",
+      "lines": [
+        {
+          "id": "l25-d1-01",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Tere! Kas teie kutsusite elektriku? Mis teil siin siis lahti on?",
+          "ru": "Здравствуйте! Это вы вызывали электрика? Что у вас тут случилось?",
+          "start": 10.75,
+          "end": 14.75,
+          "grammarNote": "Mis lahti on? = Mis juhtus? («Что случилось?»).",
+          "glossary": {
+            "kutsusite": "вызвали",
+            "mis lahti on": "что случилось"
+          }
+        },
+        {
+          "id": "l25-d1-02",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Jaa, kutsusin! Näete ju, et kõik on pime!",
+          "ru": "Да, я вызывала! Видите же, что кругом темно!",
+          "start": 17.75,
+          "end": 19.75,
+          "grammarNote": null,
+          "glossary": {
+            "pime": "темно"
+          }
+        },
+        {
+          "id": "l25-d1-03",
+          "speaker": "juri",
+          "emotion": "neutral",
+          "et": "Pime jah, midagi pole näha. Millal elekter ära läks?",
+          "ru": "Да уж, темно, ничего не видно. Когда пропало электричество?",
+          "start": 19.75,
+          "end": 22.75,
+          "grammarNote": "elekter läks ära = свет погас / электричество отключилось.",
+          "glossary": {
+            "elekter": "электричество",
+            "ära läks": "пропало"
+          }
+        },
+        {
+          "id": "l25-d1-04",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Eile õhtul oli tugev torm. Vaatasime just televiisorit, kui äkki läks kõik pimedaks!",
+          "ru": "Вчера вечером был сильный шторм. Мы как раз смотрели телевизор, когда вдруг всё стало темно!",
+          "start": 24.75,
+          "end": 30.75,
+          "grammarNote": "läks pimedaks (-ks = переход в новое состояние!).",
+          "glossary": {
+            "torm": "шторм",
+            "äkki": "вдруг",
+            "pimedaks": "темным (стало)"
+          }
+        },
+        {
+          "id": "l25-d1-05",
+          "speaker": "juri",
+          "emotion": "happy",
+          "et": "Ma kardan, et siin on viga traatides. Lähen vaatan posti otsa!",
+          "ru": "Боюсь, тут неисправность в проводах. Пойду проверю на столбе!",
+          "start": 30.75,
+          "end": 37.75,
+          "grammarNote": "traadid = провода.",
+          "glossary": {
+            "viga": "неисправность, ошибка",
+            "traatides": "в проводах"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoog 2 · Вызов сантехника",
+      "setting": "На кухне капает кран, а в ванной не работает душ — зовём сантехника (torulukksepp).",
+      "background": "/assets/bg/tallinn_apartment_rent.png",
+      "lines": [
+        {
+          "id": "l25-d2-01",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Tere, kas teie kutsusite torulukksepa? Mis teil siin lahti on?",
+          "ru": "Здравствуйте, это вы вызывали сантехника? Что у вас случилось?",
+          "start": 40.75,
+          "end": 49.22,
+          "grammarNote": "toru (труба) + lukksepp (слесарь) = torulukksepp (сантехник).",
+          "glossary": {
+            "torulukksepa": "сантехника"
+          }
+        },
+        {
+          "id": "l25-d2-02",
+          "speaker": "mare",
+          "emotion": "serious",
+          "et": "Jaa, meil köögis kraan tilgub ja vannitoas ei tule dušist vett.",
+          "ru": "Да, у нас на кухне капает кран, а в ванной из душа не идёт вода.",
+          "start": 49.22,
+          "end": 55.22,
+          "grammarNote": "kraan tilgub = кран капает.",
+          "glossary": {
+            "kraan": "кран",
+            "tilgub": "капает",
+            "dušist": "из душа"
+          }
+        },
+        {
+          "id": "l25-d2-03",
+          "speaker": "kati",
+          "emotion": "neutral",
+          "et": "Vaatame, mida ma teha saan. Jaa, see kraan on omadega õhtal! Peate uue ostma.",
+          "ru": "Посмотрим, что я могу сделать. Да, этому крану конец! Придётся купить новый.",
+          "start": 60.22,
+          "end": 64.22,
+          "grammarNote": "omadega õhtal = «отжил своё, сломан окончательно».",
+          "glossary": {
+            "omadega õhtal": "кончен, отжил своё"
+          }
+        },
+        {
+          "id": "l25-d2-04",
+          "speaker": "mare",
+          "emotion": "thinking",
+          "et": "Aga dušš, mida sellega ette võtta?",
+          "ru": "А душ, что с ним делать?",
+          "start": 66.22,
+          "end": 70.22,
+          "grammarNote": null,
+          "glossary": {
+            "dušš": "душ"
+          }
+        },
+        {
+          "id": "l25-d2-05",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Duši ma võin korda teha!",
+          "ru": "Душ я могу починить!",
+          "start": 70.22,
+          "end": 73.22,
+          "grammarNote": "korda tegema = parandama (чинить, приводить в порядок).",
+          "glossary": {
+            "korda teha": "починить"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-labi-verbs",
+      "title": "Магическое слово LÄBI в 10 значениях",
+      "summary": "Tund on läbi (урок кончился); Ma olen täiesti läbi (я выжат как лимон); Katus jookseb / laseb läbi (крыша протекает); Eksamil läbi kukkuma (провалить экзамен); Hästi läbi saama (ладить); Astu läbi! (загляни в гости!); Pirn on läbi põlenud (лампочка перегорела).",
+      "examples": [
+        {
+          "et": "Tund on juba läbi. Ma pean veel poest läbi minema.",
+          "ru": "Урок уже закончился. Мне ещё нужно зайти в магазин."
+        },
+        {
+          "et": "Ma kukkusin eksamil läbi. See pirn on läbi põlenud.",
+          "ru": "Я провалил экзамен. Эта лампочка перегорела."
+        }
+      ]
+    },
+    {
+      "id": "g-state-change-ks",
+      "title": "Переход в новое состояние (-ks) и бытовые фразы",
+      "summary": "Падеж saav (-ks) показывает результат изменения: Kõik läks pimedaks (стало темно), Radiaatorid ei lähe soojaks (батареи не нагреваются), Pese käed puhtaks! (вымой руки дочиста!).",
+      "examples": [
+        {
+          "et": "Ma pesen käed puhtaks ja keeran kraani kinni.",
+          "ru": "Я мою руки дочиста и закрываю кран."
+        }
+      ]
+    },
+    {
+      "id": "g-idioms-l25",
+      "title": "Эстонские идиомы урока",
+      "summary": "nahka panema = ära sööma (умять, съесть целиком); aru andma = отчитываться; oma nahka hoidma = беречь свою шкуру; Kus suitsu, seal tuld (нет дыма без огня).",
+      "examples": [
+        {
+          "et": "Lapsed panid kõik küpsised nahka!",
+          "ru": "Дети умяли всё печенье!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l25-ex1",
+      "kind": "choice",
+      "prompt": "Что означает фраза «Ma olen täiesti läbi»?",
+      "options": [
+        "Я совершенно вымотан / без сил.",
+        "Я зашёл в магазин по пути.",
+        "Я провалил экзамен.",
+        "Я уже прочитал эту книгу."
+      ],
+      "answer": "Я совершенно вымотан / без сил.",
+      "hint": "Контекст: «jooksin peaaegu viis kilomeetrit».",
+      "explanation": "läbi olema = быть полностью вымотанным."
+    },
+    {
+      "id": "l25-ex2",
+      "kind": "fill_gap",
+      "prompt": "Вставь слово «протекает» (laseb ___): «Katus laseb ___.»",
+      "etTemplate": "Katus laseb ___.",
+      "answer": "läbi",
+      "accepted": [
+        "läbi"
+      ],
+      "hint": "läbi laskma / läbi jooksma.",
+      "explanation": "Katus laseb läbi / jookseb läbi."
+    },
+    {
+      "id": "l25-ex3",
+      "kind": "choice",
+      "prompt": "Кто такой «torulukksepp»?",
+      "options": [
+        "сантехник",
+        "электрик",
+        "плотник",
+        "строитель"
+      ],
+      "answer": "сантехник",
+      "hint": "toru = труба.",
+      "explanation": "Диалог 2."
+    },
+    {
+      "id": "l25-ex4",
+      "kind": "fill_gap",
+      "prompt": "Поставь «puhas» в падеж результата (-ks): «Ma pesen käed ___.»",
+      "etTemplate": "Ma pesen käed ___.",
+      "answer": "puhtaks",
+      "accepted": [
+        "puhtaks"
+      ],
+      "hint": "puhas -> puhta + -ks.",
+      "explanation": "Ma pesen käed puhtaks."
+    },
+    {
+      "id": "l25-ex5",
+      "kind": "choice",
+      "prompt": "Что означает идиома «Lapsed panid kõik küpsised nahka»?",
+      "options": [
+        "Дети умяли (съели) всё печенье.",
+        "Дети спрятали печенье.",
+        "Дети рассыпали печенье.",
+        "Дети испекли печенье."
+      ],
+      "answer": "Дети умяли (съели) всё печенье.",
+      "hint": "nahka panema = ära sööma.",
+      "explanation": "nahka panema = ära sööma."
+    },
+    {
+      "id": "l25-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери фразу «Я застрял в лифте!»:",
+      "tokens": [
+        "Ma",
+        "jäin",
+        "lifti",
+        "kinni!"
+      ],
+      "answer": "Ma jäin lifti kinni!",
+      "hint": "kinni jääma = застрять.",
+      "explanation": "Ma jäin lifti kinni.",
+      "audioTrack": "/audio/tts/l25/ex-l25-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.59
+    },
+    {
+      "id": "l25-ex7",
+      "kind": "speak",
+      "prompt": "Скажи мастеру: «У нас на кухне капает кран»:",
+      "answer": "Meil köögis kraan tilgub.",
+      "hint": "tilkuma -> tilgub.",
+      "explanation": "Диалог 2."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Аварийная Бригада",
+    "title": "Ликвидация аварии (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Почини душ, переживи шторм и не провались на всех значениях LÄBI!",
+    "victory": "АКТ III (ЗДОРОВЬЕ И ДОМ) ПРОЙДЕН! Впереди Акт IV — Времена года Эстонии!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l25-b1",
+        "kind": "choice",
+        "prompt": "Как сказать «Лампочка перегорела»?",
+        "options": [
+          "See pirn on läbi põlenud.",
+          "See pirn on läbi kukkunud.",
+          "See pirn on läbi lugenud.",
+          "See pirn on läbi tulnud."
+        ],
+        "answer": "See pirn on läbi põlenud.",
+        "explanation": "läbi põlema = перегорать."
+      },
+      {
+        "id": "l25-b2",
+        "kind": "fill_gap",
+        "prompt": "Закончи фразу «Батареи не нагреваются» (soe -> -ks): «Radiaatorid ei lähe ___.»",
+        "etTemplate": "Radiaatorid ei lähe ___.",
+        "answer": "soojaks",
+        "accepted": [
+          "soojaks"
+        ],
+        "explanation": "Radiaatorid ei lähe soojaks."
+      },
+      {
+        "id": "l25-b3",
+        "kind": "choice",
+        "prompt": "Какой синоним у выражения «korda tegema»?",
+        "options": [
+          "parandama",
+          "tilkuma",
+          "uputama",
+          "kaebama"
+        ],
+        "answer": "parandama",
+        "explanation": "korda tegema = parandama."
+      },
+      {
+        "id": "l25-b4",
+        "kind": "choice",
+        "prompt": "Что означает «Keldris on uputus»?",
+        "options": [
+          "В подвале потоп.",
+          "В подвале темно.",
+          "В подвале сломан замок.",
+          "В подвале холодно."
+        ],
+        "answer": "В подвале потоп.",
+        "explanation": "uputus = наводнение, потоп."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v25-01",
+      "lesson": 25,
+      "et": "torulukksepp",
+      "forms": "torulukksepp · torulukksepa · torulukkseppa",
+      "ru": "сантехник",
+      "en": "plumber",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-02",
+      "lesson": 25,
+      "et": "elekter",
+      "forms": "elekter · elektri · elektrit",
+      "ru": "электричество",
+      "en": "electricity",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-03",
+      "lesson": 25,
+      "et": "torm",
+      "forms": "torm · tormi · tormi",
+      "ru": "шторм, буря",
+      "en": "storm",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-04",
+      "lesson": 25,
+      "et": "traat",
+      "forms": "traat · traadi · traati",
+      "ru": "провод, проволока",
+      "en": "wire",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-05",
+      "lesson": 25,
+      "et": "kraan",
+      "forms": "kraan · kraani · kraani",
+      "ru": "кран",
+      "en": "tap, faucet",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-06",
+      "lesson": 25,
+      "et": "dušš",
+      "forms": "dušš · duši · dušši",
+      "ru": "душ",
+      "en": "shower",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-07",
+      "lesson": 25,
+      "et": "radiaator",
+      "forms": "radiaator · radiaatori · radiaatorit",
+      "ru": "батарея, радиатор",
+      "en": "radiator",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-08",
+      "lesson": 25,
+      "et": "uputus",
+      "forms": "uputus · uputuse · uputust",
+      "ru": "потоп, наводнение",
+      "en": "flood",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-09",
+      "lesson": 25,
+      "et": "pirn",
+      "forms": "pirn · pirni · pirni",
+      "ru": "лампочка (и груша)",
+      "en": "lightbulb",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-10",
+      "lesson": 25,
+      "et": "nagi",
+      "forms": "nagi · nagi · nagi",
+      "ru": "крючок, вешалка",
+      "en": "hook, coat rack",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-11",
+      "lesson": 25,
+      "et": "pesupulber",
+      "forms": "pesupulber · pesupulbri · pesupulbrit",
+      "ru": "стиральный порошок",
+      "en": "washing powder",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-12",
+      "lesson": 25,
+      "et": "pesumaja",
+      "forms": "pesumaja · pesumaja · pesumaja",
+      "ru": "прачечная",
+      "en": "laundrette",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-13",
+      "lesson": 25,
+      "et": "tapeet",
+      "forms": "tapeet · tapeedi · tapeeti",
+      "ru": "обои",
+      "en": "wallpaper",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-14",
+      "lesson": 25,
+      "et": "viga",
+      "forms": "viga · vea · viga",
+      "ru": "ошибка, поломка",
+      "en": "fault, mistake",
+      "pos": "noun"
+    },
+    {
+      "id": "v25-15",
+      "lesson": 25,
+      "et": "udune",
+      "forms": "udune · uduse · udust",
+      "ru": "мутный, туманный",
+      "en": "blurry, foggy",
+      "pos": "adj"
+    },
+    {
+      "id": "v25-16",
+      "lesson": 25,
+      "et": "puhas",
+      "forms": "puhas · puhta · puhast",
+      "ru": "чистый",
+      "en": "clean",
+      "pos": "adj"
+    },
+    {
+      "id": "v25-17",
+      "lesson": 25,
+      "et": "must",
+      "forms": "must · musta · musta",
+      "ru": "грязный, чёрный",
+      "en": "dirty, black",
+      "pos": "adj"
+    },
+    {
+      "id": "v25-18",
+      "lesson": 25,
+      "et": "äkki",
+      "forms": "äkki",
+      "ru": "вдруг, внезапно",
+      "en": "suddenly",
+      "pos": "adv"
+    },
+    {
+      "id": "v25-19",
+      "lesson": 25,
+      "et": "tilkuma",
+      "forms": "tilkuma · tilkuda · tilgub",
+      "ru": "капать",
+      "en": "to drip",
+      "pos": "verb"
+    },
+    {
+      "id": "v25-20",
+      "lesson": 25,
+      "et": "parandama",
+      "forms": "parandama · parandada · parandab",
+      "ru": "чинить, исправлять",
+      "en": "to repair",
+      "pos": "verb"
+    },
+    {
+      "id": "v25-21",
+      "lesson": 25,
+      "et": "kuivatama",
+      "forms": "kuivatama · kuivatada · kuivatab",
+      "ru": "вытирать, сушить",
+      "en": "to dry",
+      "pos": "verb"
+    },
+    {
+      "id": "v25-22",
+      "lesson": 25,
+      "et": "riputama",
+      "forms": "riputama · riputada · riputab",
+      "ru": "вешать",
+      "en": "to hang",
+      "pos": "verb"
+    },
+    {
+      "id": "v25-23",
+      "lesson": 25,
+      "et": "laskma",
+      "forms": "laskma · lasta · laseb",
+      "ru": "пускать, позволять",
+      "en": "to let, allow",
+      "pos": "verb"
+    },
+    {
+      "id": "v25-24",
+      "lesson": 25,
+      "et": "põlema",
+      "forms": "põlema · põleda · põleb",
+      "ru": "гореть",
+      "en": "to burn",
+      "pos": "verb"
+    },
+    {
+      "id": "v25-25",
+      "lesson": 25,
+      "et": "püüdma",
+      "forms": "püüdma · püüda · püüab",
+      "ru": "стараться, пытаться",
+      "en": "to try, catch",
+      "pos": "verb"
+    }
+  ]
+}

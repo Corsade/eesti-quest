@@ -1,0 +1,6342 @@
+{
+  "version": 1,
+  "count": 99,
+  "dialogs": [
+    {
+      "id": "d01",
+      "number": 1,
+      "title": "Esimene uppedük, tere!",
+      "path": "/audio/dialogs/d01.mp3",
+      "duration": 53.84,
+      "transcript": "Esimene uppedük, tere! Tere humikust! Tere humikust! Tervist! Tere päevarst! Tere ühtust! Ja päeva! Ja daiga! Ja tohtut! Näkemist! Ja tyud!",
+      "segments": [
+        {
+          "id": 2,
+          "start": 14.7,
+          "end": 24.69,
+          "text": "Esimene uppedük, tere!"
+        },
+        {
+          "id": 3,
+          "start": 24.69,
+          "end": 33.71,
+          "text": "Tere humikust! Tere humikust!"
+        },
+        {
+          "id": 4,
+          "start": 33.71,
+          "end": 34.71,
+          "text": "Tervist!"
+        },
+        {
+          "id": 5,
+          "start": 34.71,
+          "end": 39.09,
+          "text": "Tere päevarst! Tere ühtust!"
+        },
+        {
+          "id": 6,
+          "start": 39.09,
+          "end": 42.03,
+          "text": "Ja päeva!"
+        },
+        {
+          "id": 7,
+          "start": 42.03,
+          "end": 44.53,
+          "text": "Ja daiga!"
+        },
+        {
+          "id": 8,
+          "start": 44.53,
+          "end": 46.03,
+          "text": "Ja tohtut!"
+        },
+        {
+          "id": 9,
+          "start": 46.03,
+          "end": 47.53,
+          "text": "Näkemist!"
+        },
+        {
+          "id": 10,
+          "start": 47.53,
+          "end": 49.53,
+          "text": "Ja tyud!"
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "number": 2,
+      "title": "Terehommikust.",
+      "path": "/audio/dialogs/d02.mp3",
+      "duration": 40.41,
+      "transcript": "Terehommikust. Tere, tere, terehommikust. Tere, dit. Tere, ma ei. Tere, tere, terehommikust. Tere, maa ja taemas lai. Tere, tere, terehommikust.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.32,
+          "end": 4.32,
+          "text": "Terehommikust."
+        },
+        {
+          "id": 2,
+          "start": 4.32,
+          "end": 7.32,
+          "text": "Tere, tere, terehommikust."
+        },
+        {
+          "id": 3,
+          "start": 7.32,
+          "end": 8.32,
+          "text": "Tere, dit."
+        },
+        {
+          "id": 4,
+          "start": 8.32,
+          "end": 9.32,
+          "text": "Tere, ma ei."
+        },
+        {
+          "id": 5,
+          "start": 9.32,
+          "end": 11.32,
+          "text": "Tere, tere, terehommikust."
+        },
+        {
+          "id": 6,
+          "start": 11.32,
+          "end": 15.32,
+          "text": "Tere, maa ja taemas lai."
+        },
+        {
+          "id": 7,
+          "start": 15.32,
+          "end": 34.9,
+          "text": "Tere, tere, terehommikust."
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "number": 3,
+      "title": "Dialogyks.",
+      "path": "/audio/dialogs/d03.mp3",
+      "duration": 18.44,
+      "transcript": "Dialogyks. Tere homikust. Tere. Kui taas läheb? Heesti, aga sinun. Aitäh, pole vika.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.38,
+          "end": 3.82,
+          "text": "Dialogyks."
+        },
+        {
+          "id": 2,
+          "start": 3.82,
+          "end": 9.02,
+          "text": "Tere homikust."
+        },
+        {
+          "id": 3,
+          "start": 9.02,
+          "end": 10.02,
+          "text": "Tere."
+        },
+        {
+          "id": 4,
+          "start": 10.02,
+          "end": 11.18,
+          "text": "Kui taas läheb?"
+        },
+        {
+          "id": 5,
+          "start": 11.18,
+          "end": 12.66,
+          "text": "Heesti, aga sinun."
+        },
+        {
+          "id": 6,
+          "start": 12.66,
+          "end": 14.26,
+          "text": "Aitäh, pole vika."
+        }
+      ]
+    },
+    {
+      "id": "d04",
+      "number": 4,
+      "title": "Tialokkaks.",
+      "path": "/audio/dialogs/d04.mp3",
+      "duration": 29.18,
+      "transcript": "Tialokkaks. Tervist. Tere. Saame tuttavaks. Minunimian Tiiju Kivi. Kui te steijenimian. Minunimian Peter Tamme. Väga meiltiv. Kasteelat tevelinas. Ei. Braakumailan tartus. Aga syntinot olen saaremal.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.93,
+          "end": 4.53,
+          "text": "Tialokkaks."
+        },
+        {
+          "id": 2,
+          "start": 4.53,
+          "end": 8.12,
+          "text": "Tervist."
+        },
+        {
+          "id": 3,
+          "start": 8.12,
+          "end": 9.12,
+          "text": "Tere."
+        },
+        {
+          "id": 4,
+          "start": 9.12,
+          "end": 10.52,
+          "text": "Saame tuttavaks."
+        },
+        {
+          "id": 5,
+          "start": 10.52,
+          "end": 12.32,
+          "text": "Minunimian Tiiju Kivi."
+        },
+        {
+          "id": 6,
+          "start": 12.32,
+          "end": 14.12,
+          "text": "Kui te steijenimian."
+        },
+        {
+          "id": 7,
+          "start": 14.12,
+          "end": 16.32,
+          "text": "Minunimian Peter Tamme."
+        },
+        {
+          "id": 8,
+          "start": 16.32,
+          "end": 17.92,
+          "text": "Väga meiltiv."
+        },
+        {
+          "id": 9,
+          "start": 17.92,
+          "end": 19.32,
+          "text": "Kasteelat tevelinas."
+        },
+        {
+          "id": 10,
+          "start": 19.32,
+          "end": 20.12,
+          "text": "Ei."
+        },
+        {
+          "id": 11,
+          "start": 20.12,
+          "end": 21.72,
+          "text": "Braakumailan tartus."
+        },
+        {
+          "id": 12,
+          "start": 21.72,
+          "end": 23.72,
+          "text": "Aga syntinot olen saaremal."
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "number": 5,
+      "title": "Tealo kolm.",
+      "path": "/audio/dialogs/d05.mp3",
+      "duration": 21.47,
+      "transcript": "Tealo kolm. Tere homikus liisa, kui tas läheb. Minunimie ei ole liisa. Kast tõesti, vapantakevalon, miste ja nimi siis on. Minunimie on laura.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.67,
+          "end": 6.86,
+          "text": "Tealo kolm."
+        },
+        {
+          "id": 2,
+          "start": 6.86,
+          "end": 9.42,
+          "text": "Tere homikus liisa, kui tas läheb."
+        },
+        {
+          "id": 3,
+          "start": 9.42,
+          "end": 11.46,
+          "text": "Minunimie ei ole liisa."
+        },
+        {
+          "id": 4,
+          "start": 11.46,
+          "end": 15.66,
+          "text": "Kast tõesti, vapantakevalon, miste ja nimi siis on."
+        },
+        {
+          "id": 5,
+          "start": 15.66,
+          "end": 17.5,
+          "text": "Minunimie on laura."
+        }
+      ]
+    },
+    {
+      "id": "d06",
+      "number": 6,
+      "title": "Tallinnasub põhjaestis, võruasub lõunaestis, jõhvijasub pitaesti",
+      "path": "/audio/dialogs/d06.mp3",
+      "duration": 17.4,
+      "transcript": "Tallinnasub põhjaestis, võruasub lõunaestis, jõhvijasub pitaestis, haapsaluasub läneestis.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.79,
+          "end": 12.79,
+          "text": "Tallinnasub põhjaestis, võruasub lõunaestis, jõhvijasub pitaestis, haapsaluasub läneestis."
+        }
+      ]
+    },
+    {
+      "id": "d07",
+      "number": 7,
+      "title": "Minune mian laine, maelan põlvas. Põlvasup lõunaistis. Lõunaisti",
+      "path": "/audio/dialogs/d07.mp3",
+      "duration": 29.41,
+      "transcript": "Minune mian laine, maelan põlvas. Põlvasup lõunaistis. Lõunaistis asuvat kaaval kaaja vöru. Põlvan iluslin, agama jollesin syntinud maalen syntinud haapsalus. Haapsalusup lääneistis. Eesti on ilusma, marvastan istimat.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.73,
+          "end": 18.73,
+          "text": "Minune mian laine, maelan põlvas. Põlvasup lõunaistis. Lõunaistis asuvat kaaval kaaja vöru. Põlvan iluslin, agama jollesin syntinud maalen syntinud haapsalus."
+        },
+        {
+          "id": 2,
+          "start": 18.73,
+          "end": 24.73,
+          "text": "Haapsalusup lääneistis. Eesti on ilusma, marvastan istimat."
+        }
+      ]
+    },
+    {
+      "id": "d08",
+      "number": 8,
+      "title": "Haa nakuma, ee naku esti, ee naku iluus, oh naku homik, oh naku ",
+      "path": "/audio/dialogs/d08.mp3",
+      "duration": 38.71,
+      "transcript": "Haa nakuma, ee naku esti, ee naku iluus, oh naku homik, oh naku suu, oh nakuõhtu, ää naku hesti, ee naku ee, ee naku etiks,",
+      "segments": [
+        {
+          "id": 1,
+          "start": 4.18,
+          "end": 33.66,
+          "text": "Haa nakuma, ee naku esti, ee naku iluus, oh naku homik, oh naku suu, oh nakuõhtu, ää naku hesti, ee naku ee, ee naku etiks,"
+        }
+      ]
+    },
+    {
+      "id": "d09",
+      "number": 9,
+      "title": "Neobil.",
+      "path": "/audio/dialogs/d09.mp3",
+      "duration": 17.58,
+      "transcript": "Neobil.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.51,
+          "end": 4.01,
+          "text": "Neobil."
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "number": 10,
+      "title": "Teine öpped ykk.",
+      "path": "/audio/dialogs/d10.mp3",
+      "duration": 29.31,
+      "transcript": "Teine öpped ykk. Kas te reikiteistigelt? Puulakad elavat puulamaal. Ruudslas et elavat ruudsimaal. Suumles et elavat suomemaal. Letlas et elavat läenemere ääres ja reikivat letigelt.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.47,
+          "end": 5.47,
+          "text": "Teine öpped ykk."
+        },
+        {
+          "id": 2,
+          "start": 5.47,
+          "end": 7.47,
+          "text": "Kas te reikiteistigelt?"
+        },
+        {
+          "id": 3,
+          "start": 7.47,
+          "end": 15.07,
+          "text": "Puulakad elavat puulamaal."
+        },
+        {
+          "id": 4,
+          "start": 15.07,
+          "end": 18.07,
+          "text": "Ruudslas et elavat ruudsimaal."
+        },
+        {
+          "id": 5,
+          "start": 18.07,
+          "end": 21.07,
+          "text": "Suumles et elavat suomemaal."
+        },
+        {
+          "id": 6,
+          "start": 21.07,
+          "end": 25.07,
+          "text": "Letlas et elavat läenemere ääres ja reikivat letigelt."
+        }
+      ]
+    },
+    {
+      "id": "d11",
+      "number": 11,
+      "title": "Tehalu küks, vapantake, kas te reegi teesti gelt.",
+      "path": "/audio/dialogs/d11.mp3",
+      "duration": 33.36,
+      "transcript": "Tehalu küks, vapantake, kas te reegi teesti gelt. Ja, reegin. Vaka meeldive. Mo olen rootslane, aga reegin kaanatukeestigelt. Kas teelate rootsis? Ei, praeguma elan ja tööta ninglismaal, kui tündinot olen rootsis. Aga kust olet, siis iesti geltõppinud. Minu mana äemaan pärid teistist. Dema opetta mulle oma äema gelt.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.67,
+          "end": 10.34,
+          "text": "Tehalu küks, vapantake, kas te reegi teesti gelt."
+        },
+        {
+          "id": 2,
+          "start": 10.34,
+          "end": 11.5,
+          "text": "Ja, reegin."
+        },
+        {
+          "id": 3,
+          "start": 11.5,
+          "end": 12.66,
+          "text": "Vaka meeldive."
+        },
+        {
+          "id": 4,
+          "start": 12.66,
+          "end": 15.98,
+          "text": "Mo olen rootslane, aga reegin kaanatukeestigelt."
+        },
+        {
+          "id": 5,
+          "start": 15.98,
+          "end": 17.34,
+          "text": "Kas teelate rootsis?"
+        },
+        {
+          "id": 6,
+          "start": 17.34,
+          "end": 22.34,
+          "text": "Ei, praeguma elan ja tööta ninglismaal, kui tündinot olen rootsis."
+        },
+        {
+          "id": 7,
+          "start": 22.34,
+          "end": 24.86,
+          "text": "Aga kust olet, siis iesti geltõppinud."
+        },
+        {
+          "id": 8,
+          "start": 24.86,
+          "end": 26.94,
+          "text": "Minu mana äemaan pärid teistist."
+        },
+        {
+          "id": 9,
+          "start": 26.94,
+          "end": 29.34,
+          "text": "Dema opetta mulle oma äema gelt."
+        }
+      ]
+    },
+    {
+      "id": "d12",
+      "number": 12,
+      "title": "Tehalo kaks.",
+      "path": "/audio/dialogs/d12.mp3",
+      "duration": 18.08,
+      "transcript": "Tehalo kaks. Kasta ei räegi, te brandsuse kelt. Ei, ültse ei räegi. Brandsuse kiel on väga raske. Kasta tööesti.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.64,
+          "end": 4.24,
+          "text": "Tehalo kaks."
+        },
+        {
+          "id": 2,
+          "start": 4.24,
+          "end": 9.02,
+          "text": "Kasta ei räegi, te brandsuse kelt."
+        },
+        {
+          "id": 3,
+          "start": 9.02,
+          "end": 10.94,
+          "text": "Ei, ültse ei räegi."
+        },
+        {
+          "id": 4,
+          "start": 10.94,
+          "end": 12.78,
+          "text": "Brandsuse kiel on väga raske."
+        },
+        {
+          "id": 5,
+          "start": 12.78,
+          "end": 13.98,
+          "text": "Kasta tööesti."
+        }
+      ]
+    },
+    {
+      "id": "d13",
+      "number": 13,
+      "title": "Tealo kolme.",
+      "path": "/audio/dialogs/d13.mp3",
+      "duration": 20.51,
+      "transcript": "Tealo kolme. Kasta oskate norraa keilt? Ei, mina oska, aga muisa oskap. Kasta on siis norralane. Ei, aga tõon norra suppinud.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.96,
+          "end": 4.44,
+          "text": "Tealo kolme."
+        },
+        {
+          "id": 2,
+          "start": 4.44,
+          "end": 9.48,
+          "text": "Kasta oskate norraa keilt?"
+        },
+        {
+          "id": 3,
+          "start": 9.48,
+          "end": 12.76,
+          "text": "Ei, mina oska, aga muisa oskap."
+        },
+        {
+          "id": 4,
+          "start": 12.76,
+          "end": 14.36,
+          "text": "Kasta on siis norralane."
+        },
+        {
+          "id": 5,
+          "start": 14.36,
+          "end": 16.8,
+          "text": "Ei, aga tõon norra suppinud."
+        }
+      ]
+    },
+    {
+      "id": "d14",
+      "number": 14,
+      "title": "Teolokneeli.",
+      "path": "/audio/dialogs/d14.mp3",
+      "duration": 22.2,
+      "transcript": "Teolokneeli. Kas te oskata saksa kelt? Ja, vede oskan. Koolis olen öppinut. Kas saksa kelt on raske? Ja, eritiras ka on võnma etikka.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.38,
+          "end": 3.86,
+          "text": "Teolokneeli."
+        },
+        {
+          "id": 2,
+          "start": 3.86,
+          "end": 9.19,
+          "text": "Kas te oskata saksa kelt?"
+        },
+        {
+          "id": 3,
+          "start": 9.19,
+          "end": 12.91,
+          "text": "Ja, vede oskan. Koolis olen öppinut."
+        },
+        {
+          "id": 4,
+          "start": 12.91,
+          "end": 14.51,
+          "text": "Kas saksa kelt on raske?"
+        },
+        {
+          "id": 5,
+          "start": 14.51,
+          "end": 17.31,
+          "text": "Ja, eritiras ka on võnma etikka."
+        }
+      ]
+    },
+    {
+      "id": "d15",
+      "number": 15,
+      "title": "Tealo kõis, kas te reikitte taanigelt.",
+      "path": "/audio/dialogs/d15.mp3",
+      "duration": 18.36,
+      "transcript": "Tealo kõis, kas te reikitte taanigelt. Masaan arua ka ei reaki, kõitmaskan rõtsigelt.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.18,
+          "end": 9.21,
+          "text": "Tealo kõis, kas te reikitte taanigelt."
+        },
+        {
+          "id": 2,
+          "start": 9.73,
+          "end": 14.01,
+          "text": "Masaan arua ka ei reaki, kõitmaskan rõtsigelt."
+        }
+      ]
+    },
+    {
+      "id": "d16",
+      "number": 16,
+      "title": "Kolmasõpped ykk, mitu?",
+      "path": "/audio/dialogs/d16.mp3",
+      "duration": 22.41,
+      "transcript": "Kolmasõpped ykk, mitu? Poherad loevad, koerad ramadud. Kasid loevad, kasid ramadud.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.11,
+          "end": 6.52,
+          "text": "Kolmasõpped ykk, mitu?"
+        },
+        {
+          "id": 2,
+          "start": 6.52,
+          "end": 14.26,
+          "text": "Poherad loevad, koerad ramadud."
+        },
+        {
+          "id": 3,
+          "start": 14.26,
+          "end": 17.78,
+          "text": "Kasid loevad, kasid ramadud."
+        }
+      ]
+    },
+    {
+      "id": "d17",
+      "number": 17,
+      "title": "Teolukyks.",
+      "path": "/audio/dialogs/d17.mp3",
+      "duration": 19.02,
+      "transcript": "Teolukyks. Tid, mitte uutevendasul on? Mulla kaks venda. Kusinu vennat elavad. Viljantimaal, võirdsjärvääreis.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.61,
+          "end": 4.11,
+          "text": "Teolukyks."
+        },
+        {
+          "id": 2,
+          "start": 4.11,
+          "end": 9.51,
+          "text": "Tid, mitte uutevendasul on?"
+        },
+        {
+          "id": 3,
+          "start": 9.51,
+          "end": 11.01,
+          "text": "Mulla kaks venda."
+        },
+        {
+          "id": 4,
+          "start": 11.01,
+          "end": 12.51,
+          "text": "Kusinu vennat elavad."
+        },
+        {
+          "id": 5,
+          "start": 12.51,
+          "end": 15.01,
+          "text": "Viljantimaal, võirdsjärvääreis."
+        }
+      ]
+    },
+    {
+      "id": "d18",
+      "number": 18,
+      "title": "Dialog kaaks.",
+      "path": "/audio/dialogs/d18.mp3",
+      "duration": 19.44,
+      "transcript": "Dialog kaaks. Vis varvisulle meeldip. Kolla ne. Akasulle. Mulle meeldip rohelina. Se on minu lemmik verva.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.03,
+          "end": 3.53,
+          "text": "Dialog kaaks."
+        },
+        {
+          "id": 2,
+          "start": 3.53,
+          "end": 9.05,
+          "text": "Vis varvisulle meeldip."
+        },
+        {
+          "id": 3,
+          "start": 9.05,
+          "end": 10.55,
+          "text": "Kolla ne."
+        },
+        {
+          "id": 4,
+          "start": 10.55,
+          "end": 12.05,
+          "text": "Akasulle."
+        },
+        {
+          "id": 5,
+          "start": 12.05,
+          "end": 13.55,
+          "text": "Mulle meeldip rohelina."
+        },
+        {
+          "id": 6,
+          "start": 13.55,
+          "end": 15.55,
+          "text": "Se on minu lemmik verva."
+        }
+      ]
+    },
+    {
+      "id": "d19",
+      "number": 19,
+      "title": "Kealo kolme.",
+      "path": "/audio/dialogs/d19.mp3",
+      "duration": 21.89,
+      "transcript": "Kealo kolme. Mis vervi liille tulemeeltivat? Minu lemmit liille on valget? Aga mulle meeltivat punaset. Punanean armastuse verv.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.26,
+          "end": 3.86,
+          "text": "Kealo kolme."
+        },
+        {
+          "id": 2,
+          "start": 3.86,
+          "end": 9.39,
+          "text": "Mis vervi liille tulemeeltivat?"
+        },
+        {
+          "id": 3,
+          "start": 9.39,
+          "end": 11.95,
+          "text": "Minu lemmit liille on valget?"
+        },
+        {
+          "id": 4,
+          "start": 11.95,
+          "end": 14.39,
+          "text": "Aga mulle meeltivat punaset."
+        },
+        {
+          "id": 5,
+          "start": 14.39,
+          "end": 17.39,
+          "text": "Punanean armastuse verv."
+        }
+      ]
+    },
+    {
+      "id": "d20",
+      "number": 20,
+      "title": "Vari!",
+      "path": "/audio/dialogs/d20.mp3",
+      "duration": 173.9,
+      "transcript": "Vari! Ema vaata minulom vari, minulom vari, vaata kui pikk, Ema vaata minulom vari, nüutam väikä ja nüutam pikk. Ema vaata minulom vari, mina seisanka jalkate peal, Ema, Ema sa minul vari, ära sina kõnniite peal. Ema sa minulom vari, ema vaata minulom vari, Ema sa minulom vari, nüutam väikä ja nüutam pikk.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.22,
+          "end": 5.55,
+          "text": "Vari!"
+        },
+        {
+          "id": 2,
+          "start": 5.55,
+          "end": 11.75,
+          "text": "Ema vaata minulom vari, minulom vari, vaata kui pikk,"
+        },
+        {
+          "id": 3,
+          "start": 11.75,
+          "end": 18.25,
+          "text": "Ema vaata minulom vari, nüutam väikä ja nüutam pikk."
+        },
+        {
+          "id": 4,
+          "start": 18.25,
+          "end": 24.35,
+          "text": "Ema vaata minulom vari, mina seisanka jalkate peal,"
+        },
+        {
+          "id": 5,
+          "start": 24.35,
+          "end": 30.35,
+          "text": "Ema, Ema sa minul vari, ära sina kõnniite peal."
+        },
+        {
+          "id": 6,
+          "start": 61.18,
+          "end": 83.23,
+          "text": "Ema sa minulom vari, ema vaata minulom vari,"
+        },
+        {
+          "id": 7,
+          "start": 83.23,
+          "end": 131.33,
+          "text": "Ema sa minulom vari, nüutam väikä ja nüutam pikk."
+        }
+      ]
+    },
+    {
+      "id": "d21",
+      "number": 21,
+      "title": "Nel jasõppad ykk, mis on teja adres?",
+      "path": "/audio/dialogs/d21.mp3",
+      "duration": 26.72,
+      "transcript": "Nel jasõppad ykk, mis on teja adres? Ünne ja ühe, elavatu ismael, kärt ja märt elavat otepääl. Ülo ja jüri elavat tyril.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.0,
+          "end": 6.63,
+          "text": "Nel jasõppad ykk, mis on teja adres?"
+        },
+        {
+          "id": 2,
+          "start": 6.63,
+          "end": 18.53,
+          "text": "Ünne ja ühe, elavatu ismael, kärt ja märt elavat otepääl."
+        },
+        {
+          "id": 3,
+          "start": 18.53,
+          "end": 22.53,
+          "text": "Ülo ja jüri elavat tyril."
+        }
+      ]
+    },
+    {
+      "id": "d22",
+      "number": 22,
+      "title": "Kealog yks.",
+      "path": "/audio/dialogs/d22.mp3",
+      "duration": 20.35,
+      "transcript": "Kealog yks. Vapanda mis on siin on telefoni numper? Minu töötelefonan viis yks kaheg sa 0,6. Eikas on kodus ka telefoon? Nei ole.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.86,
+          "end": 4.46,
+          "text": "Kealog yks."
+        },
+        {
+          "id": 2,
+          "start": 6.96,
+          "end": 9.56,
+          "text": "Vapanda mis on siin on telefoni numper?"
+        },
+        {
+          "id": 3,
+          "start": 9.56,
+          "end": 13.66,
+          "text": "Minu töötelefonan viis yks kaheg sa 0,6."
+        },
+        {
+          "id": 4,
+          "start": 13.66,
+          "end": 15.66,
+          "text": "Eikas on kodus ka telefoon?"
+        },
+        {
+          "id": 5,
+          "start": 15.66,
+          "end": 16.66,
+          "text": "Nei ole."
+        }
+      ]
+    },
+    {
+      "id": "d23",
+      "number": 23,
+      "title": "Dialog kaks, tere päivast, kõs eraamatukorter.",
+      "path": "/audio/dialogs/d23.mp3",
+      "duration": 33.28,
+      "transcript": "Dialog kaks, tere päivast, kõs eraamatukorter. Vabantakem ma ei saaru, palun rääkike veid ja aeglisemalt. Kass ei on viis yks yks yks, kaheksa, võheksa, kaheksa. Ja on kül. Kass ei pole siis raamatukorter. Hei, teil on valen umber. Oi, vabantust.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.22,
+          "end": 12.32,
+          "text": "Dialog kaks, tere päivast, kõs eraamatukorter."
+        },
+        {
+          "id": 2,
+          "start": 12.32,
+          "end": 16.56,
+          "text": "Vabantakem ma ei saaru, palun rääkike veid ja aeglisemalt."
+        },
+        {
+          "id": 3,
+          "start": 16.56,
+          "end": 21.36,
+          "text": "Kass ei on viis yks yks yks, kaheksa, võheksa, kaheksa."
+        },
+        {
+          "id": 4,
+          "start": 21.36,
+          "end": 22.76,
+          "text": "Ja on kül."
+        },
+        {
+          "id": 5,
+          "start": 22.76,
+          "end": 24.76,
+          "text": "Kass ei pole siis raamatukorter."
+        },
+        {
+          "id": 6,
+          "start": 24.76,
+          "end": 27.16,
+          "text": "Hei, teil on valen umber."
+        },
+        {
+          "id": 7,
+          "start": 27.16,
+          "end": 28.96,
+          "text": "Oi, vabantust."
+        }
+      ]
+    },
+    {
+      "id": "d24",
+      "number": 24,
+      "title": "Teal on kolm.",
+      "path": "/audio/dialogs/d24.mp3",
+      "duration": 21.89,
+      "transcript": "Teal on kolm. Vabantakikasi on 70.1919. Ei, teil on valeuhendust. Vabandust.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.35,
+          "end": 3.83,
+          "text": "Teal on kolm."
+        },
+        {
+          "id": 2,
+          "start": 3.83,
+          "end": 13.77,
+          "text": "Vabantakikasi on 70.1919."
+        },
+        {
+          "id": 3,
+          "start": 13.77,
+          "end": 16.37,
+          "text": "Ei, teil on valeuhendust."
+        },
+        {
+          "id": 4,
+          "start": 16.37,
+          "end": 17.69,
+          "text": "Vabandust."
+        }
+      ]
+    },
+    {
+      "id": "d25",
+      "number": 25,
+      "title": "Tealog nere.",
+      "path": "/audio/dialogs/d25.mp3",
+      "duration": 28.47,
+      "transcript": "Tealog nere. Mis on teie nimi? Tomastark. Mis on teie, adris? Laitänau 70. Aga korterinumbe. Meil on herama ja. Ja teie kutune telefon palun? 653. 866. Aite.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.54,
+          "end": 4.04,
+          "text": "Tealog nere."
+        },
+        {
+          "id": 2,
+          "start": 4.04,
+          "end": 8.62,
+          "text": "Mis on teie nimi?"
+        },
+        {
+          "id": 3,
+          "start": 8.62,
+          "end": 9.62,
+          "text": "Tomastark."
+        },
+        {
+          "id": 4,
+          "start": 9.62,
+          "end": 11.62,
+          "text": "Mis on teie, adris?"
+        },
+        {
+          "id": 5,
+          "start": 11.62,
+          "end": 13.12,
+          "text": "Laitänau 70."
+        },
+        {
+          "id": 6,
+          "start": 13.12,
+          "end": 14.62,
+          "text": "Aga korterinumbe."
+        },
+        {
+          "id": 7,
+          "start": 14.62,
+          "end": 16.62,
+          "text": "Meil on herama ja."
+        },
+        {
+          "id": 8,
+          "start": 16.62,
+          "end": 18.62,
+          "text": "Ja teie kutune telefon palun?"
+        },
+        {
+          "id": 9,
+          "start": 18.62,
+          "end": 21.62,
+          "text": "653."
+        },
+        {
+          "id": 10,
+          "start": 21.62,
+          "end": 22.62,
+          "text": "866."
+        },
+        {
+          "id": 11,
+          "start": 22.62,
+          "end": 23.62,
+          "text": "Aite."
+        }
+      ]
+    },
+    {
+      "id": "d26",
+      "number": 26,
+      "title": "Vichtmasajab.",
+      "path": "/audio/dialogs/d26.mp3",
+      "duration": 37.12,
+      "transcript": "Vichtmasajab. Hüks vari sul ja denemul. Ja vichtmasajab sul mõl mõl savariol, ma variol, ja varjo pärl, kaip vichtmaad reil.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 4.34,
+          "end": 5.84,
+          "text": "Vichtmasajab."
+        },
+        {
+          "id": 2,
+          "start": 5.84,
+          "end": 15.56,
+          "text": "Hüks vari sul ja denemul."
+        },
+        {
+          "id": 3,
+          "start": 15.56,
+          "end": 26.16,
+          "text": "Ja vichtmasajab sul mõl mõl savariol, ma variol, ja varjo pärl, kaip vichtmaad reil."
+        }
+      ]
+    },
+    {
+      "id": "d27",
+      "number": 27,
+      "title": "Viesoppetük, mis kellan?",
+      "path": "/audio/dialogs/d27.mp3",
+      "duration": 29.78,
+      "transcript": "Viesoppetük, mis kellan? Seina keltepimpompom Lauakeltep tiktak, tiktak Käekeltep tikka taka, tikka taka ��se keltep tirrrrr",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.21,
+          "end": 14.04,
+          "text": "Viesoppetük, mis kellan?"
+        },
+        {
+          "id": 2,
+          "start": 14.04,
+          "end": 17.44,
+          "text": "Seina keltepimpompom"
+        },
+        {
+          "id": 3,
+          "start": 17.44,
+          "end": 20.52,
+          "text": "Lauakeltep tiktak, tiktak"
+        },
+        {
+          "id": 4,
+          "start": 20.52,
+          "end": 22.8,
+          "text": "Käekeltep tikka taka, tikka taka"
+        },
+        {
+          "id": 5,
+          "start": 22.8,
+          "end": 25.44,
+          "text": "��se keltep tirrrrr"
+        }
+      ]
+    },
+    {
+      "id": "d28",
+      "number": 28,
+      "title": "Dialog yks.",
+      "path": "/audio/dialogs/d28.mp3",
+      "duration": 18.49,
+      "transcript": "Dialog yks. Opantike palul mis kellon. Kellon täpselt 9.a. Aj ta. Pule tänu värt.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.7,
+          "end": 4.18,
+          "text": "Dialog yks."
+        },
+        {
+          "id": 2,
+          "start": 4.18,
+          "end": 9.86,
+          "text": "Opantike palul mis kellon."
+        },
+        {
+          "id": 3,
+          "start": 9.86,
+          "end": 11.94,
+          "text": "Kellon täpselt 9.a."
+        },
+        {
+          "id": 4,
+          "start": 11.94,
+          "end": 12.94,
+          "text": "Aj ta."
+        },
+        {
+          "id": 5,
+          "start": 12.94,
+          "end": 14.46,
+          "text": "Pule tänu värt."
+        }
+      ]
+    },
+    {
+      "id": "d29",
+      "number": 29,
+      "title": "Täälo kaks.",
+      "path": "/audio/dialogs/d29.mp3",
+      "duration": 16.46,
+      "transcript": "Täälo kaks. Vabantake, mis kell on kohjuks mulle jule kell on?",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.45,
+          "end": 3.93,
+          "text": "Täälo kaks."
+        },
+        {
+          "id": 2,
+          "start": 3.93,
+          "end": 12.06,
+          "text": "Vabantake, mis kell on kohjuks mulle jule kell on?"
+        }
+      ]
+    },
+    {
+      "id": "d30",
+      "number": 30,
+      "title": "Teal on kolma.",
+      "path": "/audio/dialogs/d30.mp3",
+      "duration": 20.17,
+      "transcript": "Teal on kolma. Ema, Ema mis kellon. Paul kuus, tõuse kidest üles. Juba Paul kuus. Oioioioimajan kuul hiljaks.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.77,
+          "end": 4.27,
+          "text": "Teal on kolma."
+        },
+        {
+          "id": 2,
+          "start": 4.27,
+          "end": 9.24,
+          "text": "Ema, Ema mis kellon."
+        },
+        {
+          "id": 3,
+          "start": 9.24,
+          "end": 11.54,
+          "text": "Paul kuus, tõuse kidest üles."
+        },
+        {
+          "id": 4,
+          "start": 11.54,
+          "end": 13.24,
+          "text": "Juba Paul kuus."
+        },
+        {
+          "id": 5,
+          "start": 13.24,
+          "end": 15.74,
+          "text": "Oioioioimajan kuul hiljaks."
+        }
+      ]
+    },
+    {
+      "id": "d31",
+      "number": 31,
+      "title": "Tealog neli.",
+      "path": "/audio/dialogs/d31.mp3",
+      "duration": 24.82,
+      "transcript": "Tealog neli. Vabandake mis kell järgminepuis selvasse. Üks hetpalun? 7045. Ja mis pilet maksab? 21 kruoni ja 50. Aitäh!",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.42,
+          "end": 3.9,
+          "text": "Tealog neli."
+        },
+        {
+          "id": 2,
+          "start": 3.9,
+          "end": 10.89,
+          "text": "Vabandake mis kell järgminepuis selvasse."
+        },
+        {
+          "id": 3,
+          "start": 10.89,
+          "end": 12.85,
+          "text": "Üks hetpalun?"
+        },
+        {
+          "id": 4,
+          "start": 12.85,
+          "end": 15.09,
+          "text": "7045."
+        },
+        {
+          "id": 5,
+          "start": 15.09,
+          "end": 16.93,
+          "text": "Ja mis pilet maksab?"
+        },
+        {
+          "id": 6,
+          "start": 16.93,
+          "end": 19.77,
+          "text": "21 kruoni ja 50."
+        },
+        {
+          "id": 7,
+          "start": 19.77,
+          "end": 20.77,
+          "text": "Aitäh!"
+        }
+      ]
+    },
+    {
+      "id": "d32",
+      "number": 32,
+      "title": "Tealog viis, vapantakepalun, milla lähe brunk tartusse.",
+      "path": "/audio/dialogs/d32.mp3",
+      "duration": 20.35,
+      "transcript": "Tealog viis, vapantakepalun, milla lähe brunk tartusse. Kel kahegsadeist 305. Kui paillu pidetmaksab? 47 kruuni. Tanan väga.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.83,
+          "end": 10.27,
+          "text": "Tealog viis, vapantakepalun, milla lähe brunk tartusse."
+        },
+        {
+          "id": 2,
+          "start": 10.27,
+          "end": 12.51,
+          "text": "Kel kahegsadeist 305."
+        },
+        {
+          "id": 3,
+          "start": 12.51,
+          "end": 13.71,
+          "text": "Kui paillu pidetmaksab?"
+        },
+        {
+          "id": 4,
+          "start": 13.71,
+          "end": 15.23,
+          "text": "47 kruuni."
+        },
+        {
+          "id": 5,
+          "start": 15.23,
+          "end": 16.23,
+          "text": "Tanan väga."
+        }
+      ]
+    },
+    {
+      "id": "d33",
+      "number": 33,
+      "title": "Ja alo kuus.",
+      "path": "/audio/dialogs/d33.mp3",
+      "duration": 24.27,
+      "transcript": "Ja alo kuus. Kas se tead mitte kilomeetritte on tartus teilvassa. Tääpselt idea, voi bol oombes kolm kõmmend. Aga kas se diat, kui ka ua puissinaseidab. 40-15 minutit.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.77,
+          "end": 4.37,
+          "text": "Ja alo kuus."
+        },
+        {
+          "id": 2,
+          "start": 6.83,
+          "end": 10.83,
+          "text": "Kas se tead mitte kilomeetritte on tartus teilvassa."
+        },
+        {
+          "id": 3,
+          "start": 11.63,
+          "end": 14.83,
+          "text": "Tääpselt idea, voi bol oombes kolm kõmmend."
+        },
+        {
+          "id": 4,
+          "start": 15.23,
+          "end": 17.83,
+          "text": "Aga kas se diat, kui ka ua puissinaseidab."
+        },
+        {
+          "id": 5,
+          "start": 17.83,
+          "end": 19.83,
+          "text": "40-15 minutit."
+        }
+      ]
+    },
+    {
+      "id": "d34",
+      "number": 34,
+      "title": "Kuus üppetyk, millal?",
+      "path": "/audio/dialogs/d34.mp3",
+      "duration": 20.4,
+      "transcript": "Kuus üppetyk, millal? Paista ku, naerab ku, oktoobrikul.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.05,
+          "end": 6.57,
+          "text": "Kuus üppetyk, millal?"
+        },
+        {
+          "id": 2,
+          "start": 6.57,
+          "end": 15.38,
+          "text": "Paista ku, naerab ku, oktoobrikul."
+        }
+      ]
+    },
+    {
+      "id": "d35",
+      "number": 35,
+      "title": "Teanog yks.",
+      "path": "/audio/dialogs/d35.mp3",
+      "duration": 21.16,
+      "transcript": "Teanog yks. Kutasa hommikol tööle läht? Tavalliselt jala, ja kui mulle on kiire siis seid ampusi vitra ammika. Aka ühtul koju? Koju lähen maalati jalksi.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.61,
+          "end": 4.09,
+          "text": "Teanog yks."
+        },
+        {
+          "id": 2,
+          "start": 4.09,
+          "end": 8.78,
+          "text": "Kutasa hommikol tööle läht?"
+        },
+        {
+          "id": 3,
+          "start": 8.78,
+          "end": 13.22,
+          "text": "Tavalliselt jala, ja kui mulle on kiire siis seid ampusi vitra ammika."
+        },
+        {
+          "id": 4,
+          "start": 13.22,
+          "end": 14.74,
+          "text": "Aka ühtul koju?"
+        },
+        {
+          "id": 5,
+          "start": 14.74,
+          "end": 17.02,
+          "text": "Koju lähen maalati jalksi."
+        }
+      ]
+    },
+    {
+      "id": "d36",
+      "number": 36,
+      "title": "Tialu kaks.",
+      "path": "/audio/dialogs/d36.mp3",
+      "duration": 19.7,
+      "transcript": "Tialu kaks. Millal sull puhkus on jullis. Kuhu sesisidad, prant susmaale ja keed leegasasidad, oma asel braga.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.02,
+          "end": 4.62,
+          "text": "Tialu kaks."
+        },
+        {
+          "id": 2,
+          "start": 4.62,
+          "end": 10.48,
+          "text": "Millal sull puhkus on jullis."
+        },
+        {
+          "id": 3,
+          "start": 10.48,
+          "end": 15.92,
+          "text": "Kuhu sesisidad, prant susmaale ja keed leegasasidad, oma asel braga."
+        }
+      ]
+    },
+    {
+      "id": "d37",
+      "number": 37,
+      "title": "Tialokolm.",
+      "path": "/audio/dialogs/d37.mp3",
+      "duration": 22.13,
+      "transcript": "Tialokolm. Ma seidan puhkusele Norrassa. Huikui Toree. Norra on väga huvitama. Ja, manen käinud oslos, nüüd lähän põhjanorassa. Suovins ole heaatreisi.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.16,
+          "end": 3.76,
+          "text": "Tialokolm."
+        },
+        {
+          "id": 2,
+          "start": 6.99,
+          "end": 9.15,
+          "text": "Ma seidan puhkusele Norrassa."
+        },
+        {
+          "id": 3,
+          "start": 9.15,
+          "end": 10.71,
+          "text": "Huikui Toree."
+        },
+        {
+          "id": 4,
+          "start": 10.71,
+          "end": 12.51,
+          "text": "Norra on väga huvitama."
+        },
+        {
+          "id": 5,
+          "start": 12.51,
+          "end": 14.39,
+          "text": "Ja, manen käinud oslos,"
+        },
+        {
+          "id": 6,
+          "start": 14.39,
+          "end": 15.95,
+          "text": "nüüd lähän põhjanorassa."
+        },
+        {
+          "id": 7,
+          "start": 15.95,
+          "end": 17.75,
+          "text": "Suovins ole heaatreisi."
+        }
+      ]
+    },
+    {
+      "id": "d38",
+      "number": 38,
+      "title": "Piimauto.",
+      "path": "/audio/dialogs/d38.mp3",
+      "duration": 18.65,
+      "transcript": "Piimauto. Piimautovea piima. Piimautopeab viimab piimalastele linna. Lehmeile hämaltsinna.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.61,
+          "end": 4.61,
+          "text": "Piimauto."
+        },
+        {
+          "id": 2,
+          "start": 4.61,
+          "end": 7.61,
+          "text": "Piimautovea piima."
+        },
+        {
+          "id": 3,
+          "start": 7.61,
+          "end": 11.61,
+          "text": "Piimautopeab viimab piimalastele linna."
+        },
+        {
+          "id": 4,
+          "start": 11.61,
+          "end": 14.61,
+          "text": "Lehmeile hämaltsinna."
+        }
+      ]
+    },
+    {
+      "id": "d39",
+      "number": 39,
+      "title": "70. kastil on suurperä.",
+      "path": "/audio/dialogs/d39.mp3",
+      "duration": 28.45,
+      "transcript": "70. kastil on suurperä. Viju viis laaja saaja viimsisse. Kuu suud suurt kut. Önne on minu võesöpraab pätaja. Paili on õnne.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.08,
+          "end": 10.6,
+          "text": "70. kastil on suurperä."
+        },
+        {
+          "id": 2,
+          "start": 10.6,
+          "end": 14.84,
+          "text": "Viju viis laaja saaja viimsisse."
+        },
+        {
+          "id": 3,
+          "start": 14.84,
+          "end": 17.84,
+          "text": "Kuu suud suurt kut."
+        },
+        {
+          "id": 4,
+          "start": 17.84,
+          "end": 21.84,
+          "text": "Önne on minu võesöpraab pätaja."
+        },
+        {
+          "id": 5,
+          "start": 21.84,
+          "end": 24.84,
+          "text": "Paili on õnne."
+        }
+      ]
+    },
+    {
+      "id": "d40",
+      "number": 40,
+      "title": "Tere, minu nimi on neinu hein,",
+      "path": "/audio/dialogs/d40.mp3",
+      "duration": 55.09,
+      "transcript": "Tere, minu nimi on neinu hein, Na olen 40. kuu aastane. Ma elanjätöyttan haapselus, aga syntinotalen vorunsil. Ma olen apielus minunaisenimi on tiinaa, Tan 30.7. meaastane. Meil on kakslast, tyttarja poeg, Tyttre nimi on anu, tan vii aastane, Poja nimi on Andres, tan 10. aastane. Anu ka ei plastajas, aga Andres käibakoolis. Meie pereilap suures majas mereäres. Ma ajatakaan väikkää et. Ajas kasavate unapuut, pirnipuut ja kirsipuut. Ma ja eesan liillet. Kevaitel ja sygisel on meie väikkises ajas alatti paljutöööt.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.76,
+          "end": 7.36,
+          "text": "Tere, minu nimi on neinu hein,"
+        },
+        {
+          "id": 2,
+          "start": 7.36,
+          "end": 9.96,
+          "text": "Na olen 40. kuu aastane."
+        },
+        {
+          "id": 3,
+          "start": 9.96,
+          "end": 14.16,
+          "text": "Ma elanjätöyttan haapselus, aga syntinotalen vorunsil."
+        },
+        {
+          "id": 4,
+          "start": 14.16,
+          "end": 17.96,
+          "text": "Ma olen apielus minunaisenimi on tiinaa,"
+        },
+        {
+          "id": 5,
+          "start": 17.96,
+          "end": 20.16,
+          "text": "Tan 30.7. meaastane."
+        },
+        {
+          "id": 6,
+          "start": 20.16,
+          "end": 22.96,
+          "text": "Meil on kakslast, tyttarja poeg,"
+        },
+        {
+          "id": 7,
+          "start": 22.96,
+          "end": 26.16,
+          "text": "Tyttre nimi on anu, tan vii aastane,"
+        },
+        {
+          "id": 8,
+          "start": 26.16,
+          "end": 29.46,
+          "text": "Poja nimi on Andres, tan 10. aastane."
+        },
+        {
+          "id": 9,
+          "start": 29.66,
+          "end": 33.66,
+          "text": "Anu ka ei plastajas, aga Andres käibakoolis."
+        },
+        {
+          "id": 10,
+          "start": 33.66,
+          "end": 37.66,
+          "text": "Meie pereilap suures majas mereäres."
+        },
+        {
+          "id": 11,
+          "start": 37.66,
+          "end": 40.16,
+          "text": "Ma ajatakaan väikkää et."
+        },
+        {
+          "id": 12,
+          "start": 40.16,
+          "end": 43.66,
+          "text": "Ajas kasavate unapuut, pirnipuut ja kirsipuut."
+        },
+        {
+          "id": 13,
+          "start": 43.66,
+          "end": 46.16,
+          "text": "Ma ja eesan liillet."
+        },
+        {
+          "id": 14,
+          "start": 46.16,
+          "end": 50.66,
+          "text": "Kevaitel ja sygisel on meie väikkises ajas alatti paljutöööt."
+        }
+      ]
+    },
+    {
+      "id": "d41",
+      "number": 41,
+      "title": "Kotu.",
+      "path": "/audio/dialogs/d41.mp3",
+      "duration": 70.14,
+      "transcript": "Kotu. õunakotu on õunapus. Pernikotu on Pernipus. Kirsikotu on Kirsipus. Meisilinul on mesipus. Naerukotu ei ole pus. Naerukotu on lapsesuus. õunakotu on õunapus. õunakotu on õunakotu on Pernipus. Kirsikotu on Kirsipus. Meisilinul on mesipus.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.67,
+          "end": 4.67,
+          "text": "Kotu."
+        },
+        {
+          "id": 2,
+          "start": 4.67,
+          "end": 9.67,
+          "text": "õunakotu on õunapus. Pernikotu on Pernipus."
+        },
+        {
+          "id": 3,
+          "start": 9.67,
+          "end": 12.67,
+          "text": "Kirsikotu on Kirsipus."
+        },
+        {
+          "id": 4,
+          "start": 12.67,
+          "end": 15.67,
+          "text": "Meisilinul on mesipus."
+        },
+        {
+          "id": 5,
+          "start": 15.67,
+          "end": 20.67,
+          "text": "Naerukotu ei ole pus. Naerukotu on lapsesuus."
+        },
+        {
+          "id": 6,
+          "start": 20.67,
+          "end": 24.67,
+          "text": "õunakotu on õunapus."
+        },
+        {
+          "id": 7,
+          "start": 24.67,
+          "end": 29.67,
+          "text": "õunakotu on õunakotu on Pernipus."
+        },
+        {
+          "id": 8,
+          "start": 29.67,
+          "end": 33.67,
+          "text": "Kirsikotu on Kirsipus."
+        },
+        {
+          "id": 9,
+          "start": 33.67,
+          "end": 54.22,
+          "text": "Meisilinul on mesipus."
+        }
+      ]
+    },
+    {
+      "id": "d42",
+      "number": 42,
+      "title": "õhtul Kõikperä on õhtul kodus ja isa on kodus ka, on väikkeset l",
+      "path": "/audio/dialogs/d42.mp3",
+      "duration": 27.64,
+      "transcript": "õhtul Kõikperä on õhtul kodus ja isa on kodus ka, on väikkeset lapset kodus ja kodus on koerat ka. Ja vanat kaasid on kodus ja kodus on hierat ka, kõikperä on õhtul kodus, kõik heidavad magama. Ainud noorat hierate maga õõläpi närivad.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.7,
+          "end": 12.7,
+          "text": "õhtul Kõikperä on õhtul kodus ja isa on kodus ka, on väikkeset lapset kodus ja kodus on koerat ka."
+        },
+        {
+          "id": 2,
+          "start": 12.7,
+          "end": 20.7,
+          "text": "Ja vanat kaasid on kodus ja kodus on hierat ka, kõikperä on õhtul kodus, kõik heidavad magama."
+        },
+        {
+          "id": 3,
+          "start": 20.7,
+          "end": 24.7,
+          "text": "Ainud noorat hierate maga õõläpi närivad."
+        }
+      ]
+    },
+    {
+      "id": "d43",
+      "number": 43,
+      "title": "Koheks otsa jõpped ükk, mita sa tana teid?",
+      "path": "/audio/dialogs/d43.mp3",
+      "duration": 19.7,
+      "transcript": "Koheks otsa jõpped ükk, mita sa tana teid? Riga te reka te risti resti, mitame teeme teeme hästi!",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.02,
+          "end": 7.33,
+          "text": "Koheks otsa jõpped ükk, mita sa tana teid?"
+        },
+        {
+          "id": 2,
+          "start": 7.33,
+          "end": 15.49,
+          "text": "Riga te reka te risti resti, mitame teeme teeme hästi!"
+        }
+      ]
+    },
+    {
+      "id": "d44",
+      "number": 44,
+      "title": "Tealog yks.",
+      "path": "/audio/dialogs/d44.mp3",
+      "duration": 30.62,
+      "transcript": "Tealog yks. Missa tänä öhtul teed? Mabe eneestik elteoppima. Hopi hommä, läheparem kinno. Ma tõeestie isa, mun on juba hommi hommiku leksan. Aga kaks sa hommähtulul et vaba. Ja ahhtul on et vaba. Helistamule pärast tööd. Hesti.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 1.9,
+          "end": 3.5,
+          "text": "Tealog yks."
+        },
+        {
+          "id": 2,
+          "start": 3.5,
+          "end": 11.36,
+          "text": "Missa tänä öhtul teed?"
+        },
+        {
+          "id": 3,
+          "start": 11.36,
+          "end": 13.16,
+          "text": "Mabe eneestik elteoppima."
+        },
+        {
+          "id": 4,
+          "start": 13.16,
+          "end": 15.36,
+          "text": "Hopi hommä, läheparem kinno."
+        },
+        {
+          "id": 5,
+          "start": 15.36,
+          "end": 19.36,
+          "text": "Ma tõeestie isa, mun on juba hommi hommiku leksan."
+        },
+        {
+          "id": 6,
+          "start": 19.36,
+          "end": 21.66,
+          "text": "Aga kaks sa hommähtulul et vaba."
+        },
+        {
+          "id": 7,
+          "start": 21.66,
+          "end": 23.56,
+          "text": "Ja ahhtul on et vaba."
+        },
+        {
+          "id": 8,
+          "start": 23.56,
+          "end": 24.96,
+          "text": "Helistamule pärast tööd."
+        },
+        {
+          "id": 9,
+          "start": 24.96,
+          "end": 25.96,
+          "text": "Hesti."
+        }
+      ]
+    },
+    {
+      "id": "d45",
+      "number": 45,
+      "title": "Tialokkaks.",
+      "path": "/audio/dialogs/d45.mp3",
+      "duration": 27.43,
+      "transcript": "Tialokkaks. Halloa, kas riinakulet. Ja, makulen. Tere, siin juhan, olet sata naguhtul vapa. Ja, olen küll. Lähame siis tenist menkima. Olku, aga mis kell. Kohtu me kell see itse tenise väljakul.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.19,
+          "end": 10.32,
+          "text": "Tialokkaks."
+        },
+        {
+          "id": 2,
+          "start": 10.32,
+          "end": 12.52,
+          "text": "Halloa, kas riinakulet."
+        },
+        {
+          "id": 3,
+          "start": 12.52,
+          "end": 13.72,
+          "text": "Ja, makulen."
+        },
+        {
+          "id": 4,
+          "start": 13.72,
+          "end": 16.52,
+          "text": "Tere, siin juhan, olet sata naguhtul vapa."
+        },
+        {
+          "id": 5,
+          "start": 16.52,
+          "end": 17.72,
+          "text": "Ja, olen küll."
+        },
+        {
+          "id": 6,
+          "start": 17.72,
+          "end": 19.12,
+          "text": "Lähame siis tenist menkima."
+        },
+        {
+          "id": 7,
+          "start": 19.12,
+          "end": 21.12,
+          "text": "Olku, aga mis kell."
+        },
+        {
+          "id": 8,
+          "start": 21.12,
+          "end": 23.12,
+          "text": "Kohtu me kell see itse tenise väljakul."
+        }
+      ]
+    },
+    {
+      "id": "d46",
+      "number": 46,
+      "title": "heellostat",
+      "path": "/audio/dialogs/d46.mp3",
+      "duration": 24.5,
+      "transcript": "heellostat heell læ heell Ista mulle veilkord heell õ meilk ovat heell Drxe ergonust hoňu nüüd heell õ ergad home upad",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.73,
+          "end": 4.67,
+          "text": "heellostat"
+        },
+        {
+          "id": 2,
+          "start": 5.49,
+          "end": 6.99,
+          "text": "heell læ"
+        },
+        {
+          "id": 3,
+          "start": 7.73,
+          "end": 9.45,
+          "text": "heell Ista mulle veilkord"
+        },
+        {
+          "id": 4,
+          "start": 10.15,
+          "end": 12.35,
+          "text": "heell õ meilk ovat"
+        },
+        {
+          "id": 5,
+          "start": 13.21,
+          "end": 14.59,
+          "text": "heell Drxe ergonust"
+        },
+        {
+          "id": 6,
+          "start": 14.67,
+          "end": 16.67,
+          "text": "hoňu nüüd"
+        },
+        {
+          "id": 7,
+          "start": 16.87,
+          "end": 18.53,
+          "text": "heell õ ergad"
+        },
+        {
+          "id": 8,
+          "start": 18.57,
+          "end": 20.05,
+          "text": "home upad"
+        }
+      ]
+    },
+    {
+      "id": "d47",
+      "number": 47,
+      "title": "Tealo kuus.",
+      "path": "/audio/dialogs/d47.mp3",
+      "duration": 24.76,
+      "transcript": "Tealo kuus. Vabantage mitmes kohteil on? 80. Minun on kahekse 80. Sinon minubilet? Vaatakke, teil on ühe 80. rita. Sei Sinon 80. Ui, vabantust.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.29,
+          "end": 3.89,
+          "text": "Tealo kuus."
+        },
+        {
+          "id": 2,
+          "start": 3.89,
+          "end": 8.99,
+          "text": "Vabantage mitmes kohteil on?"
+        },
+        {
+          "id": 3,
+          "start": 8.99,
+          "end": 10.43,
+          "text": "80."
+        },
+        {
+          "id": 4,
+          "start": 10.43,
+          "end": 12.43,
+          "text": "Minun on kahekse 80."
+        },
+        {
+          "id": 5,
+          "start": 12.43,
+          "end": 13.83,
+          "text": "Sinon minubilet?"
+        },
+        {
+          "id": 6,
+          "start": 13.83,
+          "end": 17.03,
+          "text": "Vaatakke, teil on ühe 80. rita."
+        },
+        {
+          "id": 7,
+          "start": 17.03,
+          "end": 18.83,
+          "text": "Sei Sinon 80."
+        },
+        {
+          "id": 8,
+          "start": 18.83,
+          "end": 20.43,
+          "text": "Ui, vabantust."
+        }
+      ]
+    },
+    {
+      "id": "d48",
+      "number": 48,
+      "title": "Üheks osu uppe tykk. Kelle nade töötate.",
+      "path": "/audio/dialogs/d48.mp3",
+      "duration": 20.77,
+      "transcript": "Üheks osu uppe tykk. Kelle nade töötate. Tus küles, tus küles. Lähme tüüle, lähme tüüle.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.11,
+          "end": 8.25,
+          "text": "Üheks osu uppe tykk. Kelle nade töötate."
+        },
+        {
+          "id": 2,
+          "start": 8.25,
+          "end": 16.86,
+          "text": "Tus küles, tus küles. Lähme tüüle, lähme tüüle."
+        }
+      ]
+    },
+    {
+      "id": "d49",
+      "number": 49,
+      "title": "Tealo küks.",
+      "path": "/audio/dialogs/d49.mp3",
+      "duration": 17.61,
+      "transcript": "Tealo küks. Mabantake, kelenate tüüttate. Mõtüüten arstina. Ja kelenate tüüttate ja apikasa. Tema on fotograf.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.32,
+          "end": 3.8,
+          "text": "Tealo küks."
+        },
+        {
+          "id": 2,
+          "start": 3.8,
+          "end": 9.34,
+          "text": "Mabantake, kelenate tüüttate."
+        },
+        {
+          "id": 3,
+          "start": 9.34,
+          "end": 10.58,
+          "text": "Mõtüüten arstina."
+        },
+        {
+          "id": 4,
+          "start": 10.58,
+          "end": 12.5,
+          "text": "Ja kelenate tüüttate ja apikasa."
+        },
+        {
+          "id": 5,
+          "start": 12.5,
+          "end": 13.98,
+          "text": "Tema on fotograf."
+        }
+      ]
+    },
+    {
+      "id": "d50",
+      "number": 50,
+      "title": "Tialu kaksu.",
+      "path": "/audio/dialogs/d50.mp3",
+      "duration": 22.02,
+      "transcript": "Tialu kaksu. Kusab rääku tyyttat? Ma tyyttäneves firmaas. Kelle nasa tyyttat? Rahmatu pitajana. Kas Rahmatu pitajat on roske? Uuhi, arvut jaittab minu.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.58,
+          "end": 4.06,
+          "text": "Tialu kaksu."
+        },
+        {
+          "id": 2,
+          "start": 4.06,
+          "end": 8.56,
+          "text": "Kusab rääku tyyttat?"
+        },
+        {
+          "id": 3,
+          "start": 8.56,
+          "end": 10.6,
+          "text": "Ma tyyttäneves firmaas."
+        },
+        {
+          "id": 4,
+          "start": 10.6,
+          "end": 12.24,
+          "text": "Kelle nasa tyyttat?"
+        },
+        {
+          "id": 5,
+          "start": 12.24,
+          "end": 13.64,
+          "text": "Rahmatu pitajana."
+        },
+        {
+          "id": 6,
+          "start": 13.64,
+          "end": 15.64,
+          "text": "Kas Rahmatu pitajat on roske?"
+        },
+        {
+          "id": 7,
+          "start": 15.64,
+          "end": 18.04,
+          "text": "Uuhi, arvut jaittab minu."
+        }
+      ]
+    },
+    {
+      "id": "d51",
+      "number": 51,
+      "title": "Sõber tunneb sõpra",
+      "path": "/audio/dialogs/d51.mp3",
+      "duration": 29.47,
+      "transcript": "Sõber tunneb sõpra Sõber tunneb sõpra silmist Vaenlast vanassa ja filmist Ütle mulle kus sa tulet sisma teankike saulet Tulet põhjast olet põtär Tulet lõunast olet lõvi Tulet uksest olet uudu Tulet vihmast vikergaar",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.09,
+          "end": 5.09,
+          "text": "Sõber tunneb sõpra"
+        },
+        {
+          "id": 2,
+          "start": 6.09,
+          "end": 8.09,
+          "text": "Sõber tunneb sõpra silmist"
+        },
+        {
+          "id": 3,
+          "start": 8.09,
+          "end": 11.09,
+          "text": "Vaenlast vanassa ja filmist"
+        },
+        {
+          "id": 4,
+          "start": 11.09,
+          "end": 15.09,
+          "text": "Ütle mulle kus sa tulet sisma teankike saulet"
+        },
+        {
+          "id": 5,
+          "start": 15.09,
+          "end": 18.09,
+          "text": "Tulet põhjast olet põtär"
+        },
+        {
+          "id": 6,
+          "start": 18.09,
+          "end": 20.09,
+          "text": "Tulet lõunast olet lõvi"
+        },
+        {
+          "id": 7,
+          "start": 20.09,
+          "end": 23.09,
+          "text": "Tulet uksest olet uudu"
+        },
+        {
+          "id": 8,
+          "start": 23.09,
+          "end": 25.09,
+          "text": "Tulet vihmast vikergaar"
+        }
+      ]
+    },
+    {
+      "id": "d52",
+      "number": 52,
+      "title": "Kõmne soppad ükk.",
+      "path": "/audio/dialogs/d52.mp3",
+      "duration": 25.94,
+      "transcript": "Kõmne soppad ükk. Kastavad sitte tööd. Ehteepvel tööd. Kajadepajas ajadööd. Meiräike maajakäib jupalasteajas.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.3,
+          "end": 6.27,
+          "text": "Kõmne soppad ükk."
+        },
+        {
+          "id": 2,
+          "start": 6.27,
+          "end": 8.11,
+          "text": "Kastavad sitte tööd."
+        },
+        {
+          "id": 3,
+          "start": 8.11,
+          "end": 15.86,
+          "text": "Ehteepvel tööd."
+        },
+        {
+          "id": 4,
+          "start": 15.86,
+          "end": 18.62,
+          "text": "Kajadepajas ajadööd."
+        },
+        {
+          "id": 5,
+          "start": 18.62,
+          "end": 22.46,
+          "text": "Meiräike maajakäib jupalasteajas."
+        }
+      ]
+    },
+    {
+      "id": "d53",
+      "number": 53,
+      "title": "Tealo kykse.",
+      "path": "/audio/dialogs/d53.mp3",
+      "duration": 45.61,
+      "transcript": "Tealo kykse. Tede päevast kaas päevalihe toimettus. Ja, piat oimet tehe pername ja kuulep. Kasteil tubli tajakirja niik on vaa. Ja, meil on yks vabago. Kaste olette vare maajakirja niik kuna töyttanud. Ei jule, kui et ma lõpetan selkevaltel tartu ülikooli. Hestib. Aga me tajaksin teega lähemalt tutvuda. Kaste saate home homikul me ei toimettusetulla. Ja saan, mis kermatuln? Kaas pool kymme sopib teile. Sopib? Kohtu me siis home homikul kell pool kymme.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.26,
+          "end": 3.86,
+          "text": "Tealo kykse."
+        },
+        {
+          "id": 2,
+          "start": 3.86,
+          "end": 11.94,
+          "text": "Tede päevast kaas päevalihe toimettus."
+        },
+        {
+          "id": 3,
+          "start": 11.94,
+          "end": 14.94,
+          "text": "Ja, piat oimet tehe pername ja kuulep."
+        },
+        {
+          "id": 4,
+          "start": 14.94,
+          "end": 17.94,
+          "text": "Kasteil tubli tajakirja niik on vaa."
+        },
+        {
+          "id": 5,
+          "start": 17.94,
+          "end": 19.94,
+          "text": "Ja, meil on yks vabago."
+        },
+        {
+          "id": 6,
+          "start": 19.94,
+          "end": 22.14,
+          "text": "Kaste olette vare maajakirja niik kuna töyttanud."
+        },
+        {
+          "id": 7,
+          "start": 22.14,
+          "end": 25.94,
+          "text": "Ei jule, kui et ma lõpetan selkevaltel tartu ülikooli."
+        },
+        {
+          "id": 8,
+          "start": 25.94,
+          "end": 27.14,
+          "text": "Hestib."
+        },
+        {
+          "id": 9,
+          "start": 27.14,
+          "end": 29.54,
+          "text": "Aga me tajaksin teega lähemalt tutvuda."
+        },
+        {
+          "id": 10,
+          "start": 29.54,
+          "end": 32.14,
+          "text": "Kaste saate home homikul me ei toimettusetulla."
+        },
+        {
+          "id": 11,
+          "start": 32.14,
+          "end": 34.34,
+          "text": "Ja saan, mis kermatuln?"
+        },
+        {
+          "id": 12,
+          "start": 34.74,
+          "end": 36.74,
+          "text": "Kaas pool kymme sopib teile."
+        },
+        {
+          "id": 13,
+          "start": 36.74,
+          "end": 38.14,
+          "text": "Sopib?"
+        },
+        {
+          "id": 14,
+          "start": 38.14,
+          "end": 40.54,
+          "text": "Kohtu me siis home homikul kell pool kymme."
+        }
+      ]
+    },
+    {
+      "id": "d54",
+      "number": 54,
+      "title": "Käälo kaks.",
+      "path": "/audio/dialogs/d54.mp3",
+      "duration": 24.53,
+      "transcript": "Käälo kaks. Tervist kast ei ole teherra pärnaamäe. Ja, olen küll. Ja te ei ole tevist üks dubli üliöpilane. Mina ose olen. Mino nimi on külligirisipu. Võgameildi, istuke välun. Ajame võid jõttu.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.74,
+          "end": 4.34,
+          "text": "Käälo kaks."
+        },
+        {
+          "id": 2,
+          "start": 7.28,
+          "end": 9.88,
+          "text": "Tervist kast ei ole teherra pärnaamäe."
+        },
+        {
+          "id": 3,
+          "start": 9.88,
+          "end": 14.28,
+          "text": "Ja, olen küll. Ja te ei ole tevist üks dubli üliöpilane."
+        },
+        {
+          "id": 4,
+          "start": 14.28,
+          "end": 16.88,
+          "text": "Mina ose olen. Mino nimi on külligirisipu."
+        },
+        {
+          "id": 5,
+          "start": 16.88,
+          "end": 20.28,
+          "text": "Võgameildi, istuke välun. Ajame võid jõttu."
+        }
+      ]
+    },
+    {
+      "id": "d55",
+      "number": 55,
+      "title": "Ühedeist kõmne sõlpedõk, tere hommikust,",
+      "path": "/audio/dialogs/d55.mp3",
+      "duration": 39.34,
+      "transcript": "Ühedeist kõmne sõlpedõk, tere hommikust, Blast my size sade mars, Blast my skeist ja blast my skarp, Blast my skaus ja blast my skruus, Blast my steis ja blast my skeis, Blast my spart ja blast my skon, Blast my skuk ja blast my snuk, Blast my suk ja blast my spait.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.08,
+          "end": 7.99,
+          "text": "Ühedeist kõmne sõlpedõk, tere hommikust,"
+        },
+        {
+          "id": 2,
+          "start": 7.99,
+          "end": 15.89,
+          "text": "Blast my size sade mars,"
+        },
+        {
+          "id": 3,
+          "start": 15.89,
+          "end": 18.89,
+          "text": "Blast my skeist ja blast my skarp,"
+        },
+        {
+          "id": 4,
+          "start": 18.89,
+          "end": 22.89,
+          "text": "Blast my skaus ja blast my skruus,"
+        },
+        {
+          "id": 5,
+          "start": 22.89,
+          "end": 25.89,
+          "text": "Blast my steis ja blast my skeis,"
+        },
+        {
+          "id": 6,
+          "start": 25.89,
+          "end": 28.89,
+          "text": "Blast my spart ja blast my skon,"
+        },
+        {
+          "id": 7,
+          "start": 28.89,
+          "end": 31.89,
+          "text": "Blast my skuk ja blast my snuk,"
+        },
+        {
+          "id": 8,
+          "start": 31.89,
+          "end": 35.89,
+          "text": "Blast my suk ja blast my spait."
+        }
+      ]
+    },
+    {
+      "id": "d56",
+      "number": 56,
+      "title": "Kahedist kõmne sõpet ükk läheme pooti, tealo kõks.",
+      "path": "/audio/dialogs/d56.mp3",
+      "duration": 53.47,
+      "transcript": "Kahedist kõmne sõpet ükk läheme pooti, tealo kõks. Mitateile? Palun mulle kõks leib, kõks saai, pak biima ja kolm sada krammi juustu. Palun ja mita veel? Kaks putelid minäral vett ja pak mahla. Mis sõkust mahla te soovite, apel sini või juna? Palun apel sini mahla. Palun, kas se on kõik? Ja, mis se kõkkumaksab? 165 kruonipalun.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.05,
+          "end": 11.26,
+          "text": "Kahedist kõmne sõpet ükk läheme pooti, tealo kõks."
+        },
+        {
+          "id": 2,
+          "start": 11.26,
+          "end": 20.4,
+          "text": "Mitateile?"
+        },
+        {
+          "id": 3,
+          "start": 20.4,
+          "end": 27.9,
+          "text": "Palun mulle kõks leib, kõks saai, pak biima ja kolm sada krammi juustu."
+        },
+        {
+          "id": 4,
+          "start": 27.9,
+          "end": 30.5,
+          "text": "Palun ja mita veel?"
+        },
+        {
+          "id": 5,
+          "start": 30.5,
+          "end": 33.5,
+          "text": "Kaks putelid minäral vett ja pak mahla."
+        },
+        {
+          "id": 6,
+          "start": 33.5,
+          "end": 36.9,
+          "text": "Mis sõkust mahla te soovite, apel sini või juna?"
+        },
+        {
+          "id": 7,
+          "start": 36.9,
+          "end": 38.7,
+          "text": "Palun apel sini mahla."
+        },
+        {
+          "id": 8,
+          "start": 38.7,
+          "end": 40.7,
+          "text": "Palun, kas se on kõik?"
+        },
+        {
+          "id": 9,
+          "start": 40.7,
+          "end": 43.2,
+          "text": "Ja, mis se kõkkumaksab?"
+        },
+        {
+          "id": 10,
+          "start": 43.2,
+          "end": 45.7,
+          "text": "165 kruonipalun."
+        }
+      ]
+    },
+    {
+      "id": "d57",
+      "number": 57,
+      "title": "Teal on kaks.",
+      "path": "/audio/dialogs/d57.mp3",
+      "duration": 35.87,
+      "transcript": "Teal on kaks. Ei kui iluset kartulitil on mis net maksavad? Viis kruonikilab. Ose on natuke kaillis. Meik jõl lõitsa kaillis. Kevaitel on se tavaline hint. Käsnet on käead kartulit. Jaa, väkaa heaad. Suuret ja iluset. No hästi, anke mulle siis kolm kilau.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.45,
+          "end": 3.93,
+          "text": "Teal on kaks."
+        },
+        {
+          "id": 2,
+          "start": 3.93,
+          "end": 13.8,
+          "text": "Ei kui iluset kartulitil on mis net maksavad?"
+        },
+        {
+          "id": 3,
+          "start": 13.8,
+          "end": 15.32,
+          "text": "Viis kruonikilab."
+        },
+        {
+          "id": 4,
+          "start": 15.32,
+          "end": 17.0,
+          "text": "Ose on natuke kaillis."
+        },
+        {
+          "id": 5,
+          "start": 17.0,
+          "end": 18.48,
+          "text": "Meik jõl lõitsa kaillis."
+        },
+        {
+          "id": 6,
+          "start": 18.48,
+          "end": 20.24,
+          "text": "Kevaitel on se tavaline hint."
+        },
+        {
+          "id": 7,
+          "start": 20.24,
+          "end": 22.08,
+          "text": "Käsnet on käead kartulit."
+        },
+        {
+          "id": 8,
+          "start": 22.08,
+          "end": 24.36,
+          "text": "Jaa, väkaa heaad."
+        },
+        {
+          "id": 9,
+          "start": 24.36,
+          "end": 26.16,
+          "text": "Suuret ja iluset."
+        },
+        {
+          "id": 10,
+          "start": 26.16,
+          "end": 28.8,
+          "text": "No hästi, anke mulle siis kolm kilau."
+        }
+      ]
+    },
+    {
+      "id": "d58",
+      "number": 58,
+      "title": "Tealo kolme.",
+      "path": "/audio/dialogs/d58.mp3",
+      "duration": 41.17,
+      "transcript": "Tealo kolme. Võelke palun mis sukuset pürnid on paremat, kas kolaset või punaset. Kolaset. Neeton kül kalimata ka makuusamad. Sismavetan yhhe kilo. Antke mulle palun veel puolkiloa tomateid ja mõne tapel sinid. Palun. Eeg soviteb akirse. Vääkaa suuret ja makuuset. Mis nende kilo on? Oinult 20 kruoni. Hästi palun puolkiloa.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 1.94,
+          "end": 3.42,
+          "text": "Tealo kolme."
+        },
+        {
+          "id": 2,
+          "start": 3.42,
+          "end": 13.16,
+          "text": "Võelke palun mis sukuset pürnid on paremat, kas kolaset või punaset."
+        },
+        {
+          "id": 3,
+          "start": 13.16,
+          "end": 14.36,
+          "text": "Kolaset."
+        },
+        {
+          "id": 4,
+          "start": 14.36,
+          "end": 17.48,
+          "text": "Neeton kül kalimata ka makuusamad."
+        },
+        {
+          "id": 5,
+          "start": 18.48,
+          "end": 20.84,
+          "text": "Sismavetan yhhe kilo."
+        },
+        {
+          "id": 6,
+          "start": 20.84,
+          "end": 24.6,
+          "text": "Antke mulle palun veel puolkiloa tomateid ja mõne tapel sinid."
+        },
+        {
+          "id": 7,
+          "start": 24.6,
+          "end": 26.84,
+          "text": "Palun. Eeg soviteb akirse."
+        },
+        {
+          "id": 8,
+          "start": 26.84,
+          "end": 29.04,
+          "text": "Vääkaa suuret ja makuuset."
+        },
+        {
+          "id": 9,
+          "start": 29.04,
+          "end": 30.32,
+          "text": "Mis nende kilo on?"
+        },
+        {
+          "id": 10,
+          "start": 30.32,
+          "end": 32.32,
+          "text": "Oinult 20 kruoni."
+        },
+        {
+          "id": 11,
+          "start": 32.32,
+          "end": 35.12,
+          "text": "Hästi palun puolkiloa."
+        }
+      ]
+    },
+    {
+      "id": "d59",
+      "number": 59,
+      "title": "Kolmeteist kõnne saupad ykk.",
+      "path": "/audio/dialogs/d59.mp3",
+      "duration": 47.39,
+      "transcript": "Kolmeteist kõnne saupad ykk. Lähemõ koht vikkus sa. Kjalu kõks. Tere päevas t mida teile. Palun mulle üks koht suukruga veilma, ilma. Aka koord soovite. Ja palun. Kas suolik see teht veil midagi. Mis pidukka teil on? Kapsa, porkant ja viinäri. Ma võttanohe viinäri ja ühe kapsa pidukka. Kas viil midagi? Ees on kõik.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.11,
+          "end": 6.42,
+          "text": "Kolmeteist kõnne saupad ykk."
+        },
+        {
+          "id": 2,
+          "start": 6.42,
+          "end": 8.42,
+          "text": "Lähemõ koht vikkus sa."
+        },
+        {
+          "id": 3,
+          "start": 8.42,
+          "end": 20.46,
+          "text": "Kjalu kõks."
+        },
+        {
+          "id": 4,
+          "start": 20.46,
+          "end": 22.46,
+          "text": "Tere päevas t mida teile."
+        },
+        {
+          "id": 5,
+          "start": 22.46,
+          "end": 25.46,
+          "text": "Palun mulle üks koht suukruga veilma, ilma."
+        },
+        {
+          "id": 6,
+          "start": 25.46,
+          "end": 28.46,
+          "text": "Aka koord soovite. Ja palun."
+        },
+        {
+          "id": 7,
+          "start": 28.46,
+          "end": 30.46,
+          "text": "Kas suolik see teht veil midagi."
+        },
+        {
+          "id": 8,
+          "start": 30.46,
+          "end": 31.46,
+          "text": "Mis pidukka teil on?"
+        },
+        {
+          "id": 9,
+          "start": 31.46,
+          "end": 34.46,
+          "text": "Kapsa, porkant ja viinäri."
+        },
+        {
+          "id": 10,
+          "start": 34.46,
+          "end": 38.46,
+          "text": "Ma võttanohe viinäri ja ühe kapsa pidukka."
+        },
+        {
+          "id": 11,
+          "start": 38.46,
+          "end": 39.46,
+          "text": "Kas viil midagi?"
+        },
+        {
+          "id": 12,
+          "start": 39.46,
+          "end": 41.46,
+          "text": "Ees on kõik."
+        }
+      ]
+    },
+    {
+      "id": "d60",
+      "number": 60,
+      "title": "Tialo kaks, palun mulle yks mustko ja pähti kooka.",
+      "path": "/audio/dialogs/d60.mp3",
+      "duration": 37.17,
+      "transcript": "Tialo kaks, palun mulle yks mustko ja pähti kooka. Palun, kas see on pik? Ei, vaude taksime el veini. Misukust esobitemeilan brandsusesaksa ja pulgaari ja veini. Mulle meilti brandsuse. Soovite valget vibunaste. Valget? Kas surklaas. Ja, sur. Kokkuu, 9.6 kruonipalun.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.8,
+          "end": 12.23,
+          "text": "Tialo kaks, palun mulle yks mustko ja pähti kooka."
+        },
+        {
+          "id": 2,
+          "start": 12.23,
+          "end": 14.23,
+          "text": "Palun, kas see on pik?"
+        },
+        {
+          "id": 3,
+          "start": 14.23,
+          "end": 16.51,
+          "text": "Ei, vaude taksime el veini."
+        },
+        {
+          "id": 4,
+          "start": 16.51,
+          "end": 21.23,
+          "text": "Misukust esobitemeilan brandsusesaksa ja pulgaari ja veini."
+        },
+        {
+          "id": 5,
+          "start": 21.23,
+          "end": 22.71,
+          "text": "Mulle meilti brandsuse."
+        },
+        {
+          "id": 6,
+          "start": 22.71,
+          "end": 24.03,
+          "text": "Soovite valget vibunaste."
+        },
+        {
+          "id": 7,
+          "start": 24.03,
+          "end": 25.03,
+          "text": "Valget?"
+        },
+        {
+          "id": 8,
+          "start": 25.03,
+          "end": 26.27,
+          "text": "Kas surklaas."
+        },
+        {
+          "id": 9,
+          "start": 26.27,
+          "end": 27.87,
+          "text": "Ja, sur."
+        },
+        {
+          "id": 10,
+          "start": 27.87,
+          "end": 30.39,
+          "text": "Kokkuu, 9.6 kruonipalun."
+        }
+      ]
+    },
+    {
+      "id": "d61",
+      "number": 61,
+      "title": "Täälo kolme.",
+      "path": "/audio/dialogs/d61.mp3",
+      "duration": 35.68,
+      "transcript": "Täälo kolme. Mulle on tena palga päemma teinsud ja välja. Mitame võttame. Võttame kohtvi ja sinun alahti väga maidsvad koogit. Ja valikonsuur. Mis suku se sovit? Minulemmik on kohtubima koog. Mina võttan tanaavistühes. Uureb, uubil ja koogi.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.77,
+          "end": 4.21,
+          "text": "Täälo kolme."
+        },
+        {
+          "id": 2,
+          "start": 4.21,
+          "end": 13.97,
+          "text": "Mulle on tena palga päemma teinsud ja välja."
+        },
+        {
+          "id": 3,
+          "start": 13.97,
+          "end": 15.05,
+          "text": "Mitame võttame."
+        },
+        {
+          "id": 4,
+          "start": 15.05,
+          "end": 18.73,
+          "text": "Võttame kohtvi ja sinun alahti väga maidsvad koogit."
+        },
+        {
+          "id": 5,
+          "start": 18.73,
+          "end": 20.89,
+          "text": "Ja valikonsuur."
+        },
+        {
+          "id": 6,
+          "start": 20.89,
+          "end": 22.29,
+          "text": "Mis suku se sovit?"
+        },
+        {
+          "id": 7,
+          "start": 22.29,
+          "end": 24.17,
+          "text": "Minulemmik on kohtubima koog."
+        },
+        {
+          "id": 8,
+          "start": 24.17,
+          "end": 25.89,
+          "text": "Mina võttan tanaavistühes."
+        },
+        {
+          "id": 9,
+          "start": 25.89,
+          "end": 28.09,
+          "text": "Uureb, uubil ja koogi."
+        }
+      ]
+    },
+    {
+      "id": "d62",
+      "number": 62,
+      "title": "Neid jatiist kõnne soped ügg läheme kaupamaja, tealo kõks.",
+      "path": "/audio/dialogs/d62.mp3",
+      "duration": 64.42,
+      "transcript": "Neid jatiist kõnne soped ügg läheme kaupamaja, tealo kõks. Terepäävast, kasmasa on teid aidata. Ja, ma suovin osta tänava kinki. Mis numbritte kannate? 30.8. Näjte 30.8 on siin. Mis vervi te suovite? Muma on tega subiks prunid. Palun. Siin on tuma etamati ja se alhele etamat. Mulle meildivad neid hele prunid. Palun proovike jalka, kas on parejat. Ei, neid on natuke kitsad. Kas teid suuremat numbrit on? Ja, oota kõks et kohe on proovike palun neid. Neid on kül parejat, mis neide hinten? Koheksasot vasi 70 kruoni.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.18,
+          "end": 14.06,
+          "text": "Neid jatiist kõnne soped ügg läheme kaupamaja, tealo kõks."
+        },
+        {
+          "id": 2,
+          "start": 14.06,
+          "end": 23.65,
+          "text": "Terepäävast, kasmasa on teid aidata."
+        },
+        {
+          "id": 3,
+          "start": 23.65,
+          "end": 25.65,
+          "text": "Ja, ma suovin osta tänava kinki."
+        },
+        {
+          "id": 4,
+          "start": 25.65,
+          "end": 27.65,
+          "text": "Mis numbritte kannate?"
+        },
+        {
+          "id": 5,
+          "start": 27.65,
+          "end": 28.65,
+          "text": "30.8."
+        },
+        {
+          "id": 6,
+          "start": 28.65,
+          "end": 31.65,
+          "text": "Näjte 30.8 on siin."
+        },
+        {
+          "id": 7,
+          "start": 31.65,
+          "end": 33.65,
+          "text": "Mis vervi te suovite?"
+        },
+        {
+          "id": 8,
+          "start": 33.65,
+          "end": 35.65,
+          "text": "Muma on tega subiks prunid."
+        },
+        {
+          "id": 9,
+          "start": 35.65,
+          "end": 39.65,
+          "text": "Palun. Siin on tuma etamati ja se alhele etamat."
+        },
+        {
+          "id": 10,
+          "start": 39.65,
+          "end": 41.65,
+          "text": "Mulle meildivad neid hele prunid."
+        },
+        {
+          "id": 11,
+          "start": 41.65,
+          "end": 44.65,
+          "text": "Palun proovike jalka, kas on parejat."
+        },
+        {
+          "id": 12,
+          "start": 44.65,
+          "end": 46.65,
+          "text": "Ei, neid on natuke kitsad."
+        },
+        {
+          "id": 13,
+          "start": 46.65,
+          "end": 48.65,
+          "text": "Kas teid suuremat numbrit on?"
+        },
+        {
+          "id": 14,
+          "start": 48.65,
+          "end": 53.65,
+          "text": "Ja, oota kõks et kohe on proovike palun neid."
+        },
+        {
+          "id": 15,
+          "start": 53.65,
+          "end": 55.65,
+          "text": "Neid on kül parejat, mis neide hinten?"
+        },
+        {
+          "id": 16,
+          "start": 55.65,
+          "end": 57.65,
+          "text": "Koheksasot vasi 70 kruoni."
+        }
+      ]
+    },
+    {
+      "id": "d63",
+      "number": 63,
+      "title": "Tealo kaks.",
+      "path": "/audio/dialogs/d63.mp3",
+      "duration": 49.01,
+      "transcript": "Tealo kaks. Tere päe vast, samad ei taidata. Aite ma vaataksi mantleid. Milista soovite, pikkavai lyhikest, helekat, vai tumeetat. Heleetat ja pikkam. Mis urust, te kannate? 40-40 kaks. Neet peesit on praegu väga muotsad. Proovike palun setasiin. Marvanet sent liika lai ja peese ei ole minu verve. Aga valke on number väiksem. Proovike seta. Se on külkena ja täistiparas ja sooviteile suurepäraselt.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 1.87,
+          "end": 3.43,
+          "text": "Tealo kaks."
+        },
+        {
+          "id": 2,
+          "start": 3.43,
+          "end": 13.09,
+          "text": "Tere päe vast, samad ei taidata."
+        },
+        {
+          "id": 3,
+          "start": 13.09,
+          "end": 15.05,
+          "text": "Aite ma vaataksi mantleid."
+        },
+        {
+          "id": 4,
+          "start": 15.05,
+          "end": 18.45,
+          "text": "Milista soovite, pikkavai lyhikest, helekat, vai tumeetat."
+        },
+        {
+          "id": 5,
+          "start": 18.45,
+          "end": 21.05,
+          "text": "Heleetat ja pikkam. Mis urust, te kannate?"
+        },
+        {
+          "id": 6,
+          "start": 21.05,
+          "end": 23.25,
+          "text": "40-40 kaks."
+        },
+        {
+          "id": 7,
+          "start": 23.25,
+          "end": 26.29,
+          "text": "Neet peesit on praegu väga muotsad."
+        },
+        {
+          "id": 8,
+          "start": 26.29,
+          "end": 28.29,
+          "text": "Proovike palun setasiin."
+        },
+        {
+          "id": 9,
+          "start": 28.29,
+          "end": 33.17,
+          "text": "Marvanet sent liika lai ja peese ei ole minu verve."
+        },
+        {
+          "id": 10,
+          "start": 33.17,
+          "end": 36.85,
+          "text": "Aga valke on number väiksem. Proovike seta."
+        },
+        {
+          "id": 11,
+          "start": 36.85,
+          "end": 42.29,
+          "text": "Se on külkena ja täistiparas ja sooviteile suurepäraselt."
+        }
+      ]
+    },
+    {
+      "id": "d64",
+      "number": 64,
+      "title": "Tripud.",
+      "path": "/audio/dialogs/d64.mp3",
+      "duration": 27.45,
+      "transcript": "Tripud. Tripuline jak ja tripuliset püksit. Tripulist kostüimi sebra kannabüksi. Se on nii, sest sebra tunne pesti modi ja tripurie toud rideboudi. Ahtvi lapset puudel naarust krambit savat, päi se päevaajal kannab seepid samat.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.8,
+          "end": 4.8,
+          "text": "Tripud."
+        },
+        {
+          "id": 2,
+          "start": 4.8,
+          "end": 8.3,
+          "text": "Tripuline jak ja tripuliset püksit."
+        },
+        {
+          "id": 3,
+          "start": 8.3,
+          "end": 11.3,
+          "text": "Tripulist kostüimi sebra kannabüksi."
+        },
+        {
+          "id": 4,
+          "start": 11.3,
+          "end": 17.3,
+          "text": "Se on nii, sest sebra tunne pesti modi ja tripurie toud rideboudi."
+        },
+        {
+          "id": 5,
+          "start": 17.3,
+          "end": 20.8,
+          "text": "Ahtvi lapset puudel naarust krambit savat,"
+        },
+        {
+          "id": 6,
+          "start": 20.8,
+          "end": 23.8,
+          "text": "päi se päevaajal kannab seepid samat."
+        }
+      ]
+    },
+    {
+      "id": "d65",
+      "number": 65,
+      "title": "Viiteist kõmne soeped ükk.",
+      "path": "/audio/dialogs/d65.mp3",
+      "duration": 46.92,
+      "transcript": "Viiteist kõmne soeped ükk. Läheme küllam. Eega sa ei ole unustanud, et hommet olevat meile külaliset. Ei ole, aga ma ei tieamida neile pakkuda. Marvan sa võiksit teha maasikka kõukki. Se tuleb sõlni nii hästi välja. Aga miteki soolast peaks ka olema. Tehme mõned huvittavad salattit. Mis sukust on mõtlet? No näiteks suitsu kala või see nees alattit. Mõtlet, minaten kukki ja sinatet salattit. Olet neus.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 4.4,
+          "end": 6.4,
+          "text": "Viiteist kõmne soeped ükk."
+        },
+        {
+          "id": 2,
+          "start": 7.4,
+          "end": 12.7,
+          "text": "Läheme küllam."
+        },
+        {
+          "id": 3,
+          "start": 17.34,
+          "end": 20.34,
+          "text": "Eega sa ei ole unustanud, et hommet olevat meile külaliset."
+        },
+        {
+          "id": 4,
+          "start": 20.34,
+          "end": 23.34,
+          "text": "Ei ole, aga ma ei tieamida neile pakkuda."
+        },
+        {
+          "id": 5,
+          "start": 23.34,
+          "end": 27.34,
+          "text": "Marvan sa võiksit teha maasikka kõukki."
+        },
+        {
+          "id": 6,
+          "start": 27.34,
+          "end": 29.34,
+          "text": "Se tuleb sõlni nii hästi välja."
+        },
+        {
+          "id": 7,
+          "start": 29.34,
+          "end": 31.34,
+          "text": "Aga miteki soolast peaks ka olema."
+        },
+        {
+          "id": 8,
+          "start": 31.34,
+          "end": 33.34,
+          "text": "Tehme mõned huvittavad salattit."
+        },
+        {
+          "id": 9,
+          "start": 33.34,
+          "end": 35.34,
+          "text": "Mis sukust on mõtlet?"
+        },
+        {
+          "id": 10,
+          "start": 35.34,
+          "end": 39.34,
+          "text": "No näiteks suitsu kala või see nees alattit."
+        },
+        {
+          "id": 11,
+          "start": 39.34,
+          "end": 42.34,
+          "text": "Mõtlet, minaten kukki ja sinatet salattit."
+        },
+        {
+          "id": 12,
+          "start": 42.34,
+          "end": 43.34,
+          "text": "Olet neus."
+        }
+      ]
+    },
+    {
+      "id": "d66",
+      "number": 66,
+      "title": "Tialo kaks.",
+      "path": "/audio/dialogs/d66.mp3",
+      "duration": 33.12,
+      "transcript": "Tialo kaks. Tere õhtust tulge siisse. Vabandagi, et me hiljaks jäime, teid oli päris raski üles leida. Ja, ne dued majad on tõestikud kõik kõihä sukuset. Võtke mantli tara ja aastu ketasi. Palun siinosull üle liillet ja ma net väikkiset kogit. Oik, kui ka onid äitää.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.12,
+          "end": 4.56,
+          "text": "Tialo kaks."
+        },
+        {
+          "id": 2,
+          "start": 4.56,
+          "end": 13.63,
+          "text": "Tere õhtust tulge siisse."
+        },
+        {
+          "id": 3,
+          "start": 13.63,
+          "end": 17.63,
+          "text": "Vabandagi, et me hiljaks jäime, teid oli päris raski üles leida."
+        },
+        {
+          "id": 4,
+          "start": 17.63,
+          "end": 20.43,
+          "text": "Ja, ne dued majad on tõestikud kõik kõihä sukuset."
+        },
+        {
+          "id": 5,
+          "start": 20.43,
+          "end": 22.67,
+          "text": "Võtke mantli tara ja aastu ketasi."
+        },
+        {
+          "id": 6,
+          "start": 22.67,
+          "end": 26.91,
+          "text": "Palun siinosull üle liillet ja ma net väikkiset kogit."
+        },
+        {
+          "id": 7,
+          "start": 26.91,
+          "end": 29.15,
+          "text": "Oik, kui ka onid äitää."
+        }
+      ]
+    },
+    {
+      "id": "d67",
+      "number": 67,
+      "title": "Tialok kolm.",
+      "path": "/audio/dialogs/d67.mp3",
+      "duration": 36.15,
+      "transcript": "Tialok kolm. Mitate jõotte valget vipunastveini? Mulle palon valget. Mina proviksiin hea menelega punast. Ole hea. Pereera va terviiseks. Haitää. Terviiseks. Siin on Sene Salat, Risi Salat, Suitsukalasalat, palon provike. Oii, Sene Salat on töisti väga maidse. Risi Salat on ka väga hea. Mulle maidseps suitsukalasalatkeid rohkem.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.31,
+          "end": 4.91,
+          "text": "Tialok kolm."
+        },
+        {
+          "id": 2,
+          "start": 7.28,
+          "end": 10.08,
+          "text": "Mitate jõotte valget vipunastveini?"
+        },
+        {
+          "id": 3,
+          "start": 11.08,
+          "end": 12.48,
+          "text": "Mulle palon valget."
+        },
+        {
+          "id": 4,
+          "start": 12.48,
+          "end": 14.48,
+          "text": "Mina proviksiin hea menelega punast."
+        },
+        {
+          "id": 5,
+          "start": 14.48,
+          "end": 15.48,
+          "text": "Ole hea."
+        },
+        {
+          "id": 6,
+          "start": 15.48,
+          "end": 17.08,
+          "text": "Pereera va terviiseks."
+        },
+        {
+          "id": 7,
+          "start": 17.08,
+          "end": 18.08,
+          "text": "Haitää."
+        },
+        {
+          "id": 8,
+          "start": 18.08,
+          "end": 19.28,
+          "text": "Terviiseks."
+        },
+        {
+          "id": 9,
+          "start": 20.08,
+          "end": 24.28,
+          "text": "Siin on Sene Salat, Risi Salat, Suitsukalasalat, palon provike."
+        },
+        {
+          "id": 10,
+          "start": 24.28,
+          "end": 27.68,
+          "text": "Oii, Sene Salat on töisti väga maidse."
+        },
+        {
+          "id": 11,
+          "start": 27.68,
+          "end": 29.28,
+          "text": "Risi Salat on ka väga hea."
+        },
+        {
+          "id": 12,
+          "start": 29.28,
+          "end": 32.08,
+          "text": "Mulle maidseps suitsukalasalatkeid rohkem."
+        }
+      ]
+    },
+    {
+      "id": "d68",
+      "number": 68,
+      "title": "Tealog neli.",
+      "path": "/audio/dialogs/d68.mp3",
+      "duration": 44.33,
+      "transcript": "Tealog neli. Kes oib koffi. Aga ma võin pakku väga hiadinja teet. Mulle palon koffi. Minavat on teet. Sinon, suhkur ja kor, kes oib. Palu provikega maimu firma kookki. Ui, kui maidsev. Milless on sellekültegit. Hekasi in suurt kõnsti ole. Pani munat ja huv ja suhkur kookku ja kookko oligi vailmis. Kas on mulle karetsept jaanud? Aga mõi toki. Se on nii lihtna.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.03,
+          "end": 3.53,
+          "text": "Tealog neli."
+        },
+        {
+          "id": 2,
+          "start": 3.53,
+          "end": 8.96,
+          "text": "Kes oib koffi."
+        },
+        {
+          "id": 3,
+          "start": 8.96,
+          "end": 11.96,
+          "text": "Aga ma võin pakku väga hiadinja teet."
+        },
+        {
+          "id": 4,
+          "start": 11.96,
+          "end": 13.96,
+          "text": "Mulle palon koffi."
+        },
+        {
+          "id": 5,
+          "start": 13.96,
+          "end": 15.96,
+          "text": "Minavat on teet."
+        },
+        {
+          "id": 6,
+          "start": 15.96,
+          "end": 19.46,
+          "text": "Sinon, suhkur ja kor, kes oib."
+        },
+        {
+          "id": 7,
+          "start": 19.46,
+          "end": 22.96,
+          "text": "Palu provikega maimu firma kookki."
+        },
+        {
+          "id": 8,
+          "start": 22.96,
+          "end": 25.96,
+          "text": "Ui, kui maidsev."
+        },
+        {
+          "id": 9,
+          "start": 25.96,
+          "end": 28.46,
+          "text": "Milless on sellekültegit."
+        },
+        {
+          "id": 10,
+          "start": 28.46,
+          "end": 30.46,
+          "text": "Hekasi in suurt kõnsti ole."
+        },
+        {
+          "id": 11,
+          "start": 30.46,
+          "end": 34.96,
+          "text": "Pani munat ja huv ja suhkur kookku ja kookko oligi vailmis."
+        },
+        {
+          "id": 12,
+          "start": 35.46,
+          "end": 37.46,
+          "text": "Kas on mulle karetsept jaanud?"
+        },
+        {
+          "id": 13,
+          "start": 37.46,
+          "end": 38.46,
+          "text": "Aga mõi toki."
+        },
+        {
+          "id": 14,
+          "start": 38.46,
+          "end": 39.96,
+          "text": "Se on nii lihtna."
+        }
+      ]
+    },
+    {
+      "id": "d69",
+      "number": 69,
+      "title": "Kaiskarlotte. Seisid keldris koorepoiti.",
+      "path": "/audio/dialogs/d69.mp3",
+      "duration": 159.22,
+      "transcript": "Kaiskarlotte. Seisid keldris koorepoiti. Koorekallal käisid rohtit. Uhkat, uhkat, kaskarlotte keldrisseleks püüdma rohte. Võttis kaasa suuret kohtit, et saaks neisseb on rohtit. Ahtse kaval kaskarlotte, püüdis suure hulga rohte. Kõttide sepani rohtit ja siis selga võttis kohtit. Tuli keldrisd kaiskarlotte, kandis suuri rohti kohte. Auge tõisaka olid kohtit, plehkupani kõiktarohtit. Keldris koorepoiti koorega.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.7,
+          "end": 9.27,
+          "text": "Kaiskarlotte. Seisid keldris koorepoiti."
+        },
+        {
+          "id": 2,
+          "start": 9.27,
+          "end": 12.27,
+          "text": "Koorekallal käisid rohtit."
+        },
+        {
+          "id": 3,
+          "start": 12.27,
+          "end": 17.27,
+          "text": "Uhkat, uhkat, kaskarlotte keldrisseleks püüdma rohte."
+        },
+        {
+          "id": 4,
+          "start": 17.27,
+          "end": 23.27,
+          "text": "Võttis kaasa suuret kohtit, et saaks neisseb on rohtit."
+        },
+        {
+          "id": 5,
+          "start": 23.27,
+          "end": 29.27,
+          "text": "Ahtse kaval kaskarlotte, püüdis suure hulga rohte."
+        },
+        {
+          "id": 6,
+          "start": 29.27,
+          "end": 33.27,
+          "text": "Kõttide sepani rohtit ja siis selga võttis kohtit."
+        },
+        {
+          "id": 7,
+          "start": 34.27,
+          "end": 40.27,
+          "text": "Tuli keldrisd kaiskarlotte, kandis suuri rohti kohte."
+        },
+        {
+          "id": 8,
+          "start": 40.27,
+          "end": 45.27,
+          "text": "Auge tõisaka olid kohtit, plehkupani kõiktarohtit."
+        },
+        {
+          "id": 9,
+          "start": 45.27,
+          "end": 58.61,
+          "text": "Keldris koorepoiti koorega."
+        }
+      ]
+    },
+    {
+      "id": "d70",
+      "number": 70,
+      "title": "Kui teist kõmne suppet ükk, pea meilees, tealo kõks, kuule mitme",
+      "path": "/audio/dialogs/d70.mp3",
+      "duration": 43.68,
+      "transcript": "Kui teist kõmne suppet ükk, pea meilees, tealo kõks, kuule mitmestana on? 70. Kastana tulevat neet ruotsi külaliset? Ma ei teatepselt, algunnad ütle sitet tulevat 70. Tala ka ei legeegi helistese ütle set tulevat 20. Kast tõesti, huvittavu kessela teatevaikse. Mine küsise kretterilt, ruipolla temal on viimane info.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.18,
+          "end": 19.77,
+          "text": "Kui teist kõmne suppet ükk, pea meilees, tealo kõks, kuule mitmestana on?"
+        },
+        {
+          "id": 2,
+          "start": 19.77,
+          "end": 21.77,
+          "text": "70."
+        },
+        {
+          "id": 3,
+          "start": 21.77,
+          "end": 24.77,
+          "text": "Kastana tulevat neet ruotsi külaliset?"
+        },
+        {
+          "id": 4,
+          "start": 24.77,
+          "end": 28.77,
+          "text": "Ma ei teatepselt, algunnad ütle sitet tulevat 70."
+        },
+        {
+          "id": 5,
+          "start": 28.77,
+          "end": 31.77,
+          "text": "Tala ka ei legeegi helistese ütle set tulevat 20."
+        },
+        {
+          "id": 6,
+          "start": 31.77,
+          "end": 36.77,
+          "text": "Kast tõesti, huvittavu kessela teatevaikse."
+        },
+        {
+          "id": 7,
+          "start": 36.77,
+          "end": 40.77,
+          "text": "Mine küsise kretterilt, ruipolla temal on viimane info."
+        }
+      ]
+    },
+    {
+      "id": "d71",
+      "number": 71,
+      "title": "Tääl on kaks.",
+      "path": "/audio/dialogs/d71.mp3",
+      "duration": 26.59,
+      "transcript": "Tääl on kaks. Vapandakäe, mitmental korusel asub persoonali osakond? Seidsemental. Ja on miss on kabinetti numper. Nät on kahest oaas. Seidseme saa juheksandasi ja juhe teist kõimmentas. Tän on väga.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.93,
+          "end": 4.37,
+          "text": "Tääl on kaks."
+        },
+        {
+          "id": 2,
+          "start": 9.52,
+          "end": 13.08,
+          "text": "Vapandakäe, mitmental korusel asub persoonali osakond?"
+        },
+        {
+          "id": 3,
+          "start": 13.08,
+          "end": 14.36,
+          "text": "Seidsemental."
+        },
+        {
+          "id": 4,
+          "start": 14.36,
+          "end": 16.2,
+          "text": "Ja on miss on kabinetti numper."
+        },
+        {
+          "id": 5,
+          "start": 16.2,
+          "end": 17.72,
+          "text": "Nät on kahest oaas."
+        },
+        {
+          "id": 6,
+          "start": 17.72,
+          "end": 20.44,
+          "text": "Seidseme saa juheksandasi ja juhe teist kõimmentas."
+        },
+        {
+          "id": 7,
+          "start": 20.44,
+          "end": 21.6,
+          "text": "Tän on väga."
+        }
+      ]
+    },
+    {
+      "id": "d72",
+      "number": 72,
+      "title": "Seids me teis kõmne sõped ükk.",
+      "path": "/audio/dialogs/d72.mp3",
+      "duration": 43.73,
+      "transcript": "Seids me teis kõmne sõped ükk. Võõrras linas. Tialo küks. Vabandake kaste võittemul öeltam miline pusvid tramlähepraute jaama. Jaama saate tramiga nõmba rõks peikaks. Tramib jätus on seal, üle teem. Kas mõni puska jaama läheb? Ja, võitte soittam nõmba rõhäksaka aga pusib jätus on kaukemal ja pusita nolahti täisi. Aitäh, malhensis tramiga.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.25,
+          "end": 5.41,
+          "text": "Seids me teis kõmne sõped ükk."
+        },
+        {
+          "id": 2,
+          "start": 5.89,
+          "end": 7.29,
+          "text": "Võõrras linas."
+        },
+        {
+          "id": 3,
+          "start": 9.59,
+          "end": 10.87,
+          "text": "Tialo küks."
+        },
+        {
+          "id": 4,
+          "start": 15.62,
+          "end": 18.58,
+          "text": "Vabandake kaste võittemul öeltam miline pusvid"
+        },
+        {
+          "id": 5,
+          "start": 18.58,
+          "end": 20.1,
+          "text": "tramlähepraute jaama."
+        },
+        {
+          "id": 6,
+          "start": 20.1,
+          "end": 23.02,
+          "text": "Jaama saate tramiga nõmba rõks peikaks."
+        },
+        {
+          "id": 7,
+          "start": 23.26,
+          "end": 25.7,
+          "text": "Tramib jätus on seal, üle teem."
+        },
+        {
+          "id": 8,
+          "start": 26.18,
+          "end": 28.14,
+          "text": "Kas mõni puska jaama läheb?"
+        },
+        {
+          "id": 9,
+          "start": 28.14,
+          "end": 30.78,
+          "text": "Ja, võitte soittam nõmba rõhäksaka"
+        },
+        {
+          "id": 10,
+          "start": 30.78,
+          "end": 34.18,
+          "text": "aga pusib jätus on kaukemal ja pusita nolahti täisi."
+        },
+        {
+          "id": 11,
+          "start": 34.18,
+          "end": 36.7,
+          "text": "Aitäh, malhensis tramiga."
+        }
+      ]
+    },
+    {
+      "id": "d73",
+      "number": 73,
+      "title": "Ja loggaks.",
+      "path": "/audio/dialogs/d73.mp3",
+      "duration": 31.92,
+      "transcript": "Ja loggaks. Vabantagi kui tasma saan on raa koja platisiile. Minge üle tänava ja kierak kõmber nurga paremale. Sisminge utseda asi umbes 500 meterit ja kierak kevielkurt paremale. Sii äljupa raa koja ta paistapki. Sult enua.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 1.58,
+          "end": 3.06,
+          "text": "Ja loggaks."
+        },
+        {
+          "id": 2,
+          "start": 3.06,
+          "end": 14.12,
+          "text": "Vabantagi kui tasma saan on raa koja platisiile."
+        },
+        {
+          "id": 3,
+          "start": 14.12,
+          "end": 17.8,
+          "text": "Minge üle tänava ja kierak kõmber nurga paremale."
+        },
+        {
+          "id": 4,
+          "start": 17.8,
+          "end": 22.76,
+          "text": "Sisminge utseda asi umbes 500 meterit ja kierak kevielkurt paremale."
+        },
+        {
+          "id": 5,
+          "start": 22.76,
+          "end": 24.44,
+          "text": "Sii äljupa raa koja ta paistapki."
+        },
+        {
+          "id": 6,
+          "start": 24.44,
+          "end": 25.76,
+          "text": "Sult enua."
+        }
+      ]
+    },
+    {
+      "id": "d74",
+      "number": 74,
+      "title": "Tealoks neli.",
+      "path": "/audio/dialogs/d74.mp3",
+      "duration": 23.04,
+      "transcript": "Tealoks neli. Vapantakivalun, millal mose var ong võil ja läp. Kus teist 30. kohäksa. Ja millal se kohale jõuab. 130 kohalik kohale järgi.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.29,
+          "end": 3.73,
+          "text": "Tealoks neli."
+        },
+        {
+          "id": 2,
+          "start": 3.73,
+          "end": 11.83,
+          "text": "Vapantakivalun, millal mose var ong võil ja läp."
+        },
+        {
+          "id": 3,
+          "start": 11.83,
+          "end": 13.67,
+          "text": "Kus teist 30. kohäksa."
+        },
+        {
+          "id": 4,
+          "start": 13.67,
+          "end": 15.39,
+          "text": "Ja millal se kohale jõuab."
+        },
+        {
+          "id": 5,
+          "start": 15.39,
+          "end": 17.87,
+          "text": "130 kohalik kohale järgi."
+        }
+      ]
+    },
+    {
+      "id": "d75",
+      "number": 75,
+      "title": "80. öppetükk, hotelis, tealog üks.",
+      "path": "/audio/dialogs/d75.mp3",
+      "duration": 38.9,
+      "transcript": "80. öppetükk, hotelis, tealog üks. Vavandagi palun kusasub parkihotell. Parkihotell, seenpäris kaugel. Viadus oid va pusiga numpar 22.25 minutit. Kus 22. peatug. Peatus on peen siini java juures. Minköilätee ja keragi kohe ümbad nurga. Seilige.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.82,
+          "end": 11.51,
+          "text": "80. öppetükk, hotelis, tealog üks."
+        },
+        {
+          "id": 2,
+          "start": 11.51,
+          "end": 20.37,
+          "text": "Vavandagi palun kusasub parkihotell."
+        },
+        {
+          "id": 3,
+          "start": 20.37,
+          "end": 24.37,
+          "text": "Parkihotell, seenpäris kaugel."
+        },
+        {
+          "id": 4,
+          "start": 24.37,
+          "end": 28.37,
+          "text": "Viadus oid va pusiga numpar 22.25 minutit."
+        },
+        {
+          "id": 5,
+          "start": 28.37,
+          "end": 30.37,
+          "text": "Kus 22. peatug."
+        },
+        {
+          "id": 6,
+          "start": 30.37,
+          "end": 32.37,
+          "text": "Peatus on peen siini java juures."
+        },
+        {
+          "id": 7,
+          "start": 32.37,
+          "end": 35.37,
+          "text": "Minköilätee ja keragi kohe ümbad nurga."
+        },
+        {
+          "id": 8,
+          "start": 35.37,
+          "end": 37.37,
+          "text": "Seilige."
+        }
+      ]
+    },
+    {
+      "id": "d76",
+      "number": 76,
+      "title": "Tehalu kaps.",
+      "path": "/audio/dialogs/d76.mp3",
+      "duration": 46.03,
+      "transcript": "Tehalu kaps. Tehrein kuhu me soitamem. Tehrehtust, parki totellipalun. Olemekikohal. Mis on varbe? 75 kruonipalun. Siin on 100 kruonipalun. 25 kruonipakasin. Vapandagi kasme võiksin saada kuiitongi. Ja, palun. Ei te. Ja tohtu.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.12,
+          "end": 8.08,
+          "text": "Tehalu kaps."
+        },
+        {
+          "id": 2,
+          "start": 8.08,
+          "end": 9.92,
+          "text": "Tehrein kuhu me soitamem."
+        },
+        {
+          "id": 3,
+          "start": 10.56,
+          "end": 13.68,
+          "text": "Tehrehtust, parki totellipalun."
+        },
+        {
+          "id": 4,
+          "start": 13.68,
+          "end": 27.84,
+          "text": "Olemekikohal."
+        },
+        {
+          "id": 5,
+          "start": 27.84,
+          "end": 29.32,
+          "text": "Mis on varbe?"
+        },
+        {
+          "id": 6,
+          "start": 29.32,
+          "end": 31.16,
+          "text": "75 kruonipalun."
+        },
+        {
+          "id": 7,
+          "start": 31.16,
+          "end": 32.88,
+          "text": "Siin on 100 kruonipalun."
+        },
+        {
+          "id": 8,
+          "start": 32.88,
+          "end": 35.08,
+          "text": "25 kruonipakasin."
+        },
+        {
+          "id": 9,
+          "start": 35.08,
+          "end": 37.68,
+          "text": "Vapandagi kasme võiksin saada kuiitongi."
+        },
+        {
+          "id": 10,
+          "start": 37.68,
+          "end": 39.28,
+          "text": "Ja, palun."
+        },
+        {
+          "id": 11,
+          "start": 39.28,
+          "end": 40.32,
+          "text": "Ei te."
+        },
+        {
+          "id": 12,
+          "start": 40.32,
+          "end": 41.32,
+          "text": "Ja tohtu."
+        }
+      ]
+    },
+    {
+      "id": "d77",
+      "number": 77,
+      "title": "Teolokolma.",
+      "path": "/audio/dialogs/d77.mp3",
+      "duration": 45.06,
+      "transcript": "Teolokolma. Tereegtust kasmasa on teid eitata. Tere, mulla on tuparese verittud. Kui desan teelimi? Ma ei teis saare mäe. Hüks et palun kohe kontroilini. Ja teil on tupa kaheks päevaks. Vavantakän, aga kasmasaaksin ja eta viir kolmantaks päevaks. Ja saate küll, potel ei ole braa äkoteis. Mist ei tupa maksab? Kusata kruunio. Palun teid keregist reerimiskart, siin on kõiti. Teid on unperant sitsi saate üheksa ja saab sitsmental korruzel. Tanaan, bega.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 1.65,
+          "end": 8.4,
+          "text": "Teolokolma."
+        },
+        {
+          "id": 2,
+          "start": 8.4,
+          "end": 10.4,
+          "text": "Tereegtust kasmasa on teid eitata."
+        },
+        {
+          "id": 3,
+          "start": 10.4,
+          "end": 13.2,
+          "text": "Tere, mulla on tuparese verittud."
+        },
+        {
+          "id": 4,
+          "start": 13.2,
+          "end": 14.4,
+          "text": "Kui desan teelimi?"
+        },
+        {
+          "id": 5,
+          "start": 14.4,
+          "end": 16.0,
+          "text": "Ma ei teis saare mäe."
+        },
+        {
+          "id": 6,
+          "start": 16.0,
+          "end": 18.6,
+          "text": "Hüks et palun kohe kontroilini."
+        },
+        {
+          "id": 7,
+          "start": 18.6,
+          "end": 21.2,
+          "text": "Ja teil on tupa kaheks päevaks."
+        },
+        {
+          "id": 8,
+          "start": 21.2,
+          "end": 25.0,
+          "text": "Vavantakän, aga kasmasaaksin ja eta viir kolmantaks päevaks."
+        },
+        {
+          "id": 9,
+          "start": 25.0,
+          "end": 27.6,
+          "text": "Ja saate küll, potel ei ole braa äkoteis."
+        },
+        {
+          "id": 10,
+          "start": 27.6,
+          "end": 29.4,
+          "text": "Mist ei tupa maksab?"
+        },
+        {
+          "id": 11,
+          "start": 29.4,
+          "end": 34.0,
+          "text": "Kusata kruunio. Palun teid keregist reerimiskart, siin on kõiti."
+        },
+        {
+          "id": 12,
+          "start": 34.2,
+          "end": 38.2,
+          "text": "Teid on unperant sitsi saate üheksa ja saab sitsmental korruzel."
+        },
+        {
+          "id": 13,
+          "start": 38.2,
+          "end": 39.2,
+          "text": "Tanaan, bega."
+        }
+      ]
+    },
+    {
+      "id": "d78",
+      "number": 78,
+      "title": "Tealog neli.",
+      "path": "/audio/dialogs/d78.mp3",
+      "duration": 57.55,
+      "transcript": "Tealog neli. Piritahot elkuulep tere päivast? Tervist. Kastil on vapaa tupa 90 maikus. 90 maikus maikus. See on kolma päivu. Ja on kül kasovit ühestupa. Ja, kas see on nerealti vainituaaga. Ja, meil on kõikistupa tas vainituaad. Mit meks päivaks te soovite jääda? Ainult kolmeks. Vapantake, miste elõksöö maksab. 90 maikus. Hina sees on hommikus ühe krestoranis rootsi lauvas. Vagaheja, mapaneksin siis toagiinni. Kui täste ja nimi on? Boris meegüla. Hesti. Reserveenin teile 90. kui nii 90. maini. Heite heiteile.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 1.74,
+          "end": 10.22,
+          "text": "Tealog neli."
+        },
+        {
+          "id": 2,
+          "start": 10.22,
+          "end": 12.82,
+          "text": "Piritahot elkuulep tere päivast?"
+        },
+        {
+          "id": 3,
+          "start": 12.82,
+          "end": 14.22,
+          "text": "Tervist."
+        },
+        {
+          "id": 4,
+          "start": 14.22,
+          "end": 18.22,
+          "text": "Kastil on vapaa tupa 90 maikus."
+        },
+        {
+          "id": 5,
+          "start": 18.22,
+          "end": 20.62,
+          "text": "90 maikus maikus."
+        },
+        {
+          "id": 6,
+          "start": 20.62,
+          "end": 22.62,
+          "text": "See on kolma päivu."
+        },
+        {
+          "id": 7,
+          "start": 22.62,
+          "end": 25.42,
+          "text": "Ja on kül kasovit ühestupa."
+        },
+        {
+          "id": 8,
+          "start": 25.42,
+          "end": 28.62,
+          "text": "Ja, kas see on nerealti vainituaaga."
+        },
+        {
+          "id": 9,
+          "start": 28.62,
+          "end": 31.62,
+          "text": "Ja, meil on kõikistupa tas vainituaad."
+        },
+        {
+          "id": 10,
+          "start": 31.62,
+          "end": 33.62,
+          "text": "Mit meks päivaks te soovite jääda?"
+        },
+        {
+          "id": 11,
+          "start": 33.62,
+          "end": 35.02,
+          "text": "Ainult kolmeks."
+        },
+        {
+          "id": 12,
+          "start": 35.02,
+          "end": 37.62,
+          "text": "Vapantake, miste elõksöö maksab."
+        },
+        {
+          "id": 13,
+          "start": 37.62,
+          "end": 39.62,
+          "text": "90 maikus."
+        },
+        {
+          "id": 14,
+          "start": 39.62,
+          "end": 42.62,
+          "text": "Hina sees on hommikus ühe krestoranis rootsi lauvas."
+        },
+        {
+          "id": 15,
+          "start": 42.62,
+          "end": 45.62,
+          "text": "Vagaheja, mapaneksin siis toagiinni."
+        },
+        {
+          "id": 16,
+          "start": 45.62,
+          "end": 47.22,
+          "text": "Kui täste ja nimi on?"
+        },
+        {
+          "id": 17,
+          "start": 47.22,
+          "end": 48.62,
+          "text": "Boris meegüla."
+        },
+        {
+          "id": 18,
+          "start": 48.62,
+          "end": 49.62,
+          "text": "Hesti."
+        },
+        {
+          "id": 19,
+          "start": 49.62,
+          "end": 53.22,
+          "text": "Reserveenin teile 90. kui nii 90. maini."
+        },
+        {
+          "id": 20,
+          "start": 53.22,
+          "end": 54.62,
+          "text": "Heite heiteile."
+        }
+      ]
+    },
+    {
+      "id": "d79",
+      "number": 79,
+      "title": "9.19.00.",
+      "path": "/audio/dialogs/d79.mp3",
+      "duration": 44.04,
+      "transcript": "9.19.00. Helistamän, dialog yks. Atvokati pyruopeiden ja pojattere päivast. Tere. Kas mõvõiksin rääkida harajärvega. Yks etk palun kohe ühentän. Babandake harajärve rääkib rääkud ei see telefonika. Kasti soovit ootattavi helistate hil ja muusti. Ma helistan puole tunniparasta. Heisti. Helt päeva.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.08,
+          "end": 5.9,
+          "text": "9.19.00."
+        },
+        {
+          "id": 2,
+          "start": 5.9,
+          "end": 11.4,
+          "text": "Helistamän, dialog yks."
+        },
+        {
+          "id": 3,
+          "start": 11.4,
+          "end": 21.15,
+          "text": "Atvokati pyruopeiden ja pojattere päivast."
+        },
+        {
+          "id": 4,
+          "start": 21.15,
+          "end": 24.15,
+          "text": "Tere. Kas mõvõiksin rääkida harajärvega."
+        },
+        {
+          "id": 5,
+          "start": 24.15,
+          "end": 27.15,
+          "text": "Yks etk palun kohe ühentän."
+        },
+        {
+          "id": 6,
+          "start": 27.15,
+          "end": 32.4,
+          "text": "Babandake harajärve rääkib rääkud ei see telefonika."
+        },
+        {
+          "id": 7,
+          "start": 32.4,
+          "end": 36.4,
+          "text": "Kasti soovit ootattavi helistate hil ja muusti."
+        },
+        {
+          "id": 8,
+          "start": 36.4,
+          "end": 38.4,
+          "text": "Ma helistan puole tunniparasta."
+        },
+        {
+          "id": 9,
+          "start": 38.4,
+          "end": 40.4,
+          "text": "Heisti. Helt päeva."
+        }
+      ]
+    },
+    {
+      "id": "d80",
+      "number": 80,
+      "title": "Kialu kaks.",
+      "path": "/audio/dialogs/d80.mp3",
+      "duration": 30.07,
+      "transcript": "Kialu kaks. Tere päevast, mapalun hõrra ratast. Ta ei ole prääku kahjuks kohal, kas on mita kjetasi jöelta. Palun elketalle et hane slin helistes, ja et mautantema kõnet tänapärast lõunat. Aitäh, ütle netasi, heat päeva.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 1.94,
+          "end": 3.54,
+          "text": "Kialu kaks."
+        },
+        {
+          "id": 2,
+          "start": 3.54,
+          "end": 12.82,
+          "text": "Tere päevast, mapalun hõrra ratast."
+        },
+        {
+          "id": 3,
+          "start": 12.82,
+          "end": 17.02,
+          "text": "Ta ei ole prääku kahjuks kohal, kas on mita kjetasi jöelta."
+        },
+        {
+          "id": 4,
+          "start": 17.02,
+          "end": 23.02,
+          "text": "Palun elketalle et hane slin helistes, ja et mautantema kõnet tänapärast lõunat."
+        },
+        {
+          "id": 5,
+          "start": 23.02,
+          "end": 26.02,
+          "text": "Aitäh, ütle netasi, heat päeva."
+        }
+      ]
+    },
+    {
+      "id": "d81",
+      "number": 81,
+      "title": "Teha lokkolm.",
+      "path": "/audio/dialogs/d81.mp3",
+      "duration": 49.16,
+      "transcript": "Teha lokkolm. Heistikindustus tere väevast. Terein, sinu reikip toomas merema hansapangast. Kas ma saksin reekki ta hära valgega. Härra valge tena jule ja taan komanteerinkus. Millalt ta takasi juba? Taan takasi järg, mis on nätaral? Sisen hästi. Kas ta võiksit ta alle etasi üelta, et koosole kõaeg on muuttunud. Koosolekki toimumite esmas päeval vai teisipäeval 20. Veepraril meie peahoones. Teisipäeval 20. Veepraril ja miskel? Kel kaks teist, viisteest. Heistik, ütle netasi. Näita, näke misani.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.06,
+          "end": 3.66,
+          "text": "Teha lokkolm."
+        },
+        {
+          "id": 2,
+          "start": 3.66,
+          "end": 11.62,
+          "text": "Heistikindustus tere väevast."
+        },
+        {
+          "id": 3,
+          "start": 11.62,
+          "end": 15.02,
+          "text": "Terein, sinu reikip toomas merema hansapangast."
+        },
+        {
+          "id": 4,
+          "start": 15.02,
+          "end": 17.62,
+          "text": "Kas ma saksin reekki ta hära valgega."
+        },
+        {
+          "id": 5,
+          "start": 17.62,
+          "end": 20.82,
+          "text": "Härra valge tena jule ja taan komanteerinkus."
+        },
+        {
+          "id": 6,
+          "start": 20.82,
+          "end": 22.22,
+          "text": "Millalt ta takasi juba?"
+        },
+        {
+          "id": 7,
+          "start": 22.22,
+          "end": 24.02,
+          "text": "Taan takasi järg, mis on nätaral?"
+        },
+        {
+          "id": 8,
+          "start": 24.02,
+          "end": 25.22,
+          "text": "Sisen hästi."
+        },
+        {
+          "id": 9,
+          "start": 25.22,
+          "end": 29.62,
+          "text": "Kas ta võiksit ta alle etasi üelta, et koosole kõaeg on muuttunud."
+        },
+        {
+          "id": 10,
+          "start": 29.62,
+          "end": 35.82,
+          "text": "Koosolekki toimumite esmas päeval vai teisipäeval 20. Veepraril meie peahoones."
+        },
+        {
+          "id": 11,
+          "start": 35.82,
+          "end": 40.62,
+          "text": "Teisipäeval 20. Veepraril ja miskel?"
+        },
+        {
+          "id": 12,
+          "start": 40.62,
+          "end": 42.42,
+          "text": "Kel kaks teist, viisteest."
+        },
+        {
+          "id": 13,
+          "start": 42.42,
+          "end": 44.22,
+          "text": "Heistik, ütle netasi."
+        },
+        {
+          "id": 14,
+          "start": 44.22,
+          "end": 45.82,
+          "text": "Näita, näke misani."
+        }
+      ]
+    },
+    {
+      "id": "d82",
+      "number": 82,
+      "title": "20. rõpetyk kirjad teatet.",
+      "path": "/audio/dialogs/d82.mp3",
+      "duration": 67.58,
+      "transcript": "20. rõpetyk kirjad teatet. Kirjad tulevad. Lepijõ ja tuule, yle mere ja mäe, miski tulepsu juurde, mida saveile ei näe. Kui on halvaad ilmat ja veel halvemon meel. Mütle, sõprate kirjad supuole on teel. Seljas valget tiivaad, niinad lendavad kül. Kirjud markid peal ja sinine ümbri kül. Ümbri kül su nimi, su tänav, lin ja maa, ja kinduse mõttes veel mõjan umperga. Ja uksen umper, kus seisab su kirjakast, et nad kaugel tulle smõõta ilhäks täst. Kui on halvaad ilmat ja veel halvemon meel. Mütle, kirjad test mida saapole saanud veel.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.14,
+          "end": 11.06,
+          "text": "20. rõpetyk kirjad teatet."
+        },
+        {
+          "id": 2,
+          "start": 11.06,
+          "end": 13.02,
+          "text": "Kirjad tulevad."
+        },
+        {
+          "id": 3,
+          "start": 13.02,
+          "end": 21.06,
+          "text": "Lepijõ ja tuule, yle mere ja mäe, miski tulepsu juurde, mida saveile ei näe."
+        },
+        {
+          "id": 4,
+          "start": 21.06,
+          "end": 25.7,
+          "text": "Kui on halvaad ilmat ja veel halvemon meel."
+        },
+        {
+          "id": 5,
+          "start": 25.7,
+          "end": 30.42,
+          "text": "Mütle, sõprate kirjad supuole on teel."
+        },
+        {
+          "id": 6,
+          "start": 30.42,
+          "end": 35.06,
+          "text": "Seljas valget tiivaad, niinad lendavad kül."
+        },
+        {
+          "id": 7,
+          "start": 35.06,
+          "end": 39.06,
+          "text": "Kirjud markid peal ja sinine ümbri kül."
+        },
+        {
+          "id": 8,
+          "start": 39.06,
+          "end": 47.3,
+          "text": "Ümbri kül su nimi, su tänav, lin ja maa, ja kinduse mõttes veel mõjan umperga."
+        },
+        {
+          "id": 9,
+          "start": 47.3,
+          "end": 54.9,
+          "text": "Ja uksen umper, kus seisab su kirjakast, et nad kaugel tulle smõõta ilhäks täst."
+        },
+        {
+          "id": 10,
+          "start": 55.46,
+          "end": 59.54,
+          "text": "Kui on halvaad ilmat ja veel halvemon meel."
+        },
+        {
+          "id": 11,
+          "start": 59.54,
+          "end": 63.74,
+          "text": "Mütle, kirjad test mida saapole saanud veel."
+        }
+      ]
+    },
+    {
+      "id": "d83",
+      "number": 83,
+      "title": "Kirjut ta!",
+      "path": "/audio/dialogs/d83.mp3",
+      "duration": 36.15,
+      "transcript": "Kirjut ta! Kirjut tapeel! Kirjut ta Veelkord! Kirjut ta Veelkortama, sobrale! Kirjut ta Veelkortama vanal Isapraale! kirjut ta Veelkortama vanal Isapraale vändracse! Kirjut ta Veelkortama vanal Isapraale vändracse yks kiri! Kirjutta veel kordama vanale sebra levendrasse yks pikkiri.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.79,
+          "end": 6.37,
+          "text": "Kirjut ta!"
+        },
+        {
+          "id": 2,
+          "start": 6.37,
+          "end": 8.89,
+          "text": "Kirjut tapeel!"
+        },
+        {
+          "id": 3,
+          "start": 8.89,
+          "end": 11.79,
+          "text": "Kirjut ta Veelkord!"
+        },
+        {
+          "id": 4,
+          "start": 11.79,
+          "end": 15.25,
+          "text": "Kirjut ta Veelkortama, sobrale!"
+        },
+        {
+          "id": 5,
+          "start": 15.25,
+          "end": 18.75,
+          "text": "Kirjut ta Veelkortama vanal Isapraale!"
+        },
+        {
+          "id": 6,
+          "start": 18.75,
+          "end": 23.31,
+          "text": "kirjut ta Veelkortama vanal Isapraale vändracse!"
+        },
+        {
+          "id": 7,
+          "start": 23.31,
+          "end": 28.05,
+          "text": "Kirjut ta Veelkortama vanal Isapraale vändracse yks kiri!"
+        },
+        {
+          "id": 8,
+          "start": 28.05,
+          "end": 32.05,
+          "text": "Kirjutta veel kordama vanale sebra levendrasse yks pikkiri."
+        }
+      ]
+    },
+    {
+      "id": "d84",
+      "number": 84,
+      "title": "20. nööpötyk.",
+      "path": "/audio/dialogs/d84.mp3",
+      "duration": 46.42,
+      "transcript": "20. nööpötyk. Kui tas tervis on tealo kõks? Tere vien, kui tas selad. Oh, hära parem küsi. Näda on laika olin krippis. Kus tõesti. Ja palavik oli ka kõrke. Ja üle nelja kõmne. Aga praa äku. Praa äku on jupaparem. Kaisin juustarsti juures. Tääl üppetas haikus lehera. Nii et esmas päivast ole tõõud. Ja, keliste mulle.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.46,
+          "end": 6.74,
+          "text": "20. nööpötyk."
+        },
+        {
+          "id": 2,
+          "start": 6.74,
+          "end": 12.81,
+          "text": "Kui tas tervis on tealo kõks?"
+        },
+        {
+          "id": 3,
+          "start": 12.81,
+          "end": 21.85,
+          "text": "Tere vien, kui tas selad."
+        },
+        {
+          "id": 4,
+          "start": 21.85,
+          "end": 23.85,
+          "text": "Oh, hära parem küsi."
+        },
+        {
+          "id": 5,
+          "start": 23.85,
+          "end": 25.85,
+          "text": "Näda on laika olin krippis."
+        },
+        {
+          "id": 6,
+          "start": 25.85,
+          "end": 26.85,
+          "text": "Kus tõesti."
+        },
+        {
+          "id": 7,
+          "start": 26.85,
+          "end": 28.85,
+          "text": "Ja palavik oli ka kõrke."
+        },
+        {
+          "id": 8,
+          "start": 28.85,
+          "end": 30.85,
+          "text": "Ja üle nelja kõmne."
+        },
+        {
+          "id": 9,
+          "start": 30.85,
+          "end": 31.85,
+          "text": "Aga praa äku."
+        },
+        {
+          "id": 10,
+          "start": 31.85,
+          "end": 32.85,
+          "text": "Praa äku on jupaparem."
+        },
+        {
+          "id": 11,
+          "start": 32.85,
+          "end": 34.85,
+          "text": "Kaisin juustarsti juures."
+        },
+        {
+          "id": 12,
+          "start": 34.85,
+          "end": 36.85,
+          "text": "Tääl üppetas haikus lehera."
+        },
+        {
+          "id": 13,
+          "start": 36.85,
+          "end": 38.85,
+          "text": "Nii et esmas päivast ole tõõud."
+        },
+        {
+          "id": 14,
+          "start": 38.85,
+          "end": 40.85,
+          "text": "Ja, keliste mulle."
+        }
+      ]
+    },
+    {
+      "id": "d85",
+      "number": 85,
+      "title": "Ti alok kolm.",
+      "path": "/audio/dialogs/d85.mp3",
+      "duration": 47.93,
+      "transcript": "Ti alok kolm. Tere homikust. Tere, istuke palun. Mill ei ole te kaepate. Mun on kuruk haike, ja kõhaa ja nohuonga. Aga aga stil palavik on? Jaa, ei lõhtud oli 3075. Aga tana homikul. Tana ma ei ole kraatinot. Aga stil piaga valutab. Ei, piaga olumul ei ole. Vagi rütant ei veret septi. Me ei apteegist saate rohud kohe kätte. Nelikorda päivas. Ja kõhaa rohtu, yksu pilusik keda ees kolmorda päivas. Aga, ja hea pala. Näkemise, nii kärge unus tekeigal homikul ei ole kraatinot.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 1.62,
+          "end": 3.22,
+          "text": "Ti alok kolm."
+        },
+        {
+          "id": 2,
+          "start": 3.22,
+          "end": 7.65,
+          "text": "Tere homikust."
+        },
+        {
+          "id": 3,
+          "start": 7.65,
+          "end": 9.65,
+          "text": "Tere, istuke palun."
+        },
+        {
+          "id": 4,
+          "start": 9.65,
+          "end": 11.45,
+          "text": "Mill ei ole te kaepate."
+        },
+        {
+          "id": 5,
+          "start": 11.45,
+          "end": 15.05,
+          "text": "Mun on kuruk haike, ja kõhaa ja nohuonga."
+        },
+        {
+          "id": 6,
+          "start": 15.05,
+          "end": 17.05,
+          "text": "Aga aga stil palavik on?"
+        },
+        {
+          "id": 7,
+          "start": 17.05,
+          "end": 20.45,
+          "text": "Jaa, ei lõhtud oli 3075."
+        },
+        {
+          "id": 8,
+          "start": 20.45,
+          "end": 22.05,
+          "text": "Aga tana homikul."
+        },
+        {
+          "id": 9,
+          "start": 22.05,
+          "end": 23.85,
+          "text": "Tana ma ei ole kraatinot."
+        },
+        {
+          "id": 10,
+          "start": 23.85,
+          "end": 25.25,
+          "text": "Aga stil piaga valutab."
+        },
+        {
+          "id": 11,
+          "start": 25.25,
+          "end": 27.65,
+          "text": "Ei, piaga olumul ei ole."
+        },
+        {
+          "id": 12,
+          "start": 27.65,
+          "end": 29.45,
+          "text": "Vagi rütant ei veret septi."
+        },
+        {
+          "id": 13,
+          "start": 29.45,
+          "end": 32.05,
+          "text": "Me ei apteegist saate rohud kohe kätte."
+        },
+        {
+          "id": 14,
+          "start": 32.25,
+          "end": 34.25,
+          "text": "Nelikorda päivas."
+        },
+        {
+          "id": 15,
+          "start": 34.25,
+          "end": 37.85,
+          "text": "Ja kõhaa rohtu, yksu pilusik keda ees kolmorda päivas."
+        },
+        {
+          "id": 16,
+          "start": 37.85,
+          "end": 39.65,
+          "text": "Aga, ja hea pala."
+        },
+        {
+          "id": 17,
+          "start": 39.65,
+          "end": 43.65,
+          "text": "Näkemise, nii kärge unus tekeigal homikul ei ole kraatinot."
+        }
+      ]
+    },
+    {
+      "id": "d86",
+      "number": 86,
+      "title": "Nõtikas, nõtikas!",
+      "path": "/audio/dialogs/d86.mp3",
+      "duration": 36.52,
+      "transcript": "Nõtikas, nõtikas! Nõtikas, lõtikas liukulõjääl, Nahk saital määrjakse ja äraalaksehääl, Järgmisel hommikul hulikitun, Kõhtaka paistetas, suuraks kõitrun, Nõtikas, lõtikas võutise ei, Üllasseiteuse, sömasaikäi, Tuli tittad, tekitpa ei, Nõtikas, lõtikas, terveksa ei.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.66,
+          "end": 5.92,
+          "text": "Nõtikas, nõtikas!"
+        },
+        {
+          "id": 2,
+          "start": 5.92,
+          "end": 11.18,
+          "text": "Nõtikas, lõtikas liukulõjääl,"
+        },
+        {
+          "id": 3,
+          "start": 11.18,
+          "end": 14.38,
+          "text": "Nahk saital määrjakse ja äraalaksehääl,"
+        },
+        {
+          "id": 4,
+          "start": 14.38,
+          "end": 17.38,
+          "text": "Järgmisel hommikul hulikitun,"
+        },
+        {
+          "id": 5,
+          "start": 17.38,
+          "end": 20.68,
+          "text": "Kõhtaka paistetas, suuraks kõitrun,"
+        },
+        {
+          "id": 6,
+          "start": 20.68,
+          "end": 23.88,
+          "text": "Nõtikas, lõtikas võutise ei,"
+        },
+        {
+          "id": 7,
+          "start": 23.88,
+          "end": 26.88,
+          "text": "Üllasseiteuse, sömasaikäi,"
+        },
+        {
+          "id": 8,
+          "start": 26.88,
+          "end": 29.68,
+          "text": "Tuli tittad, tekitpa ei,"
+        },
+        {
+          "id": 9,
+          "start": 29.68,
+          "end": 32.88,
+          "text": "Nõtikas, lõtikas, terveksa ei."
+        }
+      ]
+    },
+    {
+      "id": "d87",
+      "number": 87,
+      "title": "20. teine öppetyk.",
+      "path": "/audio/dialogs/d87.mp3",
+      "duration": 59.09,
+      "transcript": "20. teine öppetyk. Abteekis. Tialouk yks. Tere päivast. Siin on kõiharuhudet se, kasmasa haksin sellevel tänakettä. Ma kardan et me tänä ainame jõua. Ehkik ka kui taaki saaksvel tänä öhtul. No hea kül tulkäe parast kuut. Suur tänuteile. Pallju se maksab. 30.50. makskivalun kasasse. Ruhu saate kette kasa tekiga. Mapan teke palon. Aka ma ei saaruhu kui pallju se, ta tule preta. Haurst on kirju tänud et yks supilusikadeiskolmukorda päivast perast jõkki. Seelge. Äitah.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.18,
+          "end": 5.92,
+          "text": "20. teine öppetyk."
+        },
+        {
+          "id": 2,
+          "start": 6.92,
+          "end": 8.12,
+          "text": "Abteekis."
+        },
+        {
+          "id": 3,
+          "start": 8.52,
+          "end": 12.77,
+          "text": "Tialouk yks."
+        },
+        {
+          "id": 4,
+          "start": 12.97,
+          "end": 21.69,
+          "text": "Tere päivast."
+        },
+        {
+          "id": 5,
+          "start": 21.89,
+          "end": 23.49,
+          "text": "Siin on kõiharuhudet se,"
+        },
+        {
+          "id": 6,
+          "start": 23.69,
+          "end": 25.69,
+          "text": "kasmasa haksin sellevel tänakettä."
+        },
+        {
+          "id": 7,
+          "start": 25.89,
+          "end": 28.29,
+          "text": "Ma kardan et me tänä ainame jõua."
+        },
+        {
+          "id": 8,
+          "start": 28.89,
+          "end": 31.69,
+          "text": "Ehkik ka kui taaki saaksvel tänä öhtul."
+        },
+        {
+          "id": 9,
+          "start": 31.89,
+          "end": 34.89,
+          "text": "No hea kül tulkäe parast kuut."
+        },
+        {
+          "id": 10,
+          "start": 35.09,
+          "end": 37.49,
+          "text": "Suur tänuteile. Pallju se maksab."
+        },
+        {
+          "id": 11,
+          "start": 37.69,
+          "end": 40.69,
+          "text": "30.50. makskivalun kasasse."
+        },
+        {
+          "id": 12,
+          "start": 40.89,
+          "end": 43.29,
+          "text": "Ruhu saate kette kasa tekiga."
+        },
+        {
+          "id": 13,
+          "start": 43.49,
+          "end": 44.69,
+          "text": "Mapan teke palon."
+        },
+        {
+          "id": 14,
+          "start": 44.89,
+          "end": 47.49,
+          "text": "Aka ma ei saaruhu kui pallju se, ta tule preta."
+        },
+        {
+          "id": 15,
+          "start": 47.69,
+          "end": 52.49,
+          "text": "Haurst on kirju tänud et yks supilusikadeiskolmukorda päivast perast jõkki."
+        },
+        {
+          "id": 16,
+          "start": 52.69,
+          "end": 54.49,
+          "text": "Seelge. Äitah."
+        }
+      ]
+    },
+    {
+      "id": "d88",
+      "number": 88,
+      "title": "Kea lokkaks.",
+      "path": "/audio/dialogs/d88.mp3",
+      "duration": 29.0,
+      "transcript": "Kea lokkaks. Pere, elkast ei võiks, et mulle soovitata, mitagi selja valu vastu. Kast ei lõnse selja valu ju baamu? Ei ma kukkusi neile tanaaval. Siis piat te küll arsti urteminema. Rohudsine ja itda, selvoi mitagi tõsist olla.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.54,
+          "end": 7.62,
+          "text": "Kea lokkaks."
+        },
+        {
+          "id": 2,
+          "start": 7.62,
+          "end": 12.02,
+          "text": "Pere, elkast ei võiks, et mulle soovitata, mitagi selja valu vastu."
+        },
+        {
+          "id": 3,
+          "start": 12.02,
+          "end": 14.66,
+          "text": "Kast ei lõnse selja valu ju baamu?"
+        },
+        {
+          "id": 4,
+          "start": 14.66,
+          "end": 17.06,
+          "text": "Ei ma kukkusi neile tanaaval."
+        },
+        {
+          "id": 5,
+          "start": 17.06,
+          "end": 19.46,
+          "text": "Siis piat te küll arsti urteminema."
+        },
+        {
+          "id": 6,
+          "start": 19.46,
+          "end": 23.02,
+          "text": "Rohudsine ja itda, selvoi mitagi tõsist olla."
+        }
+      ]
+    },
+    {
+      "id": "d89",
+      "number": 89,
+      "title": "Tialokkolm, mida teile.",
+      "path": "/audio/dialogs/d89.mp3",
+      "duration": 33.72,
+      "transcript": "Tialokkolm, mida teile. Ema palunas piriini, nahu selvi ja tesevi ta miini. Palun, kas viirmitäki? Ja ma võtaksin sitet ka. Kas lai ja või kitsast? Mõleemat, yks lai ja yks kitsast palun. 70.28. palun.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.19,
+          "end": 11.23,
+          "text": "Tialokkolm, mida teile."
+        },
+        {
+          "id": 2,
+          "start": 11.23,
+          "end": 15.47,
+          "text": "Ema palunas piriini, nahu selvi ja tesevi ta miini."
+        },
+        {
+          "id": 3,
+          "start": 15.47,
+          "end": 17.87,
+          "text": "Palun, kas viirmitäki?"
+        },
+        {
+          "id": 4,
+          "start": 17.87,
+          "end": 20.27,
+          "text": "Ja ma võtaksin sitet ka."
+        },
+        {
+          "id": 5,
+          "start": 20.27,
+          "end": 21.79,
+          "text": "Kas lai ja või kitsast?"
+        },
+        {
+          "id": 6,
+          "start": 21.79,
+          "end": 25.07,
+          "text": "Mõleemat, yks lai ja yks kitsast palun."
+        },
+        {
+          "id": 7,
+          "start": 25.07,
+          "end": 28.07,
+          "text": "70.28. palun."
+        }
+      ]
+    },
+    {
+      "id": "d90",
+      "number": 90,
+      "title": "Tealog neli.",
+      "path": "/audio/dialogs/d90.mp3",
+      "duration": 41.35,
+      "transcript": "Tealog neli. Kastel on mitagi peavaluvastu. Ja, meil on väga hea ta pletit. Mitud ta pletit pakki on? Väikeses on kõmme ja suures 20. Ma võt on kaks suurt pakki. Palun? Kastees hovi teegi viil mitagi? Ja, mitagi väsi muse vastu. Väsi muse vastu ei tevedi viittäämiinit. Annan teile neidsiin. Mitud üki päavas pärks võtma? Üks kunikaks. Aitäh, palju on ma maksam. 165 kruonipalun.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.58,
+          "end": 4.18,
+          "text": "Tealog neli."
+        },
+        {
+          "id": 2,
+          "start": 4.18,
+          "end": 11.81,
+          "text": "Kastel on mitagi peavaluvastu."
+        },
+        {
+          "id": 3,
+          "start": 11.81,
+          "end": 14.01,
+          "text": "Ja, meil on väga hea ta pletit."
+        },
+        {
+          "id": 4,
+          "start": 14.01,
+          "end": 15.69,
+          "text": "Mitud ta pletit pakki on?"
+        },
+        {
+          "id": 5,
+          "start": 15.69,
+          "end": 18.17,
+          "text": "Väikeses on kõmme ja suures 20."
+        },
+        {
+          "id": 6,
+          "start": 18.17,
+          "end": 19.93,
+          "text": "Ma võt on kaks suurt pakki."
+        },
+        {
+          "id": 7,
+          "start": 19.93,
+          "end": 22.77,
+          "text": "Palun? Kastees hovi teegi viil mitagi?"
+        },
+        {
+          "id": 8,
+          "start": 22.77,
+          "end": 25.41,
+          "text": "Ja, mitagi väsi muse vastu."
+        },
+        {
+          "id": 9,
+          "start": 25.41,
+          "end": 28.09,
+          "text": "Väsi muse vastu ei tevedi viittäämiinit."
+        },
+        {
+          "id": 10,
+          "start": 28.09,
+          "end": 29.61,
+          "text": "Annan teile neidsiin."
+        },
+        {
+          "id": 11,
+          "start": 29.61,
+          "end": 31.45,
+          "text": "Mitud üki päavas pärks võtma?"
+        },
+        {
+          "id": 12,
+          "start": 31.45,
+          "end": 32.65,
+          "text": "Üks kunikaks."
+        },
+        {
+          "id": 13,
+          "start": 32.65,
+          "end": 34.45,
+          "text": "Aitäh, palju on ma maksam."
+        },
+        {
+          "id": 14,
+          "start": 34.45,
+          "end": 36.45,
+          "text": "165 kruonipalun."
+        }
+      ]
+    },
+    {
+      "id": "d91",
+      "number": 91,
+      "title": "23. ürime kordtärit, tealo kõks.",
+      "path": "/audio/dialogs/d91.mp3",
+      "duration": 80.77,
+      "transcript": "23. ürime kordtärit, tealo kõks. Tele ühtust kasse on 26, 33.7. Ja, on küll. Mahelistan ajalehe koolutusepeale, kas teil on kordtär ürilanda. Ja, nii saan, eeg kaste olete huvitatud. Iaha ka ma sooviksiin saada vidi lisainformatiooni. Palun, mis teid huvitat? Min huvitat kõigebeat kas kordtär on me bleeritud. Ja see on manet myöpli ja semmet, kus 7 laudpaar touli. Aga tevõite kauma myöplid kasetua. Aga, kui taas on koduma sinatega? On ainult elektribliit, muute ei ole. Veel huvitat minu tyhentus kesklinaga. Se on väga hea. Ronksaidab 20 minuutit ja jaama on ainult poolkilometrit. Kapusiohentus on hea ja pusiopeatus on pea äguma eiise. Aite, ja veel viimane küsimus kui suura nüur. 20 kruonikuus. Veite koesiss on väga muka kordtär. Aga tulk eiise vaattama siis toma silmon kui ningas.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.3,
+          "end": 12.54,
+          "text": "23. ürime kordtärit, tealo kõks."
+        },
+        {
+          "id": 2,
+          "start": 12.54,
+          "end": 23.41,
+          "text": "Tele ühtust kasse on 26, 33.7."
+        },
+        {
+          "id": 3,
+          "start": 23.41,
+          "end": 24.61,
+          "text": "Ja, on küll."
+        },
+        {
+          "id": 4,
+          "start": 24.61,
+          "end": 28.97,
+          "text": "Mahelistan ajalehe koolutusepeale, kas teil on kordtär ürilanda."
+        },
+        {
+          "id": 5,
+          "start": 28.97,
+          "end": 31.65,
+          "text": "Ja, nii saan, eeg kaste olete huvitatud."
+        },
+        {
+          "id": 6,
+          "start": 31.65,
+          "end": 35.45,
+          "text": "Iaha ka ma sooviksiin saada vidi lisainformatiooni."
+        },
+        {
+          "id": 7,
+          "start": 35.45,
+          "end": 37.05,
+          "text": "Palun, mis teid huvitat?"
+        },
+        {
+          "id": 8,
+          "start": 37.05,
+          "end": 39.97,
+          "text": "Min huvitat kõigebeat kas kordtär on me bleeritud."
+        },
+        {
+          "id": 9,
+          "start": 40.13,
+          "end": 44.49,
+          "text": "Ja see on manet myöpli ja semmet, kus 7 laudpaar touli."
+        },
+        {
+          "id": 10,
+          "start": 44.49,
+          "end": 47.17,
+          "text": "Aga tevõite kauma myöplid kasetua."
+        },
+        {
+          "id": 11,
+          "start": 47.17,
+          "end": 49.45,
+          "text": "Aga, kui taas on koduma sinatega?"
+        },
+        {
+          "id": 12,
+          "start": 49.45,
+          "end": 52.09,
+          "text": "On ainult elektribliit, muute ei ole."
+        },
+        {
+          "id": 13,
+          "start": 52.09,
+          "end": 54.85,
+          "text": "Veel huvitat minu tyhentus kesklinaga."
+        },
+        {
+          "id": 14,
+          "start": 54.85,
+          "end": 56.25,
+          "text": "Se on väga hea."
+        },
+        {
+          "id": 15,
+          "start": 56.25,
+          "end": 60.53,
+          "text": "Ronksaidab 20 minuutit ja jaama on ainult poolkilometrit."
+        },
+        {
+          "id": 16,
+          "start": 60.53,
+          "end": 64.33,
+          "text": "Kapusiohentus on hea ja pusiopeatus on pea äguma eiise."
+        },
+        {
+          "id": 17,
+          "start": 64.33,
+          "end": 68.81,
+          "text": "Aite, ja veel viimane küsimus kui suura nüur."
+        },
+        {
+          "id": 18,
+          "start": 68.85,
+          "end": 70.69,
+          "text": "20 kruonikuus."
+        },
+        {
+          "id": 19,
+          "start": 70.69,
+          "end": 74.09,
+          "text": "Veite koesiss on väga muka kordtär."
+        },
+        {
+          "id": 20,
+          "start": 74.09,
+          "end": 76.93,
+          "text": "Aga tulk eiise vaattama siis toma silmon kui ningas."
+        }
+      ]
+    },
+    {
+      "id": "d92",
+      "number": 92,
+      "title": "20.4. öppetük. Minu kotu.",
+      "path": "/audio/dialogs/d92.mp3",
+      "duration": 66.43,
+      "transcript": "20.4. öppetük. Minu kotu. Dialog yks. Naine, ma ei leia ma vihma varju. Minu vihma varju on katunud. Väeljast saab. Ma ei saa jometil ma vihma varju ta väljeminnam. Vaatakappi peale. Vaatasin. Kapi peale ei ole. Vaatak vouti alla. Vaatasin. Vouti alla ka ei ole. Otsisisti tiivan jald. Otsisin. Tiivan jald ka ei ole. Vaatasin. Ohju juurte. Vaatasin. Ohju juures ka ei ole. Ma ei nüüd paikad poltoidsinud. Keegel minu vihma varju aravarastanud. Kelle vihma varju seesin peegli kõrvalon? Noi, senju minu vihma vari. Kesselle kül sinna pani.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.18,
+          "end": 7.7,
+          "text": "20.4. öppetük. Minu kotu."
+        },
+        {
+          "id": 2,
+          "start": 7.7,
+          "end": 12.73,
+          "text": "Dialog yks."
+        },
+        {
+          "id": 3,
+          "start": 12.73,
+          "end": 20.96,
+          "text": "Naine, ma ei leia ma vihma varju. Minu vihma varju on katunud."
+        },
+        {
+          "id": 4,
+          "start": 20.96,
+          "end": 22.26,
+          "text": "Väeljast saab."
+        },
+        {
+          "id": 5,
+          "start": 22.26,
+          "end": 25.22,
+          "text": "Ma ei saa jometil ma vihma varju ta väljeminnam."
+        },
+        {
+          "id": 6,
+          "start": 25.22,
+          "end": 27.92,
+          "text": "Vaatakappi peale."
+        },
+        {
+          "id": 7,
+          "start": 27.92,
+          "end": 30.82,
+          "text": "Vaatasin. Kapi peale ei ole."
+        },
+        {
+          "id": 8,
+          "start": 30.82,
+          "end": 33.32,
+          "text": "Vaatak vouti alla."
+        },
+        {
+          "id": 9,
+          "start": 33.32,
+          "end": 36.52,
+          "text": "Vaatasin. Vouti alla ka ei ole."
+        },
+        {
+          "id": 10,
+          "start": 36.52,
+          "end": 38.56,
+          "text": "Otsisisti tiivan jald."
+        },
+        {
+          "id": 11,
+          "start": 38.56,
+          "end": 42.32,
+          "text": "Otsisin. Tiivan jald ka ei ole."
+        },
+        {
+          "id": 12,
+          "start": 42.32,
+          "end": 45.36,
+          "text": "Vaatasin. Ohju juurte."
+        },
+        {
+          "id": 13,
+          "start": 45.36,
+          "end": 48.76,
+          "text": "Vaatasin. Ohju juures ka ei ole."
+        },
+        {
+          "id": 14,
+          "start": 48.76,
+          "end": 51.0,
+          "text": "Ma ei nüüd paikad poltoidsinud."
+        },
+        {
+          "id": 15,
+          "start": 51.0,
+          "end": 53.8,
+          "text": "Keegel minu vihma varju aravarastanud."
+        },
+        {
+          "id": 16,
+          "start": 53.8,
+          "end": 57.2,
+          "text": "Kelle vihma varju seesin peegli kõrvalon?"
+        },
+        {
+          "id": 17,
+          "start": 57.2,
+          "end": 60.24,
+          "text": "Noi, senju minu vihma vari."
+        },
+        {
+          "id": 18,
+          "start": 60.24,
+          "end": 62.4,
+          "text": "Kesselle kül sinna pani."
+        }
+      ]
+    },
+    {
+      "id": "d93",
+      "number": 93,
+      "title": "20.5. öppetyk. Mis juhtus?",
+      "path": "/audio/dialogs/d93.mp3",
+      "duration": 40.57,
+      "transcript": "20.5. öppetyk. Mis juhtus? Tealog yks. Tereen. Kast ei ja kutsusite elektrikku. Ja kutsusin. Mist ei siis lahhtion. Näjte juud kui kõik on pime. Pime ja, mita kipole näha. Millale elektröraleks. Ei leühtul oli tugev torm. Vaatasi me juustele viisorid kui äkkileks kõik pivädaks. Ma kardan et siin on viga draatidas. Lähen maatan poisti odsam.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.18,
+          "end": 6.46,
+          "text": "20.5. öppetyk. Mis juhtus?"
+        },
+        {
+          "id": 2,
+          "start": 6.46,
+          "end": 14.76,
+          "text": "Tealog yks."
+        },
+        {
+          "id": 3,
+          "start": 14.76,
+          "end": 17.68,
+          "text": "Tereen. Kast ei ja kutsusite elektrikku."
+        },
+        {
+          "id": 4,
+          "start": 17.68,
+          "end": 18.96,
+          "text": "Ja kutsusin."
+        },
+        {
+          "id": 5,
+          "start": 18.96,
+          "end": 20.96,
+          "text": "Mist ei siis lahhtion."
+        },
+        {
+          "id": 6,
+          "start": 20.96,
+          "end": 22.56,
+          "text": "Näjte juud kui kõik on pime."
+        },
+        {
+          "id": 7,
+          "start": 22.56,
+          "end": 24.64,
+          "text": "Pime ja, mita kipole näha."
+        },
+        {
+          "id": 8,
+          "start": 24.64,
+          "end": 26.64,
+          "text": "Millale elektröraleks."
+        },
+        {
+          "id": 9,
+          "start": 26.64,
+          "end": 28.92,
+          "text": "Ei leühtul oli tugev torm."
+        },
+        {
+          "id": 10,
+          "start": 28.92,
+          "end": 32.16,
+          "text": "Vaatasi me juustele viisorid kui äkkileks kõik pivädaks."
+        },
+        {
+          "id": 11,
+          "start": 32.16,
+          "end": 34.88,
+          "text": "Ma kardan et siin on viga draatidas."
+        },
+        {
+          "id": 12,
+          "start": 34.88,
+          "end": 36.88,
+          "text": "Lähen maatan poisti odsam."
+        }
+      ]
+    },
+    {
+      "id": "d94",
+      "number": 94,
+      "title": "Tialokaps.",
+      "path": "/audio/dialogs/d94.mp3",
+      "duration": 32.99,
+      "transcript": "Tialokaps. Tere, käs teegutsisite toruluksepa, mis teil siin lahhti on? Ja, meil kõikis kraan tilkub ja vainitu asitude tussist vett. Valtame, mitamatehasaan. Ja see kraan on oma tega ühtul, peate uweostma. Aga tuss, mita sellega ettevõtta? Tussi ma võin kordadeha.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.12,
+          "end": 4.72,
+          "text": "Tialokaps."
+        },
+        {
+          "id": 2,
+          "start": 4.72,
+          "end": 11.7,
+          "text": "Tere, käs teegutsisite toruluksepa, mis teil siin lahhti on?"
+        },
+        {
+          "id": 3,
+          "start": 11.7,
+          "end": 16.46,
+          "text": "Ja, meil kõikis kraan tilkub ja vainitu asitude tussist vett."
+        },
+        {
+          "id": 4,
+          "start": 16.46,
+          "end": 19.02,
+          "text": "Valtame, mitamatehasaan."
+        },
+        {
+          "id": 5,
+          "start": 19.02,
+          "end": 24.42,
+          "text": "Ja see kraan on oma tega ühtul, peate uweostma."
+        },
+        {
+          "id": 6,
+          "start": 24.42,
+          "end": 27.18,
+          "text": "Aga tuss, mita sellega ettevõtta?"
+        },
+        {
+          "id": 7,
+          "start": 27.18,
+          "end": 29.26,
+          "text": "Tussi ma võin kordadeha."
+        }
+      ]
+    },
+    {
+      "id": "d95",
+      "number": 95,
+      "title": "Ohi liplikas.",
+      "path": "/audio/dialogs/d95.mp3",
+      "duration": 27.85,
+      "transcript": "Ohi liplikas. Ohi liplikas! Koi liplikas! Saan aru, ae, me kapis täragatunud on meni mütse ja krae. Kui sinan ahka panidnad siis hoja oman ahk! Ohi liplikas! Koi liplikas sa kurin ahk!",
+      "segments": [
+        {
+          "id": 1,
+          "start": 4.59,
+          "end": 7.84,
+          "text": "Ohi liplikas."
+        },
+        {
+          "id": 2,
+          "start": 7.84,
+          "end": 10.84,
+          "text": "Ohi liplikas! Koi liplikas!"
+        },
+        {
+          "id": 3,
+          "start": 10.84,
+          "end": 15.84,
+          "text": "Saan aru, ae, me kapis täragatunud on meni mütse ja krae."
+        },
+        {
+          "id": 4,
+          "start": 15.84,
+          "end": 19.84,
+          "text": "Kui sinan ahka panidnad siis hoja oman ahk!"
+        },
+        {
+          "id": 5,
+          "start": 19.84,
+          "end": 23.84,
+          "text": "Ohi liplikas! Koi liplikas sa kurin ahk!"
+        }
+      ]
+    },
+    {
+      "id": "d96",
+      "number": 96,
+      "title": "20. kuusel pätük, mis ilm tänaan, tealog yks, mis me tänas elika",
+      "path": "/audio/dialogs/d96.mp3",
+      "duration": 36.7,
+      "transcript": "20. kuusel pätük, mis ilm tänaan, tealog yks, mis me tänas elikabane, kas väljas on külm. Ma pola väljas käinutakar aad ja lupas kolm kui nii viis krati. Siis väga külm ei ole, iti agas vihma aad kapsa taama. õhtub oolik kul lupas vihma jatukeva tult nii et panais ojalt riidesse.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.37,
+          "end": 18.82,
+          "text": "20. kuusel pätük, mis ilm tänaan, tealog yks, mis me tänas elikabane, kas väljas on külm."
+        },
+        {
+          "id": 2,
+          "start": 18.82,
+          "end": 22.82,
+          "text": "Ma pola väljas käinutakar aad ja lupas kolm kui nii viis krati."
+        },
+        {
+          "id": 3,
+          "start": 22.82,
+          "end": 27.82,
+          "text": "Siis väga külm ei ole, iti agas vihma aad kapsa taama."
+        },
+        {
+          "id": 4,
+          "start": 27.82,
+          "end": 32.82,
+          "text": "õhtub oolik kul lupas vihma jatukeva tult nii et panais ojalt riidesse."
+        }
+      ]
+    },
+    {
+      "id": "d97",
+      "number": 97,
+      "title": "Tialo kaks.",
+      "path": "/audio/dialogs/d97.mp3",
+      "duration": 33.04,
+      "transcript": "Tialo kaks. Tui joi kui külm. Ma läpi külmunud. Ootasin pool tundit rohli. Mine siis kohe sou ja vainnii. Ma teen sule kuuma perna ja teet meega. Aka kui taas oleks hõköveni ka. Ouse on külhea, ma te. Sinon pärisi johe. Joksinise kõsinu kõhöeklaasikse.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 2.54,
+          "end": 4.1,
+          "text": "Tialo kaks."
+        },
+        {
+          "id": 2,
+          "start": 4.1,
+          "end": 9.23,
+          "text": "Tui joi kui külm."
+        },
+        {
+          "id": 3,
+          "start": 9.23,
+          "end": 10.75,
+          "text": "Ma läpi külmunud."
+        },
+        {
+          "id": 4,
+          "start": 10.75,
+          "end": 13.15,
+          "text": "Ootasin pool tundit rohli."
+        },
+        {
+          "id": 5,
+          "start": 13.15,
+          "end": 15.71,
+          "text": "Mine siis kohe sou ja vainnii."
+        },
+        {
+          "id": 6,
+          "start": 15.71,
+          "end": 18.43,
+          "text": "Ma teen sule kuuma perna ja teet meega."
+        },
+        {
+          "id": 7,
+          "start": 18.43,
+          "end": 21.27,
+          "text": "Aka kui taas oleks hõköveni ka."
+        },
+        {
+          "id": 8,
+          "start": 21.27,
+          "end": 23.59,
+          "text": "Ouse on külhea, ma te."
+        },
+        {
+          "id": 9,
+          "start": 23.59,
+          "end": 25.63,
+          "text": "Sinon pärisi johe."
+        },
+        {
+          "id": 10,
+          "start": 25.63,
+          "end": 28.47,
+          "text": "Joksinise kõsinu kõhöeklaasikse."
+        }
+      ]
+    },
+    {
+      "id": "d98",
+      "number": 98,
+      "title": "Sayajalgne.",
+      "path": "/audio/dialogs/d98.mp3",
+      "duration": 172.17,
+      "transcript": "Sayajalgne. Sayajalgsel oli kavas yks päiv külla minna. Uksed repikot taavas, kui jäi seismas inna. Vatas, vihmasat valgap. Näku uleks talmossi, ole hea ja tõmpajalga satakond kalossi. Koku pere ei alane usid tälle kettetessis. Ohtali juukset pystituusid, ohtase alvastrasis. Yks ja teine, kolmas, neljas, ikka lähepseki. Juba nachta laurasseljas, renkkatöyttateki. Nelja kõmne vijes, lukes. Nelja kõmne kuues. Naine võut ja alla pukes järjestuusi tuues. 70. jalka tõmpama, just hakkas. Sama ekkinäku alkas, sadu jälle lakas. Ühe kaupal oppis nürkavihaselt kalossid. Terve nädal, oma urkasistus, kurb ja moissis. Sayajalgsel oli kavas yks kut külla minna. Jalka saada kõma, enurkas ja alla lumsid tälle kettetessis. Mehe lukset pystituusid, nüntas jaltaroist.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 3.79,
+          "end": 5.79,
+          "text": "Sayajalgne."
+        },
+        {
+          "id": 2,
+          "start": 6.79,
+          "end": 9.79,
+          "text": "Sayajalgsel oli kavas yks päiv külla minna."
+        },
+        {
+          "id": 3,
+          "start": 10.79,
+          "end": 14.79,
+          "text": "Uksed repikot taavas, kui jäi seismas inna."
+        },
+        {
+          "id": 4,
+          "start": 15.79,
+          "end": 18.79,
+          "text": "Vatas, vihmasat valgap."
+        },
+        {
+          "id": 5,
+          "start": 19.79,
+          "end": 24.79,
+          "text": "Näku uleks talmossi, ole hea ja tõmpajalga satakond kalossi."
+        },
+        {
+          "id": 6,
+          "start": 25.79,
+          "end": 29.79,
+          "text": "Koku pere ei alane usid tälle kettetessis."
+        },
+        {
+          "id": 7,
+          "start": 29.79,
+          "end": 34.79,
+          "text": "Ohtali juukset pystituusid, ohtase alvastrasis."
+        },
+        {
+          "id": 8,
+          "start": 35.79,
+          "end": 41.79,
+          "text": "Yks ja teine, kolmas, neljas, ikka lähepseki."
+        },
+        {
+          "id": 9,
+          "start": 42.79,
+          "end": 47.79,
+          "text": "Juba nachta laurasseljas, renkkatöyttateki."
+        },
+        {
+          "id": 10,
+          "start": 48.79,
+          "end": 52.79,
+          "text": "Nelja kõmne vijes, lukes. Nelja kõmne kuues."
+        },
+        {
+          "id": 11,
+          "start": 53.79,
+          "end": 57.79,
+          "text": "Naine võut ja alla pukes järjestuusi tuues."
+        },
+        {
+          "id": 12,
+          "start": 58.79,
+          "end": 62.79,
+          "text": "70. jalka tõmpama, just hakkas."
+        },
+        {
+          "id": 13,
+          "start": 63.79,
+          "end": 66.79,
+          "text": "Sama ekkinäku alkas, sadu jälle lakas."
+        },
+        {
+          "id": 14,
+          "start": 67.79,
+          "end": 70.79,
+          "text": "Ühe kaupal oppis nürkavihaselt kalossid."
+        },
+        {
+          "id": 15,
+          "start": 71.79,
+          "end": 75.79,
+          "text": "Terve nädal, oma urkasistus, kurb ja moissis."
+        },
+        {
+          "id": 16,
+          "start": 81.43,
+          "end": 94.42,
+          "text": "Sayajalgsel oli kavas yks kut külla minna."
+        },
+        {
+          "id": 17,
+          "start": 94.42,
+          "end": 112.99,
+          "text": "Jalka saada kõma, enurkas ja alla lumsid tälle kettetessis."
+        },
+        {
+          "id": 18,
+          "start": 113.99,
+          "end": 116.99,
+          "text": "Mehe lukset pystituusid, nüntas jaltaroist."
+        }
+      ]
+    },
+    {
+      "id": "d99",
+      "number": 99,
+      "title": "Kurtamine on tarkku seema, tealo kõks.",
+      "path": "/audio/dialogs/d99.mp3",
+      "duration": 398.42,
+      "transcript": "Kurtamine on tarkku seema, tealo kõks. Rina, valun sa tuttavaks, se on minu superk laus, väga meeldiv minunimien Rina. Tere. Klaus on pärid saksamaalt, taka teema on eestlene. Kasti eema on öpetarud teile istigelt. Ja, minu eema ja monaema regevat kutusestigelt. Kati ei reegi teistigelt hästi. Mit te väga hästi, aga mõu pinsineesti sika päev. Valokaks. Vabantake, milla lähe pärmineron kriiga. Üheksa 30. Ja mitu tundi se soitab. Seidse ja poul tundi. Kui paillu maksab pilet. 19. kruoni. Palum mõlõüks pilet. Harjutamine tep meestriks. Tealo küks. Tervist. Tere, kast ei ole telektrik. Ei. Malen tei ja poja asepär. Minunimien hüpäämäki ja ma tulen juist pareku tartust. Vabantake kui tästeenimi on kaarel hüpäämäki. Äregameildi minunimion august. Tulkisise. Tialo kaks. Vabantake, kas puist numberüks teist lähe blasnamääle. Ei, numberüks teist lähe mustaamääle. Blasnamääle saati pusika kolmteist. Tana väga, pole tano väga. Tialo kolm. Vabantake, kas se on mere tana? Ei, se on jõe tana. Mere tana on järgmile. Aite. Tialo kneeli. Meid on koli suu sinu. Se kõl üpetaja. Kastan ka ilus? Ja, väga ilus. Kastan ka hea. Ja, väga. Kastan ka tärk. Se tama veelid ja. Tialo kuis. Nui kolm. Nui kolm. Esraa kuleb? Te rõhtust. Panun taksot. Korter? Seneramaja. Telefon? Viisõks kaheg sa 0.6. Hesti, helistame teile. Näitar. Üppitapole kunaakihilja. Tialo kõs. Tereõhtust käs oitton kodus. Ja on kül kesküsi palun. Tema severtom. Tere tom. Oitte vajas tööt kohe kutsun. Tialo kaks. Tereõhtust palun kaarit. Kaari ei elasiin. Kasssepule siis kivime korter. Nii ole. Mis numbril te helistate. Nelik kaks 0.8. Teil on vale ühentus. Sinon 0.7.9. Vabantust. Tialo kolm. Infotelefon kuuleb tereõhtust. Tere. Ma palun vanalina hoteli telefoni. Üks etk palun. Vastovatud telefonon 6.70.8.2.2.2.2.4. Tänan väga. Tialo 4. Reisi püroa kaa kuuleb tere päivast. Tere. Ma sooviksin suittan natalaks puhku. Aga et ja kuhu. Meie ka võitte suitteni põh. Kui leunas nii. Taku iläänt. No põhjama kül ei taa. Se on on nii ka kül. Heisti. Suid kesis afrikasse. Ne. Afrikas nii ka kauke. Aga sii sii taeljase võihis põnjase. Oi. Aga ma jos ka sii alju kohalik kukelt. Sellest pole mitagi. Nei ja ryhmat suida va talati koos töelgi ka. Tore. Aga misine te reisit moksavat. Näta alaika hispaa. Anjas lähepteile maksmas et see tuhat kruuni ja ita aljas kaheg sa tuhat kruuni. Ei te. Ma luen siis huma roha üle. Tialo 5. Keele keskus kuuleb tere päivast. Tere. Ma sooviksin oppita saksa keel. Millal teil järgminen kursus algab. Kaste olette varem saksa keel töppinud. Ja koulis ole nõppinud aga ma alem kõid käraunustanud. Siis sovipteile kursus mis algab ühe teist kümnen talm mail. Mitu koorda natalastu nyt toimulla. Kolm koorda natalas iga koord kaks tuinte. Ja millal kursus löppep? Kaheg üm 19. unil. Kasse sovipteile. Ma arvane et sovip. Agama heilisten teile homme veel koord. Ja mä ootama näkemiseni.",
+      "segments": [
+        {
+          "id": 1,
+          "start": 0.18,
+          "end": 10.65,
+          "text": "Kurtamine on tarkku seema, tealo kõks."
+        },
+        {
+          "id": 2,
+          "start": 10.65,
+          "end": 19.98,
+          "text": "Rina, valun sa tuttavaks, se on minu superk laus, väga meeldiv minunimien Rina."
+        },
+        {
+          "id": 3,
+          "start": 19.98,
+          "end": 20.98,
+          "text": "Tere."
+        },
+        {
+          "id": 4,
+          "start": 20.98,
+          "end": 23.98,
+          "text": "Klaus on pärid saksamaalt, taka teema on eestlene."
+        },
+        {
+          "id": 5,
+          "start": 23.98,
+          "end": 26.98,
+          "text": "Kasti eema on öpetarud teile istigelt."
+        },
+        {
+          "id": 6,
+          "start": 26.98,
+          "end": 30.98,
+          "text": "Ja, minu eema ja monaema regevat kutusestigelt."
+        },
+        {
+          "id": 7,
+          "start": 30.98,
+          "end": 32.98,
+          "text": "Kati ei reegi teistigelt hästi."
+        },
+        {
+          "id": 8,
+          "start": 32.98,
+          "end": 42.19,
+          "text": "Mit te väga hästi, aga mõu pinsineesti sika päev."
+        },
+        {
+          "id": 9,
+          "start": 42.19,
+          "end": 43.19,
+          "text": "Valokaks."
+        },
+        {
+          "id": 10,
+          "start": 43.19,
+          "end": 49.39,
+          "text": "Vabantake, milla lähe pärmineron kriiga."
+        },
+        {
+          "id": 11,
+          "start": 49.39,
+          "end": 51.39,
+          "text": "Üheksa 30."
+        },
+        {
+          "id": 12,
+          "start": 51.39,
+          "end": 53.39,
+          "text": "Ja mitu tundi se soitab."
+        },
+        {
+          "id": 13,
+          "start": 53.39,
+          "end": 55.39,
+          "text": "Seidse ja poul tundi."
+        },
+        {
+          "id": 14,
+          "start": 55.39,
+          "end": 57.39,
+          "text": "Kui paillu maksab pilet."
+        },
+        {
+          "id": 15,
+          "start": 57.39,
+          "end": 58.39,
+          "text": "19. kruoni."
+        },
+        {
+          "id": 16,
+          "start": 58.39,
+          "end": 66.09,
+          "text": "Palum mõlõüks pilet."
+        },
+        {
+          "id": 17,
+          "start": 66.09,
+          "end": 70.39,
+          "text": "Harjutamine tep meestriks."
+        },
+        {
+          "id": 18,
+          "start": 70.39,
+          "end": 86.86,
+          "text": "Tealo küks."
+        },
+        {
+          "id": 19,
+          "start": 86.86,
+          "end": 87.86,
+          "text": "Tervist."
+        },
+        {
+          "id": 20,
+          "start": 87.86,
+          "end": 89.86,
+          "text": "Tere, kast ei ole telektrik."
+        },
+        {
+          "id": 21,
+          "start": 89.86,
+          "end": 91.86,
+          "text": "Ei. Malen tei ja poja asepär."
+        },
+        {
+          "id": 22,
+          "start": 91.86,
+          "end": 94.86,
+          "text": "Minunimien hüpäämäki ja ma tulen juist pareku tartust."
+        },
+        {
+          "id": 23,
+          "start": 94.86,
+          "end": 97.86,
+          "text": "Vabantake kui tästeenimi on kaarel hüpäämäki."
+        },
+        {
+          "id": 24,
+          "start": 97.86,
+          "end": 99.86,
+          "text": "Äregameildi minunimion august."
+        },
+        {
+          "id": 25,
+          "start": 99.86,
+          "end": 101.86,
+          "text": "Tulkisise."
+        },
+        {
+          "id": 26,
+          "start": 101.86,
+          "end": 110.6,
+          "text": "Tialo kaks."
+        },
+        {
+          "id": 27,
+          "start": 110.6,
+          "end": 120.38,
+          "text": "Vabantake, kas puist numberüks teist lähe blasnamääle."
+        },
+        {
+          "id": 28,
+          "start": 120.38,
+          "end": 123.38,
+          "text": "Ei, numberüks teist lähe mustaamääle."
+        },
+        {
+          "id": 29,
+          "start": 123.38,
+          "end": 125.38,
+          "text": "Blasnamääle saati pusika kolmteist."
+        },
+        {
+          "id": 30,
+          "start": 125.38,
+          "end": 127.38,
+          "text": "Tana väga, pole tano väga."
+        },
+        {
+          "id": 31,
+          "start": 127.38,
+          "end": 143.94,
+          "text": "Tialo kolm."
+        },
+        {
+          "id": 32,
+          "start": 143.94,
+          "end": 146.94,
+          "text": "Vabantake, kas se on mere tana?"
+        },
+        {
+          "id": 33,
+          "start": 146.94,
+          "end": 147.94,
+          "text": "Ei, se on jõe tana."
+        },
+        {
+          "id": 34,
+          "start": 147.94,
+          "end": 149.94,
+          "text": "Mere tana on järgmile."
+        },
+        {
+          "id": 35,
+          "start": 149.94,
+          "end": 159.36,
+          "text": "Aite."
+        },
+        {
+          "id": 36,
+          "start": 159.36,
+          "end": 165.42,
+          "text": "Tialo kneeli."
+        },
+        {
+          "id": 37,
+          "start": 165.42,
+          "end": 167.42,
+          "text": "Meid on koli suu sinu."
+        },
+        {
+          "id": 38,
+          "start": 167.42,
+          "end": 169.42,
+          "text": "Se kõl üpetaja."
+        },
+        {
+          "id": 39,
+          "start": 169.42,
+          "end": 171.42,
+          "text": "Kastan ka ilus?"
+        },
+        {
+          "id": 40,
+          "start": 171.42,
+          "end": 173.42,
+          "text": "Ja, väga ilus."
+        },
+        {
+          "id": 41,
+          "start": 173.42,
+          "end": 175.42,
+          "text": "Kastan ka hea."
+        },
+        {
+          "id": 42,
+          "start": 175.42,
+          "end": 177.42,
+          "text": "Ja, väga."
+        },
+        {
+          "id": 43,
+          "start": 177.42,
+          "end": 185.57,
+          "text": "Kastan ka tärk."
+        },
+        {
+          "id": 44,
+          "start": 185.57,
+          "end": 191.95,
+          "text": "Se tama veelid ja."
+        },
+        {
+          "id": 45,
+          "start": 191.95,
+          "end": 193.95,
+          "text": "Tialo kuis."
+        },
+        {
+          "id": 46,
+          "start": 193.95,
+          "end": 195.95,
+          "text": "Nui kolm."
+        },
+        {
+          "id": 47,
+          "start": 195.95,
+          "end": 197.95,
+          "text": "Nui kolm."
+        },
+        {
+          "id": 48,
+          "start": 197.95,
+          "end": 201.78,
+          "text": "Esraa kuleb?"
+        },
+        {
+          "id": 49,
+          "start": 201.78,
+          "end": 203.78,
+          "text": "Te rõhtust."
+        },
+        {
+          "id": 50,
+          "start": 203.78,
+          "end": 205.78,
+          "text": "Panun taksot."
+        },
+        {
+          "id": 51,
+          "start": 205.78,
+          "end": 206.78,
+          "text": "Korter?"
+        },
+        {
+          "id": 52,
+          "start": 206.78,
+          "end": 207.78,
+          "text": "Seneramaja."
+        },
+        {
+          "id": 53,
+          "start": 207.78,
+          "end": 208.78,
+          "text": "Telefon?"
+        },
+        {
+          "id": 54,
+          "start": 208.78,
+          "end": 210.78,
+          "text": "Viisõks kaheg sa 0.6."
+        },
+        {
+          "id": 55,
+          "start": 210.78,
+          "end": 212.78,
+          "text": "Hesti, helistame teile."
+        },
+        {
+          "id": 56,
+          "start": 212.78,
+          "end": 219.57,
+          "text": "Näitar."
+        },
+        {
+          "id": 57,
+          "start": 219.57,
+          "end": 221.57,
+          "text": "Üppitapole kunaakihilja."
+        },
+        {
+          "id": 58,
+          "start": 221.57,
+          "end": 231.95,
+          "text": "Tialo kõs."
+        },
+        {
+          "id": 59,
+          "start": 231.95,
+          "end": 233.95,
+          "text": "Tereõhtust käs oitton kodus."
+        },
+        {
+          "id": 60,
+          "start": 233.95,
+          "end": 235.95,
+          "text": "Ja on kül kesküsi palun."
+        },
+        {
+          "id": 61,
+          "start": 235.95,
+          "end": 236.95,
+          "text": "Tema severtom."
+        },
+        {
+          "id": 62,
+          "start": 236.95,
+          "end": 237.95,
+          "text": "Tere tom."
+        },
+        {
+          "id": 63,
+          "start": 237.95,
+          "end": 244.73,
+          "text": "Oitte vajas tööt kohe kutsun."
+        },
+        {
+          "id": 64,
+          "start": 244.73,
+          "end": 252.78,
+          "text": "Tialo kaks."
+        },
+        {
+          "id": 65,
+          "start": 252.78,
+          "end": 254.78,
+          "text": "Tereõhtust palun kaarit."
+        },
+        {
+          "id": 66,
+          "start": 254.78,
+          "end": 256.78,
+          "text": "Kaari ei elasiin."
+        },
+        {
+          "id": 67,
+          "start": 256.78,
+          "end": 258.78,
+          "text": "Kasssepule siis kivime korter."
+        },
+        {
+          "id": 68,
+          "start": 258.78,
+          "end": 259.78,
+          "text": "Nii ole."
+        },
+        {
+          "id": 69,
+          "start": 259.78,
+          "end": 260.78,
+          "text": "Mis numbril te helistate."
+        },
+        {
+          "id": 70,
+          "start": 260.78,
+          "end": 262.78,
+          "text": "Nelik kaks 0.8."
+        },
+        {
+          "id": 71,
+          "start": 262.78,
+          "end": 264.78,
+          "text": "Teil on vale ühentus."
+        },
+        {
+          "id": 72,
+          "start": 264.78,
+          "end": 265.78,
+          "text": "Sinon 0.7.9."
+        },
+        {
+          "id": 73,
+          "start": 265.78,
+          "end": 272.54,
+          "text": "Vabantust."
+        },
+        {
+          "id": 74,
+          "start": 272.54,
+          "end": 280.02,
+          "text": "Tialo kolm."
+        },
+        {
+          "id": 75,
+          "start": 280.02,
+          "end": 282.02,
+          "text": "Infotelefon kuuleb tereõhtust."
+        },
+        {
+          "id": 76,
+          "start": 282.02,
+          "end": 283.02,
+          "text": "Tere."
+        },
+        {
+          "id": 77,
+          "start": 283.02,
+          "end": 285.02,
+          "text": "Ma palun vanalina hoteli telefoni."
+        },
+        {
+          "id": 78,
+          "start": 285.02,
+          "end": 287.02,
+          "text": "Üks etk palun."
+        },
+        {
+          "id": 79,
+          "start": 287.02,
+          "end": 292.02,
+          "text": "Vastovatud telefonon 6.70.8.2.2.2.2.4."
+        },
+        {
+          "id": 80,
+          "start": 292.02,
+          "end": 298.01,
+          "text": "Tänan väga."
+        },
+        {
+          "id": 81,
+          "start": 298.01,
+          "end": 305.77,
+          "text": "Tialo 4."
+        },
+        {
+          "id": 82,
+          "start": 305.77,
+          "end": 307.77,
+          "text": "Reisi püroa kaa kuuleb tere päivast."
+        },
+        {
+          "id": 83,
+          "start": 307.77,
+          "end": 308.77,
+          "text": "Tere."
+        },
+        {
+          "id": 84,
+          "start": 308.77,
+          "end": 310.77,
+          "text": "Ma sooviksin suittan natalaks puhku."
+        },
+        {
+          "id": 85,
+          "start": 310.77,
+          "end": 312.77,
+          "text": "Aga et ja kuhu."
+        },
+        {
+          "id": 86,
+          "start": 312.77,
+          "end": 314.77,
+          "text": "Meie ka võitte suitteni põh."
+        },
+        {
+          "id": 87,
+          "start": 314.77,
+          "end": 315.77,
+          "text": "Kui leunas nii."
+        },
+        {
+          "id": 88,
+          "start": 315.77,
+          "end": 316.77,
+          "text": "Taku iläänt."
+        },
+        {
+          "id": 89,
+          "start": 316.77,
+          "end": 318.77,
+          "text": "No põhjama kül ei taa."
+        },
+        {
+          "id": 90,
+          "start": 318.77,
+          "end": 319.77,
+          "text": "Se on on nii ka kül."
+        },
+        {
+          "id": 91,
+          "start": 319.77,
+          "end": 320.77,
+          "text": "Heisti."
+        },
+        {
+          "id": 92,
+          "start": 320.77,
+          "end": 322.77,
+          "text": "Suid kesis afrikasse."
+        },
+        {
+          "id": 93,
+          "start": 322.77,
+          "end": 323.77,
+          "text": "Ne."
+        },
+        {
+          "id": 94,
+          "start": 323.77,
+          "end": 325.77,
+          "text": "Afrikas nii ka kauke."
+        },
+        {
+          "id": 95,
+          "start": 325.77,
+          "end": 328.77,
+          "text": "Aga sii sii taeljase võihis põnjase."
+        },
+        {
+          "id": 96,
+          "start": 328.77,
+          "end": 331.77,
+          "text": "Oi. Aga ma jos ka sii alju kohalik kukelt."
+        },
+        {
+          "id": 97,
+          "start": 331.77,
+          "end": 333.77,
+          "text": "Sellest pole mitagi."
+        },
+        {
+          "id": 98,
+          "start": 333.77,
+          "end": 335.77,
+          "text": "Nei ja ryhmat suida va talati koos töelgi ka."
+        },
+        {
+          "id": 99,
+          "start": 335.77,
+          "end": 336.77,
+          "text": "Tore."
+        },
+        {
+          "id": 100,
+          "start": 336.77,
+          "end": 338.77,
+          "text": "Aga misine te reisit moksavat."
+        },
+        {
+          "id": 101,
+          "start": 338.77,
+          "end": 340.77,
+          "text": "Näta alaika hispaa."
+        },
+        {
+          "id": 102,
+          "start": 340.77,
+          "end": 345.77,
+          "text": "Anjas lähepteile maksmas et see tuhat kruuni ja ita aljas kaheg sa tuhat kruuni."
+        },
+        {
+          "id": 103,
+          "start": 345.77,
+          "end": 346.77,
+          "text": "Ei te."
+        },
+        {
+          "id": 104,
+          "start": 346.77,
+          "end": 353.79,
+          "text": "Ma luen siis huma roha üle."
+        },
+        {
+          "id": 105,
+          "start": 353.79,
+          "end": 354.79,
+          "text": "Tialo 5."
+        },
+        {
+          "id": 106,
+          "start": 354.79,
+          "end": 363.39,
+          "text": "Keele keskus kuuleb tere päivast."
+        },
+        {
+          "id": 107,
+          "start": 363.39,
+          "end": 364.39,
+          "text": "Tere."
+        },
+        {
+          "id": 108,
+          "start": 364.39,
+          "end": 366.39,
+          "text": "Ma sooviksin oppita saksa keel."
+        },
+        {
+          "id": 109,
+          "start": 366.39,
+          "end": 368.39,
+          "text": "Millal teil järgminen kursus algab."
+        },
+        {
+          "id": 110,
+          "start": 368.39,
+          "end": 371.39,
+          "text": "Kaste olette varem saksa keel töppinud."
+        },
+        {
+          "id": 111,
+          "start": 371.39,
+          "end": 374.39,
+          "text": "Ja koulis ole nõppinud aga ma alem kõid käraunustanud."
+        },
+        {
+          "id": 112,
+          "start": 375.39,
+          "end": 379.39,
+          "text": "Siis sovipteile kursus mis algab ühe teist kümnen talm mail."
+        },
+        {
+          "id": 113,
+          "start": 379.39,
+          "end": 381.39,
+          "text": "Mitu koorda natalastu nyt toimulla."
+        },
+        {
+          "id": 114,
+          "start": 381.39,
+          "end": 384.39,
+          "text": "Kolm koorda natalas iga koord kaks tuinte."
+        },
+        {
+          "id": 115,
+          "start": 384.39,
+          "end": 386.39,
+          "text": "Ja millal kursus löppep?"
+        },
+        {
+          "id": 116,
+          "start": 386.39,
+          "end": 388.39,
+          "text": "Kaheg üm 19. unil."
+        },
+        {
+          "id": 117,
+          "start": 388.39,
+          "end": 390.39,
+          "text": "Kasse sovipteile."
+        },
+        {
+          "id": 118,
+          "start": 390.39,
+          "end": 393.39,
+          "text": "Ma arvane et sovip. Agama heilisten teile homme veel koord."
+        },
+        {
+          "id": 119,
+          "start": 393.39,
+          "end": 396.39,
+          "text": "Ja mä ootama näkemiseni."
+        }
+      ]
+    }
+  ]
+}

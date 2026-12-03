@@ -1,0 +1,629 @@
+{
+  "schemaVersion": 1,
+  "id": "l19-helistame",
+  "sourceBook": "course-a1",
+  "lessonNumber": 19,
+  "title": "Helistame",
+  "subtitle": "Телефонные разговоры, передача сообщений, управление глаголов (küsima/vastama/tänama) и приставки sisse/välja",
+  "location": "Офис и таксофон 90-х в Таллине",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/tallinn_classroom_office.png",
+    "cover": "/assets/ui/covers/l19.png",
+    "characters": {
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l19.mp3",
+    "duration": 122.54
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoogid 1–2 · Звонок в офис и передача сообщения",
+      "setting": "Деловые звонки: линия занята, а нужного коллеги нет на месте.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "l19-d1-01",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Advokaadibüroo Peeter ja Pojad, tere päevast!",
+          "ru": "Адвокатское бюро «Пеэтер и сыновья», добрый день!",
+          "start": 11.08,
+          "end": 17.57,
+          "grammarNote": null,
+          "glossary": {
+            "advokaadibüroo": "адвокатское бюро"
+          }
+        },
+        {
+          "id": "l19-d1-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Tere! Kas ma võiksin rääkida härra Järvega?",
+          "ru": "Здравствуйте! Могу я поговорить с господином Ярвом?",
+          "start": 17.57,
+          "end": 21.57,
+          "grammarNote": "rääkima + kellega? (-ga): härra Järvega.",
+          "glossary": {
+            "rääkida": "поговорить"
+          }
+        },
+        {
+          "id": "l19-d1-03",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Vabandage, härra Järv räägib praegu teise telefoniga. Kas te soovite oodata või helistate hiljem uuesti?",
+          "ru": "Извините, господин Ярв сейчас говорит по другому телефону. Вы хотите подождать или перезвоните позже?",
+          "start": 27.57,
+          "end": 30.57,
+          "grammarNote": "hiljem = позже; uuesti = снова.",
+          "glossary": {
+            "hiljem": "позже",
+            "uuesti": "снова"
+          }
+        },
+        {
+          "id": "l19-d1-04",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Ma helistan poole tunni pärast. Palun öelge talle, et Hannes Lind helistas ja et ma ootan tema kõnet täna pärast lõunat.",
+          "ru": "Я перезвоню через полчаса. Пожалуйста, передайте ему, что звонил Ханнес Линд и что я жду его звонка сегодня после обеда.",
+          "start": 54.88,
+          "end": 57.88,
+          "grammarNote": "poole tunni pärast = «через полчаса» (omastav + pärast).",
+          "glossary": {
+            "poole tunni pärast": "через полчаса",
+            "kõnet": "звонка"
+          }
+        },
+        {
+          "id": "l19-d1-05",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Aitäh, ütlen edasi! Head päeva!",
+          "ru": "Спасибо, передам! Хорошего дня!",
+          "start": 57.88,
+          "end": 59.88,
+          "grammarNote": "edasi ütlema = «передать (сообщение)».",
+          "glossary": {
+            "ütlen edasi": "передам"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dialoogid 3–4 · Командировка и приглашение на годовщину",
+      "setting": "Перенос совещания и тёплый звонок друзьям с приглашением в Лахемаа.",
+      "background": "/assets/bg/tallinn_classroom_office.png",
+      "lines": [
+        {
+          "id": "l19-d2-01",
+          "speaker": "martin",
+          "emotion": "neutral",
+          "et": "Härra Valget täna ei ole, ta on komandeeringus. Ta on tagasi järgmisel nädalal.",
+          "ru": "Господина Валге сегодня нет, он в командировке. Он вернётся на следующей неделе.",
+          "start": 82.75,
+          "end": 84.75,
+          "grammarNote": "komandeeringus = в командировке.",
+          "glossary": {
+            "komandeeringus": "в командировке"
+          }
+        },
+        {
+          "id": "l19-d2-02",
+          "speaker": "player",
+          "emotion": "neutral",
+          "et": "Kas te võiksite talle edasi öelda, et koosoleku aeg on muutunud? See toimub teisipäeval kell 12.15.",
+          "ru": "Не могли бы вы передать ему, что время собрания изменилось? Оно состоится во вторник в 12:15.",
+          "start": 92.75,
+          "end": 96.75,
+          "grammarNote": "muutuma -> on muutunud («изменилось»).",
+          "glossary": {
+            "on muutunud": "изменилось",
+            "toimub": "состоится"
+          }
+        },
+        {
+          "id": "l19-d2-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Siiri kuuleb! Oi, kui vahva! Tuleme kindlasti teie suvilasse Lahemaale pidu pidama!",
+          "ru": "Сийри слушает! Ой, как здорово! Мы обязательно приедем к вам на дачу в Лахемаа праздновать!",
+          "start": 0.0,
+          "end": 6.84,
+          "grammarNote": "pidu pidama = «устраивать праздник»; suvila = «дача».",
+          "glossary": {
+            "vahva": "здорово, классно",
+            "suvilasse": "на дачу",
+            "pidu pidama": "праздновать"
+          },
+          "track": "/audio/tts/l19/l19-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-verb-gov-l19",
+      "title": "Управление глаголов: küsima, vastama, tänama",
+      "summary": "küsima kellelt? (-lt): Küsi sekretärilt! vastama kellele/millele? (-le): Vasta küsimusele! tänama keda? mille eest?: Tänan teid kutse eest!",
+      "examples": [
+        {
+          "et": "Küsige infot sekretärilt! Palun vastake kirjadele!",
+          "ru": "Спросите информацию у секретаря! Пожалуйста, ответьте на письма!"
+        },
+        {
+          "et": "Tänan teid kutse eest! Tänan teda lillede eest.",
+          "ru": "Благодарю вас за приглашение! Благодарю её/его за цветы."
+        }
+      ]
+    },
+    {
+      "id": "g-sisse-valja",
+      "title": "Глагольные наречия sisse (внутрь) и välja (наружу)",
+      "summary": "sisse astuma (войти), sisse panema (вставить/положить внутрь), ülikooli sisse saama (поступить в вуз). välja nägema (выглядеть), välja tegema (угощать за свой счёт), välja tulema (сводить концы с концами / получаться).",
+      "examples": [
+        {
+          "et": "Te näete selles mantlis väga kaunis välja!",
+          "ru": "Вы выглядите в этом пальто очень красиво!"
+        },
+        {
+          "et": "Ma sain täna palka. Ma teen sulle välja!",
+          "ru": "Я сегодня получил зарплату. Я тебя угощаю!"
+        }
+      ]
+    },
+    {
+      "id": "g-timemachine-19",
+      "title": "Машина времени 90-х: таксофоны и экстренные номера",
+      "summary": "В 1998 году звонили из таксофонов по телефонной карте (telefonikaart), а экстренных номеров было четыре (001/003/004/112). Сегодня в Эстонии действует единый европейский номер экстренной помощи — 112!",
+      "examples": [
+        {
+          "et": "1998: Võtke välja telefonikaart ja sisestage kaart -> Сегодня: mobiiltelefon ja 112.",
+          "ru": "Таксофонная карта 90-х vs единый 112 сегодня."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l19-ex1",
+      "kind": "choice",
+      "prompt": "Какой послелог используется с глаголом «tänama» («Спасибо за приглашение!»)?",
+      "options": [
+        "Tänan teid kutse eest!",
+        "Tänan teid kutsele!",
+        "Tänan teid kutsest!",
+        "Tänan teid kutsega!"
+      ],
+      "answer": "Tänan teid kutse eest!",
+      "hint": "tänama keda? mille eest?",
+      "explanation": "Tänan teid kutse eest!"
+    },
+    {
+      "id": "l19-ex2",
+      "kind": "fill_gap",
+      "prompt": "Поставь «küsimus» в нужный падеж после vastama: «Ta oskab ___ vastata.»",
+      "etTemplate": "Ta oskab ___ vastata.",
+      "answer": "küsimusele",
+      "accepted": [
+        "küsimusele"
+      ],
+      "hint": "vastama millele? (-le).",
+      "explanation": "Ta oskab küsimusele vastata."
+    },
+    {
+      "id": "l19-ex3",
+      "kind": "choice",
+      "prompt": "Что означает идиома «Ma teen sulle välja!»?",
+      "options": [
+        "Я тебя угощаю (плачу за тебя)!",
+        "Я выхожу из дома!",
+        "Я делаю тебе подарок!",
+        "Я звоню тебе снаружи!"
+      ],
+      "answer": "Я тебя угощаю (плачу за тебя)!",
+      "hint": "Контекст: «Ma sain täna palka...»",
+      "explanation": "välja tegema = угощать за свой счёт."
+    },
+    {
+      "id": "l19-ex4",
+      "kind": "choice",
+      "prompt": "Как сказать по телефону «Линия занята»?",
+      "options": [
+        "Liin on kinni.",
+        "Liin on lahti.",
+        "Liin kutsub.",
+        "Liin on vaba."
+      ],
+      "answer": "Liin on kinni.",
+      "hint": "Piip-piip-piip. Number on...",
+      "explanation": "Telefon / Number / Liin on kinni."
+    },
+    {
+      "id": "l19-ex5",
+      "kind": "fill_gap",
+      "prompt": "Вставь sisse или välja: «Te näete selles mantlis väga kaunis ___!»",
+      "etTemplate": "Te näete selles mantlis väga kaunis ___!",
+      "answer": "välja",
+      "accepted": [
+        "välja"
+      ],
+      "hint": "välja nägema = выглядеть.",
+      "explanation": "välja nägema."
+    },
+    {
+      "id": "l19-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери фразу «Можно что-нибудь передать?»:",
+      "tokens": [
+        "Kas",
+        "on",
+        "midagi",
+        "edasi",
+        "öelda?"
+      ],
+      "answer": "Kas on midagi edasi öelda?",
+      "hint": "edasi öelda = передать.",
+      "explanation": "Диалог 2.",
+      "audioTrack": "/audio/tts/l19/ex-l19-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 2.48
+    },
+    {
+      "id": "l19-ex7",
+      "kind": "speak",
+      "prompt": "Спроси по телефону: «Могу я поговорить с господином Силла?»:",
+      "answer": "Kas ma võiksin rääkida härra Sillaga?",
+      "hint": "Sild -> Sillaga.",
+      "explanation": "NB!."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Оператор Коммутатора",
+    "title": "Горячая линия (без подсказок!)",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Прими деловые звонки, не перепутай sisse/välja и управление küsima/vastama/tänama!",
+    "victory": "Все звонки соединены безупречно! Урок 19 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l19-b1",
+        "kind": "choice",
+        "prompt": "Что означает «Urmas ei saanud sel sügisel ülikooli sisse»?",
+        "options": [
+          "Урмас не поступил этой осенью в университет.",
+          "Урмас окончил университет.",
+          "Урмас вышел из университета.",
+          "Урмас работает в университете."
+        ],
+        "answer": "Урмас не поступил этой осенью в университет.",
+        "explanation": "sisse saama = поступить."
+      },
+      {
+        "id": "l19-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь нужный падеж: «Küsi seda pilti ___!» (у Лийли — Liili + -lt)",
+        "etTemplate": "Küsi seda pilti ___!",
+        "answer": "Liililt",
+        "accepted": [
+          "Liililt"
+        ],
+        "explanation": "küsima kellelt?: Liililt."
+      },
+      {
+        "id": "l19-b3",
+        "kind": "choice",
+        "prompt": "Какой единый номер экстренной помощи действует в Эстонии сегодня?",
+        "options": [
+          "112",
+          "001",
+          "003",
+          "911"
+        ],
+        "answer": "112",
+        "explanation": "Сегодня в Эстонии (и ЕС) 112 объединяет полицию, скорую и пожарных."
+      },
+      {
+        "id": "l19-b4",
+        "kind": "choice",
+        "prompt": "Как сказать «Телефон сломан / неисправен»?",
+        "options": [
+          "Telefon on rikkis / katki.",
+          "Telefon kutsub.",
+          "Telefon on kinni.",
+          "Telefon on kohal."
+        ],
+        "answer": "Telefon on rikkis / katki.",
+        "explanation": "Telefon ei tööta / on katki / on rikkis."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v19-01",
+      "lesson": 19,
+      "et": "kõne",
+      "forms": "kõne · kõne · kõnet",
+      "ru": "звонок, речь",
+      "en": "call, speech",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-02",
+      "lesson": 19,
+      "et": "komandeering",
+      "forms": "komandeering · komandeeringu · komandeeringut",
+      "ru": "командировка",
+      "en": "business trip",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-03",
+      "lesson": 19,
+      "et": "nõupidamine",
+      "forms": "nõupidamine · nõupidamise · nõupidamist",
+      "ru": "совещание",
+      "en": "meeting, consultation",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-04",
+      "lesson": 19,
+      "et": "kutse",
+      "forms": "kutse · kutse · kutset",
+      "ru": "приглашение",
+      "en": "invitation",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-05",
+      "lesson": 19,
+      "et": "suvila",
+      "forms": "suvila · suvila · suvilat",
+      "ru": "дача",
+      "en": "summer cottage",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-06",
+      "lesson": 19,
+      "et": "taksofon",
+      "forms": "taksofon · taksofoni · taksofoni",
+      "ru": "таксофон",
+      "en": "payphone",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-07",
+      "lesson": 19,
+      "et": "toru",
+      "forms": "toru · toru · toru",
+      "ru": "трубка (телефонная), труба",
+      "en": "receiver, pipe",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-08",
+      "lesson": 19,
+      "et": "liin",
+      "forms": "liin · liini · liini",
+      "ru": "линия",
+      "en": "line",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-09",
+      "lesson": 19,
+      "et": "rike",
+      "forms": "rike · rikke · riket",
+      "ru": "неисправность, поломка",
+      "en": "fault, breakdown",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-10",
+      "lesson": 19,
+      "et": "kiirabi",
+      "forms": "kiirabi · kiirabi · kiirabi",
+      "ru": "скорая помощь",
+      "en": "ambulance",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-11",
+      "lesson": 19,
+      "et": "tuletõrje",
+      "forms": "tuletõrje · tuletõrje · tuletõrjet",
+      "ru": "пожарная охрана",
+      "en": "fire service",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-12",
+      "lesson": 19,
+      "et": "kirjastus",
+      "forms": "kirjastus · kirjastuse · kirjastust",
+      "ru": "издательство",
+      "en": "publishing house",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-13",
+      "lesson": 19,
+      "et": "tasku",
+      "forms": "tasku · tasku · taskut",
+      "ru": "карман",
+      "en": "pocket",
+      "pos": "noun"
+    },
+    {
+      "id": "v19-14",
+      "lesson": 19,
+      "et": "vajalik",
+      "forms": "vajalik · vajaliku · vajalikku",
+      "ru": "необходимый",
+      "en": "necessary",
+      "pos": "adj"
+    },
+    {
+      "id": "v19-15",
+      "lesson": 19,
+      "et": "vahva",
+      "forms": "vahva · vahva · vahvat",
+      "ru": "классный, славный",
+      "en": "great, fun",
+      "pos": "adj"
+    },
+    {
+      "id": "v19-16",
+      "lesson": 19,
+      "et": "rikkis",
+      "forms": "rikkis",
+      "ru": "неисправен, сломан",
+      "en": "out of order",
+      "pos": "adv"
+    },
+    {
+      "id": "v19-17",
+      "lesson": 19,
+      "et": "katki",
+      "forms": "katki",
+      "ru": "сломан, разбит",
+      "en": "broken",
+      "pos": "adv"
+    },
+    {
+      "id": "v19-18",
+      "lesson": 19,
+      "et": "uuesti",
+      "forms": "uuesti",
+      "ru": "снова, заново",
+      "en": "again",
+      "pos": "adv"
+    },
+    {
+      "id": "v19-19",
+      "lesson": 19,
+      "et": "hiljem",
+      "forms": "hiljem",
+      "ru": "позже",
+      "en": "later",
+      "pos": "adv"
+    },
+    {
+      "id": "v19-20",
+      "lesson": 19,
+      "et": "kindlasti",
+      "forms": "kindlasti",
+      "ru": "обязательно, точно",
+      "en": "definitely",
+      "pos": "adv"
+    },
+    {
+      "id": "v19-21",
+      "lesson": 19,
+      "et": "ühendama",
+      "forms": "ühendama · ühendada · ühendab",
+      "ru": "соединять",
+      "en": "to connect",
+      "pos": "verb"
+    },
+    {
+      "id": "v19-22",
+      "lesson": 19,
+      "et": "kasutama",
+      "forms": "kasutama · kasutada · kasutab",
+      "ru": "использовать",
+      "en": "to use",
+      "pos": "verb"
+    },
+    {
+      "id": "v19-23",
+      "lesson": 19,
+      "et": "sisestama",
+      "forms": "sisestama · sisestada · sisestab",
+      "ru": "вставлять, вводить",
+      "en": "to insert",
+      "pos": "verb"
+    },
+    {
+      "id": "v19-24",
+      "lesson": 19,
+      "et": "muutuma",
+      "forms": "muutuma · muutuda · muutub",
+      "ru": "меняться",
+      "en": "to change",
+      "pos": "verb"
+    },
+    {
+      "id": "v19-25",
+      "lesson": 19,
+      "et": "tänama",
+      "forms": "tänama · tänada · tänab",
+      "ru": "благодарить",
+      "en": "to thank",
+      "pos": "verb"
+    },
+    {
+      "id": "v19-26",
+      "lesson": 19,
+      "et": "jätma",
+      "forms": "jätma · jätta · jätab",
+      "ru": "оставлять",
+      "en": "to leave",
+      "pos": "verb"
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "id": "l24-kodu",
+  "sourceBook": "course-a1",
+  "lessonNumber": 24,
+  "title": "Minu kodu",
+  "subtitle": "Мебель и техника, полная триада послелогов (peale/peal/pealt, alla/all/alt, kõrvale/kõrval/kõrvalt) и глаголы с ette",
+  "location": "Новая квартира — гостиная и кухня",
+  "season": null,
+  "assets": {
+    "background": "/assets/bg/estonian_home_living.png",
+    "cover": "/assets/ui/covers/l24.png",
+    "characters": {
+      "martin": {
+        "name": "Martin",
+        "role": "Kolleeg · Коллега и сосед",
+        "accent": "#8B5CF6",
+        "sprites": {
+          "neutral": "/assets/sprites/martin_neutral.png?v=2",
+          "happy": "/assets/sprites/martin_neutral.png?v=2",
+          "serious": "/assets/sprites/martin_serious.png?v=2"
+        }
+      },
+      "mare": {
+        "name": "Mare",
+        "role": "Ettekandja · Бариста и гид",
+        "accent": "#0072CE",
+        "sprites": {
+          "neutral": "/assets/sprites/mare_neutral.png",
+          "happy": "/assets/sprites/mare_happy.png",
+          "serious": "/assets/sprites/mare_serious.png"
+        }
+      },
+      "kati": {
+        "name": "Kati",
+        "role": "Sõber · Подруга",
+        "accent": "#E89D3C",
+        "sprites": {
+          "neutral": "/assets/sprites/kati_happy.png",
+          "happy": "/assets/sprites/kati_happy.png",
+          "thinking": "/assets/sprites/kati_thinking.png"
+        }
+      },
+      "player": {
+        "name": "Sina (Ты)",
+        "role": "Õppija · Игрок",
+        "accent": "#60A5FA",
+        "sprites": {
+          "neutral": "/assets/sprites/mascot_happy.png",
+          "happy": "/assets/sprites/mascot_happy.png"
+        }
+      },
+      "mascot": {
+        "name": "Hõbekass",
+        "role": "Õpetaja · Маскот",
+        "accent": "#94A3B8",
+        "sprites": {
+          "happy": "/assets/sprites/mascot_happy.png",
+          "strict": "/assets/sprites/mascot_strict.png"
+        }
+      }
+    }
+  },
+  "audio": {
+    "track": "/audio/lessons/l24.mp3",
+    "duration": 61.86
+  },
+  "scenes": [
+    {
+      "id": "d1",
+      "title": "Dialoog 1 · Куда пропал мой зонтик?",
+      "setting": "На улице дождь, а Мартин обыскал всю квартиру в поисках своего зонтика.",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "l24-d1-01",
+          "speaker": "martin",
+          "emotion": "serious",
+          "et": "Naine! Ma ei leia oma vihmavarju! Minu vihmavari on kadunud. Väljas sajab, ma ei saa ju ometi ilma vihmavarjuta välja minna!",
+          "ru": "Жена! Я не могу найти свой зонтик! Мой зонт пропал. На улице дождь, не могу же я выйти без зонта!",
+          "start": 18.83,
+          "end": 23.83,
+          "grammarNote": "ilma + -ta (падеж ilmaütlev): ilma vihmavarjuta («без зонта»).",
+          "glossary": {
+            "vihmavari": "зонтик",
+            "kadunud": "пропал",
+            "ilma vihmavarjuta": "без зонта"
+          }
+        },
+        {
+          "id": "l24-d1-02",
+          "speaker": "mare",
+          "emotion": "neutral",
+          "et": "Vaata kapi peale! Vaata voodi alla! Otsi siis diivani alt!",
+          "ru": "Посмотри на шкаф! Посмотри под кровать! Поищи тогда под диваном!",
+          "start": 25.83,
+          "end": 27.83,
+          "grammarNote": "kapi peale (Kuhu?), voodi alla (Kuhu?), diivani alt (Kust? — с otsima часто используется Kust!).",
+          "glossary": {
+            "kapi peale": "на шкаф",
+            "voodi alla": "под кровать",
+            "diivani alt": "из-под дивана"
+          }
+        },
+        {
+          "id": "l24-d1-03",
+          "speaker": "martin",
+          "emotion": "serious",
+          "et": "Vaatasin! Kapi peal ei ole, voodi all ei ole, diivani all ka ei ole, ahju juures ka ei ole! Keegi on minu vihmavarju ära varastanud!",
+          "ru": "Смотрел! На шкафу нет, под кроватью нет, под диваном тоже нет, у печки тоже нет! Кто-то украл мой зонтик!",
+          "start": 41.83,
+          "end": 44.83,
+          "grammarNote": "ära varastama = украсть.",
+          "glossary": {
+            "ahju juures": "у печи",
+            "varastanud": "украл"
+          }
+        },
+        {
+          "id": "l24-d1-04",
+          "speaker": "mare",
+          "emotion": "happy",
+          "et": "Aga kelle vihmavari see siin peegli kõrval on?",
+          "ru": "А чей же это зонтик тут рядом с зеркалом?",
+          "start": 44.83,
+          "end": 48.83,
+          "grammarNote": "peegel -> peegli kõrval («рядом с зеркалом»).",
+          "glossary": {
+            "peegli kõrval": "рядом с зеркалом"
+          }
+        },
+        {
+          "id": "l24-d1-05",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Oi, see on ju minu vihmavari! Kes selle küll sinna pani?",
+          "ru": "Ой, да это же мой зонтик! И кто только его туда положил?",
+          "start": 48.83,
+          "end": 52.83,
+          "grammarNote": null,
+          "glossary": {
+            "sinna": "туда"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Uus korter · Мебель и шутка про тонкие стены",
+      "setting": "Обсуждаем обстановку комнат и смешную проблему с соседями.",
+      "background": "/assets/bg/estonian_home_living.png",
+      "lines": [
+        {
+          "id": "l24-d2-01",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Meie uus korter on suurepärane, ainult üks asi on halb: naabrid kuulevad, mis me räägime!",
+          "ru": "Наша новая квартира прекрасная, только одна вещь плоха: соседи слышат, о чём мы говорим!",
+          "start": 0.0,
+          "end": 7.11,
+          "grammarNote": null,
+          "glossary": {
+            "kuulevad": "слышат"
+          },
+          "track": "/audio/tts/l24/l24-d2-01.mp3"
+        },
+        {
+          "id": "l24-d2-02",
+          "speaker": "martin",
+          "emotion": "happy",
+          "et": "Pange seinale paks vaip!",
+          "ru": "Повесьте на стену толстый ковёр!",
+          "start": 14.83,
+          "end": 18.83,
+          "grammarNote": "paks vaip = толстый ковёр.",
+          "glossary": {
+            "seinale": "на стену",
+            "paks vaip": "толстый ковёр"
+          }
+        },
+        {
+          "id": "l24-d2-03",
+          "speaker": "kati",
+          "emotion": "happy",
+          "et": "Siis ei kuule ju meie, mida nemad räägivad!",
+          "ru": "Тогда же мы не будем слышать, о чём говорят они!",
+          "start": 0.0,
+          "end": 3.13,
+          "grammarNote": null,
+          "glossary": {
+            "nemad": "они"
+          },
+          "track": "/audio/tts/l24/l24-d2-03.mp3"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-postp-full-l24",
+      "title": "Полная таблица послелогов места",
+      "summary": "Все 6 пространственных триад (после omastav): peale / peal / pealt (на); alla / all / alt (под); taha / taga / tagant (за); kõrvale / kõrval / kõrvalt (рядом); ette / ees / eest (перед); juurde / juures / juurest (у/к).",
+      "examples": [
+        {
+          "et": "Pane taldrik laua peale! Taldrik on laua peal. Võta taldrik laua pealt!",
+          "ru": "Поставь тарелку на стол! Тарелка на столе. Возьми тарелку со стола!"
+        }
+      ]
+    },
+    {
+      "id": "g-ette-verbs",
+      "title": "Глаголы с частицей ETTE",
+      "summary": "ette võtma (предпринимать), ette vaatama (остерегаться!), ette tellima (бронировать заранее), ette helistama (позвонить заранее), ette maksma (платить авансом), ette lugema (читать вслух), ette ütlema (подсказывать).",
+      "examples": [
+        {
+          "et": "Vaadake ette, siin on trepid! Helistage ette, kui tulete!",
+          "ru": "Осторожно, здесь ступеньки! Позвоните заранее, когда соберётесь прийти!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l24-ex1",
+      "kind": "fill_gap",
+      "prompt": "Закончи триаду «за диваном» (diivani taha -> diivani taga -> diivani ___):",
+      "etTemplate": "diivani taha -> diivani taga -> diivani ___",
+      "answer": "tagant",
+      "accepted": [
+        "tagant"
+      ],
+      "hint": "Откуда (из-за)?",
+      "explanation": "Таблица: taha / taga / tagant."
+    },
+    {
+      "id": "l24-ex2",
+      "kind": "choice",
+      "prompt": "Что означает предупреждение «Vaadake ette, siin on trepid!»?",
+      "options": [
+        "Осторожно, здесь ступеньки!",
+        "Посмотрите на лестницу сверху!",
+        "Закажите билеты заранее!",
+        "Не подсказывайте другим!"
+      ],
+      "answer": "Осторожно, здесь ступеньки!",
+      "hint": "ette vaatama = быть осторожным.",
+      "explanation": "Таблица ETTE."
+    },
+    {
+      "id": "l24-ex3",
+      "kind": "choice",
+      "prompt": "Как по-эстонски «пылесос»?",
+      "options": [
+        "tolmuimeja",
+        "külmutuskapp",
+        "triikraud",
+        "pesumasin"
+      ],
+      "answer": "tolmuimeja",
+      "hint": "tolm (пыль) + imeja (всасыватель).",
+      "explanation": "Рисунок кухни А."
+    },
+    {
+      "id": "l24-ex4",
+      "kind": "fill_gap",
+      "prompt": "Поставь «рядом с зеркалом» (Kus?): «Vihmavari on peegli ___.»",
+      "etTemplate": "Vihmavari on peegli ___.",
+      "answer": "kõrval",
+      "accepted": [
+        "kõrval"
+      ],
+      "hint": "kõrvale / kõrval / kõrvalt.",
+      "explanation": "Диалог 1: peegli kõrval."
+    },
+    {
+      "id": "l24-ex5",
+      "kind": "choice",
+      "prompt": "Что означает «Ärge öelge teistele ette!»?",
+      "options": [
+        "Не подсказывайте другим!",
+        "Позвоните другим заранее!",
+        "Прочитайте текст вслух!",
+        "Заплатите половину вперёд!"
+      ],
+      "answer": "Не подсказывайте другим!",
+      "hint": "ette ütlema = подсказывать.",
+      "explanation": "Таблица ETTE."
+    },
+    {
+      "id": "l24-ex6",
+      "kind": "listen_build",
+      "prompt": "Собери инструкцию «Возьми ручку со стола и положи на шкаф!»:",
+      "tokens": [
+        "Võta",
+        "laualt",
+        "pastakas",
+        "ja",
+        "pane",
+        "kapi",
+        "peale!"
+      ],
+      "answer": "Võta laualt pastakas ja pane kapi peale!",
+      "hint": "laualt (откуда) -> kapi peale (куда).",
+      "explanation": "Упражнение «Sina ütled, mina teen».",
+      "audioTrack": "/audio/tts/l24/ex-l24-ex6.mp3",
+      "audioStart": 0.0,
+      "audioEnd": 3.55
+    },
+    {
+      "id": "l24-ex7",
+      "kind": "speak",
+      "prompt": "Скажи: «Я не могу найти свой зонтик!»:",
+      "answer": "Ma ei leia oma vihmavarju!",
+      "hint": "vihmavari -> vihmavarju.",
+      "explanation": "Диалог 1."
+    }
+  ],
+  "boss": {
+    "name": "Peainspektor · Дизайнер Интерьера",
+    "title": "Лабиринт мебели и послелогов",
+    "sprite": "/assets/sprites/boss_inspector.png?v=2",
+    "intro": "Расставь мебель, не перепутай peale/peal/pealt и разгадай все значения ETTE!",
+    "victory": "Уютная квартира обустроена идеально! Урок 24 пройден!",
+    "hp": 4,
+    "rounds": [
+      {
+        "id": "l24-b1",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «кресло»?",
+        "options": [
+          "tugitool",
+          "kirjutuslaud",
+          "raamaturiiul",
+          "riidekapp"
+        ],
+        "answer": "tugitool",
+        "explanation": "tugi (опора) + tool (стул) —."
+      },
+      {
+        "id": "l24-b2",
+        "kind": "fill_gap",
+        "prompt": "Вставь форму «из-под кровати» (Kust?): «Võta sussid voodi ___!»",
+        "etTemplate": "Võta sussid voodi ___!",
+        "answer": "alt",
+        "accepted": [
+          "alt"
+        ],
+        "explanation": "alla / all / alt."
+      },
+      {
+        "id": "l24-b3",
+        "kind": "choice",
+        "prompt": "Что означает «Mida me täna ette võtame?»",
+        "options": [
+          "Чем мы сегодня займёмся / что предпримем?",
+          "Что мы сегодня купим заранее?",
+          "Кто нас опередил?",
+          "Когда мы позвоним заранее?"
+        ],
+        "answer": "Чем мы сегодня займёмся / что предпримем?",
+        "explanation": "ette võtma = предпринимать."
+      },
+      {
+        "id": "l24-b4",
+        "kind": "choice",
+        "prompt": "Как по-эстонски «утюг»?",
+        "options": [
+          "triikraud",
+          "kohvimasin",
+          "tolmuimeja",
+          "elektripliit"
+        ],
+        "answer": "triikraud",
+        "explanation": "triikima + raud (железо) —."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "v24-01",
+      "lesson": 24,
+      "et": "vihmavari",
+      "forms": "vihmavari · vihmavarju · vihmavarju",
+      "ru": "зонтик",
+      "en": "umbrella",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-02",
+      "lesson": 24,
+      "et": "mööbel",
+      "forms": "mööbel · mööbli · mööblit",
+      "ru": "мебель",
+      "en": "furniture",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-03",
+      "lesson": 24,
+      "et": "riidekapp",
+      "forms": "riidekapp · riidekapi · riidekappi",
+      "ru": "шкаф для одежды",
+      "en": "wardrobe",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-04",
+      "lesson": 24,
+      "et": "raamaturiiul",
+      "forms": "raamaturiiul · raamaturiiuli · raamaturiiulit",
+      "ru": "книжная полка",
+      "en": "bookshelf",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-05",
+      "lesson": 24,
+      "et": "kirjutuslaud",
+      "forms": "kirjutuslaud · kirjutuslaua · kirjutuslauda",
+      "ru": "письменный стол",
+      "en": "desk",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-06",
+      "lesson": 24,
+      "et": "diivan",
+      "forms": "diivan · diivani · diivanit",
+      "ru": "диван",
+      "en": "sofa",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-07",
+      "lesson": 24,
+      "et": "tugitool",
+      "forms": "tugitool · tugitooli · tugitooli",
+      "ru": "кресло",
+      "en": "armchair",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-08",
+      "lesson": 24,
+      "et": "voodi",
+      "forms": "voodi · voodi · voodit",
+      "ru": "кровать",
+      "en": "bed",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-09",
+      "lesson": 24,
+      "et": "vaip",
+      "forms": "vaip · vaiba · vaipa",
+      "ru": "ковёр",
+      "en": "rug, carpet",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-10",
+      "lesson": 24,
+      "et": "kardin",
+      "forms": "kardin · kardina · kardinat",
+      "ru": "штора, занавеска",
+      "en": "curtain",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-11",
+      "lesson": 24,
+      "et": "padi",
+      "forms": "padi · padja · patja",
+      "ru": "подушка",
+      "en": "pillow",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-12",
+      "lesson": 24,
+      "et": "tekk",
+      "forms": "tekk · teki · tekki",
+      "ru": "одеяло",
+      "en": "blanket",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-13",
+      "lesson": 24,
+      "et": "lina",
+      "forms": "lina · lina · lina",
+      "ru": "простыня, скатерть",
+      "en": "sheet",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-14",
+      "lesson": 24,
+      "et": "külmutuskapp",
+      "forms": "külmutuskapp · külmutuskapi · külmutuskappi",
+      "ru": "холодильник",
+      "en": "refrigerator",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-15",
+      "lesson": 24,
+      "et": "pliit",
+      "forms": "pliit · pliidi · pliiti",
+      "ru": "плита",
+      "en": "stove",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-16",
+      "lesson": 24,
+      "et": "ahi",
+      "forms": "ahi · ahju · ahju",
+      "ru": "печь, духовка",
+      "en": "oven, stove",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-17",
+      "lesson": 24,
+      "et": "triikraud",
+      "forms": "triikraud · triikraua · triikrauda",
+      "ru": "утюг",
+      "en": "iron",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-18",
+      "lesson": 24,
+      "et": "tolmuimeja",
+      "forms": "tolmuimeja · tolmuimeja · tolmuimejat",
+      "ru": "пылесос",
+      "en": "vacuum cleaner",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-19",
+      "lesson": 24,
+      "et": "pesumasin",
+      "forms": "pesumasin · pesumasina · pesumasinat",
+      "ru": "стиральная машина",
+      "en": "washing machine",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-20",
+      "lesson": 24,
+      "et": "kohvimasin",
+      "forms": "kohvimasin · kohvimasina · kohvimasinat",
+      "ru": "кофеварка",
+      "en": "coffee machine",
+      "pos": "noun"
+    },
+    {
+      "id": "v24-21",
+      "lesson": 24,
+      "et": "kõrval",
+      "forms": "kõrval",
+      "ru": "рядом, возле",
+      "en": "beside, next to",
+      "pos": "postp"
+    },
+    {
+      "id": "v24-22",
+      "lesson": 24,
+      "et": "tagant",
+      "forms": "tagant",
+      "ru": "из-за",
+      "en": "from behind",
+      "pos": "postp"
+    },
+    {
+      "id": "v24-23",
+      "lesson": 24,
+      "et": "kaduma",
+      "forms": "kaduma · kaduda · kaob",
+      "ru": "пропадать, теряться",
+      "en": "to disappear",
+      "pos": "verb"
+    },
+    {
+      "id": "v24-24",
+      "lesson": 24,
+      "et": "varastama",
+      "forms": "varastama · varastada · varastab",
+      "ru": "воровать",
+      "en": "to steal",
+      "pos": "verb"
+    },
+    {
+      "id": "v24-25",
+      "lesson": 24,
+      "et": "hoolitsema",
+      "forms": "hoolitsema · hoolitseda · hoolitseb",
+      "ru": "заботиться",
+      "en": "to care for",
+      "pos": "verb"
+    },
+    {
+      "id": "v24-26",
+      "lesson": 24,
+      "et": "kuuluma",
+      "forms": "kuuluma · kuuluda · kuulub",
+      "ru": "принадлежать",
+      "en": "to belong",
+      "pos": "verb"
+    }
+  ]
+}
