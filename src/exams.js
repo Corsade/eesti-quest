@@ -1,4 +1,4 @@
-import { claimXpOnce, saveState } from './state.js';
+import { claimXpOnce, saveState, ruTaskLine } from './state.js';
 import { playSfx, stopSegment, preserveMedia } from './audio.js';
 
 function esc(s) {
@@ -90,7 +90,7 @@ export function renderExams(root, { examsBank, state, onHeaderUpdate }) {
               return `
                 <article class="vocab-card" style="${isRight ? 'border-color:#10B981' : isWrong ? 'border-color:#EF4444' : ''}">
                   <div class="vocab-card-top" style="margin-bottom:6px">
-                    <strong>${idx + 1}. ${esc(q.prompt)}</strong>
+                    ${ruTaskLine(q, q.trackId ? 'аудиозаписи' : 'тексту') ? `<span class="task-ru muted">${esc(ruTaskLine(q, q.trackId ? 'аудиозаписи' : 'тексту'))}</span>` : ''}<strong>${idx + 1}. ${esc(q.prompt)}</strong>
                     <span class="srs-pill">${esc(q.section)}</span>
                   </div>
                   <div class="row-actions" style="flex-wrap:wrap">

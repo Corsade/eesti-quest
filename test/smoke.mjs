@@ -16,6 +16,7 @@ import {
   getChapterUnlockStatus,
   getRaidBossUnlockStatus,
   isAnswerCorrect,
+  ruTaskLine,
   maskSpoilers,
   claimXpOnce,
   sanitizeState,
@@ -118,7 +119,7 @@ for (const ex of exams.exams) {
 }
 
 const lst = JSON.parse(fs.readFileSync(path.join(pub, 'data/listening.json'), 'utf8'));
-assert.ok(lst.tracks.length >= 10, `listening tracks too few: ${lst.tracks.length}`);
+assert.ok(lst.tracks.length >= 16, `listening tracks too few: ${lst.tracks.length}`);
 for (const tr of lst.tracks) {
   assert.ok(fs.existsSync(path.join(pub, tr.audio.replace(/^\//, '').replace(/\?.*$/, ''))), `missing listening audio: ${tr.audio}`);
   assert.ok((tr.segments || []).length >= 3, `${tr.id}: too few segments`);
@@ -188,6 +189,9 @@ assert.equal(isAnswerCorrect('  LOEN!  ', 'loen'), true, 'case/space/punctuation
 assert.equal(isAnswerCorrect('Tere   hommikust', 'Tere hommikust!'), true);
 assert.equal(isAnswerCorrect('olen', 'õlen'), false, 'diacritics are significant');
 assert.equal(isAnswerCorrect('9:15', '9.15'), true);
+assert.match(ruTaskLine({ prompt: 'Kus asub torn?', options: ['a', 'b'] }), /[а-я]/, 'Estonian-only prompt needs a Russian task line');
+assert.match(ruTaskLine({ prompt: 'X', options: ['Õige', 'Vale'] }), /Верно ли/);
+assert.equal(ruTaskLine({ prompt: 'Выбери форму', options: ['a', 'b'] }), '', 'Russian prompt needs no extra line');
 assert.equal(maskSpoilers('lugema → ma loen', 'loen').includes('loen'), false, 'hint must mask the answer');
 assert.equal(maskSpoilers('ma olen kodus', 'ol'), 'ma olen kodus', 'mask only whole words');
 {

@@ -61,6 +61,7 @@ await page.waitForSelector('.practice-card');
 async function assertCleanQuestion(item, i) {
   ok(await page.locator('.practice-card .feedback').count() === 0, `#${i} ${item.id}: stale feedback on a fresh question`);
   ok(await page.locator('[data-act="next"]').count() === 0, `#${i} ${item.id}: «Дальше» visible before answering`);
+  ok(await page.locator('[data-act="reveal"]').count() === 0, `#${i} ${item.id}: «Показать ответ» visible before the first attempt`);
   const input = page.locator('#gapInput');
   if (await input.count()) ok((await input.inputValue()) === '', `#${i} ${item.id}: previous input leaked into new question`);
   const cardText = await page.locator('.practice-card').innerText();
@@ -161,6 +162,81 @@ const first = lesson1.exercises[0];
 if (first.kind === 'choice') {
   await page.locator('.choice-btn').filter({ hasText: new RegExp(`^\\s*${first.answer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`) }).first().click();
   ok(await xp() === xpAfterPractice, 'replaying an exercise granted XP again');
+}
+
+step('Give up («Показать ответ»): no soft-lock on every exercise kind');
+{
+  const lsState = () => page.evaluate(() => JSON.parse(localStorage.getItem('eesti-quest-anime-v1') || '{}'));
+  const lsMistakes = async () => (await lsState()).raidMistakes?.length || 0;
+  await nav('vn');
+  await nav('exercises');
+  await page.waitForSelector('.practice-card');
+  ok((await page.locator('.practice-head .badge').first().innerText()).includes('1/'), 'leaving and re-entering practice did not restart at question 1');
+  ok(await page.locator('.practice-card .feedback').count() === 0, 'stale feedback after re-entering practice');
+  const kindsSeen = new Set();
+  for (let i = 0; i < lesson1.exercises.length; i += 1) {
+    const item = lesson1.exercises[i];
+    await assertCleanQuestion(item, i); // reveal on the previous item must not leak into this one
+    const tryKind = !kindsSeen.has(item.kind) && item.kind !== 'speak';
+    if (tryKind) {
+      kindsSeen.add(item.kind);
+      const xpB = await xp();
+      const mB = await lsMistakes();
+      if (item.kind === 'choice') {
+        const wrong = item.options.find((o) => normalizeEstonian(o) !== normalizeEstonian(item.answer));
+        await page.locator('.choice-btn', { hasText: wrong }).first().click();
+      } else if (item.kind === 'listen_build') {
+        await page.locator('.token-bank .token-chip').first().click();
+        if (item.tokens.length > 1) {
+          await page.locator('[data-act="check-build"]').click();
+        }
+      } else {
+        await page.locator('#gapInput').fill('vale vastus');
+        await page.locator('[data-act="check-gap"]').click();
+      }
+      if (item.kind === 'listen_build' && item.tokens.length < 2) { kindsSeen.delete(item.kind); }
+      else {
+        const reveal = page.locator('[data-act="reveal"]');
+        ok(await reveal.count() === 1, `${item.id} (${item.kind}): no «Показать ответ» after a wrong attempt`);
+        if (item.kind !== 'choice') {
+          for (let k = 0; k < 2; k += 1) {
+            if (item.kind === 'listen_build') await page.locator('[data-act="check-build"]').click();
+            else await page.locator('[data-act="check-gap"]').click();
+          }
+          ok(await page.locator('.btn-reveal.is-pulse').count() === 1, `${item.id}: reveal button not highlighted after 3 mistakes`);
+        }
+        await reveal.click();
+        const fb = await page.locator('.feedback.is-reveal').innerText().catch(() => '');
+        ok(fb.includes(item.answer), `${item.id}: revealed feedback lacks the answer «${item.answer}»: ${fb}`);
+        ok(await page.locator('[data-act="next"]').count() === 1, `${item.id}: «Дальше» missing after reveal (soft-lock)`);
+        ok(await xp() === xpB, `${item.id}: reveal changed XP`);
+        ok(await lsMistakes() >= mB, `${item.id}: reveal did not keep the mistake in the review queue`);
+        const st = await lsState();
+        ok((st.combo || 0) === 0, `${item.id}: combo not reset by reveal`);
+        await page.locator('[data-act="next"]').click();
+        await page.waitForTimeout(420);
+        continue;
+      }
+    }
+    // not testing this one: solve it to move on
+    if (item.kind === 'choice') {
+      await page.locator('.choice-btn').filter({ hasText: new RegExp(`^\\s*${item.answer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`) }).first().click();
+    } else if (item.kind === 'listen_build') {
+      while (await page.locator('.token-tray .token-chip').count()) await page.locator('.token-tray .token-chip').first().click();
+      for (const tk of item.tokens) await page.locator('.token-bank .token-chip').filter({ hasText: new RegExp(`^\\s*${tk.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`) }).first().click();
+      await page.locator('[data-act="check-build"]').click();
+    } else if (item.kind === 'speak') {
+      await page.locator('[data-act="play-clip"]').click();
+      await page.locator('[data-act="speak-ok"]').click();
+    } else {
+      await page.locator('#gapInput').fill(item.answer);
+      await page.locator('[data-act="check-gap"]').click();
+    }
+    await page.locator('[data-act="next"]').click();
+    await page.waitForTimeout(420);
+  }
+  ok(kindsSeen.size >= 2, `reveal flow covered too few kinds: ${[...kindsSeen]}`);
+  ok(await page.locator('.victory-panel').count() === 1, 'practice did not finish after reveals');
 }
 
 // ---------- lesson boss: defeat, farming, victory ----------

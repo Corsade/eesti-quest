@@ -1,5 +1,5 @@
 import { playSegment, stopSegment, playSfx, createMicRecorder, setPlaybackRate, getPlaybackRate } from './audio.js';
-import { awardXp, saveState, recordMistake, isAnswerCorrect, maskSpoilers, claimXpOnce } from './state.js';
+import { awardXp, saveState, recordMistake, gradeSrs, normalizeEstonian, isAnswerCorrect, maskSpoilers, claimXpOnce } from './state.js';
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({
@@ -46,6 +46,8 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
   let typed = '';
   let wrongPicks = new Set();
   let samplePlayed = false;
+  let wrongCount = 0; // failed attempts on the current item
+  let revealed = false; // player gave up: answer shown, 0 XP
 
   function releaseMic() {
     if (micRecorder && micRecording) micRecorder.cancel?.();
@@ -60,6 +62,8 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
     typed = '';
     wrongPicks = new Set();
     samplePlayed = false;
+    wrongCount = 0;
+    revealed = false;
     builtTokens = [];
     bankTokens = item?.tokens ? shuffle(item.tokens.map((t, i) => ({ id: i, text: t }))) : [];
     feedback = null;
@@ -107,8 +111,9 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
     } else {
       playSfx('bad');
       if (item.kind === 'choice') wrongPicks.add(String(userValue));
+      wrongCount += 1;
       awardXp(state, 0, false);
-      recordMistake(state, { ...item, topic: item.kind === 'listen_build' ? 'аудирование' : 'грамматика' });
+      queueReview(item);
       if (isBoss) playerHp = Math.max(0, playerHp - 1);
       onHeaderUpdate();
       feedback = {
@@ -121,7 +126,61 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
               ? 'Порядок слов не совпадает. Переслушай фразу и собери заново.'
               : 'Почти! Проверь падеж, окончание или диакритику (õ, ä, ö, ü).',
       };
+      if (wrongCount >= 3) feedback.text += ' Третья ошибка подряд — можно открыть ответ кнопкой ниже.';
     }
+    draw();
+  }
+
+  /**
+   * Put a missed item into the review queues: the daily-raid «работа над ошибками» list (needs 4 clean
+   * options, so free-input items borrow distractors from sibling answers of the same kind) and, when the
+   * answer is a lesson word, the SRS box 0 of that word.
+   */
+  function queueReview(item) {
+    let options = Array.isArray(item.options) ? item.options : null;
+    if (!options && item.kind !== 'listen_build' && item.kind !== 'speak') {
+      const ans = normalizeEstonian(item.answer);
+      const pool = [...new Set(items
+        .filter((x) => x !== item && x.kind === item.kind && x.answer && normalizeEstonian(x.answer) !== ans)
+        .map((x) => x.answer))];
+      if (pool.length >= 3) options = shuffle([item.answer, ...shuffle(pool).slice(0, 3)]);
+    }
+    recordMistake(state, {
+      ...item,
+      prompt: item.etTemplate ? `${item.prompt} — ${item.etTemplate}` : item.prompt,
+      options,
+      hint: item.explanation || item.hint || '',
+      topic: item.kind === 'listen_build' ? 'аудирование' : 'грамматика',
+    });
+    const ans = normalizeEstonian(item.answer);
+    const word = (lesson.vocab || []).find((v) => normalizeEstonian(v.et) === ans);
+    if (word?.id) gradeSrs(state, word.id, 'again');
+  }
+
+  /** Give up on the current item: show the answer + explanation, 0 XP, combo reset, queue for review. */
+  function revealAnswer() {
+    if (solved) return;
+    const item = items[idx];
+    stopSegment();
+    releaseMic();
+    solved = true;
+    revealed = true;
+    awardXp(state, 0, false); // resets combo, never awards XP
+    queueReview(item);
+    if (isBoss) playerHp = Math.max(0, playerHp - 1); // surrendering a boss round costs a heart
+    if (item.kind === 'listen_build') {
+      // show the correct order in the tray
+      builtTokens = (item.tokens || []).map((t, i) => ({ id: i, text: t }));
+      bankTokens = [];
+    }
+    if (!['choice', 'listen_build', 'speak'].includes(item.kind)) typed = item.answer;
+    playSfx('bad');
+    onHeaderUpdate();
+    feedback = {
+      ok: false,
+      reveal: true,
+      text: `Правильный ответ: «${item.answer}». ${item.explanation || ''} XP за это задание не начислен, слово отправлено на повторение.${isBoss ? ' Босс бьёт: −1 HP.' : ''}`,
+    };
     draw();
   }
 
@@ -219,7 +278,7 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
       bodyHtml = `
         <div class="choice-grid">
           ${item.options.map((opt, i) => `
-            <button type="button" class="choice-btn ${wrongPicks.has(opt) ? 'is-bad' : ''} ${solved && isAnswerCorrect(opt, [item.answer]) ? 'is-ok' : ''}" data-choice="${i}" ${solved || wrongPicks.has(opt) ? 'disabled' : ''}>${esc(opt)}</button>
+            <button type="button" class="choice-btn ${wrongPicks.has(opt) ? 'is-bad' : ''} ${solved && isAnswerCorrect(opt, [item.answer]) ? (revealed ? 'is-revealed' : 'is-ok') : ''}" data-choice="${i}" ${solved || wrongPicks.has(opt) ? 'disabled' : ''}>${esc(opt)}</button>
           `).join('')}
         </div>
       `;
@@ -297,7 +356,12 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
               </details>
             </div>
           ` : ''}
-          ${feedback ? `<div class="feedback ${feedback.ok ? 'is-ok' : 'is-bad'}">${esc(feedback.text)}</div>` : ''}
+          ${feedback ? `<div class="feedback ${feedback.ok ? 'is-ok' : feedback.reveal ? 'is-reveal' : 'is-bad'}">${esc(feedback.text)}</div>` : ''}
+          ${!solved && wrongCount > 0 ? `
+            <div class="row-actions">
+              <button type="button" class="btn-ghost btn-reveal ${wrongCount >= 3 ? 'is-pulse' : ''}" data-act="reveal">🏳 Не знаю — показать ответ</button>
+            </div>
+          ` : ''}
           ${solved ? `
             <div class="row-actions">
               <button type="button" class="btn-primary" data-act="next">${idx === items.length - 1 ? 'Завершить →' : 'Дальше →'}</button>
@@ -405,6 +469,9 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
         gapInput.setSelectionRange(gapInput.value.length, gapInput.value.length);
       }
     }
+
+    const revealBtn = root.querySelector('[data-act="reveal"]');
+    if (revealBtn) revealBtn.onclick = revealAnswer;
 
     const hintBtn = root.querySelector('[data-act="hint"]');
     if (hintBtn) hintBtn.onclick = () => { showHint = !showHint; draw(); };

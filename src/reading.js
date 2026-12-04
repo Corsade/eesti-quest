@@ -1,4 +1,4 @@
-import { claimXpOnce, saveState } from './state.js';
+import { claimXpOnce, saveState, ruTaskLine } from './state.js';
 import { playSfx, stopSegment } from './audio.js';
 
 function esc(s) {
@@ -152,7 +152,7 @@ export function renderReading(root, { readingBank, state, onHeaderUpdate }) {
                 const picked = curAns[q.id];
                 return `
                   <article class="panel" style="margin:0 0 10px;background:var(--surface-2)">
-                    <p style="margin:0 0 8px;font-weight:600" lang="et">${qi + 1}. ${esc(q.prompt)}</p>
+                    ${ruTaskLine(q, 'тексту') ? `<p class="task-ru muted">${esc(ruTaskLine(q, 'тексту'))}</p>` : ''}<p style="margin:0 0 8px;font-weight:600" lang="et">${qi + 1}. ${esc(q.prompt)}</p>
                     <div class="choice-grid">
                       ${(q.options || []).map((opt) => {
                         let cls = 'choice-btn';

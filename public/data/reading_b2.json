@@ -459,144 +459,227 @@
       "wordCount": 173
     },
     {
-      "id": "rd-tonu-tallinn",
-      "title": "Tõnu jalutuskäik ja tee Raekoja platsile",
-      "subtitle": "Прогулка по центру Таллинна: Kaubamaja, театр «Эстония», балет и как объяснить дорогу прохожему",
-      "level": "B1/B2",
-      "topic": "Город и общение",
+      "id": "rd-too",
+      "title": "Töö",
+      "subtitle": "Эссе B1/B2 о смысле работы: чему она учит, почему без цели нет радости и как живётся без работы",
+      "level": "B1",
+      "topic": "Общество и работа",
       "paragraphs": [
         {
-          "et": "Tõnu käis Kaubamajas saapaid ümber vahetamas. Kõik läks hästi ja tal on hea meel. Tõnu tuleb Kaubamajast välja, pöörab vasakule, läheb rohelise valgusfoori alt üle tänava ja kõnnib mööda Estonia puiesteed otse edasi. Paremal pool on väike park, kus seisab Anton Hansen Tammsaare mälestussammas. Tõnu läheb mälestussambast mööda ja on varsti «Estonia» teatri juures.",
-          "ru": "Тыну ходил в Каубамая обменять сапоги. Всё прошло удачно, и он доволен. Выйдя из Каубамая, Тыну поворачивает налево, переходит улицу на зелёный свет и идёт прямо по бульвару Эстония. Справа небольшой парк с памятником Антону Хансену Таммсааре. Тыну проходит мимо памятника и вскоре оказывается у театра «Эстония»."
+          "et": "Töö on see, millega kõik on nii või teisiti seotud. Töö on tegevus, mille abil elatist teenitakse. Töö on ka õppimine, koduste toimetuste tegemine ja harrastustega tegelemine.",
+          "ru": "Работа — это то, с чем так или иначе связано всё. Работа — это деятельность, с помощью которой зарабатывают на жизнь. Работа — это ещё и учёба, домашние дела и занятия хобби."
         },
         {
-          "et": "Tõnul on hea tuju. Ta tahab perele rõõmu valmistada ja ostab laupäeva õhtuks piletid teatrisse — kavas on ballett «Romeo ja Julia». Tõnu ostab neli piletit esimesele rõdule teise ritta. Põrandale ei ole enam häid kohti, ääre peale ja viimasesse ritta ta ei taha, sest sealt ei näe hästi, aga rõdult avaneb lavale suurepärane vaade.",
-          "ru": "У Тыну отличное настроение. Он хочет порадовать семью и покупает билеты на субботний вечер — в программе балет «Ромео и Джульетта». Тыну берёт четыре билета во второй ряд первого балкона: в партере хороших мест уже нет, с краю и в последнем ряду плохо видно, а с балкона сцена видна прекрасно."
+          "et": "Töötades õpitakse raskusi ületama, mõtlema ja tulemuste üle rõõmustama. Pealegi aitab töö sisustada suurema osa ajast, nii et ei pea pidevalt mõtlema, millega tegelda. Enamik inimesi, kes saavad ootamatult võimaluse sisustada aega enda tahtmist mööda, ei oska välja mõelda midagi, mis oleks piisavalt meeldiv, et seda teha. Mida nad ka ei teeks, ikka häirib neid tunne, et miski muu oleks veel meeldivam.",
+          "ru": "Работая, человек учится преодолевать трудности, думать и радоваться результатам. К тому же работа помогает заполнить бо́льшую часть времени, так что не нужно постоянно думать, чем заняться. Большинство людей, которые неожиданно получают возможность проводить время как хочется, не могут придумать ничего достаточно приятного, чтобы этим заняться. Что бы они ни делали, их всё равно тревожит чувство, что что-то другое было бы ещё приятнее."
         },
         {
-          "et": "Kui Tõnu läheb üle tänava, küsib temalt üks möödakäija: «Vabandage, kuidas ma saan Raekoja platsile?» — «Minge otse edasi üle Pärnu maantee, kus sõidavad trammid. Nurga peal paremat kätt on raamatukauplus. Minge sellest mööda, pöörake vasakule ja hoidke kino «Sõprus» juures paremat kätt. Kitsa tänava lõpus pöörake paremale Harju tänavale — sealt otse edasi oletegi varsti Raekoja platsil!»",
-          "ru": "Когда Тыну переходит улицу, прохожий спрашивает его: «Извините, как пройти к Ратушной площади?» — «Идите прямо через Пярнуское шоссе, где ходят трамваи. На углу справа книжный магазин. Пройдите мимо него, поверните налево и у кинотеатра «Сыпрус» держитесь правой стороны. В конце узкой улочки поверните направо на улицу Харью — и прямо по ней вы вскоре выйдете на Ратушную площадь!»"
+          "et": "Igaühele on tähtis tema töö mõttekus. Kes ei näe oma tegevuses mingit eesmärki, ei tunne sellest ka rõõmu. Inimese enesetunne sõltub paljuski tema tööst ja tulemustest.",
+          "ru": "Для каждого важна осмысленность его работы. Кто не видит в своей деятельности никакой цели, тот не получает от неё и радости. Самочувствие человека во многом зависит от его работы и её результатов."
+        },
+        {
+          "et": "Töö muudab puhkepäevadki magusamaks. Tõenäoliselt on tööinimesele tema vaba aeg tunduvalt meeldivam kui niisama jõudeelu elavale inimesele. Samas ei innusta üle jõu käiv töö pingutusteks. See tekitab vaid masendust ja kibestumust. Elule lisavad värvi ka harrastused: sport, muusika, kunst jms.",
+          "ru": "Работа делает слаще даже выходные. Вероятно, работающему человеку его свободное время гораздо приятнее, чем тому, кто живёт просто в праздности. В то же время непосильная работа не вдохновляет на усилия — она вызывает лишь уныние и горечь. Красок жизни добавляют и увлечения: спорт, музыка, искусство и т. п."
+        },
+        {
+          "et": "Kuidas tunneb end töötu? Kui inimene on jäänud tööta, on tähtis, et tal püsiksid head suhted pereliikmete ja teiste lähedastega, et ta ei tunneks end tarbetuna.",
+          "ru": "Как чувствует себя безработный? Если человек остался без работы, важно, чтобы у него сохранялись хорошие отношения с членами семьи и другими близкими, чтобы он не чувствовал себя ненужным."
         }
       ],
       "glossary": {
-        "ümber vahetamas": "обменивать",
-        "valgusfoori": "светофора",
-        "mälestussammas": "памятник",
-        "rõõmu valmistada": "доставить радость",
-        "rõdule": "на балкон (rõdu)",
-        "ritta": "в ряд (rida)",
-        "põrandale": "в партер",
-        "möödakäija": "прохожий",
-        "paremat kätt": "по правую руку",
-        "haljasala": "сквер, зелёная зона",
-        "kitsas": "узкий"
+        "elatist teenima": "зарабатывать на жизнь",
+        "toimetus": "дело, хлопоты",
+        "harrastus": "увлечение, хобби",
+        "ületama": "преодолевать",
+        "sisustama": "заполнять (время)",
+        "pidevalt": "постоянно",
+        "häirima": "беспокоить, тревожить",
+        "mõttekus": "осмысленность",
+        "eesmärk": "цель",
+        "enesetunne": "самочувствие",
+        "jõudeelu": "праздная жизнь",
+        "innustama": "воодушевлять",
+        "üle jõu käiv": "непосильный",
+        "masendus": "уныние, подавленность",
+        "kibestumus": "озлобленность, горечь",
+        "töötu": "безработный",
+        "tarbetu": "ненужный"
       },
       "questions": [
         {
           "id": "q1",
-          "prompt": "Miks ostis Tõnu piletid esimesele rõdule, mitte põrandale?",
+          "prompt": "Что, по тексту, тоже считается работой, кроме заработка?",
           "options": [
-            "Põrandal polnud enam häid kohti ja rõdult näeb hästi",
-            "Rõdu piletid olid tasuta",
-            "Ta ei tahtnud balletti vaadata",
-            "Ta hilines etendusele"
+            "Учёба, домашние дела и хобби",
+            "Только спорт",
+            "Только сон и отдых",
+            "Путешествия за границу"
           ],
-          "answer": "Põrandal polnud enam häid kohti ja rõdult näeb hästi",
-          "explanation": "В партере хороших мест не осталось, а с балкона отличный обзор."
+          "answer": "Учёба, домашние дела и хобби",
+          "explanation": "Töö on ka õppimine, koduste toimetuste tegemine ja harrastustega tegelemine."
         },
         {
           "id": "q2",
-          "prompt": "Kelle mälestussammas asub pargis «Estonia» teatri lähedal?",
+          "prompt": "Что происходит с большинством людей, когда у них вдруг появляется много свободного времени?",
           "options": [
-            "Anton Hansen Tammsaare",
-            "Carl Robert Jakobson",
-            "Lydia Koidula",
-            "Jaan Tätte"
+            "Они не могут придумать достаточно приятное занятие",
+            "Они сразу находят новое хобби",
+            "Они начинают больше работать",
+            "Они уезжают в отпуск"
           ],
-          "answer": "Anton Hansen Tammsaare",
-          "explanation": "В парке у театра «Эстония» стоит памятник классику А. Х. Таммсааре."
+          "answer": "Они не могут придумать достаточно приятное занятие",
+          "explanation": "…ei oska välja mõelda midagi, mis oleks piisavalt meeldiv, et seda teha."
         },
         {
           "id": "q3",
-          "prompt": "Millise tänava kaudu jõuab möödakäija lõpuks Raekoja platsile?",
+          "prompt": "Почему человек может не получать радости от своей работы?",
           "options": [
-            "Harju tänava kaudu",
-            "Narva maantee kaudu",
-            "Kadrioru kaudu",
-            "Pirita tee kaudu"
+            "Он не видит в ней никакой цели",
+            "Ему слишком много платят",
+            "У него много увлечений",
+            "Он работает в команде"
           ],
-          "answer": "Harju tänava kaudu",
-          "explanation": "Прямо по улице Харью (Harju tänav) прохожий выходит на Ратушную площадь."
+          "answer": "Он не видит в ней никакой цели",
+          "explanation": "Kes ei näe oma tegevuses mingit eesmärki, ei tunne sellest ka rõõmu."
+        },
+        {
+          "id": "q4",
+          "prompt": "Что вызывает непосильная работа?",
+          "options": [
+            "Уныние и горечь",
+            "Вдохновение",
+            "Хороший сон",
+            "Больше свободного времени"
+          ],
+          "answer": "Уныние и горечь",
+          "explanation": "See tekitab vaid masendust ja kibestumust."
+        },
+        {
+          "id": "q5",
+          "prompt": "Что важно для человека, оставшегося без работы?",
+          "options": [
+            "Хорошие отношения с семьёй и близкими",
+            "Новый дорогой телефон",
+            "Переезд в другой город",
+            "Как можно больше спать"
+          ],
+          "answer": "Хорошие отношения с семьёй и близкими",
+          "explanation": "…tal püsiksid head suhted pereliikmete ja teiste lähedastega."
         }
       ],
-      "wordCount": 167
+      "wordCount": 181
     },
     {
-      "id": "rd-elu-room",
-      "title": "Ära lükka elu rõõmu homseks",
-      "subtitle": "Короткое эссе B2 о ценности момента, благодарности близким и умении не откладывать важные слова",
+      "id": "rd-joulumees",
+      "title": "Vana meister oli kord jõulumees",
+      "subtitle": "Рассказ B2: молодой подмастерье на чужбине тоскует перед Рождеством и находит письмо мальчика Деду Морозу",
       "level": "B2",
-      "topic": "Психология и размышления",
+      "topic": "Литература и праздники",
       "paragraphs": [
         {
-          "et": "Kui sageli me mõtleme, et ütleme olulised sõnad «ühel neist päevadest»! Hiljem aga häiriks ja teeks kurvaks, et me ei ole kirjutanud neid kirju, mida tahtsime kirjutada, ega öelnud piisavalt tihti oma vanematele, õdedele-vendadele ja sõpradele, kui väga me neist hoolime.",
-          "ru": "Как часто мы думаем, что скажем важные слова «как-нибудь на днях»! А потом нас тревожит и огорчает, что мы так и не написали те письма, которые хотели, и недостаточно часто говорили родителям, братьям, сёстрам и друзьям, как сильно мы ими дорожим."
+          "et": "Olin esimest aastat võõrsil. Rändasin linnast linna, töökojast töökotta. Tööd oli palju, õppida veel rohkem, lõbusalt läksid päevad. Või siis mis muret noorel mehel ongi. Ainult jõulu eel hakkasin tundma tuska hinges. Jäin sageli pingi ees mõttesse ja teised sellid pidid mind mitu korda hüüdma, enne kui mõistsin, et mind taheti.",
+          "ru": "Это был мой первый год на чужбине. Я странствовал из города в город, из мастерской в мастерскую. Работы было много, учиться — ещё больше, дни проходили весело. Да и какие заботы у молодого человека? Только перед Рождеством на душе стала появляться тоска. Я часто задумывался у верстака, и другим подмастерьям приходилось окликать меня по нескольку раз, прежде чем я понимал, что зовут меня."
         },
         {
-          "et": "Paljud usuvad, et õnnelik on inimene, kellel on kõik, mida ta tahab. Tegelikult on õnnelikum hoopis see, kes oskab märgata väikseid rõõme juba täna. Seepärast püüan ma mitte hilineda, tagasi hoida ega edasi lükata midagi, mis suudaks rikastada meie elu rõõmu ja naeruga juba TÄNA.",
-          "ru": "Многие верят, что счастлив тот, у кого есть всё, чего он желает. На деле счастливее тот, кто умеет замечать маленькие радости уже сегодня. Поэтому я стараюсь не опаздывать, не сдерживать и не откладывать ничего, что способно наполнить нашу жизнь радостью и смехом уже СЕГОДНЯ."
+          "et": "Õhtuti kõndisin tänavail, et jahutada meelt ja peletada tuska. Igal pool särasid tuled ja hiilgasid jõuluaknad. Mind see aga ei rõõmustanud, mulle meenusid kodused jõulutalitused, koduse sauna lõhn, kodused sepikud ja jõulukali.",
+          "ru": "По вечерам я бродил по улицам, чтобы остудить голову и прогнать тоску. Повсюду сияли огни и сверкали рождественские окна. Но меня это не радовало: я вспоминал домашние рождественские обычаи, запах домашней бани, домашние булки и рождественский квас."
+        },
+        {
+          "et": "Ühel õhtul kõndisin jällegi tänavail, olin norus ja omaette ega pannud tähele, kui möödaminejad mind tõukasid. Seal nägin aga pisikest poisikest, kes upitas kirja postkasti. Küll tõusis kikivarvule, püüdis hüpatagi, kuid ikka ei ulatunud tarviliku kõrguseni. Ütlesin siis poisile: „Oota, poisu, ma aitan!”",
+          "ru": "Однажды вечером я снова бродил по улицам, понурый и погружённый в себя, и не замечал, как меня толкают прохожие. И тут я увидел маленького мальчика, который пытался опустить письмо в почтовый ящик. Он и на цыпочки вставал, и даже подпрыгивал, но всё никак не дотягивался. Тогда я сказал мальчику: «Погоди, малыш, я помогу!»"
+        },
+        {
+          "et": "Võtsin kirja ja tahtsin lasta kasti. Lõin aga poolkogemata silmad kirjale... See kandis lühikest aadressi — jõulumehele. Tähed olid õige abitud varesejalad. Tahtmatult naeratasin. Oleme ühed jõulumurelised mõlemad, mina igatsen koju, sina ootad jõulumeest. Jätsin kirja enda kätte ja lubasin ise anda edasi jõulumehele.",
+          "ru": "Я взял письмо и хотел опустить его в ящик, но невольно взглянул на конверт… На нём был короткий адрес — «Деду Морозу». Буквы были совсем беспомощные каракули. Я невольно улыбнулся: оба мы с рождественскими заботами — я тоскую по дому, ты ждёшь Деда Мороза. Я оставил письмо у себя и пообещал сам передать его Деду Морозу."
+        },
+        {
+          "et": "Kodus istusin pingile ja avasin kirja. Harilik soovileht jõuluvanale. Palub jõulupuu, papist hobuse, kompvekke ja värvipliiatseid. Siis täpsem aadress — tänav, maja number ja uks, kojamehe kõrval paremat kätt nurgas. Teise päeva õhtuks valmis imelik otsus: mis siis, kui teeksin ise poisile jõulumeest?",
+          "ru": "Дома я сел на скамью и открыл письмо. Обычный список желаний Деду Морозу: просит ёлку, картонную лошадку, конфеты и цветные карандаши. Затем точный адрес — улица, номер дома и дверь, в углу справа от дворницкой. К вечеру второго дня созрело странное решение: а что, если мне самому стать для мальчика Дедом Морозом?"
         }
       ],
       "glossary": {
-        "häiriks": "тревожило бы (häirima)",
-        "kurvaks": "грустным",
-        "piisavalt": "достаточно",
-        "hoolime": "дорожим, заботимся (hoolima)",
-        "märgata": "замечать",
-        "tagasi hoida": "сдерживать",
-        "edasi lükata": "откладывать",
-        "suudaks": "смогло бы (suutma)",
-        "rikastada": "обогатить"
+        "võõrsil": "на чужбине",
+        "töökoda": "мастерская",
+        "tusk": "тоска",
+        "sell": "подмастерье",
+        "pink": "верстак; скамья",
+        "peletama": "прогонять",
+        "särama": "сиять",
+        "meenuma": "вспоминаться",
+        "sepik": "булка, сепик",
+        "norus": "понурый",
+        "möödamineja": "прохожий",
+        "upitama": "с трудом поднимать, впихивать",
+        "kikivarvul": "на цыпочках",
+        "ulatuma": "дотягиваться",
+        "varesejalad": "каракули",
+        "igatsema": "тосковать",
+        "soovileht": "список желаний",
+        "kojamees": "дворник"
       },
       "questions": [
         {
           "id": "q1",
-          "prompt": "Mis teeks teksti autorit hiljem kurvaks?",
+          "prompt": "Почему перед Рождеством рассказчику стало тоскливо?",
           "options": [
-            "Et ta ei ole piisavalt tihti öelnud lähedastele, et hoolib neist",
-            "Et tal pole piisavalt raha",
-            "Et ilm on külm",
-            "Et ta kolis teise linna"
+            "Он скучал по дому и домашним праздникам",
+            "У него закончилась работа",
+            "Он заболел",
+            "Его выгнали из мастерской"
           ],
-          "answer": "Et ta ei ole piisavalt tihti öelnud lähedastele, et hoolib neist",
-          "explanation": "Автор сожалел бы о ненаписанных письмах и несказанных близким тёплых словах."
+          "answer": "Он скучал по дому и домашним праздникам",
+          "explanation": "Mulle meenusid kodused jõulutalitused, koduse sauna lõhn…"
         },
         {
           "id": "q2",
-          "prompt": "Mida püüab autor nüüd iga päev teha?",
+          "prompt": "Что пытался сделать мальчик на улице?",
           "options": [
-            "Mitte lükata edasi seda, mis toob ellu rõõmu ja naeru juba täna",
-            "Oodata järgmist aastat",
-            "Vältida kirjade kirjutamist",
-            "Töötada ilma puhkuseta"
+            "Опустить письмо в почтовый ящик",
+            "Купить конфеты",
+            "Найти дорогу домой",
+            "Продать газеты"
           ],
-          "answer": "Mitte lükata edasi seda, mis toob ellu rõõmu ja naeru juba täna",
-          "explanation": "Не откладывать то, что может обогатить жизнь радостью уже сегодня."
+          "answer": "Опустить письмо в почтовый ящик",
+          "explanation": "Pisike poisike upitas kirja postkasti, kuid ei ulatunud."
         },
         {
           "id": "q3",
-          "prompt": "Mida tähendab eesti ühendtegusõna «edasi lükkama»?",
+          "prompt": "Кому было адресовано письмо?",
           "options": [
-            "Откладывать на потом",
-            "Двигаться вперёд",
-            "Подниматься вверх",
-            "Возвращаться назад"
+            "Деду Морозу",
+            "Отцу мальчика",
+            "Мастеру мастерской",
+            "Почтальону"
           ],
-          "answer": "Откладывать на потом",
-          "explanation": "edasi lükkama = откладывать, переносить на более поздний срок."
+          "answer": "Деду Морозу",
+          "explanation": "See kandis lühikest aadressi — jõulumehele."
+        },
+        {
+          "id": "q4",
+          "prompt": "Чего НЕ было в списке желаний мальчика?",
+          "options": [
+            "Коньков",
+            "Ёлки",
+            "Картонной лошадки",
+            "Цветных карандашей"
+          ],
+          "answer": "Коньков",
+          "explanation": "Palub jõulupuu, papist hobuse, kompvekke ja värvipliiatseid."
+        },
+        {
+          "id": "q5",
+          "prompt": "Какое решение принял рассказчик в конце отрывка?",
+          "options": [
+            "Самому стать для мальчика Дедом Морозом",
+            "Вернуть письмо мальчику",
+            "Уехать домой на праздники",
+            "Отнести письмо на почту"
+          ],
+          "answer": "Самому стать для мальчика Дедом Морозом",
+          "explanation": "Mis siis, kui teeksin ise poisile jõulumeest?"
         }
       ],
-      "wordCount": 86
+      "wordCount": 213
     }
   ]
 }

@@ -104,7 +104,17 @@ export function renderDialogs(root, { dialogs, state, onHeaderUpdate }) {
     root.querySelectorAll('[data-dlg]').forEach((b) => {
       b.onclick = () => {
         stopSegment();
-        selected = dialogs.find((d) => d.id === b.dataset.dlg) || selected;
+        const next = dialogs.find((d) => d.id === b.dataset.dlg) || selected;
+        if (next !== selected) {
+          // a recording belongs to one dialog: drop it (and any live recorder) when switching
+          if (micRecorder && micRecording) micRecorder.cancel?.();
+          micRecorder = null;
+          micRecording = false;
+          if (micAudioUrl) URL.revokeObjectURL(micAudioUrl);
+          micAudioUrl = '';
+          micError = '';
+        }
+        selected = next;
         showText = false;
         draw();
       };
@@ -152,7 +162,10 @@ export function renderDialogs(root, { dialogs, state, onHeaderUpdate }) {
         }
       } else {
         micRecording = false;
-        micAudioUrl = await micRecorder.stop();
+        const rec = micRecorder;
+        micRecorder = null;
+        if (micAudioUrl) URL.revokeObjectURL(micAudioUrl);
+        micAudioUrl = rec ? await rec.stop() : '';
         draw();
       }
     };

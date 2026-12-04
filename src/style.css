@@ -529,6 +529,12 @@ button:focus-visible, input:focus-visible {
 }
 .feedback.is-ok { background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(16, 185, 129, 0.45); color: #a7f3d0; }
 .feedback.is-bad { background: rgba(225, 29, 72, 0.16); border: 1px solid rgba(225, 29, 72, 0.45); color: #fecdd3; }
+.feedback.is-reveal { background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.5); color: #fde68a; }
+.choice-btn.is-revealed { border-color: rgba(245, 158, 11, 0.8); background: rgba(245, 158, 11, 0.16); }
+.btn-reveal { margin-top: 8px; }
+.btn-reveal.is-pulse { border-color: rgba(245, 158, 11, 0.9); color: #fde68a; animation: revealPulse 1.2s ease-in-out infinite; }
+@keyframes revealPulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.0); } 50% { box-shadow: 0 0 0 6px rgba(245, 158, 11, 0.25); } }
+@media (prefers-reduced-motion: reduce) { .btn-reveal.is-pulse { animation: none; } }
 .hint-area { margin-top: 12px; }
 .hint-text { margin: 6px 0 0; color: var(--amber); font-size: 0.9rem; }
 
@@ -886,3 +892,5 @@ button:focus-visible, input:focus-visible {
   cursor: pointer;
 }
 .btn-danger:hover { filter: brightness(1.1); }
+
+.task-ru { display: block; margin: 0 0 4px; font-size: 0.8rem; }

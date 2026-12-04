@@ -283,6 +283,19 @@ export function normalizeEstonian(str) {
     .replace(/\s+/g, ' ');
 }
 
+/**
+ * Russian task line for comprehension questions whose prompt is in Estonian (exam/listening/reading),
+ * so every question says what to do in Russian. Returns '' when the prompt already has Russian text.
+ */
+export function ruTaskLine(q, source = 'тексту') {
+  if (/[а-яё]/i.test(String(q?.prompt || ''))) return '';
+  const opts = (q?.options || []).map((o) => String(o).trim().toLocaleLowerCase('et'));
+  if (opts.length === 2 && opts.includes('õige') && opts.includes('vale')) {
+    return `Верно ли утверждение по ${source}? Õige — верно, Vale — неверно.`;
+  }
+  return `Ответь на вопрос по ${source}: выбери один вариант.`;
+}
+
 /** Strict answer check: normalized exact match only; empty/punctuation-only input is never correct. */
 export function isAnswerCorrect(userValue, accepted) {
   const u = normalizeEstonian(userValue);

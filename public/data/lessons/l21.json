@@ -8,7 +8,7 @@
   "location": "Поликлиника Таллина · Кабинет доктора Леппа",
   "season": null,
   "assets": {
-    "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+    "background": "/assets/bg/tallinn_polyclinic_pharmacy.png",
     "cover": "/assets/ui/covers/l21.png",
     "characters": {
       "lepp": {
@@ -69,7 +69,7 @@
       "id": "d1",
       "title": "Tänaval ja registratuuris · Грипп и запись к врачу",
       "setting": "Встреча на улице после болезни и звонок в регистратуру поликлиники.",
-      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "background": "/assets/bg/tallinn_polyclinic_pharmacy.png",
       "lines": [
         {
           "id": "l21-d1-01",
@@ -137,7 +137,7 @@
       "id": "d2",
       "title": "Arsti kabinetis · На приёме у доктора Леппа",
       "setting": "Доктор Лепп осматривает пациента, спрашивает про симптомы и выписывает рецепт.",
-      "background": "/assets/bg/tallinn_clinic_pharmacy.png",
+      "background": "/assets/bg/tallinn_polyclinic_pharmacy.png",
       "lines": [
         {
           "id": "l21-d2-01",

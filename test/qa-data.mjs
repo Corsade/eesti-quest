@@ -27,7 +27,11 @@ export const WHITE_LABEL_RE = new RegExp([
   String.raw`\bsimmul\b`,
   String.raw`\bkransiver\b`,
   String.raw`\bminu\s+lemmik\s+grammatika\b`,
-  String.raw`\basta\s+oim\b`,
+  String.raw`\basta\s+[oõ]im\b`,
+  String.raw`\bkuula\s+ja\s+r[aä]{2}gi\b`,
+  String.raw`\bkeelek[oõ]rv`,
+  String.raw`\bkas\s+sa\s+oskad\s+eesti`,
+  String.raw`\bsuheldes\b`,
   String.raw`\bvestmik\b`,
   String.raw`\bbaass[oõ]nastik\b`,
   String.raw`grammatika\s+tabelites`,
@@ -181,6 +185,9 @@ for (const entry of idx.lessons) {
       err(`${where}: SPOILER answer «${q.answer}» survives masking in hint`);
     }
   }
+  for (const sc of lesson.scenes || []) {
+    for (const ln of sc.lines || []) if (blank(ln.et)) err(`${entry.id}/${sc.id}: empty dialogue line`);
+  }
   const lessonText = JSON.stringify(lesson);
   const bb = lessonText.match(BROKEN_BRAND_RE);
   if (bb) err(`${entry.id}: broken brand substitution «${bb[0]}»`);
@@ -204,8 +211,12 @@ for (const ex of exams.exams) {
 // ---------- Listening & reading ----------
 for (const tr of readJson('data/listening.json').tracks) {
   for (const q of tr.questions || []) checkChoice(q, `listening/${tr.id}/${q.id}`);
+  if (!tr.segments?.length || !tr.questions?.length) err(`listening/${tr.id}: no segments or questions`);
+  (tr.segments || []).forEach((s, i, a) => { if (i && s.start < a[i - 1].end - 0.05) err(`listening/${tr.id}: segment ${i} overlaps previous`); });
   for (const s of tr.segments || []) {
     if (!(s.end > s.start)) err(`listening/${tr.id}: bad segment timing ${s.start}-${s.end}`);
+    if (tr.duration && s.end > tr.duration + 0.3) err(`listening/${tr.id}: segment ends at ${s.end}s after the audio (${tr.duration}s)`);
+    if (blank(s.ru)) err(`listening/${tr.id}: segment without translation`);
     if (blank(s.et)) err(`listening/${tr.id}: empty segment text`);
   }
 }

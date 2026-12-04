@@ -1,4 +1,4 @@
-import { claimXpOnce, saveState, maskSpoilers } from './state.js';
+import { claimXpOnce, saveState, maskSpoilers, ruTaskLine } from './state.js';
 import { playSfx, stopSegment, preserveMedia } from './audio.js';
 
 function esc(s) {
@@ -145,7 +145,7 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
                   const picked = curAns[q.id];
                   return `
                     <article class="panel" style="margin:0 0 10px;background:var(--surface-2)">
-                      <p style="margin:0 0 8px;font-weight:600" lang="et">${qi + 1}. ${esc(q.prompt)}</p>
+                      ${ruTaskLine(q, 'аудиозаписи') ? `<p class="task-ru muted">${esc(ruTaskLine(q, 'аудиозаписи'))}</p>` : ''}<p style="margin:0 0 8px;font-weight:600" lang="et">${qi + 1}. ${esc(q.prompt)}</p>
                       <div class="choice-grid">
                         ${(q.options || []).map((opt) => {
                           let cls = 'choice-btn';

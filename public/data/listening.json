@@ -99,7 +99,7 @@
           "explanation": "Мишенью была ярко раскрашенная деревянная фигура попугая на шесте."
         }
       ],
-      "duration": 85.1
+      "duration": 85.0
     },
     {
       "id": "kr-02-raekoda",
@@ -111,33 +111,39 @@
       "segments": [
         {
           "start": 0.0,
-          "end": 14.0,
+          "end": 13.1,
           "et": "On teada, et üle kuuesaja aasta tagasi otsustasid Vana Tallinna valitsejad ehitada oma nõupidamiste jaoks spetsiaalse hoone — Raekoja.",
           "ru": "Известно, что более шестисот лет назад правители Старого Таллинна решили построить для своих заседаний особое здание — Ратушу."
         },
         {
-          "start": 14.0,
-          "end": 29.0,
-          "et": "Siin panid nad seadusi kirja, võtsid aukülalisi vastu, otsustasid kirikuasju, vaatasid kaebusi läbi ja pidasid kohut.",
-          "ru": "Здесь они записывали законы, принимали почётных гостей, решали церковные дела, рассматривали жалобы и вершили суд."
+          "start": 13.3,
+          "end": 27.7,
+          "et": "Siin panid nad seadusi kirja. Võtsid aukülalisi vastu. Otsustasid kirikuasju. Vaatasid kaebusi läbi, pidasid kohut. Pühade ajal pidutsesid.",
+          "ru": "Здесь они записывали законы, принимали почётных гостей, решали церковные дела, рассматривали жалобы и вершили суд. По праздникам пировали."
         },
         {
-          "start": 29.0,
-          "end": 44.0,
-          "et": "Pühade ajal pidutsesid. Kusjuures veini ja maiustusi pidude jaoks pidid hankima Raeapteegi omanikud.",
-          "ru": "По праздникам здесь пировали. Причём вино и сладости для пиров были обязаны поставлять владельцы Ратушной аптеки."
+          "start": 27.8,
+          "end": 35.6,
+          "et": "Kusjuures veini ja maiustusi pidude jaoks pidid hankima Raeapteegi omanikud.",
+          "ru": "Причём вино и сладости для пиров были обязаны поставлять владельцы Ратушной аптеки."
         },
         {
-          "start": 44.0,
-          "end": 64.0,
+          "start": 35.8,
+          "end": 53.7,
           "et": "Raekoda ei olnud kohe alguses niisugune, nagu meie teda näeme. Seda on ümber ehitanud ja kaunistanud rohkem kui üks põlvkond müürseppi, krohvijaid, maalreid, kunstnikke, kiviraiujaid, seppi ja puuseppi.",
           "ru": "Ратуша не сразу стала такой, какой мы видим её сейчас. Её перестраивало и украшало не одно поколение каменщиков, штукатуров, маляров, художников, резчиков по камню, кузнецов и плотников."
         },
         {
-          "start": 64.0,
-          "end": 79.0,
-          "et": "Töö oli huvitav, auväärne ja loomulikult kasulik: sellise töö eest maksti alati hästi. Aastate jooksul Raekoda kasvas ja suurenes.",
-          "ru": "Работа была интересной, почётной и, конечно, выгодной: за такой труд всегда хорошо платили. С годами Ратуша росла и расширялась."
+          "start": 53.7,
+          "end": 62.6,
+          "et": "Töö oli huvitav, auväärne ja loomulikult kasulik: sellise töö eest maksti alati hästi.",
+          "ru": "Работа была интересной, почётной и, конечно, выгодной: за такой труд всегда хорошо платили."
+        },
+        {
+          "start": 63.0,
+          "end": 74.4,
+          "et": "Aastate jooksul Raekoda kasvas ja suurenes. Ja kolmsada aastat tagasi otsustati vana tornitipp märksa nooremaga asendada.",
+          "ru": "С годами Ратуша росла и расширялась. А триста лет назад старый шпиль башни решили заменить гораздо более новым."
         }
       ],
       "glossary": {
@@ -193,7 +199,7 @@
           "explanation": "«Töö oli huvitav, auväärne ja loomulikult kasulik: sellise töö eest maksti alati hästi.»"
         }
       ],
-      "duration": 80.1
+      "duration": 74.6
     },
     {
       "id": "kr-05-elumaja",
@@ -286,7 +292,7 @@
           "explanation": "На верхних этажах хранили товары, поднимая их лебёдкой на балках с крюками."
         }
       ],
-      "duration": 75.1
+      "duration": 75.0
     },
     {
       "id": "kr-15-suplemine",
@@ -379,7 +385,7 @@
           "explanation": "В возок впрягали лошадь, и она завозила его в воду."
         }
       ],
-      "duration": 80.1
+      "duration": 80.0
     },
     {
       "id": "ke-kaplinski",
@@ -464,7 +470,7 @@
           "explanation": "tühi-tähi = пустяки, чепуха; kila-kola = скарб/барахло."
         }
       ],
-      "duration": 65.1
+      "duration": 65.0
     },
     {
       "id": "ke-rahvakeel",
@@ -542,91 +548,7 @@
           "explanation": "В устной речи они приятны (nauditavad), а на письме могут затруднять чтение."
         }
       ],
-      "duration": 65.1
-    },
-    {
-      "id": "ke-voru",
-      "title": "Lõunaeesti ja võru keel",
-      "subtitle": "Радиоэфир B2: живое звучание выруского языка — откуда пошли прибалтийско-финские языки",
-      "category": "Радиоэфир B2",
-      "level": "B2",
-      "audio": "/audio/listening/ke_voru.mp3",
-      "segments": [
-        {
-          "start": 0.0,
-          "end": 15.0,
-          "et": "Aga siiski on meil soome keel, on eesti keel, on liivi keel ja nii edasi — ja nende läänemeresoome keelte keskel peetakse lõunaeesti keelt kõige vanemaks ja iseseisvamaks.",
-          "ru": "И всё же у нас есть финский, эстонский, ливский и другие языки — и среди прибалтийско-финских языков южноэстонский считают самым древним и обособленным."
-        },
-        {
-          "start": 15.0,
-          "end": 35.0,
-          "et": "Arvatakse, et kõigepealt läks lahku saami keel ja pärast seda kõik teised läänemeresoome keeled. Järgmine eraldi haru oligi lõunaeesti — mitmed keeleteadlased on niiviisi arvanud.",
-          "ru": "Считается, что сначала отделился саамский язык, а затем остальные прибалтийско-финские. Следующей самостоятельной ветвью стал именно южноэстонский — так считают многие лингвисты."
-        },
-        {
-          "start": 35.0,
-          "end": 52.0,
-          "et": "Mõned keelejooned näitavad, et igal pool mujal — soome, karjala, vepsa, vadja ja isegi liivi keeles — on ühtmoodi, aga lõunaeestis on teistmoodi. See näitab, et lahknevus pidi väga ammu sündima.",
-          "ru": "Некоторые языковые черты показывают, что везде — в финском, карельском, вепсском, водском и даже ливском — всё устроено одинаково, а в южноэстонском иначе. Значит, расхождение произошло очень давно."
-        },
-        {
-          "start": 52.0,
-          "end": 65.0,
-          "et": "Sealt pärinevadki võru keele juured: võru keel on saanud alguse siis, kui teisi läänemeresoome keeli tänasel kujul veel ei olnudki.",
-          "ru": "Отсюда и корни выруского языка: он зародился в эпоху, когда других прибалтийско-финских языков в современном виде ещё не существовало."
-        }
-      ],
-      "glossary": {
-        "läänemeresoome": "прибалтийско-финский",
-        "lõunaeesti": "южноэстонский",
-        "liivi": "ливский",
-        "haru": "ветвь",
-        "keeleteadlased": "лингвисты",
-        "keelejooned": "языковые черты",
-        "lahknevus": "расхождение",
-        "juured": "корни (juur)",
-        "võru keel": "выруский язык"
-      },
-      "questions": [
-        {
-          "id": "q1",
-          "prompt": "Millist keelt peetakse läänemeresoome keelte seas üheks vanimaks eraldi haruks?",
-          "options": [
-            "Lõunaeesti (võru) keelt",
-            "Rootsi keelt",
-            "Läti keelt",
-            "Taani keelt"
-          ],
-          "answer": "Lõunaeesti (võru) keelt",
-          "explanation": "Спикер на живом выруском объясняет, что южноэстонская ветвь отделилась очень рано."
-        },
-        {
-          "id": "q2",
-          "prompt": "Milliseid sugulaskeeli nimetatakse lõigus lisaks eesti ja soome keelele?",
-          "options": [
-            "Karjala, vepsa, vadja ja liivi keelt",
-            "Poola ja tšehhi keelt",
-            "Saksa ja hollandi keelt",
-            "Itaalia ja hispaania keelt"
-          ],
-          "answer": "Karjala, vepsa, vadja ja liivi keelt",
-          "explanation": "Упоминаются прибалтийско-финские языки: karjala, vepsa, vadja, liivi."
-        },
-        {
-          "id": "q3",
-          "prompt": "Millele viitab see, et lõunaeestis on mitmed keelejooned teistmoodi kui mujal?",
-          "options": [
-            "Et lahknevus pidi sündima väga ammu",
-            "Et keel tekkis alles 20. sajandil",
-            "Et see on slaavi keel",
-            "Et seda ei räägita enam"
-          ],
-          "answer": "Et lahknevus pidi sündima väga ammu",
-          "explanation": "Глубокие отличия говорят о том, что расхождение произошло очень давно."
-        }
-      ],
-      "duration": 65.1
+      "duration": 65.0
     },
     {
       "id": "ke-it",
@@ -710,7 +632,7 @@
           "explanation": "Прямой перевод получился бы ещё длиннее и неудобнее (veel lohisevam)."
         }
       ],
-      "duration": 65.1
+      "duration": 65.0
     },
     {
       "id": "ke-joulud",
@@ -795,7 +717,7 @@
           "explanation": "meelt mööda = по душе, по нраву."
         }
       ],
-      "duration": 65.1
+      "duration": 65.0
     },
     {
       "id": "ke-luule",
@@ -807,27 +729,21 @@
       "segments": [
         {
           "start": 0.0,
-          "end": 12.2,
-          "et": "Aasta-aastalt ühel teatud kuupäeval — tema sünnipäeval, neljateistkümnendal märtsil, emakeelepäeval — korratakse seda sama lauset sada ja sada korda üle Eesti.",
-          "ru": "Из года в год в один определённый день — в его день рождения, 14 марта, в День родного языка — эту фразу повторяют сотни раз по всей Эстонии."
+          "end": 11.8,
+          "et": "Aasta pärast, ühel teatud kuupäeval — tema sünnipäeval, neljateistkümnendal märtsil, emakeelepäeval — seda sama lauset sada ja sada korda korratakse üle Eesti.",
+          "ru": "Каждый год в определённый день — в его день рождения, 14 марта, в День родного языка — эту самую строку сотни раз повторяют по всей Эстонии."
         },
         {
-          "start": 12.2,
-          "end": 33.4,
-          "et": "Kui suure süvenemisega, see on iseasi. Aga ta kujuneb terviklikuks sõnade kombinatsiooniks, umbes nii nagu «Kui Arno isaga koolimajja jõudis...» — kogu rahvas teab, mida see tähendab.",
-          "ru": "С какой глубиной — другой вопрос. Но строка становится цельным культурным кодом, как «Когда Арно с отцом пришли в школу...» — весь народ знает, что это значит."
+          "start": 11.9,
+          "end": 33.0,
+          "et": "Kui suure süvenemisega, millise arusaamisega — see on iseasi. Aga et ta kujuneb niisuguseks terviklikuks sõnade kombinatsiooniks, umbes nii nagu meil on, ütleme, «Aeg tuli maa ja mere peal» või minu pärast kasvõi «Kui Arno isaga koolimajja jõudis...» — me teame kõik, kogu rahvas teab, mida see tähendab.",
+          "ru": "С какой глубиной, с каким пониманием — это другой вопрос. Но она становится цельным сочетанием слов — примерно как у нас, скажем, «Aeg tuli maa ja mere peal» или хотя бы «Kui Arno isaga koolimajja jõudis...» («Когда Арно с отцом пришёл к школе…»): мы все, весь народ знает, что это значит."
         },
         {
-          "start": 33.4,
-          "end": 50.8,
-          "et": "Täpselt samamoodi teavad paljud meist, et kui öeldakse «Kas siis selle maa keel...», tähendab see rahvuslikku uhkust, iseolemist ja usku oma rahva tulevikku kõige laiemas mõttes.",
-          "ru": "Точно так же многие знают: когда звучит «Разве язык этой земли...», это означает национальную гордость, самобытность и веру в будущее своего народа."
-        },
-        {
-          "start": 50.8,
-          "end": 65.0,
-          "et": "See on Kristjan Jaak Petersoni vägev algus, ja rahvusliku ärkamise ajal kiidab ka Lydia Koidula eesti keelt ja kodumaad kõrgeks.",
-          "ru": "Это мощное начало Кристьяна Яака Петерсона, а в эпоху национального пробуждения Лидия Койдула также воспевает эстонский язык и родину."
+          "start": 33.1,
+          "end": 47.9,
+          "et": "Ja täpselt samamoodi loodan siiski, et väga paljud meist teavad: kui üteldakse «Kas siis selle maa keel...», see tähendab ikkagi mingisugust rahvuslikku uhkust, iseolemist ja usku oma rahva tulevikku kõige laiemas mõttes.",
+          "ru": "И точно так же, надеюсь, очень многие из нас знают: когда звучит «Неужели язык этой земли…», это означает национальную гордость, самостоятельность и веру в будущее своего народа в самом широком смысле."
         }
       ],
       "glossary": {
@@ -839,8 +755,7 @@
         "rahvuslik": "национальный",
         "uhkus": "гордость",
         "iseolemine": "самобытность",
-        "tulevik": "будущее",
-        "ärkamisaeg": "эпоха пробуждения"
+        "tulevik": "будущее"
       },
       "questions": [
         {
@@ -857,7 +772,7 @@
         },
         {
           "id": "q2",
-          "prompt": "Mida sümboliseerib Kristjan Jaak Petersoni värsirida «Kas siis selle maa keel...»?",
+          "prompt": "Mida tähendab kõneleja sõnul rida «Kas siis selle maa keel...»?",
           "options": [
             "Rahvuslikku uhkust, iseolemist ja usku tulevikku",
             "Talvist ilmateadet",
@@ -880,7 +795,1025 @@
           "explanation": "Сравнивается с легендарной первой фразой повести Оскара Лутса «Весна» («Kevade»)."
         }
       ],
-      "duration": 65.1
+      "duration": 48.1
+    },
+    {
+      "id": "kr-03-panike",
+      "title": "Preester Panike ja kõvad munaroad",
+      "subtitle": "Легенда Старого города: голодный священник, сердитая служанка и три омлета твёрже подмётки",
+      "category": "Легенды Таллинна",
+      "level": "B1",
+      "audio": "/audio/listening/kr_03_panike.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.22,
+          "et": "Rohkem kui kolmsada aastat tagasi astus sellisesse kõrtsi sisse preester Panike.",
+          "ru": "Больше трёхсот лет назад в такой вот трактир зашёл священник Панике."
+        },
+        {
+          "start": 9.9,
+          "end": 15.74,
+          "et": "Ta oli väga näljane ja tuju oli tal vilets.",
+          "ru": "Он был очень голоден, и настроение у него было скверное."
+        },
+        {
+          "start": 16.06,
+          "end": 24.36,
+          "et": "Aga kõrtsiteenijal Sophiel oli tuju päris paha. Panike tellis munarooga.",
+          "ru": "А у трактирной служанки Софи настроение было совсем плохое. Панике заказал блюдо из яиц."
+        },
+        {
+          "start": 24.58,
+          "end": 33.9,
+          "et": "Mõne aja pärast tõi teenija toidu. Aga see polnud kellegi munaroog — see oli kõva nagu tallanahk.",
+          "ru": "Через некоторое время служанка принесла еду. Но это было никуда не годное блюдо — твёрдое, как подмётка."
+        },
+        {
+          "start": 34.04,
+          "end": 42.28,
+          "et": "«Sellega võib ju naelu seina lüüa! Seda on võimatu süüa!» pahandas Panike ja nõudis uut munarooga.",
+          "ru": "«Им же можно гвозди в стену забивать! Это невозможно есть!» — возмутился Панике и потребовал новый омлет."
+        },
+        {
+          "start": 42.76,
+          "end": 50.86,
+          "et": "Teenija valmistas vastu tahtmist ja nurisedes uue munaroa, aga see oli veel kõvem kui esimene.",
+          "ru": "Служанка нехотя и ворча приготовила новый, но он оказался ещё твёрже первого."
+        },
+        {
+          "start": 51.64,
+          "end": 61.36,
+          "et": "Panike nõudis muidugi kolmandat munarooga. Seegi polnud parem kui kaks esimest — oli veel hullemgi. Kõrtsilised naersid laginal.",
+          "ru": "Панике, конечно, потребовал третий. И он был не лучше первых двух — даже ещё хуже. Посетители трактира хохотали."
+        }
+      ],
+      "glossary": {
+        "kõrts": "трактир, корчма",
+        "preester": "священник",
+        "näljane": "голодный",
+        "tuju": "настроение",
+        "vilets": "скверный, жалкий",
+        "teenija": "служанка",
+        "munaroog": "блюдо из яиц, омлет",
+        "tallanahk": "подмёточная кожа",
+        "nael": "гвоздь",
+        "pahandama": "сердиться, возмущаться",
+        "nõudma": "требовать",
+        "vastu tahtmist": "против воли, нехотя",
+        "nurisema": "ворчать",
+        "kõrtsiline": "посетитель трактира",
+        "naerma laginal": "хохотать"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Milline oli preester Panike, kui ta kõrtsi astus?",
+          "options": [
+            "Väga näljane ja halva tujuga",
+            "Rõõmus ja kõhu täis",
+            "Väsinud ja unine",
+            "Haige ja külmetanud"
+          ],
+          "answer": "Väga näljane ja halva tujuga",
+          "explanation": "«Ta oli väga näljane ja tuju oli tal vilets» — голодный и в скверном настроении."
+        },
+        {
+          "id": "q2",
+          "prompt": "Millega võrreldi esimest munarooga?",
+          "options": [
+            "Tallanahaga",
+            "Kiviga",
+            "Puuga",
+            "Leivakoorikuga"
+          ],
+          "answer": "Tallanahaga",
+          "explanation": "«see oli kõva nagu tallanahk» — твёрдое, как подмётка."
+        },
+        {
+          "id": "q3",
+          "prompt": "Kui palju munaroogi Panike kokku tellis?",
+          "options": [
+            "Kolm",
+            "Ühe",
+            "Kaks",
+            "Viis"
+          ],
+          "answer": "Kolm",
+          "explanation": "Он заказал первое блюдо, потом новое и «muidugi kolmandat» — всего три."
+        },
+        {
+          "id": "q4",
+          "prompt": "Kuidas reageerisid teised kõrtsis olijad?",
+          "options": [
+            "Nad naersid laginal",
+            "Nad lahkusid vaikides",
+            "Nad kaebasid politseile",
+            "Nad aitasid teenijat"
+          ],
+          "answer": "Nad naersid laginal",
+          "explanation": "«Kõrtsilised naersid laginal» — посетители хохотали."
+        }
+      ],
+      "duration": 61.9
+    },
+    {
+      "id": "kr-07-kaunitar",
+      "title": "Keskaegne kaunitar",
+      "subtitle": "Средневековая мода: бритые брови, бараний жир в причёске, платья с именами вроде «отравленная обезьяна» и ловушки для блох",
+      "category": "Легенды Таллинна",
+      "level": "B1",
+      "audio": "/audio/listening/kr_07_kaunitar.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.28,
+          "et": "Keskajal peeti naist kaunitariks siis, kui ta oli pikakasvuline, täidlane ja punapõskne.",
+          "ru": "В Средние века женщину считали красавицей, если она была высокой, полной и румяной."
+        },
+        {
+          "start": 11.04,
+          "end": 17.86,
+          "et": "Moedaamid ajasid otsaesiselt juuksed maha, et laup võimalikult suure ja kõrgena näiks.",
+          "ru": "Модницы сбривали волосы надо лбом, чтобы лоб казался как можно больше и выше."
+        },
+        {
+          "start": 18.24,
+          "end": 27.58,
+          "et": "Kulmud raseeriti ja nende asemele joonistati peenikesed mustad kriipsud. Soengutele pöörasid daamid suurt tähelepanu.",
+          "ru": "Брови сбривали и на их месте рисовали тонкие чёрные чёрточки. Причёскам дамы уделяли огромное внимание."
+        },
+        {
+          "start": 27.58,
+          "end": 39.0,
+          "et": "Selleks, et juuksed vajaliku vormi säilitaksid, kaeti nad sulatatud lambarasvaga. Rasv muutis juuksed kookoniks, mida oli võimatu lahti kammida.",
+          "ru": "Чтобы волосы держали нужную форму, их покрывали растопленным бараньим жиром. Жир превращал волосы в кокон, который невозможно было расчесать."
+        },
+        {
+          "start": 39.22,
+          "end": 49.74,
+          "et": "Kui naine oli rikas ja kõrgest soost, oli tema rõivastus siidist, sametist või värvilisest kalevist. Kleit oli vöötatud rinna alt.",
+          "ru": "Если женщина была богатой и знатной, её одежда была из шёлка, бархата или цветного сукна. Платье подпоясывали под грудью."
+        },
+        {
+          "start": 50.88,
+          "end": 63.4,
+          "et": "Igas linnas olid omad ettekirjutused riietuse suhtes. Mõnes linnas lubasid võimud kanda ainult selliseid kleite, millel vedik taga mööda maad lohises.",
+          "ru": "В каждом городе были свои предписания насчёт одежды. В одних городах власти разрешали носить только платья со шлейфом, волочившимся по земле."
+        },
+        {
+          "start": 63.76,
+          "end": 73.52,
+          "et": "Teistes linnades oli vedik kategooriliselt keelatud. Seelikud õmmeldi enamasti tihedast tumedast kangast.",
+          "ru": "В других городах шлейф был категорически запрещён. Юбки шили в основном из плотной тёмной ткани."
+        },
+        {
+          "start": 73.72,
+          "end": 87.78,
+          "et": "Ees oli seelikul lõhik, millest paistis veel mitu erivärvilist seelikut. Kangatoone oli palju ja igaühel neist oli eriline, tänapäeval raskesti seletatav nimi.",
+          "ru": "Спереди на юбке был разрез, из которого виднелось ещё несколько разноцветных юбок. Оттенков ткани было много, и у каждого было особое название, которое сегодня трудно объяснить."
+        },
+        {
+          "start": 88.12,
+          "end": 97.8,
+          "et": "Näiteks oli ühe värvi nimi «haige hispaanlane», teine — «lõbus lesk», siis «mürgitatud ahv».",
+          "ru": "Например, один цвет назывался «больной испанец», другой — «весёлая вдова», ещё один — «отравленная обезьяна»."
+        },
+        {
+          "start": 98.24,
+          "end": 111.66,
+          "et": "Seelikute all kanti väikesi liimianumaid, nõndanimetatud kirbupüüniseid. Kergemeelsed kirbud sattusid neisse anumatesse ja said hukka.",
+          "ru": "Под юбками носили маленькие сосуды с клеем — так называемые ловушки для блох. Легкомысленные блохи попадали в эти сосуды и погибали."
+        }
+      ],
+      "glossary": {
+        "kaunitar": "красавица",
+        "pikakasvuline": "высокого роста",
+        "täidlane": "полный, пышный",
+        "punapõskne": "румяный",
+        "otsaesine": "лоб",
+        "laup": "лоб",
+        "kulm": "бровь",
+        "raseerima": "брить",
+        "soeng": "причёска",
+        "lambarasv": "бараний жир",
+        "kalev": "сукно",
+        "ettekirjutus": "предписание",
+        "vedik": "шлейф",
+        "lõhik": "разрез",
+        "lesk": "вдова",
+        "kirp": "блоха",
+        "püünis": "ловушка",
+        "hukka saama": "погибнуть"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Milline naine oli keskajal kaunitar?",
+          "options": [
+            "Pikakasvuline, täidlane ja punapõskne",
+            "Väike, sale ja kahvatu",
+            "Lühikeste juustega ja päevitunud",
+            "Kõhn ja tumedate kulmudega"
+          ],
+          "answer": "Pikakasvuline, täidlane ja punapõskne",
+          "explanation": "Красавица — «pikakasvuline, täidlane ja punapõskne»: высокая, полная, румяная."
+        },
+        {
+          "id": "q2",
+          "prompt": "Mida tehti kulmudega?",
+          "options": [
+            "Need raseeriti ja asemele joonistati peenikesed kriipsud",
+            "Need värviti punaseks",
+            "Need kaeti lambarasvaga",
+            "Neid ei puudutatud kunagi"
+          ],
+          "answer": "Need raseeriti ja asemele joonistati peenikesed kriipsud",
+          "explanation": "«Kulmud raseeriti ja nende asemele joonistati peenikesed mustad kriipsud»."
+        },
+        {
+          "id": "q3",
+          "prompt": "Milleks kanti seelikute all väikesi liimianumaid?",
+          "options": [
+            "Kirpude püüdmiseks",
+            "Lõhnaõli hoidmiseks",
+            "Raha peitmiseks",
+            "Seeliku raskendamiseks"
+          ],
+          "answer": "Kirpude püüdmiseks",
+          "explanation": "Это «kirbupüünised» — ловушки для блох."
+        },
+        {
+          "id": "q4",
+          "prompt": "Mis oli ühe kangatooni nimi?",
+          "options": [
+            "Mürgitatud ahv",
+            "Kuldne kuningas",
+            "Sinine meri",
+            "Vana Toomas"
+          ],
+          "answer": "Mürgitatud ahv",
+          "explanation": "Названия оттенков: «haige hispaanlane», «lõbus lesk», «mürgitatud ahv»."
+        }
+      ],
+      "duration": 112.2
+    },
+    {
+      "id": "kr-08-laternad",
+      "title": "Tallinna laternad",
+      "subtitle": "Фонари Таллинна: от сальной свечи и факела до чугунных столбов и сияющих витрин",
+      "category": "Легенды Таллинна",
+      "level": "B1",
+      "audio": "/audio/listening/kr_08_laternad.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.3,
+          "et": "Ma mõtlesin jutustada teile linnalaternatest, millega me praegu nii harjunud oleme, et ei märkagi neid alati.",
+          "ru": "Хочу рассказать вам о городских фонарях, к которым мы сейчас так привыкли, что часто их даже не замечаем."
+        },
+        {
+          "start": 8.58,
+          "end": 16.96,
+          "et": "Kui vaatate Tallinna laternaid, siis panete kohe tähele, et neid on väga palju ja nad on kõik erinevad.",
+          "ru": "Если посмотреть на таллиннские фонари, сразу заметно, что их очень много и все они разные."
+        },
+        {
+          "start": 17.78,
+          "end": 27.92,
+          "et": "Küllap märkate, et ka laternapostid pole kõik ühesugused. On madalaid ja lihtsaid puust poste, on ka metallposte.",
+          "ru": "Наверняка вы заметите, что и фонарные столбы не одинаковые. Есть низкие и простые деревянные, есть и металлические."
+        },
+        {
+          "start": 28.2,
+          "end": 38.26,
+          "et": "Mõned laternad seisavad raudbetoonist postide otsas, vanaaegsed aga ülikeeruliste ornamentidega malmpostide otsas.",
+          "ru": "Одни фонари стоят на железобетонных столбах, а старинные — на чугунных столбах с причудливыми орнаментами."
+        },
+        {
+          "start": 38.5,
+          "end": 48.9,
+          "et": "Ja on ka päris imeväärseid, nagu näiteks Tallinna linnavalitsuse hoonel: seal on inimfiguuride-kujulised laternad, nõndanimetatud klinkertellisest.",
+          "ru": "Есть и совсем удивительные, например на здании таллиннской городской управы: там фонари в виде человеческих фигур, из так называемого клинкерного кирпича."
+        },
+        {
+          "start": 48.9,
+          "end": 56.92,
+          "et": "Aga muidugi ei valgusta Tallinna ainult laternad. Õhtuti süttivad ka elumajade akendes mitmevärvilised tuled.",
+          "ru": "Но, конечно, Таллинн освещают не только фонари. По вечерам в окнах жилых домов загораются разноцветные огни."
+        },
+        {
+          "start": 57.1,
+          "end": 69.78,
+          "et": "Kaupluste vitriinid on eredalt valgustatud, reklaamid säravad kõigis vikerkaarevärvides. Linnas on nii valge, et inimesed ei märka ei tähti ega kuud.",
+          "ru": "Витрины магазинов ярко освещены, реклама сверкает всеми цветами радуги. В городе так светло, что люди не замечают ни звёзд, ни луны."
+        },
+        {
+          "start": 69.78,
+          "end": 80.88,
+          "et": "Kuid ammu-ammu oli selline aeg, mil pimedal ajal ainult kuu Tallinna valgustas. Ja kui kuu läks pilve taha,",
+          "ru": "Но давным-давно было время, когда в темноте Таллинн освещала только луна. А если луна уходила за тучу,"
+        },
+        {
+          "start": 81.0,
+          "end": 91.58,
+          "et": "pidid jalakäijad ja ratsanikud endale linnatänavatel teed näitama tõrvikutega või laternatega, milles põles rasvaküünal.",
+          "ru": "пешеходам и всадникам приходилось освещать себе путь по городским улицам факелами или фонарями, в которых горела сальная свеча."
+        }
+      ],
+      "glossary": {
+        "latern": "фонарь",
+        "harjuma (millega)": "привыкать (к чему-то)",
+        "märkama": "замечать",
+        "tähele panema": "замечать",
+        "küllap": "наверняка",
+        "laternapost": "фонарный столб",
+        "raudbetoon": "железобетон",
+        "malm": "чугун",
+        "imeväärne": "удивительный",
+        "linnavalitsus": "городская управа",
+        "vitriin": "витрина",
+        "vikerkaar": "радуга",
+        "jalakäija": "пешеход",
+        "ratsanik": "всадник",
+        "tõrvik": "факел",
+        "rasvaküünal": "сальная свеча"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Mida märkab inimene, kes vaatab Tallinna laternaid?",
+          "options": [
+            "Neid on väga palju ja nad on kõik erinevad",
+            "Kõik laternad on ühesugused",
+            "Laternaid on linnas väga vähe",
+            "Laternad põlevad ainult talvel"
+          ],
+          "answer": "Neid on väga palju ja nad on kõik erinevad",
+          "explanation": "«neid on väga palju ja nad on kõik erinevad»."
+        },
+        {
+          "id": "q2",
+          "prompt": "Millised laternad on linnavalitsuse hoonel?",
+          "options": [
+            "Inimfiguuride-kujulised",
+            "Kalade kujulised",
+            "Ainult puust laternad",
+            "Tähekujulised"
+          ],
+          "answer": "Inimfiguuride-kujulised",
+          "explanation": "На здании городской управы — фонари в виде человеческих фигур."
+        },
+        {
+          "id": "q3",
+          "prompt": "Miks ei märka inimesed tänapäeval tähti ega kuud?",
+          "options": [
+            "Linnas on liiga valge",
+            "Taevas on alati pilves",
+            "Inimesed ei lähe õhtuti välja",
+            "Kuu on liiga kaugel"
+          ],
+          "answer": "Linnas on liiga valge",
+          "explanation": "«Linnas on nii valge, et inimesed ei märka ei tähti ega kuud»."
+        },
+        {
+          "id": "q4",
+          "prompt": "Millega näitasid jalakäijad endale vanasti teed, kui kuu oli pilve taga?",
+          "options": [
+            "Tõrvikute või rasvaküünlaga laternatega",
+            "Elektrilampidega",
+            "Gaasilaternatega",
+            "Taskulampidega"
+          ],
+          "answer": "Tõrvikute või rasvaküünlaga laternatega",
+          "explanation": "«tõrvikutega või laternatega, milles põles rasvaküünal»."
+        }
+      ],
+      "duration": 92.0
+    },
+    {
+      "id": "ke-fraseoloogia",
+      "title": "Mis on fraseologism?",
+      "subtitle": "Радиоэфир B2: языковед объясняет, почему важнее не определение фразеологизма, а живая образность речи",
+      "category": "Радио и интервью",
+      "level": "B2",
+      "audio": "/audio/listening/ke_fraseoloogia.mp3",
+      "segments": [
+        {
+          "start": 0.3,
+          "end": 8.1,
+          "et": "Lingvistid tahavad ikkagi ära defineerida selle materjali, millega nad tegelevad, aga fraseoloogia on nüüd üks selline valdkond,",
+          "ru": "Лингвисты всё-таки хотят дать определение материалу, с которым они работают, но фразеология — как раз такая область,"
+        },
+        {
+          "start": 8.38,
+          "end": 13.14,
+          "et": "kus selle definitsiooni andmine on üpris kaheldava väärtusega",
+          "ru": "где давать такое определение — занятие довольно сомнительной ценности,"
+        },
+        {
+          "start": 13.14,
+          "end": 25.62,
+          "et": "ja lõppkokkuvõttes tõepoolest ei olegi oluline see, millist keelendit me tingimata võime lugeda klassikalises mõttes fraseologismiks või kinnisväljendiks, ja millist mitte.",
+          "ru": "и в конечном счёте действительно не так уж важно, какое выражение мы непременно можем считать фразеологизмом или устойчивым выражением в классическом смысле, а какое — нет."
+        },
+        {
+          "start": 26.12,
+          "end": 37.0,
+          "et": "Olulisem on hoopiski see, kuidas kasutada hästi piltlikke, hästi kujundlikke ütlemisi, või ka olgu nad siis üksiksõnad,",
+          "ru": "Гораздо важнее другое: как пользоваться очень образными, очень яркими оборотами — пусть даже это отдельные слова, —"
+        },
+        {
+          "start": 37.36,
+          "end": 42.28,
+          "et": "kuidas nendega keeles niiviisi ümber käia, et teised meist õigesti aru saavad.",
+          "ru": "как обращаться с ними в языке так, чтобы другие нас правильно понимали."
+        }
+      ],
+      "glossary": {
+        "lingvist": "лингвист",
+        "defineerima": "давать определение",
+        "tegelema (millega)": "заниматься (чем-то)",
+        "valdkond": "область, сфера",
+        "kaheldav": "сомнительный",
+        "väärtus": "ценность",
+        "lõppkokkuvõttes": "в конечном счёте",
+        "tõepoolest": "действительно",
+        "keelend": "языковая единица, выражение",
+        "kinnisväljend": "устойчивое выражение",
+        "hoopiski": "скорее, совсем наоборот",
+        "piltlik": "образный, переносный",
+        "kujundlik": "образный",
+        "ütlemine": "высказывание, оборот",
+        "ümber käima (millega)": "обращаться (с чем-то)"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Mida arvab kõneleja fraseologismi definitsioonist?",
+          "options": [
+            "Selle andmine on üpris kaheldava väärtusega",
+            "See on keeleteaduse kõige tähtsam küsimus",
+            "See on juba ammu lõplikult kokku lepitud",
+            "Definitsiooni annavad ainult koolid"
+          ],
+          "answer": "Selle andmine on üpris kaheldava väärtusega",
+          "explanation": "Языковед говорит, что давать определение здесь — «üpris kaheldava väärtusega» (довольно сомнительной ценности)."
+        },
+        {
+          "id": "q2",
+          "prompt": "Mis on kõneleja meelest olulisem?",
+          "options": [
+            "Kuidas kasutada piltlikke ja kujundlikke ütlemisi",
+            "Kuidas kirjutada pikki lauseid",
+            "Kuidas õppida võõrkeeli",
+            "Kuidas loendada sõnu sõnaraamatus"
+          ],
+          "answer": "Kuidas kasutada piltlikke ja kujundlikke ütlemisi",
+          "explanation": "«Olulisem on hoopiski see, kuidas kasutada hästi piltlikke, hästi kujundlikke ütlemisi»."
+        },
+        {
+          "id": "q3",
+          "prompt": "Milleks tuleb kujundlike väljenditega oskuslikult ümber käia?",
+          "options": [
+            "Et teised meist õigesti aru saaksid",
+            "Et kõne oleks võimalikult pikk",
+            "Et vältida võõrsõnu",
+            "Et rääkida kiiremini"
+          ],
+          "answer": "Et teised meist õigesti aru saaksid",
+          "explanation": "Цель — «et teised meist õigesti aru saavad»: чтобы другие правильно нас понимали."
+        }
+      ],
+      "duration": 42.3
+    },
+    {
+      "id": "ke-slang",
+      "title": "Släng ja «sportlik lukk»",
+      "subtitle": "Радиоэфир B2: как модельер говорил о «спортивном лукке», а ведущая услышала «спортивный замок» — и почему сленг сбивает с толку",
+      "category": "Радио и интервью",
+      "level": "B2",
+      "audio": "/audio/listening/ke_slang.mp3",
+      "segments": [
+        {
+          "start": 0.18,
+          "end": 11.3,
+          "et": "Nii, toon teile nüüd ühe näite slängist, kus ma ise, noh, mõnes mõttes ei suutnud kommunikeeruda või mul tekkis selline väike tõrge või segadus.",
+          "ru": "Так, приведу вам пример из сленга, где у меня самой, ну, в каком-то смысле не получилось понять собеседника — возник такой небольшой сбой, путаница."
+        },
+        {
+          "start": 11.8,
+          "end": 19.6,
+          "et": "Oli see, et üks noor inimene, moekunstnik, rääkis pikalt ja laialt sellest, et vot selline asi on nagu sportlik lukk.",
+          "ru": "Дело было так: один молодой человек, модельер, долго и подробно рассказывал, что вот, мол, есть такая вещь — «спортивный лукк»."
+        },
+        {
+          "start": 20.24,
+          "end": 27.95,
+          "et": "Siis ma mõtlesin: ohoo, kus on lukutööstus arenenud, et on sportlikud lukud ja siis on nii-öelda laisad lukud ja võib-olla seksikadki lukud — mis see kõik on?",
+          "ru": "Первая мысль: ого, как развилось производство замков (lukk — замок, молния): есть спортивные замки, есть, так сказать, ленивые, а может, и сексуальные — что это всё такое?"
+        },
+        {
+          "start": 28.06,
+          "end": 34.9,
+          "et": "Aga siis ilmneb, et ohhoo, polegi see — sportlik lukk tähendab lihtsalt nagu sportlikku stiili, ingliskeelsest sõnast look, väljanägemine.",
+          "ru": "А потом выясняется: ого, вовсе нет — «спортивный лукк» означает просто спортивный стиль, от английского слова look — внешний вид."
+        },
+        {
+          "start": 35.5,
+          "end": 40.8,
+          "et": "Ja see kuulus nagu iseenesestmõistetavalt selle eriala keelde.",
+          "ru": "И это как само собой разумеющееся входило в профессиональный язык этой сферы."
+        },
+        {
+          "start": 41.54,
+          "end": 46.6,
+          "et": "Nemad üksteisega rääkisidki nii, et see lukk on sportlik ja see on selline asjalik lukk, ja oligi kõik.",
+          "ru": "Между собой они так и говорили: этот лукк спортивный, а этот — деловой, и всё."
+        },
+        {
+          "start": 47.04,
+          "end": 55.4,
+          "et": "Aga vot see oli see, et kui see termin minu jaoks — konkreetne asi, lukk — sattus samasse valdkonda, millest oli jutt, siis tekkiski see segadus.",
+          "ru": "Но вот в чём штука: когда этот термин, который для меня означает конкретную вещь — замок, — попал в ту же область, о которой шла речь, и возникла путаница."
+        },
+        {
+          "start": 55.84,
+          "end": 60.7,
+          "et": "Just selle slängi desinformeeriv võimalus.",
+          "ru": "Именно в этом — способность сленга дезинформировать."
+        }
+      ],
+      "glossary": {
+        "släng": "сленг",
+        "kommunikeeruma": "вступать в коммуникацию, понимать друг друга",
+        "tõrge": "сбой, заминка",
+        "segadus": "путаница",
+        "moekunstnik": "модельер",
+        "pikalt ja laialt": "долго и подробно",
+        "lukk": "замок; молния (застёжка)",
+        "lukutööstus": "производство замков",
+        "väljanägemine": "внешний вид",
+        "iseenesestmõistetav": "само собой разумеющийся",
+        "eriala": "специальность, профессия",
+        "asjalik": "деловой",
+        "sattuma": "попасть, оказаться",
+        "valdkond": "область, сфера",
+        "desinformeeriv": "дезинформирующий"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Kes rääkis «sportlikust lukust»?",
+          "options": [
+            "Noor moekunstnik",
+            "Vana lukksepp",
+            "Spordiajakirjanik",
+            "Arvutiõpetaja"
+          ],
+          "answer": "Noor moekunstnik",
+          "explanation": "«üks noor inimene, moekunstnik, rääkis pikalt ja laialt…» — об этом рассказывал молодой модельер."
+        },
+        {
+          "id": "q2",
+          "prompt": "Mida tähendas «sportlik lukk» tegelikult?",
+          "options": [
+            "Sportlikku stiili, väljanägemist",
+            "Uut tüüpi ukselukku",
+            "Spordijalatsite tõmblukku",
+            "Jalgratta lukku"
+          ],
+          "answer": "Sportlikku stiili, väljanägemist",
+          "explanation": "«lukk» здесь — английское look, «внешний вид»: «sportlik lukk tähendab lihtsalt nagu sportlikku stiili»."
+        },
+        {
+          "id": "q3",
+          "prompt": "Miks tekkis saatejuhil segadus?",
+          "options": [
+            "Sõna «lukk» tähendas talle hoopis konkreetset asja",
+            "Moekunstnik rääkis inglise keeles",
+            "Raadioside katkes",
+            "Ta ei kuulnud hästi"
+          ],
+          "answer": "Sõna «lukk» tähendas talle hoopis konkreetset asja",
+          "explanation": "Для неё «lukk» — конкретная вещь (замок), и термин попал в ту же тему разговора — отсюда путаница."
+        },
+        {
+          "id": "q4",
+          "prompt": "Millist slängi omadust see lugu näitab?",
+          "options": [
+            "Desinformeerivat võimalust",
+            "Luule ilu",
+            "Murrete vanust",
+            "Ametlikku stiili"
+          ],
+          "answer": "Desinformeerivat võimalust",
+          "explanation": "Итог рассказа: «Just selle slängi desinformeeriv võimalus»."
+        }
+      ],
+      "duration": 60.8
+    },
+    {
+      "id": "kr-14-ravimine",
+      "title": "Kuidas vanasti ravitseti",
+      "subtitle": "Средневековая медицина: порошок из мумии, жжёные пчёлы, а цирюльня и баня — вместо поликлиники",
+      "category": "Легенды Таллинна",
+      "level": "B1",
+      "audio": "/audio/listening/kr_14_ravimine.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.72,
+          "et": "Ma kavatsesin jutustada teile sellest, kuidas Eesti elanikud end vanal ajal ravisid. Paljugi sellest tundub teile tänapäeval muidugi veidrana.",
+          "ru": "Хочу рассказать вам, как жители Эстонии лечились в старину. Многое из этого вам сегодня, конечно, покажется странным."
+        },
+        {
+          "start": 11.08,
+          "end": 22.86,
+          "et": "Niisiis, tavaliselt oli terve linna peale üks tohter, keda nimetati linnaarstiks. Ta pidas end spetsialistiks paljude haiguste alal.",
+          "ru": "Итак, обычно на весь город был один лекарь, которого называли городским врачом. Он считал себя специалистом по многим болезням."
+        },
+        {
+          "start": 24.9,
+          "end": 41.76,
+          "et": "Ravis põhiliselt rasva ja ravimtaimedega ja veel kõige kummalisemate rohtudega: Egiptuse muumiapulbriga, kõrvetatud mesilastega, maolihaga, kalliskivipulbriga.",
+          "ru": "Лечил он в основном жиром и лекарственными травами, а ещё самыми диковинными снадобьями: порошком из египетской мумии, жжёными пчёлами, змеиным мясом, порошком из драгоценных камней."
+        },
+        {
+          "start": 43.66,
+          "end": 55.42,
+          "et": "Haiged pöördusid abi saamiseks ka preestrite ja munkade poole. Nood palusid enamasti meeleldi koos haigega tolle tervekssaamise eest.",
+          "ru": "За помощью больные обращались и к священникам и монахам. Те обычно охотно молились вместе с больным о его выздоровлении."
+        },
+        {
+          "start": 56.18,
+          "end": 64.6,
+          "et": "Kuid kõige imeväärsem oli, et juuksuritöökojad ja saunad olid siis omamoodi polikliinikud.",
+          "ru": "Но удивительнее всего то, что цирюльни и бани были тогда своего рода поликлиниками."
+        },
+        {
+          "start": 66.02,
+          "end": 75.04,
+          "et": "Juuksuritöökojad asusid kõigis linnades tavaliselt turu läheduses. Ja vaat mispärast: turgudel oli ju alati palju rahvast.",
+          "ru": "Цирюльни во всех городах обычно располагались рядом с рынком. И вот почему: на рынках всегда было много народу."
+        },
+        {
+          "start": 75.26,
+          "end": 85.44,
+          "et": "Seal puhkesid sagedasti vaidlused, tülid, mis kasvasid üle kaklusteks. Ja siis läksid kannatanud kiiresti lähima juuksuri juurde.",
+          "ru": "Там часто вспыхивали споры и ссоры, перераставшие в драки. И тогда пострадавшие спешили к ближайшему цирюльнику."
+        },
+        {
+          "start": 86.18,
+          "end": 99.42,
+          "et": "Tuleb välja, et juuksurid tollal mitte ainult et lõikasid juukseid ja ajasid habet, vaid oskasid haavu ravida ja operatsioone teha — sellesama habemenoaga, millega habet aeti.",
+          "ru": "Оказывается, цирюльники в те времена не только стригли волосы и брили бороды, но и умели лечить раны и делать операции — той самой бритвой, которой брили."
+        },
+        {
+          "start": 101.45,
+          "end": 110.75,
+          "et": "Kui ravimist võis edasi lükata, siis mindi sauna. Saunamehed panid plaastreid, tegid osavasti sidemeid.",
+          "ru": "Если лечение могло подождать, шли в баню. Банщики ставили пластыри и ловко делали перевязки."
+        }
+      ],
+      "glossary": {
+        "ravima": "лечить",
+        "veider": "странный",
+        "tohter": "лекарь",
+        "linnaarst": "городской врач",
+        "ravimtaim": "лекарственное растение",
+        "rohi": "лекарство, снадобье",
+        "kõrvetatud": "обожжённый, жжёный",
+        "mesilane": "пчела",
+        "madu (mao)": "змея",
+        "munk": "монах",
+        "pöörduma (kelle poole)": "обращаться (к кому-то)",
+        "juuksur": "цирюльник, парикмахер",
+        "tüli": "ссора",
+        "kaklus": "драка",
+        "kannatanu": "пострадавший",
+        "habemenuga": "бритва",
+        "haav": "рана",
+        "side": "повязка"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Mitu tohtrit oli tavaliselt terve linna peale?",
+          "options": [
+            "Üks",
+            "Kaks",
+            "Kümme",
+            "Mitte ühtegi"
+          ],
+          "answer": "Üks",
+          "explanation": "«terve linna peale üks tohter» — один лекарь на весь город."
+        },
+        {
+          "id": "q2",
+          "prompt": "Milline neist oli linnaarsti ravim?",
+          "options": [
+            "Egiptuse muumiapulber",
+            "Antibiootikum",
+            "Aspiriin",
+            "Vitamiinitablett"
+          ],
+          "answer": "Egiptuse muumiapulber",
+          "explanation": "Среди снадобий — «Egiptuse muumiapulber», жжёные пчёлы, змеиное мясо."
+        },
+        {
+          "id": "q3",
+          "prompt": "Miks asusid juuksuritöökojad turu lähedal?",
+          "options": [
+            "Turul oli palju rahvast ja tihti kakeldi",
+            "Turul müüdi odavaid habemenuge",
+            "Linnavõimud keelasid neid mujal",
+            "Turul oli kõige rohkem valgust"
+          ],
+          "answer": "Turul oli palju rahvast ja tihti kakeldi",
+          "explanation": "На рынке было много людей, споры перерастали в драки — и пострадавшие шли к цирюльнику."
+        },
+        {
+          "id": "q4",
+          "prompt": "Mida tegid saunamehed?",
+          "options": [
+            "Panid plaastreid ja tegid sidemeid",
+            "Lõikasid juukseid",
+            "Palvetasid haigete eest",
+            "Müüsid muumiapulbrit"
+          ],
+          "answer": "Panid plaastreid ja tegid sidemeid",
+          "explanation": "«Saunamehed panid plaastreid, tegid osavasti sidemeid»."
+        }
+      ],
+      "duration": 111.2
+    },
+    {
+      "id": "kr-29-neitsitorn",
+      "title": "Neitsitorni viirastused",
+      "subtitle": "Легенда Девичьей башни: добрые призраки, загадочный старичок в кафе и вор, которого не оказалось за дверью",
+      "category": "Легенды Таллинна",
+      "level": "B1",
+      "audio": "/audio/listening/kr_29_neitsitorn.mp3",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.84,
+          "et": "Jutustus sellest Tallinna tornist väärib kindlasti teie tähelepanu. Torni nimi on Neitsitorn.",
+          "ru": "Рассказ об этой таллиннской башне непременно заслуживает вашего внимания. Башня называется Нейтситорн — Девичья башня."
+        },
+        {
+          "start": 8.32,
+          "end": 15.52,
+          "et": "Ta on range, neljakandiline, asub kindlusemüüril otse all-linna kohal. Praegu on seal kohvik.",
+          "ru": "Она строгая, четырёхгранная, стоит на крепостной стене прямо над Нижним городом. Сейчас там кафе."
+        },
+        {
+          "start": 16.29,
+          "end": 31.32,
+          "et": "Ja mis kõige imestamisväärsem: seda torni pole siiamaani hüljanud sinna ammu-ammu elama asunud viirastused. Tobedate harjumustega, kuid mitte vaenulikud, vaid heasüdamlikud.",
+          "ru": "И самое удивительное: эту башню до сих пор не покинули поселившиеся там давным-давно призраки. С дурацкими привычками, но не враждебные, а добродушные."
+        },
+        {
+          "start": 32.21,
+          "end": 44.44,
+          "et": "Kui Neitsitorni remonditi, siis juhtus mõni minut enne kohviku avamist selline lugu. Kõik oli juba esimeste külastajate vastuvõtuks valmis, kuid uks oli veel lukus.",
+          "ru": "Когда Нейтситорн ремонтировали, за несколько минут до открытия кафе случилась такая история. Всё уже было готово к приёму первых посетителей, но дверь была ещё заперта."
+        },
+        {
+          "start": 45.56,
+          "end": 53.86,
+          "et": "Ometi istus kohvikutöötajate imestuseks juba nurgalaua taga väikest kasvu vanamoeliselt riietatud mees.",
+          "ru": "Тем не менее, к удивлению работников кафе, за угловым столиком уже сидел невысокий старомодно одетый мужчина."
+        },
+        {
+          "start": 54.4,
+          "end": 67.18,
+          "et": "Kui temalt küsiti, kuidas ta siia sattus enne avamist ja mida talle võib pakkuda, siis naeratas mees kuidagi veidralt, ei öelnud midagi ja... haihtus.",
+          "ru": "Когда его спросили, как он попал сюда до открытия и что ему можно предложить, мужчина как-то странно улыбнулся, ничего не сказал и… растворился в воздухе."
+        },
+        {
+          "start": 68.06,
+          "end": 78.42,
+          "et": "Selgus, et ka torni teistel korrustel oli teda juba nähtud. Ja ka seal kadus salapärane külastaja küsimustele vastamata kohe, nagu poleks teda olnudki.",
+          "ru": "Выяснилось, что его уже видели и на других этажах башни. И там таинственный посетитель тоже сразу исчезал, не отвечая на вопросы, будто его и не было."
+        },
+        {
+          "start": 79.1,
+          "end": 90.7,
+          "et": "Kuid kord märkasid kohvikutöötajad imestusega, et pikas mantlis tundmatu läks hiilides toiduainete lattu.",
+          "ru": "Но однажды работники кафе с изумлением заметили, что незнакомец в длинном плаще крадучись вошёл на продуктовый склад."
+        },
+        {
+          "start": 92.26,
+          "end": 100.28,
+          "et": "Kutsuti kohe abi, et varas kinni püüda. Uks löödi lahti, aga seal... polnud kedagi!",
+          "ru": "Тут же позвали на помощь, чтобы поймать вора. Дверь распахнули, а там… никого не было!"
+        }
+      ],
+      "glossary": {
+        "väärima": "заслуживать",
+        "tähelepanu": "внимание",
+        "range": "строгий",
+        "neljakandiline": "четырёхгранный",
+        "kindlusemüür": "крепостная стена",
+        "all-linn": "Нижний город",
+        "hülgama": "покидать, бросать",
+        "viirastus": "призрак",
+        "tobe": "глупый, дурацкий",
+        "vaenulik": "враждебный",
+        "heasüdamlik": "добродушный",
+        "lukus": "на замке, заперт",
+        "vanamoeline": "старомодный",
+        "haihtuma": "исчезнуть, раствориться",
+        "korrus": "этаж",
+        "salapärane": "таинственный",
+        "hiilima": "красться",
+        "ladu (lattu)": "склад (на склад)",
+        "varas": "вор"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Mis asub praegu Neitsitornis?",
+          "options": [
+            "Kohvik",
+            "Muuseum",
+            "Vangla",
+            "Raamatukogu"
+          ],
+          "answer": "Kohvik",
+          "explanation": "«Praegu on seal kohvik» — сейчас там кафе."
+        },
+        {
+          "id": "q2",
+          "prompt": "Millised on torni viirastused?",
+          "options": [
+            "Tobedate harjumustega, kuid heasüdamlikud",
+            "Vihased ja ohtlikud",
+            "Nähtamatud ja täiesti vaiksed",
+            "Ainult öösel laulvad"
+          ],
+          "answer": "Tobedate harjumustega, kuid heasüdamlikud",
+          "explanation": "«Tobedate harjumustega, kuid mitte vaenulikud, vaid heasüdamlikud»."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mida tegi salapärane mees, kui temalt midagi küsiti?",
+          "options": [
+            "Naeratas veidralt ja haihtus",
+            "Tellis kohvi",
+            "Hakkas valjult karjuma",
+            "Näitas oma dokumente"
+          ],
+          "answer": "Naeratas veidralt ja haihtus",
+          "explanation": "«naeratas mees kuidagi veidralt, ei öelnud midagi ja... haihtus»."
+        },
+        {
+          "id": "q4",
+          "prompt": "Mida leiti, kui lao uks lahti löödi?",
+          "options": [
+            "Seal polnud kedagi",
+            "Varas oli toiduga põgenemas",
+            "Laos istus vana mees",
+            "Ladu oli täiesti tühjaks varastatud"
+          ],
+          "answer": "Seal polnud kedagi",
+          "explanation": "«Uks löödi lahti, aga seal... polnud kedagi!»"
+        }
+      ],
+      "duration": 100.8
+    },
+    {
+      "id": "ke-sai",
+      "title": "Kust tuleb sõna «sai»?",
+      "subtitle": "Радиоэфир B2: этимология слова «sai» (белый хлеб, булка) — от свадебного хлеба до русской «сайки»",
+      "category": "Радио и интервью",
+      "level": "B2",
+      "audio": "/audio/listening/ke_sai.mp3",
+      "segments": [
+        {
+          "start": 0.3,
+          "end": 14.94,
+          "et": "Mis puutub saiasse, siis see on märksa noorem sõna kui leib ja tõenäoliselt kujunenud juba eesti keele eraldi elupäevadel. Selle levik meie lähisugulaskeeltes piirdub eesti keele lähialadega:",
+          "ru": "Что касается слова «sai» (белый хлеб, булка), то оно гораздо моложе, чем «leib» (хлеб), и, вероятно, сложилось уже в период самостоятельного существования эстонского языка. В близкородственных языках оно распространено только по соседству с эстонским:"
+        },
+        {
+          "start": 14.94,
+          "end": 21.7,
+          "et": "liivi, vadja ja isuri keel ning mõned soome keele rannikulähedaste alade murrakud.",
+          "ru": "ливский, водский и ижорский языки и некоторые финские говоры прибрежных районов."
+        },
+        {
+          "start": 21.9,
+          "end": 35.98,
+          "et": "Eesti kirjakeeles on sõna sai esmakordselt dokumenteeritud 1637. aastal ilmunud Heinrich Stahli väikeses eesti keele käsiraamatus, mis sisaldab grammatika ja sõnastiku osa.",
+          "ru": "В эстонском письменном языке слово «sai» впервые зафиксировано в небольшом руководстве по эстонскому языку Генриха Шталя, вышедшем в 1637 году, — с грамматикой и словарём."
+        },
+        {
+          "start": 36.2,
+          "end": 43.84,
+          "et": "Sõna sai on kujunenud sõna saialeib lühenemisel, nii et alles on jäänud üksnes liitsõna esiosa.",
+          "ru": "Слово «sai» возникло из сокращения слова «saialeib», так что от сложного слова осталась только первая часть."
+        },
+        {
+          "start": 44.8,
+          "end": 55.04,
+          "et": "Liitsõna saialeib kohta aga on arvatud, et see võiks olla variant sõnast saajaleib, kus saajad on vanapärane pulmade nimetus.",
+          "ru": "А о сложном слове «saialeib» предполагают, что это может быть вариант слова «saajaleib», где «saajad» — старинное название свадьбы."
+        },
+        {
+          "start": 55.4,
+          "end": 69.2,
+          "et": "Selle tõlgenduse järgi, mille esmakordselt esitas Kuusalu pastor ja meie uue kirjaviisi autor Eduard Ahrens juba 19. sajandi keskel, tähendas sai niisiis esialgu pulmaleiba.",
+          "ru": "Согласно этому толкованию, которое ещё в середине XIX века впервые предложил пастор из Кусалу и автор нашей новой орфографии Эдуард Аренс, «sai» первоначально означал свадебный хлеб."
+        },
+        {
+          "start": 70.0,
+          "end": 91.38,
+          "et": "Sellesse seletusse võib suhtuda kerge ettevaatusega, sest kujul saajaleib pole vastavat sõna teada, aga ühtki teist ligilähedaseltki usutavat tõlgendust pole rohkem kui poolteise sajandi jooksul välja pakutud ja üldiselt on enamik eesti keeleteadlasi seda seletust aktsepteerinud.",
+          "ru": "К этому объяснению можно относиться с некоторой осторожностью: в форме «saajaleib» такое слово не известно. Но за полтора с лишним века никто не предложил другого хоть сколько-нибудь правдоподобного толкования, и большинство эстонских языковедов его в целом приняли."
+        },
+        {
+          "start": 92.2,
+          "end": 96.84,
+          "et": "Sõna sai on huvitav selle poolest, et see on laenatud meilt vene keelde.",
+          "ru": "Слово «sai» интересно ещё и тем, что из эстонского оно было заимствовано в русский язык (отсюда «сайка»)."
+        }
+      ],
+      "glossary": {
+        "sai": "белый хлеб, булка",
+        "leib": "хлеб (ржаной)",
+        "märksa": "значительно, гораздо",
+        "tõenäoliselt": "вероятно",
+        "kujunema": "складываться, формироваться",
+        "levik": "распространение",
+        "piirduma": "ограничиваться",
+        "murrak": "говор",
+        "kirjakeel": "литературный (письменный) язык",
+        "dokumenteerima": "фиксировать, документировать",
+        "käsiraamat": "руководство, справочник",
+        "lühenemine": "сокращение",
+        "liitsõna": "сложное слово",
+        "esiosa": "первая часть",
+        "pulmad": "свадьба",
+        "tõlgendus": "толкование",
+        "kirjaviis": "орфография",
+        "ettevaatus": "осторожность",
+        "usutav": "правдоподобный",
+        "laenama": "заимствовать"
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Kumb sõna on vanem?",
+          "options": [
+            "Leib",
+            "Sai",
+            "Mõlemad on täpselt sama vanad",
+            "Mõlemad on laenatud vene keelest"
+          ],
+          "answer": "Leib",
+          "explanation": "«sai… on märksa noorem sõna kui leib» — «sai» гораздо моложе, чем «leib»."
+        },
+        {
+          "id": "q2",
+          "prompt": "Millisest pikemast sõnast on sõna «sai» lühenenud?",
+          "options": [
+            "Saialeib",
+            "Saiapood",
+            "Saiakook",
+            "Saialaud"
+          ],
+          "answer": "Saialeib",
+          "explanation": "«Sõna sai on kujunenud sõna saialeib lühenemisel»."
+        },
+        {
+          "id": "q3",
+          "prompt": "Mida tähendas «sai» Ahrensi seletuse järgi esialgu?",
+          "options": [
+            "Pulmaleiba",
+            "Leiba vaestele",
+            "Kirikuleiba",
+            "Kalaleiba"
+          ],
+          "answer": "Pulmaleiba",
+          "explanation": "«saajad» — старинное название свадьбы, поэтому «sai» сначала значил «свадебный хлеб»."
+        },
+        {
+          "id": "q4",
+          "prompt": "Millisesse keelde on sõna «sai» eesti keelest laenatud?",
+          "options": [
+            "Vene keelde",
+            "Saksa keelde",
+            "Inglise keelde",
+            "Rootsi keelde"
+          ],
+          "answer": "Vene keelde",
+          "explanation": "«see on laenatud meilt vene keelde» — отсюда русская «сайка»."
+        }
+      ],
+      "duration": 96.9
     }
   ]
 }
