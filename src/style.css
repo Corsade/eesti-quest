@@ -575,7 +575,7 @@ button:focus-visible, input:focus-visible {
 .grammar-examples li { margin-bottom: 6px; }
 
 @media (max-width: 720px) {
-  .top-hud { padding: 8px 12px; gap: 8px; }
+  .top-hud { position: static; padding: 8px 12px; gap: 8px; }
   .brand-title { font-size: 1rem; }
   .brand-tag { display: none; }
   .hud-stats { gap: 6px; margin-left: auto; }
