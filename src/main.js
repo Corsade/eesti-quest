@@ -8,6 +8,8 @@ import {
   importSaveJson,
   getActUnlockStatus,
   getChapterUnlockStatus,
+  drainToastNotifications,
+  getActiveTitleLabel,
 } from './state.js';
 import { playSfx } from './audio.js';
 import { renderVisualNovel } from './vn.js';
@@ -22,6 +24,15 @@ import { renderExams } from './exams.js';
 import { renderListening } from './listening.js';
 import { renderReading } from './reading.js';
 import { renderRaids } from './raids.js';
+import {
+  applyTheme,
+  renderMascotWidgetHtml,
+  bindMascotWidget,
+  renderBountiesBannerHtml,
+  bindBountiesBanner,
+  renderProfileAndShop,
+} from './retention.js';
+import { renderBlitzAndNemeses } from './blitz.js';
 
 const app = document.querySelector('#app');
 let state = loadState();
@@ -79,6 +90,10 @@ function computeUnlockedSet() {
 }
 
 function checkProgressionNotifications() {
+  const queued = drainToastNotifications();
+  for (const t of queued) {
+    showPersonaToast(t.badge, t.title, t.sub);
+  }
   const curLvl = levelForXp(state.xp).level;
   if (curLvl > lastKnownLevel) {
     playSfx('allout');
@@ -114,6 +129,7 @@ function rerenderAfterStateChange({ toHub = false } = {}) {
 
 function applyImportedState(next) {
   state = next;
+  applyTheme(state);
   lastKnownLevel = levelForXp(state.xp).level;
   lastUnlockedIds = computeUnlockedSet();
   rerenderAfterStateChange({ toHub: true });
@@ -229,6 +245,7 @@ function renderSettingsModal() {
     confirmReset.onclick = () => {
       if (cleanupView) { cleanupView(); cleanupView = null; }
       state = resetState();
+      applyTheme(state);
       activeLesson = null;
       activeAct = 'all';
       activeView = 'hub';
@@ -289,6 +306,8 @@ function renderHeader() {
         <button type="button" class="nav-pill ${activeView === 'listening' ? 'is-active' : ''}" data-nav="listening">📻 Аудирование</button>
         <button type="button" class="nav-pill ${activeView === 'reading' ? 'is-active' : ''}" data-nav="reading">📖 Чтение B2</button>
         <button type="button" class="nav-pill is-boss-pill ${activeView === 'raids' ? 'is-active' : ''}" data-nav="raids">⚔️ Рейды</button>
+        <button type="button" class="nav-pill ${activeView === 'blitz' ? 'is-active' : ''}" data-nav="blitz">⚡ Блиц${(state.nemeses || []).length ? ` (${state.nemeses.length})` : ''}</button>
+        <button type="button" class="nav-pill ${activeView === 'profile' || activeView === 'shop' ? 'is-active' : ''}" data-nav="profile">👤 Профиль &amp; Магазин</button>
         <button type="button" class="nav-pill ${activeView === 'exams' ? 'is-active' : ''}" data-nav="exams">🎓 Экзамены</button>
         <button type="button" class="nav-pill ${activeView === 'timemachine' ? 'is-active' : ''}" data-nav="timemachine">📼 90-е</button>
         <button type="button" class="nav-pill ${activeView === 'global' ? 'is-active' : ''}" data-nav="global">📚 Словарь &amp; SRS</button>
@@ -296,11 +315,15 @@ function renderHeader() {
     </nav>
 
     <div class="hud-stats">
-      <div class="xp-chip" title="Уровень и опыт">
+      <div class="xp-chip" title="Уровень, титул и опыт">
         <span class="lvl-badge">LVL ${lvl.level}</span>
+        <span class="title-chip">${esc(getActiveTitleLabel(state))}</span>
         <div class="xp-bar"><div class="xp-fill" style="width:${lvl.pct}%"></div></div>
         <strong>${state.xp} XP</strong>
       </div>
+      <button type="button" class="eek-chip" data-nav="shop" title="Эстонские кроны (открыть магазин)">🪙 <strong>${state.eek || 0}</strong></button>
+      ${(state.mascot?.buffCharges || 0) > 0 ? `<span class="buff-badge" title="Активный бафф Hõbekass">${esc(state.mascot.buffName || '🐟 +15% XP')} (${state.mascot.buffCharges})</span>` : ''}
+      ${state.comboShieldActive ? `<span class="combo-badge" title="Страховка комбо активна">🛡</span>` : ''}
       ${(state.dailyRaid?.streak || 0) >= 1 ? `<span class="combo-badge" title="Серия ежедневных рейдов (Mementos)">🔥 ${state.dailyRaid.streak}д</span>` : ''}
       ${state.combo >= 2 ? `<span class="combo-badge">${state.combo}× COMBO</span>` : ''}
       <button type="button" class="btn-icon" data-act="export-save" title="Скачать сохранение">💾</button>
@@ -381,7 +404,9 @@ function renderHub(stage) {
           <h1>Учи эстонский от A1 до B2 в аниме-Таллине</h1>
           <p>${catalog.length} глав кампании (A1 → B2), 99 живых аудиодиалогов, ${listeningBank.length} радио- и аудиосюжетов B1/B2, ${readingBank.length} текстов B2 с кликабельным словарём, экзамены CEFR A2/B1/B2, кодекс грамматики (${grammarCodex.length} тем), разговорник (${phrasebook.length} фраз) и глобальный SRS-словарь на ${vocabBank.length} слов.</p>
           <div class="row-actions">
-            <button type="button" class="btn-primary" data-quick="raids">⚔️ Рейды на боссов &amp; Mementos</button>
+            <button type="button" class="btn-primary" data-quick="raids">⚔️ Рейды &amp; Mementos</button>
+            <button type="button" class="btn-primary" data-quick="blitz">⚡ Блиц 60с &amp; Тени</button>
+            <button type="button" class="btn-ghost" data-quick="profile">👤 Статы &amp; Магазин</button>
             <button type="button" class="btn-ghost" data-quick="exams">🎓 Экзамены A2/B1/B2</button>
             <button type="button" class="btn-ghost" data-quick="listening">📻 Аудирование B1/B2</button>
             <button type="button" class="btn-ghost" data-quick="reading">📖 Чтение B2</button>
@@ -391,8 +416,10 @@ function renderHub(stage) {
             <button type="button" class="btn-ghost" data-quick="global">📚 Словарь, Кодекс &amp; SRS</button>
           </div>
         </div>
-        <img class="hub-mascot" src="/assets/sprites/mascot_happy.png" alt="Hõbekass" />
+        ${renderMascotWidgetHtml(state)}
       </div>
+
+      ${renderBountiesBannerHtml(state)}
 
       <div class="sub-tabs" role="tablist">
         ${ACTS.map((a) => {
@@ -483,6 +510,8 @@ function renderHub(stage) {
       if (entry) openLesson(entry, btn.dataset.mode);
     };
   });
+  bindMascotWidget(stage, state, () => { renderHeader(); renderHub(stage); });
+  bindBountiesBanner(stage, state, () => { renderHeader(); renderHub(stage); });
 }
 
 function renderCurrentView() {
@@ -506,6 +535,14 @@ function renderCurrentView() {
   }
   if (activeView === 'raids') {
     cleanupView = renderRaids(stage, { catalog, vocabBank, grammarBank, examsBank, listeningBank, state, onHeaderUpdate: renderHeader });
+    return;
+  }
+  if (activeView === 'blitz') {
+    cleanupView = renderBlitzAndNemeses(stage, { vocabBank, state, onHeaderUpdate: renderHeader });
+    return;
+  }
+  if (activeView === 'profile' || activeView === 'shop') {
+    cleanupView = renderProfileAndShop(stage, { state, onHeaderUpdate: renderHeader, initialTab: activeView === 'shop' ? 'shop' : 'stats' });
     return;
   }
   if (activeView === 'exams') {
@@ -554,6 +591,7 @@ function renderCurrentView() {
 }
 
 async function boot() {
+  applyTheme(state);
   app.innerHTML = `
     <header class="top-hud" id="topHud"></header>
     <main class="stage" id="stage"><div class="panel">Загрузка кампании Eesti-Quest...</div></main>

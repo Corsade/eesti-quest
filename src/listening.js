@@ -1,4 +1,4 @@
-import { claimXpOnce, saveState, maskSpoilers, ruTaskLine } from './state.js';
+import { claimXpOnce, saveState, maskSpoilers, ruTaskLine, addStatPoints } from './state.js';
 import { playSfx, stopSegment, preserveMedia } from './audio.js';
 
 function esc(s) {
@@ -285,6 +285,7 @@ export function renderListening(root, { listeningBank, state, onHeaderUpdate }) 
         }
         if (pct >= 67) {
           submitted[track.id].gained = claimXpOnce(state, `listening:${track.id}`, 50);
+          addStatPoints(state, 'listening', 8);
           playSfx('ok');
           onHeaderUpdate();
         } else {

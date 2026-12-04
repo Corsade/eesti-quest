@@ -447,6 +447,104 @@ if (await page.locator('[data-act="reveal"]').count()) {
   ok(await xp() > x0, 'SRS: due card graded without XP');
 }
 
+// ---------- Retention Pack E2E: Mascot, Bounties, Shop, Themes, Consumables, Radar, Achievements, Blitz, Nemesis ----------
+step('Retention Pack: Mascot, Bounties, Shop, Themes, Radar, Achievements, Blitz, Nemesis');
+await nav('hub');
+ok(await page.locator('.mascot-card').count() === 1, 'hub: mascot card missing');
+ok(await page.locator('.bounty-item').count() === 3, 'hub: must show 3 daily bounties');
+const eekBefore = Number((await page.locator('.eek-chip strong').innerText()).replace(/\D/g, ''));
+ok(eekBefore > 0, `hub: expected earned EEK > 0, got ${eekBefore}`);
+// Toggle mascot translation
+await page.locator('[data-act="toggle-mascot-ru"]').click();
+ok(await page.locator('.mascot-ru:not([hidden])').count() === 1, 'mascot: Russian translation toggle failed');
+// Ensure enough EEK to test feeding + shop + theme
+if (eekBefore < 260) {
+  await page.evaluate(() => {
+    const raw = JSON.parse(localStorage.getItem('eesti-quest-anime-v1'));
+    raw.eek = 350;
+    localStorage.setItem('eesti-quest-anime-v1', JSON.stringify(raw));
+  });
+  await page.reload();
+  await page.waitForSelector('.mascot-card');
+}
+// Feed mascot
+await page.locator('[data-feed="kilu"]').click();
+await page.waitForTimeout(100);
+const afterFeed = await page.evaluate(() => JSON.parse(localStorage.getItem('eesti-quest-anime-v1')));
+ok(afterFeed.mascot.buffCharges >= 5, 'mascot: feeding did not grant XP buff charges');
+ok(Boolean(afterFeed.achievements.cat_friend), 'mascot: cat_friend achievement not unlocked');
+
+// Profile: 5-stat SVG radar & Achievements
+await nav('profile');
+ok(await page.locator('.persona-radar-svg polygon').count() >= 2, 'profile: 5-stat SVG radar polygon missing');
+ok(await page.locator('.stat-row').count() === 5, 'profile: must display 5 Persona stats');
+await page.locator('[data-ptab="achievements"]').click();
+ok(await page.locator('.ach-card').count() >= 25, 'achievements: must render 25+ achievement cards');
+ok(await page.locator('.ach-card.is-unlocked').count() >= 1, 'achievements: expected at least 1 unlocked achievement');
+
+// Shop: buy consumable + theme
+await page.locator('[data-ptab="shop"]').click();
+await page.locator('[data-buy-cat="consumable"][data-buy-id="comboShield"]').click();
+await page.waitForTimeout(80);
+await page.locator('[data-buy-cat="theme"][data-buy-id="crimson"]').click();
+await page.waitForTimeout(80);
+ok((await page.evaluate(() => document.documentElement.dataset.theme)) === 'crimson', 'shop: crimson theme not applied to html[data-theme]');
+
+// Use consumable in practice
+await nav('hub');
+await page.locator(`[data-open="${ch1.id}"][data-mode="exercises"]`).click();
+await page.waitForSelector('.practice-card');
+ok(await page.locator('[data-bag="comboShield"]').count() === 1, 'practice: consumable bag bar missing');
+await page.locator('[data-bag="comboShield"]').click();
+await page.waitForTimeout(80);
+const stAfterBag = await page.evaluate(() => JSON.parse(localStorage.getItem('eesti-quest-anime-v1')));
+ok(stAfterBag.comboShieldActive === true, 'practice: comboShield consumable did not activate');
+
+// Blitz 60s mode
+await nav('hub');
+await nav('blitz');
+await page.locator('[data-start-blitz="words"]').click();
+await page.waitForSelector('[data-blitz-opt="0"]');
+await page.locator('[data-blitz-opt="0"]').click();
+await page.waitForTimeout(60);
+await page.locator('[data-act="finish-blitz"]').click();
+await page.waitForTimeout(100);
+const stAfterBlitz = await page.evaluate(() => JSON.parse(localStorage.getItem('eesti-quest-anime-v1')));
+ok((stAfterBlitz.blitz?.played || 0) >= 1, 'blitz: played counter did not increment');
+
+// Nemesis: spawn if none exist, then duel & banish without hints
+await page.evaluate(() => {
+  const raw = JSON.parse(localStorage.getItem('eesti-quest-anime-v1'));
+  if (!raw.nemeses || !raw.nemeses.length) {
+    raw.nemeses = [{ id: 'nem-e2e', name: 'Тень глагола käima', prompt: 'Как сказать «я хожу» (käima)?', answer: 'käin', options: ['käin', 'käib', 'käime', 'käite'], topic: 'глаголы', fails: 2, spawnedAt: Date.now() }];
+    localStorage.setItem('eesti-quest-anime-v1', JSON.stringify(raw));
+  }
+});
+await page.reload();
+await page.waitForSelector('.chapter-card');
+await nav('blitz');
+await page.locator('[data-btab="nemeses"]').click();
+const firstNem = await page.evaluate(() => JSON.parse(localStorage.getItem('eesti-quest-anime-v1')).nemeses[0]);
+await page.locator(`[data-duel-id="${firstNem.id}"]`).click();
+await page.waitForTimeout(100);
+ok(await page.locator('[data-act="hint"]').count() === 0, 'nemesis duel: must not have hint button');
+const duelOpts = page.locator('[data-duel-opt]');
+if (await duelOpts.count()) {
+  for (let i = 0; i < await duelOpts.count(); i++) {
+    const txt = (await duelOpts.nth(i).innerText()).trim();
+    if (normalizeEstonian(txt) === normalizeEstonian(firstNem.answer)) {
+      await duelOpts.nth(i).click();
+      break;
+    }
+  }
+} else {
+  await page.locator('#duelInput').fill(firstNem.answer);
+  await page.locator('[data-act="duel-form"] button[type="submit"]').click();
+}
+await page.waitForTimeout(150);
+const stAfterNem = await page.evaluate(() => JSON.parse(localStorage.getItem('eesti-quest-anime-v1')));
+ok((stAfterNem.nemesesBanished || 0) >= 1, 'nemesis duel: nemesis not banished');
+
 // ---------- settings: free mode, export, reset, import ----------
 step('Settings: sandbox, export, reset, import');
 await nav('hub');
@@ -468,7 +566,8 @@ await page.waitForSelector('.chapter-card');
 ok(await xp() === 0, 'reset: XP not 0');
 ok(await page.locator(`[data-open="${ch2.id}"]`).count() === 0, 'reset: chapter 2 still unlocked');
 const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('eesti-quest-anime-v1')));
-ok(Object.keys(stored.bossesDone).length === 0 && Object.keys(stored.srs).length === 0 && Object.keys(stored.xpClaims || {}).length === 0 && stored.raidMistakes.length === 0, 'reset: localStorage not wiped');
+ok(Object.keys(stored.bossesDone).length === 0 && Object.keys(stored.srs).length === 0 && Object.keys(stored.xpClaims || {}).length === 0 && stored.raidMistakes.length === 0 && stored.eek === 0 && stored.cosmetics.activeTheme === 'default' && stored.nemeses.length === 0 && stored.streakFreezes === 0 && stored.mascot.buffCharges === 0 && Object.keys(stored.achievements).length === 0, 'reset: localStorage not wiped (including retention fields)');
+ok((await page.evaluate(() => document.documentElement.dataset.theme || 'default')) === 'default', 'reset: theme not reset to default');
 await page.locator('#importSaveInput').setInputFiles(savePath);
 await page.waitForTimeout(300);
 ok(await xp() === xpBeforeReset, `import: XP not restored (${await xp()} vs ${xpBeforeReset})`);
@@ -478,11 +577,26 @@ await page.waitForTimeout(200);
 ok(await page.locator('.persona-toast', { hasText: 'ОШИБКА ИМПОРТА' }).count() >= 1, 'import: corrupt file not reported');
 ok(await xp() === xpBeforeReset, 'import: corrupt file changed progress');
 
-// ---------- visit every view ----------
-step('Visit every view');
-for (const v of ['map', 'seasons', 'dialogs', 'listening', 'reading', 'raids', 'exams', 'timemachine', 'global', 'hub']) {
+// ---------- visit every view + mobile 390x844 overflow check ----------
+step('Visit every view & mobile 390x844 horizontal overflow check');
+for (const v of ['map', 'seasons', 'dialogs', 'listening', 'reading', 'raids', 'blitz', 'profile', 'exams', 'timemachine', 'global', 'hub']) {
   await nav(v);
-  await page.waitForTimeout(250);
+  await page.waitForTimeout(180);
+}
+await page.setViewportSize({ width: 390, height: 844 });
+for (const v of ['hub', 'profile', 'blitz', 'raids']) {
+  await nav(v);
+  await page.waitForTimeout(150);
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  ok(overflow <= 2, `mobile 390px horizontal overflow on view ${v}: +${overflow}px`);
+}
+await page.locator('[data-nav="profile"]').first().click();
+await page.waitForTimeout(120);
+for (const ptab of ['stats', 'shop', 'bounties', 'achievements']) {
+  await page.locator(`[data-ptab="${ptab}"]`).click();
+  await page.waitForTimeout(100);
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+  ok(overflow <= 2, `mobile 390px horizontal overflow on profile:${ptab}: +${overflow}px`);
 }
 
 await page.waitForTimeout(500);

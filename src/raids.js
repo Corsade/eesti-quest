@@ -11,6 +11,10 @@ import {
   localDateKey,
   getRaidBossUnlockStatus,
   maskSpoilers,
+  addStatPoints,
+  getStatRank,
+  useConsumable,
+  recordFlawlessBoss,
 } from './state.js';
 
 function esc(s) {
@@ -666,7 +670,8 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
       return;
     }
     const bonuses = getLinkBonuses();
-    const maxPlayerHp = 100 + bonuses.maxHpBonus;
+    const cultureHpBonus = (getStatRank(state.stats?.culture || 0).rank - 1) * 10;
+    const maxPlayerHp = 100 + bonuses.maxHpBonus + cultureHpBonus;
     battle = {
       boss,
       bonuses,
@@ -736,7 +741,10 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
     // Rematches stay rewarding but cannot out-earn new content: 30% for a beaten boss, 25% for a repeat daily.
     const mult = repeatToday ? 0.25 : repeatBoss ? 0.3 : 1;
     const finalXp = Math.round(baseXp * battle.bonuses.xpMult * mult);
-    const gained = awardXp(state, finalXp, true);
+    const gained = awardXp(state, finalXp, true, { stat: 'grammar' });
+    if (battle.playerHp >= battle.playerMaxHp) recordFlawlessBoss(state);
+    addStatPoints(state, 'grammar', 6);
+    addStatPoints(state, 'culture', 4);
 
     let dailyRes = null;
     if (b.isDaily) {
@@ -909,6 +917,32 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
     }
   }
 
+  function useBagItem(itemId) {
+    if (!battle || battle.answered || battle.status !== 'fighting') return;
+    const q = battle.questions[battle.qIdx];
+    if (itemId === 'coffee') {
+      if (battle.playerHp >= battle.playerMaxHp || !useConsumable(state, 'coffee')) return;
+      const healed = Math.min(35, battle.playerMaxHp - battle.playerHp);
+      battle.playerHp += healed;
+      playSfx('skill');
+      onHeaderUpdate();
+      triggerFx({ floatingText: { text: `☕ +${healed} HP`, kind: 'heal' } });
+    } else if (itemId === 'fifty') {
+      if (battle.eliminatedOpts.size > 0 || (q.options || []).length < 4 || !useConsumable(state, 'fifty')) return;
+      const wrongs = shuffle(q.options.filter((o) => normalizeEstonian(o) !== normalizeEstonian(q.answer))).slice(0, 2);
+      wrongs.forEach((w) => battle.eliminatedOpts.add(w));
+      playSfx('skill');
+      onHeaderUpdate();
+      triggerFx({ floatingText: { text: '✂️ 50/50!', kind: 'skill' } });
+    } else if (itemId === 'comboShield') {
+      if (battle.shieldActive || !useConsumable(state, 'comboShield')) return;
+      battle.shieldActive = true;
+      playSfx('shield');
+      onHeaderUpdate();
+      triggerFx({ floatingText: { text: '🛡 ЩИТ ИЗ СУМКИ', kind: 'shield' } });
+    }
+  }
+
   function nextTurn() {
     if (!battle || battle.status !== 'fighting' || !battle.answered) return;
     stopSegment();
@@ -1053,6 +1087,20 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
           </button>
         </div>
 
+        ${(() => {
+          const inv = state.inventory || {};
+          const hasBag = (inv.coffee || 0) > 0 || (inv.fifty || 0) > 0 || (inv.comboShield || 0) > 0;
+          if (!hasBag) return '';
+          return `
+            <div class="consumables-bar">
+              <span class="muted" style="font-size:0.78rem;font-weight:700">🎒 РАСХОДНИКИ:</span>
+              <button type="button" class="bag-btn" data-raid-bag="coffee" ${locked || (inv.coffee || 0) <= 0 || b.playerHp >= b.playerMaxHp ? 'disabled' : ''}>☕ Кофе +35 HP (${inv.coffee || 0})</button>
+              <button type="button" class="bag-btn" data-raid-bag="fifty" ${locked || (inv.fifty || 0) <= 0 || b.eliminatedOpts.size > 0 || (q.options || []).length < 4 ? 'disabled' : ''}>✂️ 50/50 (${inv.fifty || 0})</button>
+              <button type="button" class="bag-btn" data-raid-bag="comboShield" ${locked || (inv.comboShield || 0) <= 0 || b.shieldActive ? 'disabled' : ''}>🛡 Щит (${inv.comboShield || 0})</button>
+            </div>
+          `;
+        })()}
+
         <div class="panel raid-question-card">
           <div class="practice-head">
             <span class="badge">ХОД ${b.qIdx + 1} · ТЕМА: ${esc(q.topic.toUpperCase())}</span>
@@ -1105,6 +1153,9 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
     };
     root.querySelectorAll('[data-skill]').forEach((btn) => {
       btn.onclick = () => useSkill(btn.dataset.skill);
+    });
+    root.querySelectorAll('[data-raid-bag]').forEach((btn) => {
+      btn.onclick = () => useBagItem(btn.dataset.raidBag);
     });
     root.querySelectorAll('[data-opt]').forEach((btn) => {
       btn.onclick = () => handleAnswer(q.options[Number(btn.dataset.opt)]);

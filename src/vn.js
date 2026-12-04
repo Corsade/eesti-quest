@@ -1,5 +1,5 @@
 import { playSegment, stopSegment, playSfx, setPlaybackRate, getPlaybackRate } from './audio.js';
-import { awardXp, saveState } from './state.js';
+import { awardXp, saveState, addStatPoints, recordBountyProgress } from './state.js';
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({
@@ -60,6 +60,8 @@ export function renderVisualNovel(root, { lesson, state, onHeaderUpdate, onGoPra
     if (!state.scenesDone[key]) {
       state.scenesDone[key] = true;
       awardXp(state, 25, true);
+      addStatPoints(state, 'culture', 5);
+      recordBountyProgress(state, 'dialog', 1);
       saveState(state);
       onHeaderUpdate();
     }

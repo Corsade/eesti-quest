@@ -1,4 +1,4 @@
-import { claimXpOnce, saveState, ruTaskLine } from './state.js';
+import { claimXpOnce, saveState, ruTaskLine, addStatPoints } from './state.js';
 import { playSfx, stopSegment } from './audio.js';
 
 function esc(s) {
@@ -253,6 +253,7 @@ export function renderReading(root, { readingBank, state, onHeaderUpdate }) {
         }
         if (pct >= 67) {
           submitted[item.id].gained = claimXpOnce(state, `reading:${item.id}`, 50);
+          addStatPoints(state, 'culture', 8);
           playSfx('ok');
           onHeaderUpdate();
         } else {

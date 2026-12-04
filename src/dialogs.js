@@ -1,5 +1,5 @@
 import { playTrack, stopSegment, setPlaybackRate, getPlaybackRate, playSfx, createMicRecorder } from './audio.js';
-import { awardXp, saveState } from './state.js';
+import { awardXp, saveState, addStatPoints, recordBountyProgress } from './state.js';
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({
@@ -140,7 +140,10 @@ export function renderDialogs(root, { dialogs, state, onHeaderUpdate }) {
     if (markBtn && selected) markBtn.onclick = () => {
       if (!state.dialogsDone[selected.id]) {
         state.dialogsDone[selected.id] = true;
-        awardXp(state, 10, true);
+        awardXp(state, 10, true, { stat: 'listening' });
+        addStatPoints(state, 'listening', 3);
+        addStatPoints(state, 'culture', 3);
+        recordBountyProgress(state, 'dialogs', 1);
         saveState(state);
         onHeaderUpdate();
         playSfx('ok');

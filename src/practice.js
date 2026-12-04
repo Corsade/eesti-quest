@@ -1,5 +1,5 @@
 import { playSegment, stopSegment, playSfx, createMicRecorder, setPlaybackRate, getPlaybackRate } from './audio.js';
-import { awardXp, saveState, recordMistake, gradeSrs, normalizeEstonian, isAnswerCorrect, maskSpoilers, claimXpOnce } from './state.js';
+import { awardXp, saveState, recordMistake, gradeSrs, normalizeEstonian, isAnswerCorrect, maskSpoilers, claimXpOnce, addStatPoints, recordBountyProgress, useConsumable, recordFlawlessBoss } from './state.js';
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({
@@ -90,8 +90,10 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
         const exKey = `${lesson.id}:${item.id}`;
         if (!state.exercisesDone[exKey]) {
           state.exercisesDone[exKey] = true;
-          gained = awardXp(state, 15, true);
+          gained = awardXp(state, 15, true, { stat: 'grammar' });
+          addStatPoints(state, 'grammar', 3);
         }
+        recordBountyProgress(state, 'exercises', 1);
         saveState(state);
       } else {
         bossHp = Math.max(0, bossHp - 1);
@@ -99,6 +101,8 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
         if (!state.bossesDone[lesson.id]) {
           gained = claimXpOnce(state, `boss:${lesson.id}:${item.id}`, 30);
         }
+        addStatPoints(state, 'grammar', 5);
+        recordBountyProgress(state, 'exercises', 1);
         saveState(state);
       }
       onHeaderUpdate();
@@ -187,6 +191,7 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
   function drawVictory() {
     if (isBoss) {
       state.bossesDone[lesson.id] = true;
+      if (playerHp >= 3) recordFlawlessBoss(state);
       saveState(state);
       onHeaderUpdate();
     }
@@ -331,6 +336,20 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
       `;
     }
 
+    const inv = state.inventory || {};
+    const canCoffee = isBoss && !solved && playerHp < 3 && (inv.coffee || 0) > 0;
+    const canFifty = !solved && item.kind === 'choice' && (item.options || []).length >= 4 && wrongPicks.size === 0 && (inv.fifty || 0) > 0;
+    const canShield = !solved && !state.comboShieldActive && (inv.comboShield || 0) > 0;
+    const hasAnyItem = (inv.coffee || 0) > 0 || (inv.fifty || 0) > 0 || (inv.comboShield || 0) > 0;
+    const bagBar = !solved && hasAnyItem ? `
+      <div class="consumables-bar">
+        <span class="muted" style="font-size:0.78rem;font-weight:700">🎒 СУМКА:</span>
+        ${isBoss ? `<button type="button" class="bag-btn" data-bag="coffee" ${canCoffee ? '' : 'disabled'}>☕ Кофе (${inv.coffee || 0})</button>` : ''}
+        ${item.kind === 'choice' ? `<button type="button" class="bag-btn" data-bag="fifty" ${canFifty ? '' : 'disabled'}>✂️ 50/50 (${inv.fifty || 0})</button>` : ''}
+        <button type="button" class="bag-btn ${state.comboShieldActive ? 'is-active' : ''}" data-bag="comboShield" ${canShield ? '' : 'disabled'}>🛡 ${state.comboShieldActive ? 'Щит активен' : `Щит комбо (${inv.comboShield || 0})`}</button>
+      </div>
+    ` : '';
+
     root.innerHTML = `
       <section class="practice-wrap ${isBoss ? 'is-boss' : ''}">
         ${bossBanner}
@@ -339,6 +358,7 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
             <span class="badge">${isBoss ? `РАУНД ${idx + 1}/${items.length}` : `ЗАДАНИЕ ${idx + 1}/${items.length}`}</span>
 
           </div>
+          ${bagBar}
           <h2 class="practice-prompt">${esc(item.prompt)}</h2>
           ${bodyHtml}
           ${!isBoss && !solved ? `
@@ -370,6 +390,32 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
         </div>
       </section>
     `;
+
+    root.querySelectorAll('[data-bag]').forEach((btn) => {
+      btn.onclick = () => {
+        const id = btn.dataset.bag;
+        if (id === 'coffee' && isBoss && playerHp < 3 && useConsumable(state, 'coffee')) {
+          playerHp = Math.min(3, playerHp + 1);
+          playSfx('ok');
+          feedback = { ok: true, text: '☕ Кофе из R-Kiosk: +1 HP!' };
+          onHeaderUpdate();
+          draw();
+        } else if (id === 'fifty' && item.kind === 'choice' && wrongPicks.size === 0 && useConsumable(state, 'fifty')) {
+          const accepted = item.accepted && item.accepted.length ? item.accepted : [item.answer];
+          const wrongs = shuffle(item.options.filter((o) => !isAnswerCorrect(o, accepted))).slice(0, 2);
+          wrongs.forEach((w) => wrongPicks.add(w));
+          playSfx('skill');
+          feedback = { ok: true, text: '✂️ 50/50: убраны 2 неверных варианта!' };
+          onHeaderUpdate();
+          draw();
+        } else if (id === 'comboShield' && !state.comboShieldActive && useConsumable(state, 'comboShield')) {
+          playSfx('shield');
+          feedback = { ok: true, text: '🛡 Страховка комбо активна на следующую ошибку!' };
+          onHeaderUpdate();
+          draw();
+        }
+      };
+    });
 
     root.querySelectorAll('[data-choice]').forEach((btn) => {
       btn.onclick = () => checkAnswer(item.options[Number(btn.dataset.choice)]);

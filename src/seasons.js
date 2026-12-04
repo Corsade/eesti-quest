@@ -1,4 +1,4 @@
-import { awardXp, currentCalendarSeason, saveState } from './state.js';
+import { awardXp, currentCalendarSeason, saveState, addStatPoints } from './state.js';
 import { playSfx, speakFallback } from './audio.js';
 
 function esc(s) {
@@ -139,6 +139,7 @@ export function renderSeasons(root, { catalog, state, onOpenLesson, onHeaderUpda
           if (!state.seasonsDone[s.id]) {
             state.seasonsDone[s.id] = true;
             const xp = awardXp(state, 15, true);
+            addStatPoints(state, 'culture', 5);
             saveState(state);
             onHeaderUpdate();
             feedback = { ok: true, text: `Верно! +${xp} XP. Отличная сезонная лексика!` };

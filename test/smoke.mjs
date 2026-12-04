@@ -20,7 +20,22 @@ import {
   maskSpoilers,
   claimXpOnce,
   sanitizeState,
+  awardXp,
+  awardEek,
+  buyShopItem,
+  useConsumable,
+  addStatPoints,
+  getPersonaStats,
+  ensureDailyBounties,
+  recordBountyProgress,
+  claimBountyChest,
+  banishNemesis,
+  feedMascot,
+  ACHIEVEMENTS,
+  drainToastNotifications,
 } from '../src/state.js';
+import { buildStatsRadarSvg } from '../src/retention.js';
+import { buildBlitzQuestions } from '../src/blitz.js';
 import { execFileSync } from 'node:child_process';
 import { RAID_BOSSES, buildDailyQuestions } from '../src/raids.js';
 
@@ -208,6 +223,98 @@ assert.equal(maskSpoilers('ma olen kodus', 'ol'), 'ma olen kodus', 'mask only wh
   const weird = sanitizeState({ xp: -50, raidMistakes: [null, { prompt: 'a' }, { prompt: 'p', answer: 'a' }] });
   assert.ok(weird.xp >= 0, 'negative XP sanitized');
   assert.equal(weird.raidMistakes.length, 1, 'broken mistake entries dropped');
+}
+
+// ---------- Retention Pack: EEK, Shop, Consumables, Themes, Stats Radar, Blitz, Nemeses, Bounties, Achievements, Mascot, Reset ----------
+{
+  const st = resetState();
+  assert.equal(st.eek, 0);
+  assert.ok(ACHIEVEMENTS.length >= 25, 'must have 25+ achievements');
+
+  // EEK & Shop & Consumables & Themes
+  awardEek(st, 300);
+  assert.equal(st.eek, 300);
+  assert.equal(buyShopItem(st, 'consumable', 'coffee').ok, true);
+  assert.equal(st.inventory.coffee, 1);
+  assert.equal(useConsumable(st, 'coffee'), true);
+  assert.equal(st.inventory.coffee, 0);
+  assert.equal(buyShopItem(st, 'consumable', 'comboShield').ok, true);
+  assert.equal(useConsumable(st, 'comboShield'), true);
+  assert.equal(st.comboShieldActive, true);
+  st.combo = 4;
+  awardXp(st, 0, false);
+  assert.equal(st.combo, 4, 'comboShield protects combo on mistake');
+  assert.equal(st.comboShieldActive, false);
+
+  assert.equal(buyShopItem(st, 'theme', 'crimson').ok, true);
+  assert.equal(st.cosmetics.activeTheme, 'crimson');
+  assert.equal(buyShopItem(st, 'title', 'kohvik').ok, true);
+  assert.equal(st.cosmetics.activeTitle, 'kohvik');
+  assert.equal(buyShopItem(st, 'skin', 'phantom').ok, true);
+  assert.equal(st.cosmetics.activeSkin, 'phantom');
+  assert.ok(st.achievements.shop_first, 'shop_first achievement unlocked');
+  assert.ok(st.achievements.collector, 'collector achievement unlocked after 3 cosmetics');
+
+  // 5 Stats & SVG Radar
+  addStatPoints(st, 'grammar', 35);
+  const pStats = getPersonaStats(st);
+  assert.equal(pStats.length, 5);
+  assert.equal(pStats.find((x) => x.key === 'grammar').rank, 2);
+  const svg = buildStatsRadarSvg(pStats);
+  assert.ok(svg.includes('<svg') && svg.includes('<polygon'), 'SVG radar renders polygon');
+
+  // Daily Bounties + Chest + Streak Freeze
+  const b = ensureDailyBounties(st, '2026-12-04');
+  assert.equal(b.tasks.length, 3);
+  for (const t of b.tasks) recordBountyProgress(st, t.kind, t.target, 'add', '2026-12-04');
+  const chest = claimBountyChest(st, '2026-12-04');
+  assert.ok(chest && chest.streakFreezes >= 1, 'bounty chest grants streak freeze');
+  assert.ok(st.achievements.bounty_chest, 'bounty_chest achievement unlocked');
+  st.dailyRaid = { streak: 3, bestStreak: 3, lastDate: '2026-12-02', totalCleared: 3 };
+  const savedStreak = recordDailyRaidWin(st, '2026-12-04');
+  assert.equal(savedStreak.freezeUsed, true, 'streak freeze saves 1 missed day');
+  assert.equal(savedStreak.streak, 4);
+
+  // Blitz questions
+  const wQs = buildBlitzQuestions(gv.vocab, st, 'words', 10);
+  const cQs = buildBlitzQuestions(gv.vocab, st, 'cases', 10);
+  assert.ok(wQs.length >= 5 && wQs[0].options.length === 4, 'blitz words questions built');
+  assert.ok(cQs.length >= 5 && cQs[0].options.length === 4, 'blitz cases questions built');
+
+  // Nemesis spawn on 2nd mistake & banish
+  recordMistake(st, { prompt: 'Форма käima', answer: 'käin', topic: 'глаголы' });
+  assert.equal(st.nemeses.length, 0, '1 mistake does not spawn nemesis');
+  recordMistake(st, { prompt: 'Форма käima', answer: 'käin', topic: 'глаголы' });
+  assert.equal(st.nemeses.length, 1, '2nd mistake spawns nemesis');
+  const ban = banishNemesis(st, st.nemeses[0].id);
+  assert.ok(ban && ban.gainedEek > 0, 'banishing nemesis awards EEK');
+  assert.equal(st.nemeses.length, 0, 'banished nemesis removed');
+  assert.ok(st.achievements.nemesis_1, 'nemesis_1 achievement unlocked');
+
+  // Mascot feeding + +15% XP buff
+  awardEek(st, 50);
+  assert.equal(feedMascot(st, 'kilu').ok, true);
+  assert.equal(st.mascot.buffCharges, 5);
+  assert.ok(st.achievements.cat_friend, 'cat_friend achievement unlocked');
+  const xpWithBuff = awardXp(st, 100, true, { noEek: true });
+  assert.ok(xpWithBuff >= 115, 'mascot buff adds +15% XP');
+  assert.equal(st.mascot.buffCharges, 4);
+  assert.ok(drainToastNotifications().length > 0, 'toast queue captured events');
+
+  // JSON export/import roundtrip & full Reset
+  const rt = importSaveJson(exportSaveJson(st));
+  assert.equal(rt.cosmetics.activeTheme, 'crimson');
+  assert.equal(rt.nemesesBanished, 1);
+  assert.equal(rt.mascot.buffCharges, 4);
+  const cleared = resetState();
+  assert.equal(cleared.eek, 0);
+  assert.equal(cleared.cosmetics.activeTheme, 'default');
+  assert.equal(cleared.cosmetics.activeTitle, 'algaja');
+  assert.equal(cleared.cosmetics.activeSkin, 'classic');
+  assert.equal(cleared.nemeses.length, 0);
+  assert.equal(cleared.streakFreezes, 0);
+  assert.equal(cleared.mascot.buffCharges, 0);
+  assert.equal(Object.keys(cleared.achievements).length, 0);
 }
 // Data integrity + white-label + answer leaks (full audit lives in test/qa-data.mjs)
 execFileSync(process.execPath, [path.join(path.dirname(new URL(import.meta.url).pathname), 'qa-data.mjs')], { stdio: 'inherit' });
