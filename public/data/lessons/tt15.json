@@ -9,7 +9,7 @@
   "season": "spring",
   "assets": {
     "background": "/assets/bg/tallinn_supermarket.png",
-    "cover": "/assets/ui/covers/tt15.png",
+    "cover": "/assets/ui/covers/tt15.png?v=2",
     "characters": {
       "mare": {
         "name": "Mare",
