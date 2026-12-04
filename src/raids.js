@@ -443,7 +443,7 @@ export function buildDailyQuestions(state, vocabBank = [], grammarBank = [], cou
         options: shuffle(m.options),
         answer: m.answer,
         hint: safeHint(m.hint, m.answer, 'Вспомни правило, где раньше была ошибка.'),
-        explanation: `Правильный ответ: ${m.answer}${m.hint ? ` — ${m.hint}` : ''}`,
+        explanation: m.hint || '',
       });
     }
   }
@@ -853,13 +853,19 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
       recordMistake(state, q);
       if (q.srsId) gradeSrs(state, q.srsId, 'again');
 
+      const rawExtra = (q.explanation || q.hint || '').trim();
+      const isRedundant = !rawExtra
+        || rawExtra.toLowerCase() === `правильный ответ: ${String(q.answer || '').toLowerCase()}`
+        || rawExtra.toLowerCase() === String(q.answer || '').toLowerCase();
+      const wrongText = isRedundant ? `Верный ответ: ${q.answer}` : `Верный ответ: ${q.answer}. ${rawExtra}`;
+
       if (battle.shieldActive) {
         battle.shieldActive = false;
         playSfx('shield');
         battle.lastFeedback = {
           ok: false,
           headline: '🛡 ЩИТ ПОГЛОТИЛ КОНТРАТАКУ!',
-          text: `Верный ответ: ${q.answer}. ${q.explanation || q.hint || ''}`,
+          text: wrongText,
         };
         triggerFx({ floatingText: { text: 'BLOCKED!', kind: 'shield' }, shake: false });
       } else {
@@ -869,7 +875,7 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
         battle.lastFeedback = {
           ok: false,
           headline: `💢 КОНТРАТАКА БОССА: −${dmg} HP`,
-          text: `Верный ответ: ${q.answer}. ${q.explanation || q.hint || ''}`,
+          text: wrongText,
         };
         if (battle.playerHp <= 0) {
           battle.status = 'defeat';
