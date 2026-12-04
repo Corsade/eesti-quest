@@ -150,10 +150,14 @@ for (const t of rdg.texts) {
 
 // 4. Validate Persona Raids, Social Links, Daily Mementos & boss sprites
 assert.ok(RAID_BOSSES.length >= 14, `expected >= 14 raid bosses, got ${RAID_BOSSES.length}`);
+const seenBossSprites = new Set(['/assets/sprites/boss_mementos.png']);
+assert.ok(fs.existsSync(path.join(pub, 'assets/sprites/boss_mementos.png')), 'daily mementos boss sprite missing');
 for (const b of RAID_BOSSES) {
   for (const sp of Object.values(b.sprites || {})) {
     assert.ok(fs.existsSync(path.join(pub, sp.replace(/^\//, ''))), `raid boss sprite missing: ${b.id} -> ${sp}`);
   }
+  assert.ok(!seenBossSprites.has(b.sprites.calm), `duplicate raid boss sprite: ${b.id} -> ${b.sprites.calm}`);
+  seenBossSprites.add(b.sprites.calm);
 }
 const raidState = { bossesDone: { 'l01-tere': true, 'l02-keel': true }, srs: {}, raidMistakes: [], dailyRaid: { streak: 0, bestStreak: 0, lastDate: null, totalCleared: 0 } };
 recordMistake(raidState, { prompt: 'Test prompt', answer: 'tere', options: ['tere', 'head aega', 'palun', 'aitäh'] });

@@ -46,9 +46,9 @@ export const RAID_BOSSES = [
     act: 'act1',
     weaknesses: ['лексика', 'падежи'],
     sprites: {
-      calm: '/assets/sprites/mare_neutral.png',
-      pressured: '/assets/sprites/mare_serious.png',
-      desperate: '/assets/sprites/boss_inspector.png',
+      calm: '/assets/sprites/boss_act1_raekoda.png',
+      pressured: '/assets/sprites/boss_act1_raekoda.png',
+      desperate: '/assets/sprites/boss_act1_raekoda.png',
     },
     quotes: {
       calm: '«Проверим, помнишь ли ты базовые формы Старого Таллина!»',
@@ -68,9 +68,9 @@ export const RAID_BOSSES = [
     act: 'act2',
     weaknesses: ['падежи', 'глаголы'],
     sprites: {
-      calm: '/assets/sprites/martin_neutral.png',
-      pressured: '/assets/sprites/martin_serious.png',
-      desperate: '/assets/sprites/boss_inspector.png',
+      calm: '/assets/sprites/boss_act2_conductor.png',
+      pressured: '/assets/sprites/boss_act2_conductor.png',
+      desperate: '/assets/sprites/boss_act2_conductor.png',
     },
     quotes: {
       calm: '«Билет на трамвай и правильный падеж Kuhu/Kus/Kust!»',
@@ -90,9 +90,9 @@ export const RAID_BOSSES = [
     act: 'act3',
     weaknesses: ['глаголы', 'грамматика'],
     sprites: {
-      calm: '/assets/sprites/juri_neutral.png',
-      pressured: '/assets/sprites/martin_serious.png',
-      desperate: '/assets/sprites/boss_inspector.png',
+      calm: '/assets/sprites/boss_act3_archivist.png',
+      pressured: '/assets/sprites/boss_act3_archivist.png',
+      desperate: '/assets/sprites/boss_act3_archivist.png',
     },
     quotes: {
       calm: '«Инфинитивы и прошедшее время рассудят нас.»',
@@ -112,9 +112,9 @@ export const RAID_BOSSES = [
     act: 'act4',
     weaknesses: ['лексика', 'грамматика'],
     sprites: {
-      calm: '/assets/sprites/kati_happy.png',
-      pressured: '/assets/sprites/kati_thinking.png',
-      desperate: '/assets/sprites/mare_serious.png',
+      calm: '/assets/sprites/boss_act4_seasons.png',
+      pressured: '/assets/sprites/boss_act4_seasons.png',
+      desperate: '/assets/sprites/boss_act4_seasons.png',
     },
     quotes: {
       calm: '«От Яанова дня до зимних морозов — выдержишь ли ты все сезоны?»',
@@ -135,8 +135,8 @@ export const RAID_BOSSES = [
     weaknesses: ['грамматика', 'аудирование'],
     sprites: {
       calm: '/assets/sprites/boss_inspector.png',
-      pressured: '/assets/sprites/martin_serious.png',
-      desperate: '/assets/sprites/boss_chancellor.png',
+      pressured: '/assets/sprites/boss_inspector.png',
+      desperate: '/assets/sprites/boss_inspector.png',
     },
     quotes: {
       calm: '«На уровне B1 случайные догадки уже не спасают.»',
@@ -157,7 +157,7 @@ export const RAID_BOSSES = [
     weaknesses: ['грамматика', 'падежи'],
     sprites: {
       calm: '/assets/sprites/boss_chancellor.png',
-      pressured: '/assets/sprites/boss_inspector.png',
+      pressured: '/assets/sprites/boss_chancellor.png',
       desperate: '/assets/sprites/boss_chancellor.png',
     },
     quotes: {
@@ -178,9 +178,9 @@ export const RAID_BOSSES = [
     act: 'act7',
     weaknesses: ['лексика', 'грамматика'],
     sprites: {
-      calm: '/assets/sprites/dr_lepp_neutral.png',
-      pressured: '/assets/sprites/boss_chancellor.png',
-      desperate: '/assets/sprites/boss_inspector.png',
+      calm: '/assets/sprites/boss_act7_chronicler.png',
+      pressured: '/assets/sprites/boss_act7_chronicler.png',
+      desperate: '/assets/sprites/boss_act7_chronicler.png',
     },
     quotes: {
       calm: '«Финальные хроники города проверят каждый оттенок смысла.»',
@@ -202,9 +202,9 @@ export const RAID_BOSSES = [
     topicFilter: 'падежи',
     weaknesses: ['падежи'],
     sprites: {
-      calm: '/assets/sprites/boss_inspector.png',
-      pressured: '/assets/sprites/mare_serious.png',
-      desperate: '/assets/sprites/boss_chancellor.png',
+      calm: '/assets/sprites/boss_topic_cases.png',
+      pressured: '/assets/sprites/boss_topic_cases.png',
+      desperate: '/assets/sprites/boss_topic_cases.png',
     },
     quotes: {
       calm: '«Sisseütlev, alalütlev, saav — выберись из лабиринта без царапин!»',
@@ -224,9 +224,9 @@ export const RAID_BOSSES = [
     topicFilter: 'глаголы',
     weaknesses: ['глаголы'],
     sprites: {
-      calm: '/assets/sprites/martin_serious.png',
-      pressured: '/assets/sprites/boss_inspector.png',
-      desperate: '/assets/sprites/boss_chancellor.png',
+      calm: '/assets/sprites/boss_topic_verbs.png',
+      pressured: '/assets/sprites/boss_topic_verbs.png',
+      desperate: '/assets/sprites/boss_topic_verbs.png',
     },
     quotes: {
       calm: '«Lihtminevik, tingiv, umbisikuline — докажи, что управляешь глаголом!»',
@@ -246,9 +246,9 @@ export const RAID_BOSSES = [
     topicFilter: 'аудирование',
     weaknesses: ['аудирование'],
     sprites: {
-      calm: '/assets/sprites/boss_inspector.png',
-      pressured: '/assets/sprites/martin_serious.png',
-      desperate: '/assets/sprites/boss_chancellor.png',
+      calm: '/assets/sprites/boss_topic_radio.png',
+      pressured: '/assets/sprites/boss_topic_radio.png',
+      desperate: '/assets/sprites/boss_topic_radio.png',
     },
     quotes: {
       calm: '«Слушай внимательно — ответ скрыт в живой речи!»',
@@ -270,9 +270,9 @@ export const RAID_BOSSES = [
     acts: ['act1', 'act2', 'act3'],
     weaknesses: ['лексика', 'падежи'],
     sprites: {
-      calm: '/assets/sprites/boss_inspector.png',
-      pressured: '/assets/sprites/mare_serious.png',
-      desperate: '/assets/sprites/boss_chancellor.png',
+      calm: '/assets/sprites/boss_final_a1_viru.png',
+      pressured: '/assets/sprites/boss_final_a1_viru.png',
+      desperate: '/assets/sprites/boss_final_a1_viru.png',
     },
     quotes: {
       calm: '«Только покоривший A1 пройдёт через Вируские ворота!»',
@@ -293,9 +293,9 @@ export const RAID_BOSSES = [
     acts: ['act4', 'act5'],
     weaknesses: ['падежи', 'глаголы'],
     sprites: {
-      calm: '/assets/sprites/boss_inspector.png',
-      pressured: '/assets/sprites/martin_serious.png',
-      desperate: '/assets/sprites/boss_chancellor.png',
+      calm: '/assets/sprites/boss_final_a2_toompea.png',
+      pressured: '/assets/sprites/boss_final_a2_toompea.png',
+      desperate: '/assets/sprites/boss_final_a2_toompea.png',
     },
     quotes: {
       calm: '«Испытание уровня A2: покажи уверенный эстонский!»',
@@ -316,9 +316,9 @@ export const RAID_BOSSES = [
     acts: ['act5', 'act6'],
     weaknesses: ['грамматика', 'аудирование'],
     sprites: {
-      calm: '/assets/sprites/boss_chancellor.png',
-      pressured: '/assets/sprites/boss_inspector.png',
-      desperate: '/assets/sprites/boss_chancellor.png',
+      calm: '/assets/sprites/boss_final_b1_examiner.png',
+      pressured: '/assets/sprites/boss_final_b1_examiner.png',
+      desperate: '/assets/sprites/boss_final_b1_examiner.png',
     },
     quotes: {
       calm: '«Экзамен B1 — реальный рубеж гражданства и работы. Начнём!»',
@@ -339,9 +339,9 @@ export const RAID_BOSSES = [
     acts: ['act6', 'act7'],
     weaknesses: ['грамматика', 'лексика', 'аудирование'],
     sprites: {
-      calm: '/assets/sprites/boss_chancellor.png',
-      pressured: '/assets/sprites/boss_chancellor.png',
-      desperate: '/assets/sprites/boss_inspector.png',
+      calm: '/assets/sprites/boss_final_b2_supreme.png',
+      pressured: '/assets/sprites/boss_final_b2_supreme.png',
+      desperate: '/assets/sprites/boss_final_b2_supreme.png',
     },
     quotes: {
       calm: '«Высший экзамен B2. Покажи свободное владение языком!»',
@@ -363,9 +363,9 @@ const DAILY_BOSS = {
   isDaily: true,
   weaknesses: ['лексика', 'грамматика'],
   sprites: {
-    calm: '/assets/sprites/mascot_strict.png',
-    pressured: '/assets/sprites/boss_inspector.png',
-    desperate: '/assets/sprites/mascot_happy.png',
+    calm: '/assets/sprites/boss_mementos.png',
+    pressured: '/assets/sprites/boss_mementos.png',
+    desperate: '/assets/sprites/boss_mementos.png',
   },
   quotes: {
     calm: '«Я собрал все твои забытые слова и ошибки. Одолей их за 3 минуты!»',
@@ -1204,7 +1204,7 @@ export function renderRaids(root, { catalog, vocabBank, grammarBank, examsBank, 
               <span class="badge">Рекорд: ${daily.bestStreak || 0} · Всего: ${daily.totalCleared || 0}</span>
             </div>
           </div>
-          <img class="raid-hero-sprite" src="/assets/sprites/mascot_strict.png" alt="Mementos" />
+          <img class="raid-hero-sprite" src="/assets/sprites/boss_mementos.png" alt="Тень Мементоса" />
         </div>
 
         <div class="sub-tabs" role="tablist">
