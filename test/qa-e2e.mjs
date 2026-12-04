@@ -29,7 +29,9 @@ let checks = 0;
 const ok = (cond, msg) => { checks += 1; assert.ok(cond, msg); };
 const step = (s) => console.log(`• ${s}`);
 const xp = async () => Number((await page.locator('.xp-chip strong').innerText()).replace(/\D/g, ''));
-const getJson = (p) => page.evaluate(async (u) => (await fetch(u)).json(), p);
+// works for root hosting (Docker/preview) and project Pages (/eesti-quest/), where data paths are already prefixed
+const basePath = new URL(BASE).pathname.replace(/\/$/, '');
+const getJson = (p) => page.evaluate(async (u) => (await fetch(u)).json(), basePath && !p.startsWith(`${basePath}/`) ? basePath + p : p);
 const wordIn = (hay, needle) => ` ${normalizeEstonian(hay)} `.includes(` ${normalizeEstonian(needle)} `);
 
 async function nav(view) {
