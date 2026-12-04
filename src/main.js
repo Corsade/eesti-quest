@@ -314,6 +314,11 @@ function renderHeader() {
   headerEl.querySelectorAll('[data-nav]').forEach((btn) => {
     btn.onclick = () => switchView(btn.dataset.nav);
   });
+  const navEl = headerEl.querySelector('.mode-nav');
+  const activePill = navEl?.querySelector('.nav-pill.is-active');
+  if (navEl && activePill && navEl.scrollWidth > navEl.clientWidth) {
+    navEl.scrollLeft = Math.max(0, activePill.offsetLeft - navEl.clientWidth / 2 + activePill.clientWidth / 2);
+  }
   const exp = headerEl.querySelector('[data-act="export-save"]');
   if (exp) exp.onclick = downloadBackupJson;
   const cfg = headerEl.querySelector('[data-act="open-settings"]');

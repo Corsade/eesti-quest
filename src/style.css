@@ -575,6 +575,27 @@ button:focus-visible, input:focus-visible {
 .grammar-examples li { margin-bottom: 6px; }
 
 @media (max-width: 720px) {
+  .top-hud { padding: 8px 12px; gap: 8px; }
+  .brand-title { font-size: 1rem; }
+  .brand-tag { display: none; }
+  .hud-stats { gap: 6px; margin-left: auto; }
+  .xp-chip { padding: 4px 8px; gap: 6px; font-size: 0.78rem; }
+  .xp-bar { display: none; }
+  .hud-stats .btn-icon { padding: 5px 8px; font-size: 0.8rem; }
+  .mode-nav {
+    order: 3;
+    flex: 1 0 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .mode-nav::-webkit-scrollbar { display: none; }
+  .nav-pill { flex: 0 0 auto; white-space: nowrap; padding: 6px 11px; font-size: 0.82rem; }
+  .stage { padding: 12px 12px 36px; }
+  .toast-host { top: 96px; right: 10px; left: 10px; }
+  .persona-toast { min-width: 0; max-width: 100%; }
   .hub-hero, .victory-panel { grid-template-columns: 1fr; text-align: center; justify-items: center; }
   .vn-stage { min-height: 520px; }
   .vn-sprite { max-height: 280px; }
