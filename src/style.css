@@ -705,22 +705,50 @@ button:focus-visible, input:focus-visible {
 /* Stage 2: Persona-Style Boss Raids, Social Links & Mementos */
 .raid-mementos-hero {
   display: grid;
-  grid-template-columns: 1fr 140px;
-  gap: 18px;
+  grid-template-columns: 1fr 220px;
+  gap: 20px;
   align-items: center;
   margin-bottom: 16px;
   background: linear-gradient(125deg, rgba(225, 29, 72, 0.22), rgba(15, 23, 42, 0.96) 65%, rgba(0, 114, 206, 0.18));
   border-color: rgba(225, 29, 72, 0.5);
 }
-.raid-hero-sprite { width: 140px; height: 140px; object-fit: contain; }
-.raid-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-.raid-card { margin: 0; display: flex; flex-direction: column; justify-content: space-between; }
-.raid-card-top { display: grid; grid-template-columns: 76px 1fr; gap: 12px; align-items: center; }
-.raid-card-sprite { width: 76px; height: 76px; border-radius: 10px; object-fit: cover; object-position: top; background: rgba(0,0,0,0.35); }
+.raid-hero-sprite {
+  width: 220px;
+  height: 240px;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 10px 22px rgba(225, 29, 72, 0.35));
+}
+.raid-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+.raid-card { margin: 0; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.raid-card-top { display: flex; flex-direction: column; gap: 12px; }
+.raid-card-sprite {
+  width: 100%;
+  height: 250px;
+  border-radius: 12px;
+  padding: 10px 10px 0;
+  object-fit: contain;
+  object-position: bottom center;
+  background: radial-gradient(circle at 50% 32%, rgba(225, 29, 72, 0.24), rgba(15, 23, 42, 0.92) 74%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.55));
+}
+.raid-card.is-exam-card .raid-card-sprite {
+  background: radial-gradient(circle at 50% 32%, rgba(245, 158, 11, 0.24), rgba(15, 23, 42, 0.94) 74%);
+  border-color: rgba(245, 158, 11, 0.28);
+}
 
 .sl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-.sl-card { margin: 0; display: grid; grid-template-columns: 82px 1fr; gap: 14px; align-items: center; }
-.sl-sprite { width: 82px; height: 82px; border-radius: 12px; object-fit: cover; object-position: top; background: rgba(0,0,0,0.3); }
+.sl-card { margin: 0; display: grid; grid-template-columns: 116px 1fr; gap: 14px; align-items: center; }
+.sl-sprite {
+  width: 116px;
+  height: 142px;
+  border-radius: 12px;
+  padding: 6px 4px 0;
+  object-fit: contain;
+  object-position: bottom center;
+  background: radial-gradient(circle at 50% 35%, rgba(56, 189, 248, 0.2), rgba(15, 23, 42, 0.88) 76%);
+}
 .sl-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .sl-bonus { font-size: 0.86rem; color: var(--amber); font-weight: 600; }
 
@@ -733,7 +761,7 @@ button:focus-visible, input:focus-visible {
 
 .raid-boss-stage {
   display: grid;
-  grid-template-columns: 160px 1fr;
+  grid-template-columns: 210px 1fr;
   gap: 18px;
   align-items: center;
   padding: 18px;
@@ -744,7 +772,18 @@ button:focus-visible, input:focus-visible {
 }
 .raid-boss-stage.is-pressured { border-color: rgba(245, 158, 11, 0.6); box-shadow: 0 0 22px rgba(245, 158, 11, 0.16); }
 .raid-boss-stage.is-desperate { border-color: rgba(225, 29, 72, 0.8); box-shadow: 0 0 28px rgba(225, 29, 72, 0.28); }
-.raid-boss-sprite-wrap { position: relative; width: 160px; height: 160px; border-radius: 14px; overflow: visible; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.32); }
+.raid-boss-sprite-wrap {
+  position: relative;
+  width: 210px;
+  height: 235px;
+  border-radius: 14px;
+  overflow: visible;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 8px 8px 0;
+  background: radial-gradient(circle at 50% 35%, rgba(225, 29, 72, 0.22), rgba(15, 23, 42, 0.88) 75%);
+}
 .raid-boss-sprite { width: 100%; height: 100%; object-fit: contain; transition: filter 0.25s; }
 .raid-boss-stage.is-desperate .raid-boss-sprite { filter: drop-shadow(0 0 12px rgba(225, 29, 72, 0.85)) contrast(1.08); }
 .raid-boss-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; }
@@ -850,13 +889,16 @@ button:focus-visible, input:focus-visible {
 
 @media (max-width: 720px) {
   .raid-mementos-hero, .raid-boss-stage { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+  .raid-hero-sprite { width: 200px; height: 220px; }
+  .raid-card-sprite { height: 235px; }
+  .raid-boss-sprite-wrap { width: 200px; height: 220px; }
 }
 
 /* Stage 3: Level & XP Gating, Persona Toasts & Settings/Reset Modal */
 .vn-tab.is-locked-tab { opacity: 0.68; }
 .chapter-card.is-locked, .raid-card.is-locked { opacity: 0.86; border-color: rgba(148, 163, 184, 0.25); }
 .chapter-card.is-locked .chapter-cover { filter: grayscale(0.75) brightness(0.6); }
-.raid-card.is-locked .raid-card-sprite { filter: grayscale(0.8) brightness(0.65); }
+.raid-card.is-locked .raid-card-sprite { filter: grayscale(0.45) brightness(0.76); }
 .chapter-locked-badge {
   position: absolute;
   right: 10px;
