@@ -9,7 +9,7 @@
   "season": "summer",
   "assets": {
     "background": "/assets/bg/tallinn_oldtown_day.png",
-    "cover": "/assets/ui/covers/tt17.png",
+    "cover": "/assets/ui/covers/tt17.png?v=2",
     "characters": {
       "mare": {
         "name": "Mare",
