@@ -159,7 +159,7 @@
       ],
       "answer": "болельщик, смотрящий спорт с дивана",
       "hint": "tugitool (кресло) + sportlane.",
-      "explanation": "Раздел 4."
+      "explanation": "tugitool (кресло) + sportlane (спортсмен) = «диванный» болельщик."
     },
     {
       "id": "tj03-ex3",
@@ -173,7 +173,7 @@
       ],
       "answer": "вратарь",
       "hint": "värav (ворота) + vaht (страж).",
-      "explanation": "Словарь спорта."
+      "explanation": "värav (ворота) + vaht (страж) = väravavaht — вратарь."
     },
     {
       "id": "tj03-ex4",
@@ -193,7 +193,7 @@
       "prompt": "Спроси друга: «Как ты держишь себя в форме?»:",
       "answer": "Kuidas sa ennast vormis hoiad?",
       "hint": "hoidma -> sa hoiad.",
-      "explanation": "Вопрос 16 из упражнения 34."
+      "explanation": "ennast vormis hoidma = держать себя в форме; hoidma -> sa hoiad."
     }
   ],
   "boss": {
@@ -201,7 +201,7 @@
     "title": "Олимпийский зачёт по -ma / -mas / -mast",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Не перепутай -ma, -mas и -mast и назови виды спорта!",
-    "victory": "Золотая медаль! Раздел III пройден!",
+    "victory": "Золотая медаль! Глава III пройдена!",
     "hp": 3,
     "rounds": [
       {
@@ -239,7 +239,7 @@
           "В гостях хорошо, а дома лучше."
         ],
         "answer": "Работа не волк (букв. не заяц), в лес не убежит.",
-        "explanation": "Название раздела III."
+        "explanation": "Эстонская пословица: работа — не заяц, не убежит (≈ «работа не волк»)."
       }
     ]
   },

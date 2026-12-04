@@ -99,7 +99,7 @@
           "speaker": "juri",
           "emotion": "neutral",
           "et": "No hea küll, tulge pärast kuut! Makske palun kassasse, rohu saate kätte kassatšekiga.",
-          "ru": "Ну ладно, приходите после шести! Оплатите, пожалуйста, в кассу, лекарство получите по чеку.",
+          "ru": "Ну ладно, приходите после шести! Оплатите, пожалуйста, в кассе, лекарство получите по чеку.",
           "grammarNote": "pärast / enne + osastav: pärast kuut, pärast sööki, enne kahte.",
           "glossary": {
             "pärast kuut": "после шести",
@@ -268,7 +268,7 @@
         "Tulge pärast kuuendal!"
       ],
       "answer": "Tulge pärast kuut!",
-      "hint": "Таблица ENNE / PÄRAST.",
+      "hint": "После pärast нужен osastav.",
       "explanation": "kuus -> osastav kuut: pärast kuut!"
     },
     {
@@ -280,7 +280,7 @@
       "accepted": [
         "vastu"
       ],
-      "hint": "omastav +...",
+      "hint": "Послелог «против / от» ставится после omastav.",
       "explanation": "Диалог 4: midagi peavalu vastu."
     },
     {
@@ -309,7 +309,7 @@
       ],
       "answer": "too",
       "hint": "Движение к говорящему = tooma.",
-      "explanation": "Harjutus 7: Palun too turult tomateid ja kurke!"
+      "explanation": "Palun too turult tomateid ja kurke! — движение к говорящему (tooma)."
     },
     {
       "id": "l22-ex5",
@@ -368,7 +368,7 @@
           "süstal"
         ],
         "answer": "valuvaigisti",
-        "explanation": "valu (боль) + vaigisti (успокоитель) —."
+        "explanation": "valu (боль) + vaigisti (то, что унимает) = valuvaigisti — обезболивающее."
       },
       {
         "id": "l22-b2",

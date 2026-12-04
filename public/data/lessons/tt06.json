@@ -80,7 +80,7 @@
           "emotion": "happy",
           "et": "Kuulasin saadet Toila sanatooriumist: seal pakutakse massaaži kaheteistkümnes eri kabinetis!",
           "ru": "Я слушала передачу о санатории Тойла: там предлагают массаж в двенадцати разных кабинетах!",
-          "grammarNote": "kaheteistkümnes kabinetis — seesütlev (-s) от 12 кабинетов.",
+          "grammarNote": "kaheteistkümnes eri kabinetis — seesütlev (-s): «в двенадцати разных кабинетах».",
           "glossary": {},
           "track": "/audio/tts/tt06/tt06-bk-d1-01.mp3",
           "start": 0.0,
@@ -91,8 +91,8 @@
           "speaker": "kati",
           "emotion": "happy",
           "et": "Ja unepuuduse all kannatajad saavad elektrilist uneravi, soolakambris aga ravitakse hingamisteede haigusi.",
-          "ru": "А страдающие от бессонницы получают электросон, а в соляной камере лечат болезни дыхательных путей.",
-          "grammarNote": "unepuudus (бессонница), hingamisteede haigused (болезни дыхательных путей).",
+          "ru": "Страдающим от недосыпа назначают электросон, а в соляной камере лечат болезни дыхательных путей.",
+          "grammarNote": "unepuudus (недосып), hingamisteede haigused (болезни дыхательных путей).",
           "glossary": {},
           "track": "/audio/tts/tt06/tt06-bk-d1-02.mp3",
           "start": 0.0,
@@ -148,7 +148,7 @@
           "emotion": "neutral",
           "et": "Aitäh! Pea reeglitest kinni: kui -da infinitiiv lõpeb -ta, siis lisame -ke: hüpata - hüpake, võtta - võtke!",
           "ru": "Спасибо! Держись правила: если -da инфинитив оканчивается на -ta, добавляем -ke: hüpata → hüpake, võtta → võtke!",
-          "grammarNote": "Keeletark p.122: -ta → -ke/-ku; -da → -ge/-gu.",
+          "grammarNote": "-ta → -ke/-ku; -da → -ge/-gu.",
           "glossary": {},
           "track": "/audio/tts/tt06/tt06-bk-d2-02.mp3",
           "start": 0.0,
@@ -187,7 +187,7 @@
     },
     {
       "id": "g2",
-      "title": "Фразеологизмы с частями тела (Unit 13)",
+      "title": "Фразеологизмы с частями тела",
       "summary": "pöialt hoidma (желать удачи), nina püsti ajama (задирать нос / важничать), nina norgu laskma (грустить / вешать нос), pika ninaga jääma (остаться ни с чем), jalga laskma (сбежать), kärbseid pähe ajama (врать), kopsu üle maksa ajama (вывести из себя), kahe silma vahele jääma (остаться незамеченным).",
       "examples": [
         {
@@ -198,7 +198,7 @@
     },
     {
       "id": "g3",
-      "title": "Лексика здоровья и восстановления (Unit 13 Sõnavara)",
+      "title": "Лексика здоровья и восстановления",
       "summary": "taastusravikeskus (реабилитационный центр), stressi maandama (снимать стресс), mürkained (токсины), ainevahetus (обмен веществ), vereringe (кровообращение), valu leevendama (облегчать боль), lõõgastuma (расслабляться).",
       "examples": [
         {
@@ -212,7 +212,7 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Аудирование (Toila sanatoorium, ключ p.226): Какие болезни лечат в соляной камере (soolakamber)?",
+      "prompt": "Аудирование (Toila sanatoorium): Какие болезни лечат в соляной камере (soolakamber)?",
       "options": [
         "Hingamisteede haigusi",
         "Luumurdusid",
@@ -220,7 +220,7 @@
         "Hambavalu"
       ],
       "answer": "Hingamisteede haigusi",
-      "hint": "Ключ Unit 13 ex 1: «3. hingamisteede haigusi»."
+      "hint": "В записи: «hingamisteede haigusi» (болезни дыхательных путей)."
     },
     {
       "id": "ex2",
@@ -233,7 +233,7 @@
         "Terve päev"
       ],
       "answer": "Pool tundi",
-      "hint": "Ключ Unit 13 ex 1: «4. pool tundi»."
+      "hint": "В записи: «pool tundi» (полчаса)."
     },
     {
       "id": "ex3",
@@ -246,12 +246,12 @@
         "Teaduslaborist"
       ],
       "answer": "Soolakaevandusest",
-      "hint": "Ключ Unit 13 ex 1: «6. soolakaevandusest» (из соляной шахты)."
+      "hint": "В записи: «soolakaevandusest» (из соляной шахты)."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Идиомы (Unit 13 ex 3): Что означает «kärbseid pähe ajama»?",
+      "prompt": "Идиомы: Что означает «kärbseid pähe ajama»?",
       "options": [
         "valetama",
         "head soovima",
@@ -264,7 +264,7 @@
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Идиомы (Unit 13 ex 3): Что означает «pika ninaga jääma»?",
+      "prompt": "Идиомы: Что означает «pika ninaga jääma»?",
       "options": [
         "ilma jääma",
         "uhkeks minema",
@@ -277,20 +277,20 @@
     {
       "id": "ex6",
       "kind": "choice",
-      "prompt": "Keeletark (повелительное): «Ärge ___ üle tee!» (jooksma, мн. ч.)",
+      "prompt": "Грамматика (повелительное): «Ärge ___ üle tee!» (jooksma, мн. ч.)",
       "options": [
         "jookske",
         "jooksge",
-        "jooske",
+        "joostage",
         "jooksege"
       ],
       "answer": "jookske",
-      "hint": "jooksma → joosta (-ta) → jookske! (Keeletark p.122)."
+      "hint": "jooksma → joosta (-ta) → jookske!"
     },
     {
       "id": "ex7",
       "kind": "choice",
-      "prompt": "Keeletark (повелительное): «___ kušetile pikali!» (heitma, мн. ч.)",
+      "prompt": "Грамматика (повелительное): «___ kušetile pikali!» (heitma, мн. ч.)",
       "options": [
         "Heitke",
         "Heitage",

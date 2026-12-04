@@ -319,7 +319,7 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
           </div>
           ${micError ? `<p class="feedback is-bad">${esc(micError)}</p>` : ''}
           ${micAudioUrl ? `<audio controls src="${micAudioUrl}" class="mic-player"></audio>` : ''}
-          ${!solved ? `<button type="button" class="btn-primary" data-act="speak-ok" ${samplePlayed || micAudioUrl ? '' : 'disabled'} title="Сначала прослушай образец или запиши себя">Я произнёс и сверил с образцом ✓</button>` : ''}
+          ${!solved ? `<button type="button" class="btn-primary" data-act="speak-ok" ${samplePlayed || micAudioUrl ? '' : 'disabled'} title="Сначала прослушай образец или запиши себя">Произнесено и сверено с образцом ✓</button>` : ''}
         </div>
       `;
     } else {
@@ -330,7 +330,7 @@ export function renderPractice(root, { lesson, state, mode = 'exercises', onHead
           ${['õ', 'ä', 'ö', 'ü', 'š', 'ž'].map((ch) => `<button type="button" class="dia-btn" data-char="${ch}" ${solved ? 'disabled' : ''}>${ch}</button>`).join('')}
         </div>
         <form class="gap-form" data-act="gap-form">
-          <input type="text" class="text-input" id="gapInput" placeholder="Введи ответ на эстонском..." autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(typed)}" ${solved ? 'disabled' : ''} />
+          <input type="text" class="text-input" id="gapInput" placeholder="Ответ на эстонском…" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(typed)}" ${solved ? 'disabled' : ''} />
           <button type="submit" class="btn-primary" data-act="check-gap" ${solved || !typed.trim() ? 'disabled' : ''}>Проверить</button>
         </form>
       `;

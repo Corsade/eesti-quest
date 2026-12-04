@@ -23,7 +23,7 @@ export const TITLES = [
   { id: 'algaja', label: 'Algaja', price: 0, desc: 'Новичок в Таллине' },
   { id: 'kohvik', label: 'Kohviku püsiklient', price: 40, desc: 'Завсегдатай кофейни' },
   { id: 'randur', label: 'Tallinna Rändur', price: 60, desc: 'Странник Старого города' },
-  { id: 'kaane', label: 'Käände-meister', price: 90, desc: 'Повелитель 14 падежей' },
+  { id: 'kaane', label: 'Käändemeister', price: 90, desc: 'Повелитель 14 падежей' },
   { id: 'kutt', label: 'Mementose Kütt', price: 120, desc: 'Охотник на Теней' },
   { id: 'legend', label: 'Tallinna Legend', price: 200, desc: 'Легенда Эстонии' },
 ];

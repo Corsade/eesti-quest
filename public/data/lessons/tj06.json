@@ -149,7 +149,7 @@
         "vastu"
       ],
       "hint": "mille vastu?",
-      "explanation": "Диалог Неэме."
+      "explanation": "vahetama mida? mille vastu? — eurosid naelte vastu."
     },
     {
       "id": "tj06-ex2",
@@ -163,7 +163,7 @@
       ],
       "answer": "Перепроверьте на всякий случай!",
       "hint": "igaks juhuks = на всякий случай.",
-      "explanation": "Диалог обмена валюты."
+      "explanation": "igaks juhuks = на всякий случай; üle kontrollima = перепроверять."
     },
     {
       "id": "tj06-ex3",
@@ -177,7 +177,7 @@
       ],
       "answer": "Что включает в себя турпакет?",
       "hint": "sisaldama = содержать, включать.",
-      "explanation": "Раздел 2."
+      "explanation": "sisaldama = содержать, включать в себя."
     },
     {
       "id": "tj06-ex4",
@@ -191,7 +191,7 @@
       ],
       "answer": "Тише едешь — дальше будешь (букв. тихо гребёшь — далеко доплывёшь).",
       "hint": "sõudma = грести.",
-      "explanation": "Заголовок раздела VI."
+      "explanation": "Эстонская пословица: «тихо гребёшь — далеко доплывёшь»."
     },
     {
       "id": "tj06-ex5",
@@ -207,7 +207,7 @@
     "title": "Валюта и турпакет (без подсказок!)",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Обменяй валюту и проверь условия турпакета без ошибок!",
-    "victory": "Посадка разрешена! Раздел VI пройден!",
+    "victory": "Посадка разрешена! Глава VI пройдена!",
     "hp": 3,
     "rounds": [
       {

@@ -260,7 +260,7 @@
       ],
       "answer": "Kui kaua?",
       "hint": "kaua = долго.",
-      "explanation": "Список вопросов: Kui kaua?"
+      "explanation": "kaua = долго: Kui kaua? — Как долго?"
     },
     {
       "id": "rk-ex2",
@@ -274,7 +274,7 @@
       ],
       "answer": "kolm piletit",
       "hint": "pilet · pileti · piletit.",
-      "explanation": "Диалог со: Palun kolm piletit."
+      "explanation": "Palun kolm piletit — после числа osastav ед. ч."
     },
     {
       "id": "rk-ex3",
@@ -300,7 +300,7 @@
       ],
       "answer": "Kust sa pärit oled?",
       "hint": "Kust? = откуда.",
-      "explanation": "Вопрос №3."
+      "explanation": "Kust? = откуда: Kust sa pärit oled?"
     },
     {
       "id": "rk-ex5",
@@ -312,7 +312,7 @@
         "meeldib"
       ],
       "hint": "eesti keel — единственное число.",
-      "explanation": "Овал: Mulle meeldib eesti keel."
+      "explanation": "Mulle meeldib eesti keel — meeldib в 3-м лице ед. ч."
     },
     {
       "id": "rk-ex6",
@@ -320,7 +320,7 @@
       "prompt": "Произнеси девиз повторения: «Повторение — мать учения»:",
       "answer": "Kordamine on tarkuse ema.",
       "hint": "Ударение в эстонском всегда на первый слог.",
-      "explanation": "Заголовок раздела."
+      "explanation": "Пословица «Kordamine on tarkuse ema» — «Повторение — мать учения»."
     }
   ],
   "boss": {
@@ -328,7 +328,7 @@
     "title": "Итоговый зачёт по урокам 1–5",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Пять раундов без подсказок по всему материалу уроков 1–5. Покажи, что фундамент A1 железобетонный!",
-    "victory": "Зачёт сдан! Первый экзамен Kordamine пройден — открывай Акт I (уроки 6–10)!",
+    "victory": "Зачёт сдан! Первый экзамен Kordamine пройден — впереди уроки 6–10!",
     "hp": 5,
     "rounds": [
       {

@@ -251,7 +251,7 @@
         "jalas"
       ],
       "hint": "jalga (надеть) / jalas (надеты) / jalast (снять).",
-      "explanation": "Harjutus 3.2: Mul on juba kingad jalas."
+      "explanation": "Mul on juba kingad jalas — обувь уже на ногах (Kus? jalas)."
     },
     {
       "id": "l14-ex2",
@@ -263,7 +263,7 @@
         "jalast"
       ],
       "hint": "Снять = -st (jalast).",
-      "explanation": "Harjutus 3.13: Võtke kingad jalast!"
+      "explanation": "Võtke kingad jalast! — снять = Kust? (jalast)."
     },
     {
       "id": "l14-ex3",
@@ -304,7 +304,7 @@
         "Tõnu käib lasteaias."
       ],
       "hint": "aed -> aia -> aias (не ajas!).",
-      "explanation": "Harjutus 5.3: Tõnu käib lasteaias."
+      "explanation": "Tõnu käib lasteaias. (aed -> aia -> aias)"
     },
     {
       "id": "l14-ex6",
@@ -330,7 +330,7 @@
       "prompt": "Попроси примерить блузку:",
       "answer": "Kas ma võin seda pluusi selga proovida?",
       "hint": "Обрати внимание на õ в võin.",
-      "explanation": "Harjutus 4.2."
+      "explanation": "Kas ma võin … selga proovida? — вежливая просьба примерить."
     }
   ],
   "boss": {
@@ -350,7 +350,7 @@
         "accepted": [
           "seljast"
         ],
-        "explanation": "Harjutus 3.11: Võta see särk seljast!"
+        "explanation": "Võta see särk seljast! — снять = Kust? (seljast)."
       },
       {
         "id": "l14-b2",

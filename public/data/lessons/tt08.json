@@ -80,7 +80,7 @@
           "emotion": "happy",
           "et": "Kas tead, kuidas \"Sõprade laul nr 2\" sündis? Autor ootas Vilsandi saarel sõpru külla, aga nad jäid saabumata.",
           "ru": "Знаешь, как родилась «Песня друзей № 2»? Автор ждал друзей в гости на острове Вильсанди, но они не смогли приехать.",
-          "grammarNote": "jäid saabumata — остались неприбывшими (-mata).",
+          "grammarNote": "jäid saabumata — так и не приехали (-mata).",
           "glossary": {},
           "track": "/audio/tts/tt08/tt08-bk-d1-01.mp3",
           "start": 0.0,
@@ -127,7 +127,7 @@
     {
       "id": "d2",
       "title": "Neli kõneviisi · Все 4 наклонения эстонского глагола",
-      "setting": "Martin рисует на доске сводную таблицу наклонений из Keeletark p.158.",
+      "setting": "Martin рисует на доске сводную таблицу наклонений.",
       "background": "/assets/bg/tallinn_cafe.png",
       "lines": [
         {
@@ -172,7 +172,7 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Четыре наклонения глагола (Kõneviisid, Keeletark p.158)",
+      "title": "Четыре наклонения глагола",
       "summary": "1) Kindel (факт): loeb / luges / on lugenud. 2) Tingiv (условие, вежливость, желание): loeks(in) / oleks(in) lugenud. 3) Käskiv (прямой и косвенный приказ): sa loe, te lugege, ta lugegu / olgu loetud. 4) Kaudne (чужие слова, -vat): lugevat / olevat lugenud.",
       "examples": [
         {
@@ -191,7 +191,7 @@
     },
     {
       "id": "g2",
-      "title": "Эмоции и состояния: Ma olen... vs Mul on... (Unit 16 Sõnavara 3)",
+      "title": "Эмоции и состояния: Ma olen... vs Mul on...",
       "summary": "С «Ma olen» идут прилагательные/причастия: rahul, kade, ärritunud, rõõmus, närvis, armunud, unine, väsinud, solvunud, tüdinud. С «Mul on» идут существительные/состояния: kõht tühi, igav, ebamugav, palav, häbi, peavalu, paha tuju, stress, janu, kiire, hirm, hea meel, kahju, hing täis.",
       "examples": [
         {
@@ -224,7 +224,7 @@
         "Kihnu saarel"
       ],
       "answer": "Vilsandi saarel",
-      "hint": "Из текста p.159: «Oli sügis ja ootasin Vilsandi saarel novembripühade ajal külla paari sõpra.»"
+      "hint": "В тексте: «Oli sügis ja ootasin Vilsandi saarel novembripühade ajal külla paari sõpra.»"
     },
     {
       "id": "ex2",
@@ -255,7 +255,7 @@
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Keeletark (kaudne kõneviis, прош.): «Tiina ___ mehele läinud.»",
+      "prompt": "Грамматика (kaudne kõneviis, прош.): «Tiina ___ mehele läinud.»",
       "options": [
         "olevat",
         "oleks",
@@ -281,7 +281,7 @@
     {
       "id": "ex6",
       "kind": "choice",
-      "prompt": "Эмоции (ключ Unit 16 Sõnavara 3): Выбери правильную конструкцию для «Мне стыдно / у меня плохое настроение»:",
+      "prompt": "Эмоции: Выбери правильную конструкцию для «Мне стыдно / у меня плохое настроение»:",
       "options": [
         "Mul on häbi ja paha tuju.",
         "Ma olen häbi ja paha tuju.",
@@ -294,7 +294,7 @@
     {
       "id": "ex7",
       "kind": "choice",
-      "prompt": "Словообразование (Unit 16): «Kuidas sa sellesse plaani ___?» (относишься)",
+      "prompt": "Словообразование: «Kuidas sa sellesse plaani ___?» (относишься)",
       "options": [
         "suhtud",
         "suhtled",

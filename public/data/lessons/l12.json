@@ -259,7 +259,7 @@
       "summary": "В оригинале курса цены в krooni (EEK). В современной Эстонии с 2011 года используется euro (1 euro, 2 eurot, 10 eurot).",
       "examples": [
         {
-          "et": "1998: 165 krooni -> Сегодня: kümme eurot ja viiskümmend senti.",
+          "et": "1998: 165 krooni -> täna: kümme eurot ja viiskümmend senti.",
           "ru": "165 крон -> 10 евро 50 центов."
         }
       ]

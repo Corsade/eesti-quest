@@ -91,7 +91,7 @@
           "speaker": "mare",
           "emotion": "neutral",
           "et": "Saab küll! Kevadel, kui päike välja tuli, oli paneelitemperatuur 83 kraadi ja sellest piisab põrandakütte ning tarbevee jaoks.",
-          "ru": "Ещё как можно! Весной, когда вышло солнце, температура панели была 83 градуса, и этого хватает для тёплого пола и бытовой воды.",
+          "ru": "Ещё как можно! Весной, когда вышло солнце, температура панели была 83 градуса — этого хватает для тёплого пола и горячей воды.",
           "grammarNote": "põrandaküte (тёплый пол); piisama millest (хватать чего-л.).",
           "glossary": {},
           "track": "/audio/tts/tt09/tt09-bk-d1-02.mp3",
@@ -127,7 +127,7 @@
     {
       "id": "d2",
       "title": "Pidama ja saama väljendid · Фразовые глаголы 2",
-      "setting": "Jüri разбирает две самые продуктивные семьи фразовых глаголов из Keeletark p.174.",
+      "setting": "Jüri разбирает две самые продуктивные семьи фразовых глаголов.",
       "background": "/assets/bg/season_autumn_lahemaa.png",
       "lines": [
         {
@@ -172,7 +172,7 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Выражения с pidama (Keeletark p.174)",
+      "title": "Выражения с pidama",
       "summary": "aru pidama / nõu pidama (совещаться), kinni pidama millest (соблюдать договор), korda pidama (следить за порядком), kõnet pidama (произносить речь), lugu pidama kellest (уважать), meeles pidama (помнить), silmas pidama (иметь в виду), vastu pidama millele (выдерживать), ülal pidama keda (содержать семью).",
       "examples": [
         {
@@ -187,7 +187,7 @@
     },
     {
       "id": "g2",
-      "title": "Выражения с saama (Keeletark p.174)",
+      "title": "Выражения с saama",
       "summary": "aru saama millest (понимать), asja saama millest (получиться толку), hakkama saama millega (справляться), kasu saama millest (извлекать пользу), kokku saama kellega (встречаться), läbi saama (ладить / сдать экзамен / обойтись без), otsa saama (закончиться), üle saama millest (преодолеть).",
       "examples": [
         {
@@ -196,18 +196,18 @@
         },
         {
           "et": "Kaspar ei saanud eksamil läbi.",
-          "ru": "Каспар не прошёл на экзамене."
+          "ru": "Каспар не сдал экзамен."
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Экологическая лексика (Unit 18 Sõnavara)",
+      "title": "Экологическая лексика",
       "summary": "maavarad (полезные ископаемые), õhusaastatus (загрязнение воздуха), heitgaasid (выхлопные газы), olmejäätmed (бытовые отходы), puhastusseadmed (очистные сооружения), prügimägi (свалка), ümbertöötlemine (переработка), õlireostus (нефтяное загрязнение), keskkonnateadlikkus (экосознательность).",
       "examples": [
         {
           "et": "Prügiveofirma sorteerib jäätmed ümbertöötlemiseks.",
-          "ru": "Мусоровывозящая фирма сортирует отходы для переработки."
+          "ru": "Фирма по вывозу мусора сортирует отходы для переработки."
         }
       ]
     }
@@ -224,7 +224,7 @@
         "Kivisöekatel"
       ],
       "answer": "Põrandaküte",
-      "hint": "Из транскрипта p.245: «Selleks sobib ideaalselt põrandaküte ja tarbevete ette soojendamine.»"
+      "hint": "В записи: «Selleks sobib ideaalselt põrandaküte ja tarbevete ette soojendamine.»"
     },
     {
       "id": "ex2",
@@ -237,12 +237,12 @@
         "100 kraadi"
       ],
       "answer": "83 kraadi",
-      "hint": "Из транскрипта p.245: «83 kraadi oli sooja — paneelitemperatuur.»"
+      "hint": "В записи: «83 kraadi oli sooja — paneelitemperatuur.»"
     },
     {
       "id": "ex3",
       "kind": "choice",
-      "prompt": "Keeletark (pidama): «Tõnu peab alati kokkulepetest ___.» (соблюдает)",
+      "prompt": "Грамматика (pidama): «Tõnu peab alati kokkulepetest ___.» (соблюдает)",
       "options": [
         "kinni",
         "vastu",
@@ -255,7 +255,7 @@
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Keeletark (pidama): «Need hooned on ajale hästi ___ pidanud.» (выдержали)",
+      "prompt": "Грамматика (pidama): «Need hooned on ajale hästi ___ pidanud.» (выдержали)",
       "options": [
         "vastu",
         "silmas",
@@ -268,7 +268,7 @@
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Keeletark (pidama): «Mees peab kogu perekonda ___.» (содержит)",
+      "prompt": "Грамматика (pidama): «Mees peab kogu perekonda ___.» (содержит)",
       "options": [
         "ülal",
         "korda",
@@ -281,7 +281,7 @@
     {
       "id": "ex6",
       "kind": "choice",
-      "prompt": "Keeletark (saama): «Ei kujuta ette, et saaksin ilma mobiilita ___.» (обходиться без)",
+      "prompt": "Грамматика (saama): «Ei kujuta ette, et saaksin ilma mobiilita ___.» (обходиться без)",
       "options": [
         "läbi",
         "otsa",
@@ -294,7 +294,7 @@
     {
       "id": "ex7",
       "kind": "choice",
-      "prompt": "Экология (ключ Unit 18): Как по-эстонски «очистные сооружения»?",
+      "prompt": "Экология: Как по-эстонски «очистные сооружения»?",
       "options": [
         "puhastusseadmed",
         "heitgaasid",

@@ -35,7 +35,7 @@ export function renderDialogs(root, { dialogs, state, onHeaderUpdate }) {
             <h2>Аудиолаборатория — 99 живых диалогов</h2>
             <p class="muted">Все 99 диалогов кампании Eesti-Quest с регулировкой скорости, повтором, скрываемой расшифровкой и записью с микрофона.</p>
           </div>
-          <input type="search" class="text-input" id="dlgSearch" value="${esc(query)}" placeholder="Поиск по номеру или тексту диалога..." />
+          <input type="search" class="text-input" id="dlgSearch" value="${esc(query)}" placeholder="Номер или текст диалога…" />
         </div>
 
         <div class="dialogs-layout">
@@ -71,7 +71,7 @@ export function renderDialogs(root, { dialogs, state, onHeaderUpdate }) {
               <div class="row-actions">
                 <button type="button" class="btn-ghost" data-act="toggle-text">${showText ? 'Скрыть расшифровку' : 'Показать расшифровку (ET)'}</button>
                 <button type="button" class="btn-ghost ${micRecording ? 'is-recording' : ''}" data-act="mic">
-                  ${micRecording ? '⏹ Стоп запись' : '🎙 Повторить в микрофон'}
+                  ${micRecording ? '⏹ Остановить запись' : '🎙 Повторить в микрофон'}
                 </button>
                 <button type="button" class="btn-success" data-act="mark-done">Отметить пройденным (+10 XP)</button>
               </div>

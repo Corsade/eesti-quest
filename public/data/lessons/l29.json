@@ -250,7 +250,7 @@
         "vaadatakse"
       ],
       "hint": "vaatama -> vaadatakse.",
-      "explanation": "Образец упражнения 1."
+      "explanation": "vaatama -> vaadatakse (безличный залог)."
     },
     {
       "id": "l29-ex5",
@@ -263,7 +263,7 @@
         "pääsukesed (ласточки)"
       ],
       "answer": "luiged (лебеди)",
-      "hint": "Стих.",
+      "hint": "Последняя строка народной приметы.",
       "explanation": "Kured -> kurjad ilmad, haned -> hallad maas, luiged -> lumi taga."
     },
     {
@@ -337,7 +337,7 @@
           "буря"
         ],
         "answer": "сумерки",
-        "explanation": "Словарь на полях."
+        "explanation": "videvik = сумерки."
       },
       {
         "id": "l29-b4",
@@ -350,7 +350,7 @@
           "чемодан"
         ],
         "answer": "палатка",
-        "explanation": "Упражнение: matkale -> telgi."
+        "explanation": "telk (палатка): matkale võetakse telk."
       }
     ]
   },

@@ -311,7 +311,7 @@ export function renderBlitzAndNemeses(root, { vocabBank, state, onHeaderUpdate }
               </div>
             ` : `
               <form class="gap-form" data-act="duel-form">
-                <input type="text" class="text-input" id="nemesisInput" placeholder="Введи точный ответ..." autocomplete="off" value="${esc(duel.typed)}" />
+                <input type="text" class="text-input" id="nemesisInput" placeholder="Введи точный ответ…" autocomplete="off" value="${esc(duel.typed)}" />
                 <button type="submit" class="btn-primary">Изгнать!</button>
               </form>
             `}

@@ -71,7 +71,7 @@
     {
       "id": "d1",
       "title": "Mu isamaa on minu arm · Символы Эстонии и финал пути",
-      "setting": "Певческое поле (Lauluväljak) на закате. Mare, Kati и Martin поздравляют тебя с финальной главой курса.",
+      "setting": "Певческое поле (Lauluväljak) на закате. Mare, Kati и Martin поздравляют тебя с финалом акта VI.",
       "background": "/assets/bg/estonia_exam_hall.png",
       "lines": [
         {
@@ -79,7 +79,7 @@
           "speaker": "mare",
           "emotion": "happy",
           "et": "Kuula Lydia Koidula 1867. aastal ilmunud luuletust \"Mu isamaa on minu arm\" — Gustav Ernesaksa viisiga on sellest saanud Eesti laulupidude süda.",
-          "ru": "Послушай стихотворение Лидии Койдулы 1867 года «Моя отчизна — моя любовь» — с музыкой Густава Эрнесакса оно стало сердцем эстонских Певческих праздников.",
+          "ru": "Послушай стихотворение Лидии Койдулы 1867 года «Моя отчизна — моя любовь» — с музыкой Густава Эрнесакса оно стало сердцем эстонских певческих праздников.",
           "grammarNote": "ilmunud (вышедшее, -nud); laulupidu (Певческий праздник).",
           "glossary": {},
           "track": "/audio/tts/tt10/tt10-bk-d1-01.mp3",
@@ -92,7 +92,7 @@
           "emotion": "happy",
           "et": "Ja vaata, millised sõnad sümboliseerivad Eestit: Emajõgi, suitsupääsuke, rukkileib, põlevkivi, Munamägi, tiigrihüpe, kamajahu ja Soomaa!",
           "ru": "И посмотри, какие слова символизируют Эстонию: Эмайыги, деревенская ласточка, ржаной хлеб, горючий сланец, Мунамяги, «прыжок тигра», толокно кама и Соомаа!",
-          "grammarNote": "Сложные слова (liitsõnad) из Unit 20 p.191 & p.231.",
+          "grammarNote": "Сложные слова (liitsõnad): первая часть стоит в nimetav (suitsupääsuke) или в omastav (rukkileib).",
           "glossary": {},
           "track": "/audio/tts/tt10/tt10-bk-d1-02.mp3",
           "start": 0.0,
@@ -104,7 +104,7 @@
           "emotion": "neutral",
           "et": "Lõpuks korda üle veel ühendtegusõnad: läbi astuma, kokku hoidma, alla kirjutama, ette nägema ja vaeva nägema!",
           "ru": "Напоследок повтори составные глаголы: заглянуть (läbi astuma), экономить (kokku hoidma), подписывать (alla kirjutama), предвидеть (ette nägema) и трудиться (vaeva nägema)!",
-          "grammarNote": "Keeletark p.190: Ühendtegusõnad 3.",
+          "grammarNote": "Ühendtegusõnad — составные глаголы (глагол + наречие).",
           "glossary": {},
           "track": "/audio/tts/tt10/tt10-bk-d1-03.mp3",
           "start": 0.0,
@@ -128,7 +128,7 @@
   "grammar": [
     {
       "id": "g1",
-      "title": "Составные глаголы 3 (Keeletark p.190)",
+      "title": "Составные глаголы 3",
       "summary": "läbi astuma (заглянуть по пути), pihta hakkama (приступить), kokku hoidma (экономить), ära hoidma (предотвратить), kõrvale hoiduma (уклоняться), kohale jõudma (прибыть), alla kirjutama (подписать), läbi kukkuma (провалиться), lahti laskma (уволить), ette nägema (предвидеть), vaeva nägema (трудиться), välja nägema (выглядеть).",
       "examples": [
         {
@@ -147,7 +147,7 @@
     },
     {
       "id": "g2",
-      "title": "Часто путаемые глаголы уровня B2 (Kordamine 16–20, ключ p.232)",
+      "title": "Часто путаемые глаголы уровня B2",
       "summary": "sisestama (вводить данные) / sisenema (входить) / sisustama (обставлять) / sisaldama (содержать). meenutama (вспоминать) / mäletama (помнить) / mälestama (чтить память). asutama (основывать) / asustama (заселять) / asuma (находиться) / austama (уважать/чтить).",
       "examples": [
         {
@@ -162,7 +162,7 @@
     },
     {
       "id": "g3",
-      "title": "Синонимы и антонимы черт характера (Unit 20, ключ p.232)",
+      "title": "Синонимы и антонимы черт характера",
       "summary": "elurõõmus = optimistlik (жизнерадостный), töökas = tragi (трудолюбивый) ↔ laisk (ленивый), tasakaalukas ↔ tujukas (уравновешенный ↔ капризный), avameelne ↔ kinnine (откровенный ↔ замкнутый), julge ↔ arg (смелый ↔ трусливый), aus ↔ valelik (честный ↔ лживый).",
       "examples": [
         {
@@ -176,7 +176,7 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Аудирование (Unit 20): Кто написал стихотворение «Mu isamaa on minu arm» (1867)?",
+      "prompt": "Аудирование: Кто написал стихотворение «Mu isamaa on minu arm» (1867)?",
       "options": [
         "Lydia Koidula",
         "Jaan Tätte",
@@ -184,12 +184,12 @@
         "Anton Hansen Tammsaare"
       ],
       "answer": "Lydia Koidula",
-      "hint": "Из Unit 20 p.191: «Lydia Koidula 1867. aastal ilmunud luuletus». Музыку написал Gustav Ernesaks."
+      "hint": "Поэтесса эпохи национального пробуждения; музыку к стихотворению написал Густав Эрнесакс."
     },
     {
       "id": "ex2",
       "kind": "choice",
-      "prompt": "Культурные сложные слова (ключ Unit 20 p.231): Какое слово означает национальную птицу Эстонии (деревенская ласточка)?",
+      "prompt": "Культурные сложные слова: Какое слово означает национальную птицу Эстонии (деревенская ласточка)?",
       "options": [
         "suitsupääsuke",
         "rukkileib",
@@ -202,7 +202,7 @@
     {
       "id": "ex3",
       "kind": "choice",
-      "prompt": "Keeletark (ühendtegusõnad): «Seda õnnetust ei olnud võimalik ___ hoida.» (предотвратить)",
+      "prompt": "Грамматика (ühendtegusõnad): «Seda õnnetust ei olnud võimalik ___ hoida.» (предотвратить)",
       "options": [
         "ära",
         "kokku",
@@ -215,7 +215,7 @@
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Keeletark (ühendtegusõnad): «Firma püüdis maksudest ___ hoiduda.» (уклоняться)",
+      "prompt": "Грамматика (ühendtegusõnad): «Firma püüdis maksudest ___ hoiduda.» (уклоняться)",
       "options": [
         "kõrvale",
         "ära",
@@ -228,7 +228,7 @@
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Путаемые глаголы (ключ p.232): «Palun ___ oma PIN-kood!» (введите)",
+      "prompt": "Путаемые глаголы: «Palun ___ oma PIN-kood!» (введите)",
       "options": [
         "sisestage",
         "sisenege",
@@ -241,7 +241,7 @@
     {
       "id": "ex6",
       "kind": "choice",
-      "prompt": "Путаемые глаголы (ключ p.232): «Tartu Ülikool on ___ 1632. aastal.» (основан)",
+      "prompt": "Путаемые глаголы: «Tartu Ülikool on ___ 1632. aastal.» (основан)",
       "options": [
         "asutatud",
         "asustatud",
@@ -254,7 +254,7 @@
     {
       "id": "ex7",
       "kind": "choice",
-      "prompt": "Антонимы (ключ p.232): Выбери антоним к слову «tasakaalukas» (уравновешенный):",
+      "prompt": "Антонимы: Выбери антоним к слову «tasakaalukas» (уравновешенный):",
       "options": [
         "tujukas",
         "tragi",
@@ -287,7 +287,7 @@
         "prompt": "Финал B2 · Раунд 1: «Me võime koosolekuga ___ hakata.» (приступить)",
         "options": [
           "pihta",
-          "peale",
+          "kinni",
           "välja",
           "maha"
         ],
@@ -320,7 +320,7 @@
       {
         "id": "b4",
         "kind": "fill_gap",
-        "prompt": "Финал B2 · Раунд 4: «Isa nägi selle majaga kõvasti ___ .» (много трудился)",
+        "prompt": "Финал B2 · Раунд 4: «Isa nägi selle majaga kõvasti ___.» (много трудился)",
         "etTemplate": "Isa nägi selle majaga kõvasti ___.",
         "answer": "vaeva",
         "accepted": [
@@ -336,7 +336,7 @@
       "lesson": 10,
       "et": "laulupidu",
       "forms": "laulupidu · laulupeo · laulupidu",
-      "ru": "Певческий праздник",
+      "ru": "певческий праздник",
       "en": "Song Festival",
       "pos": "noun"
     },
@@ -542,7 +542,7 @@
       "id": "tt10-v24",
       "lesson": 10,
       "et": "ära hoidma",
-      "forms": "ära hoidma · hoida · hoiab ära",
+      "forms": "ära hoidma · ära hoida · hoiab ära",
       "ru": "предотвращать",
       "en": "to prevent",
       "pos": "verb"

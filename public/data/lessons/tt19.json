@@ -80,7 +80,7 @@
           "mood": "neutral",
           "et": "Autor kirjutas päevikusse, et käis psühholoogi juures ja sai seejärel kirja Barcelonast mehelt nimega Fernando.",
           "ru": "Автор написала в дневнике, что ходила к психологу, а затем получила письмо из Барселоны от мужчины по имени Фернандо.",
-          "note": "päevik (дневник), tutvumismäng (игра/сайт знакомств), keelepraktikaks (для языковой практики).",
+          "note": "päevik (дневник), psühholoogi juures käima (ходить к психологу), mehelt nimega Fernando (от мужчины по имени Фернандо).",
           "track": "/audio/tts/tt19/tt19-bk-d1-01.mp3",
           "start": 0.0,
           "end": 7.84
@@ -90,7 +90,7 @@
           "speaker": "mare",
           "mood": "serious",
           "et": "Algul oli ta liigutatud, aga nelja nädalaga muutus kohmetuks: igal hommikul kell pool kuus pidi ta Fernandoga kohvi jooma ja mees ei lasknud isegi kahelda, kas abiellumine on asjakohane.",
-          "ru": "Сначала она была тронута, но за четыре недели смутилась: каждое утро в полшестого ей приходилось пить с Фернандо кофе, и он даже не давал обсудить, уместна ли свадьба.",
+          "ru": "Сначала она была тронута, но за четыре недели растерялась: каждое утро в полшестого ей приходилось пить с Фернандо кофе, и он не давал даже усомниться, уместна ли свадьба.",
           "note": "liigutatud (тронута), kohmetu (смущённый), asjakohane (уместный).",
           "track": "/audio/tts/tt19/tt19-bk-d1-02.mp3",
           "start": 0.0,
@@ -120,7 +120,7 @@
           "speaker": "martin",
           "mood": "happy",
           "et": "Vaata neid igapäevaseid väljendeid: mul ei ole täna midagi ees, ma olen sellega kursis, ära ole selles nii kindel!",
-          "ru": "Посмотри на эти живые выражения: ees olema, kursis olema, kindel olema!",
+          "ru": "Посмотри на эти повседневные выражения: у меня сегодня ничего не запланировано, я в курсе, не будь в этом так уверен!",
           "note": "ees olema kellel? (быть запланированным); eesotsas olema mille? (быть во главе).",
           "track": "/audio/tts/tt19/tt19-bk-d2-01.mp3",
           "start": 0.0,
@@ -131,7 +131,7 @@
           "speaker": "player",
           "mood": "happy",
           "et": "Ja veel: kelle poolt sa oled? ning temal on kõigega asja!",
-          "ru": "И ещё: за кого ты (poolt olema) и ему до всего есть дело (asja olema)!",
+          "ru": "И ещё: за кого ты? (poolt olema) и ему до всего есть дело (asja olema)!",
           "note": "poolt olema kelle/mille?; asja olema kellel millega?.",
           "track": "/audio/tts/tt19/tt19-bk-d2-02.mp3",
           "start": 0.0,
@@ -148,7 +148,7 @@
       "examples": [
         {
           "et": "Mul ei ole täna õhtul midagi ees.",
-          "ru": "У меня на сегодня вечер ничего не запланировано."
+          "ru": "На сегодняшний вечер у меня ничего не запланировано."
         },
         {
           "et": "Kas sa oled selle muudatusega kursis?",

@@ -187,7 +187,7 @@
     },
     {
       "id": "g2",
-      "title": "Пары с чередованием в -da инфинитиве (Keeletark)",
+      "title": "Пары с чередованием в -da инфинитиве",
       "summary": "aitama–aidata, näitama–näidata, ärkama–ärgata, palkama–palgata, lõikama–lõigata, hindama–hinnata, viskama–visata, oskama–osata, puhkama–puhata, kõlbama–kõlvata, kaebama–kaevata, lendama–lennata.",
       "examples": [
         {
@@ -198,7 +198,7 @@
     },
     {
       "id": "g3",
-      "title": "Партитив ед. и мн. числа прилагательное + существительное (Unit 10)",
+      "title": "Партитив ед. и мн. числа прилагательное + существительное",
       "summary": "В сочетании прилагательное + существительное оба слова стоят в osastav: ohtlikku viirust → ohtlikke viirusi; ootamatut sõnumit → ootamatuid sõnumeid; tundmatut märki → tundmatuid märke; head näidet → häid näiteid.",
       "examples": [
         {
@@ -220,7 +220,7 @@
         "Ainult raamatukogus"
       ],
       "answer": "Mängude ja tšättide (jututubade) kaudu",
-      "hint": "Из транскрипта: «mängud, tšätid on allikateks, kus võivad ründajad sokutada nuhkvara»."
+      "hint": "В записи: «mängud, tšätid on allikateks, kus võivad ründajad sokutada nuhkvara»."
     },
     {
       "id": "ex2",
@@ -238,7 +238,7 @@
     {
       "id": "ex3",
       "kind": "choice",
-      "prompt": "Партитив мн. ч. (ключ Unit 10): ohtlikku viirust → во мн. ч.:",
+      "prompt": "Партитив мн. ч.: ohtlikku viirust → во мн. ч.:",
       "options": [
         "ohtlikke viirusi",
         "ohtlikuid viiruseid",
@@ -246,12 +246,12 @@
         "ohtlikud viirused"
       ],
       "answer": "ohtlikke viirusi",
-      "hint": "Ключ учебника (p.224): ohtlikku viirust; ohtlikke viirusi."
+      "hint": "Партитив мн. ч.: ohtlikku viirust → ohtlikke viirusi."
     },
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Партитив мн. ч. (ключ Unit 10): ootamatut sõnumit → во мн. ч.:",
+      "prompt": "Партитив мн. ч.: ootamatut sõnumit → во мн. ч.:",
       "options": [
         "ootamatuid sõnumeid",
         "ootamatuid sõnumi",
@@ -259,12 +259,12 @@
         "ootamatud sõnumid"
       ],
       "answer": "ootamatuid sõnumeid",
-      "hint": "Ключ учебника (p.224): ootamatut sõnumit; ootamatuid sõnumeid."
+      "hint": "Партитив мн. ч.: ootamatut sõnumit → ootamatuid sõnumeid."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Keeletark (tõmbama): Выбери правильный -da инфинитив от tõmbama:",
+      "prompt": "Грамматика (tõmbama): Выбери правильный -da инфинитив от tõmbama:",
       "options": [
         "tõmmata",
         "tõmbada",
@@ -277,7 +277,7 @@
     {
       "id": "ex6",
       "kind": "choice",
-      "prompt": "Keeletark (kaebama): Выбери правильный -da инфинитив от kaebama (жаловаться):",
+      "prompt": "Грамматика (kaebama): Выбери правильный -da инфинитив от kaebama (жаловаться):",
       "options": [
         "kaevata",
         "kaebada",
@@ -290,7 +290,7 @@
     {
       "id": "ex7",
       "kind": "choice",
-      "prompt": "Keeletark (hakkama): «Ärge ___ vaidlema!» (повелительное мн. ч.)",
+      "prompt": "Грамматика (hakkama): «Ärge ___ vaidlema!» (повелительное мн. ч.)",
       "options": [
         "hakake",
         "hakkake",

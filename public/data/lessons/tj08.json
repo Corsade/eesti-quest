@@ -125,7 +125,7 @@
           "ru": "Я могу начать в начале нового месяца! Какова работа, такова и оплата — я готов(а) учиться и развиваться!",
           "start": 0.0,
           "end": 7.78,
-          "grammarNote": "Пословица-заголовок финала «Kuidas töö, nõnda palk».",
+          "grammarNote": "Пословица: «Kuidas töö, nõnda palk» — «Какова работа, такова и плата».",
           "glossary": {
             "arenema": "развиваться"
           },
@@ -160,7 +160,7 @@
       ],
       "answer": "руководитель отдела кадров (HR)",
       "hint": "personal + juht.",
-      "explanation": "Упражнение 25."
+      "explanation": "personal (персонал) + juht (руководитель) = personalijuht."
     },
     {
       "id": "tj08-ex2",
@@ -174,7 +174,7 @@
       ],
       "answer": "tööandja = работодатель, tööotsija = соискатель",
       "hint": "andja (дающий) vs otsija (ищущий).",
-      "explanation": "Диаграмма собеседования."
+      "explanation": "andja — тот, кто даёт (работу), otsija — тот, кто ищет."
     },
     {
       "id": "tj08-ex3",
@@ -186,7 +186,7 @@
         "palgasoov"
       ],
       "hint": "Одно сложное слово.",
-      "explanation": "Таблица кандидата."
+      "explanation": "palk -> palga + soov = palgasoov."
     },
     {
       "id": "tj08-ex4",
@@ -200,7 +200,7 @@
       ],
       "answer": "высшее образование",
       "hint": "kõrge + haridus.",
-      "explanation": "Раздел 2: Mis haridus teil on?"
+      "explanation": "kõrge (высокий) + haridus (образование) = высшее образование."
     },
     {
       "id": "tj08-ex5",
@@ -213,10 +213,10 @@
   ],
   "boss": {
     "name": "Peainspektor · Директор отдела кадров",
-    "title": "ГРАНД-ФИНАЛ «EESTI-QUEST» (A1 -> B1!)",
+    "title": "ФИНАЛ КАРЬЕРНОЙ ГЛАВЫ (A2 -> B1)",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
-    "intro": "Пять финальных вопросов на собеседовании B1. Пройди их — и ты официально прошёл оба курса: базовый A1 и продвинутый A2–B1",
-    "victory": "ПАРАД ПОБЕДЫ! ТЫ ПРОШЁЛ ВЕСЬ EESTI-QUEST — 30 УРОКОВ БАЗОВОГО КУРСА A1, 3 ЭКЗАМЕНА И 8 ГЛАВ ПРОДВИНУТОГО КУРСА PALJU ÕNNE!",
+    "intro": "Пять вопросов на собеседовании B1. Пройди их — и впереди останутся только мост A2 -> B1 и выпускной экзамен акта V!",
+    "victory": "ПАРАД ПОБЕДЫ! Собеседование пройдено, глава VIII позади. PALJU ÕNNE!",
     "hp": 5,
     "rounds": [
       {
@@ -242,7 +242,7 @@
           "Töövestlus",
           "töövestlus"
         ],
-        "explanation": "Заголовок раздела 3."
+        "explanation": "töö (работа) + vestlus (беседа) = töövestlus."
       },
       {
         "id": "tj08-b3",
@@ -255,7 +255,7 @@
           "гражданство"
         ],
         "answer": "семейное положение",
-        "explanation": "Облачко вопросов."
+        "explanation": "perekonnaseis = семейное положение."
       },
       {
         "id": "tj08-b4",
@@ -268,7 +268,7 @@
           "puhkusele jääma"
         ],
         "answer": "tööle asuma",
-        "explanation": "Деловая лексика B1."
+        "explanation": "tööle asuma = приступить к работе."
       },
       {
         "id": "tj08-b5",
@@ -281,7 +281,7 @@
           "В гостях хорошо, а дома лучше."
         ],
         "answer": "Какова работа, такова и оплата.",
-        "explanation": "Заголовок раздела VIII."
+        "explanation": "Kuidas töö, nõnda palk — какова работа, такова и оплата."
       }
     ]
   },

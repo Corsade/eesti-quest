@@ -46,7 +46,7 @@ export function renderVocab(root, { lesson, state, onHeaderUpdate }) {
       );
       contentHtml = `
         <div class="vocab-toolbar">
-          <input type="search" class="text-input" id="vocabSearch" value="${esc(query)}" placeholder="Поиск по эстонскому, русскому или EN..." />
+          <input type="search" class="text-input" id="vocabSearch" value="${esc(query)}" placeholder="Слово: ET / RU / EN…" />
           <button type="button" class="btn-ghost" data-act="export-anki">⬇ Экспорт в Anki (.tsv)</button>
         </div>
         <div class="vocab-grid">

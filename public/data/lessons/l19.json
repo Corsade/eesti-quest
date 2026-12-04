@@ -233,7 +233,7 @@
       "summary": "В 1998 году звонили из таксофонов по телефонной карте (telefonikaart), а экстренных номеров было четыре (001/003/004/112). Сегодня в Эстонии действует единый европейский номер экстренной помощи — 112!",
       "examples": [
         {
-          "et": "1998: Võtke välja telefonikaart ja sisestage kaart -> Сегодня: mobiiltelefon ja 112.",
+          "et": "1998: Võtke välja telefonikaart ja sisestage kaart -> täna: mobiiltelefon ja 112.",
           "ru": "Таксофонная карта 90-х vs единый 112 сегодня."
         }
       ]
@@ -330,7 +330,7 @@
       "prompt": "Спроси по телефону: «Могу я поговорить с господином Силла?»:",
       "answer": "Kas ma võiksin rääkida härra Sillaga?",
       "hint": "Sild -> Sillaga.",
-      "explanation": "NB!."
+      "explanation": "Sild -> Silla + -ga = härra Sillaga."
     }
   ],
   "boss": {

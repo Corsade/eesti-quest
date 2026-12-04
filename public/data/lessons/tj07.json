@@ -156,7 +156,7 @@
         "Homseks",
         "homseks"
       ],
-      "hint": "Заголовок раздела 3.",
+      "hint": "homme -> homse + -ks = homseks.",
       "explanation": "Homseks lubatakse vihma."
     },
     {
@@ -193,7 +193,7 @@
       "prompt": "Скажи: «На завтра обещают дождь, а солнца не обещают»:",
       "answer": "Homseks lubatakse vihma, aga päikest ei lubata.",
       "hint": "lubatakse / ei lubata.",
-      "explanation": "Ключевая конструкция раздела VII."
+      "explanation": "lubatakse / ei lubata — настоящее время безличного залога."
     }
   ],
   "boss": {
@@ -201,7 +201,7 @@
     "title": "Четыре формы безличного залога",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Выдай точный прогноз во всех четырёх формах umbisikuline tegumood!",
-    "victory": "Раздел VII пройден! Остался финальный экзамен!",
+    "victory": "Глава VII пройдена! Впереди собеседование, мост A2 -> B1 и выпускной экзамен!",
     "hp": 3,
     "rounds": [
       {

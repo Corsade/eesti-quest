@@ -76,7 +76,7 @@
           "id": "tj01-d1-01",
           "speaker": "mare",
           "emotion": "happy",
-          "et": "Tere taas! Tere tulemast Tartusse! Täna aitame perekond Metsal uue kodu leida.",
+          "et": "Tere taas! Tere tulemast Tartusse! Täna aitame perekond Metsa uue kodu leida.",
           "ru": "Снова здравствуй! Добро пожаловать в Тарту! Сегодня поможем семье Метс найти новое жильё.",
           "start": 0.0,
           "end": 7.24,
@@ -178,7 +178,7 @@
           "ru": "За здоровье хозяев! В гостях хорошо, а дома ещё лучше!",
           "start": 0.0,
           "end": 4.94,
-          "grammarNote": "Пословица-заголовок раздела I.",
+          "grammarNote": "Эстонская пословица: «В гостях хорошо, а дома лучше».",
           "glossary": {
             "pererahva terviseks": "за здоровье хозяев"
           },
@@ -236,7 +236,7 @@
         "majana"
       ],
       "hint": "Только существительное берёт -na, прилагательное остаётся в omastav!",
-      "explanation": "Упражнение 3: millena? uue majana."
+      "explanation": "millena? — uue majana (прилагательное в omastav, -na только у существительного)."
     },
     {
       "id": "tj01-ex3",
@@ -250,7 +250,7 @@
       ],
       "answer": "требует ремонта",
       "hint": "vajama = нуждаться.",
-      "explanation": "Объявление b."
+      "explanation": "remonti vajav = требующий ремонта (vajama — нуждаться)."
     },
     {
       "id": "tj01-ex4",
@@ -263,7 +263,7 @@
         "ostan — müün"
       ],
       "answer": "ostetud — müüdud",
-      "hint": "Заголовок раздела 7.",
+      "hint": "Причастия на -tud / -dud отвечают на вопрос milline?",
       "explanation": "Ostetud... müüdud..."
     },
     {
@@ -276,7 +276,7 @@
         "parem"
       ],
       "hint": "hea ->...",
-      "explanation": "Название раздела I."
+      "explanation": "hea -> parem: Külas on hea, kodus veel parem."
     },
     {
       "id": "tj01-ex6",
@@ -284,7 +284,7 @@
       "prompt": "Произнеси тост за здоровье хозяев дома:",
       "answer": "Pererahva terviseks!",
       "hint": "pererahvas -> omastav pererahva.",
-      "explanation": "Раздел 11."
+      "explanation": "pererahvas -> pererahva terviseks — «за здоровье хозяев»."
     }
   ],
   "boss": {
@@ -292,7 +292,7 @@
     "title": "Сделка в Аннелинне (A2–B1)",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Проверь сложные прилагательные, объявления о недвижимости и причастия на -tud/-dud!",
-    "victory": "Раздел I пройден! Добро пожаловать в Тарту!",
+    "victory": "Глава I пройдена! Добро пожаловать в Тарту!",
     "hp": 3,
     "rounds": [
       {

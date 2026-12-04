@@ -591,7 +591,7 @@
         "6 pirukat"
       ],
       "hint": "pirukas · piruka · pirukat",
-      "explanation": "По ключу: 6 pirukat (после чисел > 1 всегда ainsuse osastav)."
+      "explanation": "6 pirukat — после чисел > 1 всегда ainsuse osastav."
     },
     {
       "id": "ex-3",
@@ -605,7 +605,7 @@
       ],
       "answer": "Ma joon külma vett.",
       "hint": "Напиток как неисчисляемая масса требует ainsuse osastav.",
-      "explanation": "По ключу: Ma joon sooja piima, külma vett, pirnimahla."
+      "explanation": "Например: Ma joon sooja piima, külma vett, pirnimahla."
     },
     {
       "id": "ex-4",
@@ -617,7 +617,7 @@
         "käekell"
       ],
       "hint": "Omastav от käsi — käe!",
-      "explanation": "По ключу(№6.5): käekell."
+      "explanation": "käsi -> käe (omastav) + kell = käekell."
     },
     {
       "id": "ex-5",
@@ -631,7 +631,7 @@
       ],
       "answer": "palju sõpru",
       "hint": "Таблица: sõber · sõbra · sõpra ·...",
-      "explanation": "По таблицеи ключу: palju sõpru (как laudu, õunu, põtru)."
+      "explanation": "palju sõpru — как laudu, õunu, põtru (mitmuse osastav на -u)."
     },
     {
       "id": "ex-6",
@@ -644,7 +644,7 @@
         "Võtke veel üks porgandipirukas!"
       ],
       "hint": "Морковь по-эстонски — porgand (omastav porgandi).",
-      "explanation": "По ключу(№10.6): Võtke veel üks porgandipirukas!"
+      "explanation": "Правильно: Võtke veel üks porgandipirukas! (porgand -> porgandi-)"
     },
     {
       "id": "ex-7",
@@ -681,13 +681,13 @@
       {
         "id": "b-2",
         "kind": "fill_gap",
-        "prompt": "Заполни пропуск по диалогу Harjutus 8: «Palun ___ üks must kohv.»",
+        "prompt": "Заполни пропуск («мне»): «Palun ___ üks must kohv.»",
         "etTemplate": "Palun ___ üks must kohv.",
         "answer": "mulle",
         "accepted": [
           "mulle"
         ],
-        "explanation": "По ключу(№8.2): Palun mulle üks must kohv."
+        "explanation": "Palun mulle üks must kohv — «Мне, пожалуйста, один чёрный кофе»."
       },
       {
         "id": "b-3",

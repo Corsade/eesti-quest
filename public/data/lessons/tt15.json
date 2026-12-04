@@ -120,7 +120,7 @@
           "speaker": "martin",
           "mood": "neutral",
           "et": "Pane tähele: millisesse majja, millises poes, millistest asjadest — küsisõna ja nimisõna ühilduvad alati käändes!",
-          "ru": "Обрати внимание: millisesse majja, millises poes, millistest asjadest.",
+          "ru": "Обрати внимание: millisesse majja, millises poes, millistest asjadest — вопросительное слово согласуется с существительным в падеже!",
           "note": "В последних 4 падежах (-ni, -na, -ta, -ga) определение остаётся в omastav: sellise autoga!",
           "track": "/audio/tts/tt15/tt15-bk-d2-01.mp3",
           "start": 0.0,

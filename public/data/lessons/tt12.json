@@ -112,7 +112,7 @@
     {
       "id": "d2",
       "title": "Kuupäevad ja järgarvud · Даты и порядковые числительные",
-      "setting": "Kati объясняет, как называть даты в именительном и местном падеже.",
+      "setting": "Kati объясняет, как называть даты в именительном падеже и в падеже -l (alalütlev).",
       "background": "/assets/bg/tallinn_classroom_office.png",
       "lines": [
         {
@@ -120,7 +120,7 @@
           "speaker": "kati",
           "mood": "happy",
           "et": "Täna on esimene jaanuar, aga koosolek toimus esimesel mail ja loeng neljandal mail.",
-          "ru": "Сегодня первое января, а собрание состоялось первого мая и лекция четвёртого мая.",
+          "ru": "Сегодня первое января, а собрание состоялось первого мая а лекция — четвёртого.",
           "note": "Millal? Mitmendal? — alalütlev (-l): esimesel, teisel, kolmandal, neljandal, viiendal.",
           "track": "/audio/tts/tt12/tt12-bk-d2-01.mp3",
           "start": 0.0,
@@ -132,7 +132,7 @@
           "mood": "happy",
           "et": "Nii et 70ndad aastad ja 25-aastane töötaja kirjutatakse täpsete reeglite järgi!",
           "ru": "Значит, «70-е годы» и «25-летний работник» пишутся по точным правилам!",
-          "note": "esimesel mail — 1 мая; kahekümne viiendal — 25-го числа.",
+          "note": "70ndad (семидесятые) пишутся без точки; 25-aastane (25-летний) — через дефис.",
           "track": "/audio/tts/tt12/tt12-bk-d2-02.mp3",
           "start": 0.0,
           "end": 8.44
@@ -144,7 +144,7 @@
     {
       "id": "g1",
       "title": "Порядковые числительные и даты (Mitmes? Mitmendal?)",
-      "summary": "Сколько-то числа: esimene → esimesel, teine → teisel, kolmas → kolmandal, neljas → neljandal, viies → viiendal, kuues → kuuendal. Во всех косвенных падежах порядок склонения: -nda- + падежное окончание.",
+      "summary": "Какого числа?: esimene → esimesel, teine → teisel, kolmas → kolmandal, neljas → neljandal, viies → viiendal, kuues → kuuendal. Начиная с kolmas, в косвенных падежах основа -nda- + падежное окончание.",
       "examples": [
         {
           "et": "Koosolek toimus kolmandal mail.",
@@ -159,7 +159,7 @@
     {
       "id": "g2",
       "title": "Числа в статистике: проценты и динамика",
-      "summary": "Используйте предлоги и падежи: 46% võrra (на 46%), 23 000 inimese asemel (вместо 23 000 человек), aastaks 2050 (к 2050 году), 2000 inimeseni aastas (до 2000 человек в год).",
+      "summary": "Используйте послелоги и падежи: 46% võrra (на 46%), 23 000 inimese asemel (вместо 23 000 человек), aastaks 2050 (к 2050 году), 2000 inimeseni aastas (до 2000 человек в год).",
       "examples": [
         {
           "et": "Hinnad tõusid viie protsendi võrra.",

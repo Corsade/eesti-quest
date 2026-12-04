@@ -334,7 +334,7 @@
     {
       "id": "l02-ex2",
       "kind": "choice",
-      "prompt": "Откуда родом Анна и Калле? «Anne ja Kalle on pärit ___.»",
+      "prompt": "Откуда родом Анне и Калле? «Anne ja Kalle on pärit ___.»",
       "options": [
         "Eestist",
         "Eestis",
@@ -383,7 +383,7 @@
       ],
       "answer": "Õpetaja õpetab ja õpilane õpib.",
       "hint": "õpetama = обучать, õppima = учиться.",
-      "explanation": "Точная фраза со."
+      "explanation": "Учитель учит (õpetama), ученик учится (õppima)."
     },
     {
       "id": "l02-ex6",
@@ -675,7 +675,7 @@
       "lesson": 2,
       "et": "õpik",
       "forms": "õpik · õpiku · õpikut",
-      "ru": "курс",
+      "ru": "учебник",
       "en": "textbook",
       "pos": "noun"
     },

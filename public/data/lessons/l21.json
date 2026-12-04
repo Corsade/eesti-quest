@@ -342,10 +342,10 @@
     {
       "id": "l21-ex7",
       "kind": "speak",
-      "prompt": "Пожелай другу беречь здоровье:",
+      "prompt": "Пожелай собеседнику (на «вы») беречь здоровье:",
       "answer": "Hoidke oma tervist!",
       "hint": "hoidma -> hoidke!",
-      "explanation": "Совет врача со."
+      "explanation": "hoidma -> hoidke! — «Берегите здоровье!» (вежливое пожелание)."
     }
   ],
   "boss": {

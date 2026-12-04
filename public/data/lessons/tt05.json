@@ -127,7 +127,7 @@
     {
       "id": "d2",
       "title": "Tegusõna käändelised vormid · Причастия и деепричастия",
-      "setting": "На стадионе Кадриорг Kati объясняет систему причастий из Keeletark.",
+      "setting": "На стадионе Кадриорг Kati объясняет систему причастий.",
       "background": "/assets/bg/season_spring_kadriorg.png",
       "lines": [
         {
@@ -187,7 +187,7 @@
     },
     {
       "id": "g2",
-      "title": "Причастия на -v, -tav/-dav, -nud, -tud/-dud (Keeletark)",
+      "title": "Причастия на -v, -tav/-dav, -nud, -tud/-dud",
       "summary": "Активное наст. -v (liikuv rong, üllatav tulemus); пассивное наст. -tav/-dav (söödav, õpitav, võrreldav, kokkupandav); активное прош. -nud (võitnud meeskond, tekkinud olukord); пассивное прош. -tud/-dud (eile toodud mööbel, koondatud töötajad).",
       "examples": [
         {
@@ -202,7 +202,7 @@
     },
     {
       "id": "g3",
-      "title": "Спортивные коллокации (Unit 12)",
+      "title": "Спортивные коллокации",
       "summary": "väravat lööma (забивать гол), viiki mängima (сыграть вничью), võitu saavutama (одержать победу), võitjaid autasustama (награждать победителей), üle pingutama (перенапрячься), tõsiselt võtma (воспринимать всерьёз).",
       "examples": [
         {
@@ -237,7 +237,7 @@
         "Ajapuuduse tõttu"
       ],
       "answer": "Nõrkade kopsude tõttu",
-      "hint": "Из текста p.115: «oli 10-aastasena nõrkade kopsude tõttu võimlemistundidest vabastatud»."
+      "hint": "В тексте: «oli 10-aastasena nõrkade kopsude tõttu võimlemistundidest vabastatud»."
     },
     {
       "id": "ex3",
@@ -255,7 +255,7 @@
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Keeletark (-des/-tes): Выбери правильное деепричастие от jooksma (бежать):",
+      "prompt": "Грамматика (-des/-tes): Выбери правильное деепричастие от jooksma (бежать):",
       "options": [
         "joostes",
         "jooksdes",
@@ -268,7 +268,7 @@
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Keeletark (-tav/-dav): «Kõik saavutused ei ole ___.» (сравнимы, от võrdlema)",
+      "prompt": "Грамматика (-tav/-dav): «Kõik saavutused ei ole ___.» (сравнимы, от võrdlema)",
       "options": [
         "võrreldavad",
         "võrdlevad",
@@ -276,12 +276,12 @@
         "võrdlemata"
       ],
       "answer": "võrreldavad",
-      "hint": "võrdlema → võrreldud → võrreldav (ключ Unit 12, ex 8)."
+      "hint": "võrdlema → võrreldud → võrreldav."
     },
     {
       "id": "ex6",
       "kind": "choice",
-      "prompt": "Keeletark (-nud): «___ olukord oli kõigile ootamatu.» (возникшая, от tekkima)",
+      "prompt": "Грамматика (-nud): «___ olukord oli kõigile ootamatu.» (возникшая, от tekkima)",
       "options": [
         "Tekkinud",
         "Tekkiv",
@@ -289,12 +289,12 @@
         "Tekkimata"
       ],
       "answer": "Tekkinud",
-      "hint": "Ключ Unit 12: «Tekkinud olukord». "
+      "hint": "tekkima → tekkinud: «Tekkinud olukord»."
     },
     {
       "id": "ex7",
       "kind": "choice",
-      "prompt": "Спорт (Unit 12): Как сказать «сыграть вничью»?",
+      "prompt": "Спорт: Как сказать «сыграть вничью»?",
       "options": [
         "viiki mängima",
         "väravat lööma",

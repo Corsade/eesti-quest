@@ -83,7 +83,7 @@
           "grammarNote": "jaanipäev = Иванов день / Яанов день; jaaniõhtu = вечер 23 июня.",
           "glossary": {
             "jaanipäev": "Яанов день",
-            "tähtsam": "важнейший"
+            "tähtsam": "важнее (kõige tähtsam — самый важный)"
           },
           "track": "/audio/tts/l28/l28-d1-01.mp3"
         },
@@ -241,7 +241,7 @@
         "välja tulema"
       ],
       "answer": "looja minema",
-      "hint": "Заметка.",
+      "hint": "Солнце «уходит за край» — looja.",
       "explanation": "loojuma = looja minema."
     },
     {
@@ -256,7 +256,7 @@
       ],
       "answer": "töötu",
       "hint": "Суффикс отсутствия -tu.",
-      "explanation": "Harjutus 2: töötu."
+      "explanation": "töö + -tu = töötu (без работы)."
     },
     {
       "id": "l28-ex5",
@@ -295,7 +295,7 @@
       "prompt": "Спроси друга: «Как и где ты проведёшь свой летний отпуск?»:",
       "answer": "Kuidas ja kus sa oma suvepuhkuse veedad?",
       "hint": "veetma -> sa veedad.",
-      "explanation": "Вопрос уличного опроса со."
+      "explanation": "veetma -> sa veedad: «Как ты проведёшь отпуск?»"
     }
   ],
   "boss": {

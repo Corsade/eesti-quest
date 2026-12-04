@@ -116,7 +116,7 @@
           "emotion": "serious",
           "et": "Jah, ja kui töötaja küsis põhjust, ei osanud juht talle mitte midagi öelda. Seepärast peab lepingust ja reeglitest alati täpselt kinni pidama.",
           "ru": "Да, и когда сотрудник спросил причину, руководитель не смог ничего ответить. Поэтому нужно всегда точно соблюдать договор и правила.",
-          "grammarNote": "pidama — pidada — peab (неправильный глагол из Keeletark); kinni pidama millest — соблюдать.",
+          "grammarNote": "pidama — pidada — peab; kinni pidama millest — соблюдать.",
           "glossary": {},
           "track": "/audio/tts/tt01/tt01-bk-d1-04.mp3",
           "start": 0.0,
@@ -259,7 +259,7 @@
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Keeletark (tooma): Выбери правильную форму безличного залога: «Mis kell posti ___?»",
+      "prompt": "Грамматика (tooma): Выбери правильную форму безличного залога: «Mis kell posti ___?»",
       "options": [
         "tuuakse",
         "toodakse",
@@ -272,7 +272,7 @@
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Keeletark (pidama): «Kas kõik autod ___ kinni?» (прош. безличный)",
+      "prompt": "Грамматика (pidama): «Kas kõik autod ___ kinni?» (прош. безличный)",
       "options": [
         "peeti",
         "pidati",
@@ -285,7 +285,7 @@
     {
       "id": "ex6",
       "kind": "choice",
-      "prompt": "Keeletark (tulema): «Kas politseist juba ___?» (прош. безличный)",
+      "prompt": "Грамматика (tulema): «Kas politseist juba ___?» (прош. безличный)",
       "options": [
         "tuldi",
         "tullakse",

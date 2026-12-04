@@ -118,7 +118,7 @@
           "ru": "Прекрасно! Я позвоню завтра снова. Будем ждать. До свидания!",
           "start": 0.0,
           "end": 6.71,
-          "grammarNote": "Õppida pole kunagi hilja! — «Учиться никогда не поздно!».",
+          "grammarNote": "Jääme ootama = будем ждать (jääma + -ma).",
           "glossary": {
             "jääme ootama": "будем ждать"
           },
@@ -153,7 +153,7 @@
       ],
       "answer": "На сколько времени?",
       "hint": "Ответ всегда в падеже -ks (kaheks päevaks).",
-      "explanation": "Kui kauaks? = На как долго?"
+      "explanation": "Kui kauaks? = На какой срок?"
     },
     {
       "id": "ro-ex2",
@@ -193,7 +193,7 @@
       ],
       "answer": "teisipäeval, kahekümne teisel veebruaril",
       "hint": "Окончание -l у дня недели, числа и месяца.",
-      "explanation": "Уроки 16 и 19."
+      "explanation": "В дате день недели, число и месяц — все в падеже -l."
     },
     {
       "id": "ro-ex5",
@@ -201,7 +201,7 @@
       "prompt": "Произнеси девиз 3-го экзамена: «Учиться никогда не поздно!»:",
       "answer": "Õppida pole kunagi hilja!",
       "hint": "Чётко произнеси õ в õppida.",
-      "explanation": "Заголовок раздела."
+      "explanation": "Пословица: «Учиться никогда не поздно!»"
     }
   ],
   "boss": {
@@ -406,7 +406,7 @@
     {
       "id": "vro-15",
       "lesson": 20,
-      "et": "ootama jääma",
+      "et": "jääma ootama",
       "forms": "ootama jääma · ootama jääda · jääb ootama",
       "ru": "оставаться ждать",
       "en": "to keep waiting",

@@ -451,7 +451,7 @@
       "kind": "lesson",
       "season": null,
       "title": "Ega haigus käi mööda puid",
-      "subtitle": "Акт V · Глава II: дигирецепт, формы лекарств (-na), запись в поликлинике, isikukood и täisminevik (olema + -nud)",
+      "subtitle": "Акт V · Глава II: цифровой рецепт, формы лекарств (-na), запись в поликлинике, isikukood и täisminevik (olema + -nud)",
       "location": "Стоматологическая клиника Тынисмяэ и аптека",
       "cover": "/assets/ui/covers/tj02.png?v=3",
       "dataPath": "/data/lessons/tj02.json"

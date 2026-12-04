@@ -137,11 +137,11 @@
     {
       "id": "g-tj09-14cases-map",
       "title": "Карта 14 падежей (A2 -> B1 шпаргалка)",
-      "summary": "Три основы: nimetav / omastav / osastav. Внутренние: -sse / -s / -st. Внешние: -le / -l / -lt. Состояние/срок: -ks / -na. Предел/способ/отсутствие: -ni / -ta / -ga.",
+      "summary": "Три основы: nimetav / omastav / osastav. Внутренние: -sse / -s / -st. Внешние: -le / -l / -lt. Состояние: -ks / -na. Предел, отсутствие, совместность: -ni / -ta / -ga.",
       "examples": [
         {
-          "et": "kodu · kodu · kodu -> kodusse / kodus / kodust -> koduta / koduga.",
-          "ru": "дом -> в дом / дома / из дома -> без дома / с домом."
+          "et": "kodu · kodu · kodu -> koju / kodus / kodust -> koduta / koduga.",
+          "ru": "дом -> домой / дома / из дома -> без дома / с домом."
         }
       ]
     }

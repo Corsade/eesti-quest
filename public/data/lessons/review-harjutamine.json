@@ -170,7 +170,7 @@
         "küsi"
       ],
       "answer": "küsimus",
-      "hint": "вопрос по-эстонски.",
+      "hint": "Существительное на -mus от küsima.",
       "explanation": "vastama — vastus, küsima — küsimus."
     },
     {
@@ -197,7 +197,7 @@
       ],
       "answer": "tulla (-da)",
       "hint": "saama + -da инфинитив.",
-      "explanation": "Kas te saate tulla?."
+      "explanation": "Kas te saate tulla? (saama + -da)."
     },
     {
       "id": "rh-ex4",
@@ -219,7 +219,7 @@
       "prompt": "Произнеси пословицу: «Практика делает мастером»:",
       "answer": "Harjutamine teeb meistriks.",
       "hint": "meistriks — падеж -ks («мастером»).",
-      "explanation": "Название 2-го экзамена."
+      "explanation": "Пословица: «Практика делает мастером» (meistriks — падеж -ks)."
     }
   ],
   "boss": {

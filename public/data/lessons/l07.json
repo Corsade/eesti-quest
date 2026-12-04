@@ -220,7 +220,7 @@
           "grammarNote": "vallaline = холостой / незамужняя.",
           "glossary": {
             "veel": "ещё",
-            "vallaline": "холост/незамужем"
+            "vallaline": "холост / не замужем"
           },
           "track": "/audio/tts/l07/l07-d2-05.mp3",
           "start": 0.0,
@@ -319,7 +319,7 @@
         "onutütar"
       ],
       "hint": "Просто соедини omastav + tütar.",
-      "explanation": "Harjutus 7: onutütar."
+      "explanation": "onu + tütar = onutütar (дочь дяди, двоюродная сестра)."
     },
     {
       "id": "l07-ex5",
@@ -333,7 +333,7 @@
       ],
       "answer": "супруг или супруга",
       "hint": "В эстонском слово общее для мужа и жены.",
-      "explanation": "abikaasa = husband or wife."
+      "explanation": "abikaasa = муж или жена (супруг / супруга)."
     },
     {
       "id": "l07-ex6",
@@ -399,7 +399,7 @@
           "õepoeg"
         ],
         "answer": "lapselaps",
-        "explanation": "lapselaps = дитя дитяти."
+        "explanation": "lapselaps = «ребёнок ребёнка», то есть внук или внучка."
       },
       {
         "id": "l07-b4",

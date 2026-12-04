@@ -135,7 +135,7 @@
           "glossary": {
             "torm": "шторм",
             "äkki": "вдруг",
-            "pimedaks": "темным (стало)"
+            "pimedaks": "тёмным (стало)"
           }
         },
         {
@@ -193,13 +193,13 @@
           "id": "l25-d2-03",
           "speaker": "kati",
           "emotion": "neutral",
-          "et": "Vaatame, mida ma teha saan. Jaa, see kraan on omadega õhtal! Peate uue ostma.",
+          "et": "Vaatame, mida ma teha saan. Jaa, see kraan on omadega õhtul! Peate uue ostma.",
           "ru": "Посмотрим, что я могу сделать. Да, этому крану конец! Придётся купить новый.",
           "start": 0.0,
           "end": 7.26,
-          "grammarNote": "omadega õhtal = «отжил своё, сломан окончательно».",
+          "grammarNote": "omadega õhtul = «отжил своё, сломан окончательно».",
           "glossary": {
-            "omadega õhtal": "кончен, отжил своё"
+            "omadega õhtul": "кончен, отжил своё"
           },
           "track": "/audio/tts/l25/l25-d2-03.mp3"
         },

@@ -75,7 +75,7 @@ export function renderGlobalStudy(root, { vocabBank, grammarBank, grammarCodex =
       const shown = vRows.slice(0, 120);
       bodyHtml = `
         <div class="vocab-toolbar">
-          <input type="search" class="text-input" id="globalSearch" value="${esc(query)}" placeholder="Поиск по ${vocabBank.length} словам (ET / RU / EN / номер урока)..." />
+          <input type="search" class="text-input" id="globalSearch" value="${esc(query)}" placeholder="${vocabBank.length} слов: ET / RU / EN / № урока…" />
           <select class="text-input" id="bookFilter" style="max-width:230px">
             <option value="all" ${bookFilter === 'all' ? 'selected' : ''}>Все уровни (${vocabBank.length})</option>
             <option value="course-a1" ${bookFilter === 'course-a1' ? 'selected' : ''}>Базовый курс (A1)</option>
@@ -142,7 +142,7 @@ export function renderGlobalStudy(root, { vocabBank, grammarBank, grammarCodex =
       );
       bodyHtml = `
         <div class="vocab-toolbar">
-          <input type="search" class="text-input" id="globalSearch" value="${esc(query)}" placeholder="Поиск по ${grammarBank.length} правилам уроков (osastav, ma/da, minevik...)..." />
+          <input type="search" class="text-input" id="globalSearch" value="${esc(query)}" placeholder="${grammarBank.length} правил: osastav, ma/da, minevik…" />
         </div>
         <div class="grammar-grid">
           ${gRows.slice(0, 100).map((g) => `
@@ -167,7 +167,7 @@ export function renderGlobalStudy(root, { vocabBank, grammarBank, grammarCodex =
       );
       bodyHtml = `
         <div class="vocab-toolbar">
-          <input type="search" class="text-input" id="globalSearch" value="${esc(query)}" placeholder="Поиск по ${grammarCodex.length} темам полного кодекса грамматики..." />
+          <input type="search" class="text-input" id="globalSearch" value="${esc(query)}" placeholder="${grammarCodex.length} тем кодекса грамматики…" />
         </div>
         <p class="muted" style="margin:0 0 10px">Показано тем: ${cRows.length} из ${grammarCodex.length}</p>
         <div class="grammar-grid">
@@ -206,7 +206,7 @@ export function renderGlobalStudy(root, { vocabBank, grammarBank, grammarCodex =
       const shown = pRows.slice(0, 120);
       bodyHtml = `
         <div class="vocab-toolbar">
-          <input type="search" class="text-input" id="globalSearch" value="${esc(query)}" placeholder="Поиск по ${phrasebook.length} живым фразам (ET / RU)..." />
+          <input type="search" class="text-input" id="globalSearch" value="${esc(query)}" placeholder="${phrasebook.length} фраз: ET / RU…" />
           <select class="text-input" id="topicFilter" style="max-width:250px">
             <option value="all" ${topicFilter === 'all' ? 'selected' : ''}>Все темы (${phrasebook.length})</option>
             ${phraseTopics.map((tp) => `<option value="${esc(tp)}" ${topicFilter === tp ? 'selected' : ''}>${esc(tp)}</option>`).join('')}

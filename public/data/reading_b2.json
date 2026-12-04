@@ -92,7 +92,7 @@
       "paragraphs": [
         {
           "et": "Tartu on ülikoolilinn. Peale selle on ta laulupeolinn. Aastad 1632 (Tartu Ülikooli asutamine) ja 1869 (Eesti esimene üldlaulupidu) on eesti kultuuri tähtaastad. Palju kuulsust on toonud ka teater «Vanemuine», mis on asutatud 1906. aastal.",
-          "ru": "Тарту — университетский город. Кроме того, это город Певческих праздников. Годы 1632 (основание Тартуского университета) и 1869 (первый Всеэстонский певческий праздник) — вехи эстонской культуры. Большую славу принес и театр «Ванемуйне», основанный в 1906 году."
+          "ru": "Тарту — университетский город. Кроме того, это город Певческих праздников. Годы 1632 (основание Тартуского университета) и 1869 (первый Всеэстонский певческий праздник) — вехи эстонской культуры. Большую славу принёс и театр «Ванемуйне», основанный в 1906 году."
         },
         {
           "et": "Tartu asub Emajõe ürgorus. Kaugus Tallinnast mööda maanteed on 186 kilomeetrit. Tartu on suuruselt ja tähtsuselt Tallinna järel teine linn, majandus- ja kultuurikeskus ning oluline liiklussõlm.",
@@ -272,7 +272,7 @@
       "questions": [
         {
           "id": "q1",
-          "prompt": "Mitu inimest küsitleb ajakirjanik keskmiselt ühe leheuudise jaoks?",
+          "prompt": "Mitme inimesega räägib ajakirjanik keskmiselt ühe leheuudise jaoks?",
           "options": [
             "Umbes kuue inimesega (kasutab aga u kahe allika sõnu)",
             "Ainult ühe inimesega",
@@ -370,7 +370,7 @@
         },
         {
           "id": "q3",
-          "prompt": "Mida teeb kannatuse kaotanud Maciuš lõigus lõpus?",
+          "prompt": "Mida teeb kannatuse kaotanud Maciuš lõigu lõpus?",
           "options": [
             "Kutsub sõdurid ja käsib ministrid vahistada",
             "Allkirjastab seaduse",

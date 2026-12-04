@@ -92,7 +92,7 @@
           "emotion": "neutral",
           "et": "Kui keegi kukub ja murrab käeluu, pannakse käsi kipsi; tulekahju korral aga tuleb elekter välja lülitada.",
           "ru": "Если кто-то падает и ломает руку, накладывают гипс; а в случае пожара нужно отключить электричество.",
-          "grammarNote": "korral (в случае + omastav); kätt kipsi panema (наложить гипс).",
+          "grammarNote": "korral (в случае + omastav); käe kipsi panema (наложить гипс).",
           "glossary": {},
           "track": "/audio/tts/tt07/tt07-bk-d1-02.mp3",
           "start": 0.0,
@@ -135,7 +135,7 @@
           "speaker": "kati",
           "emotion": "neutral",
           "et": "Ära otsusta inimese sõnade, vaid tegude järgi! Ja vaata erinevust: sekretär läks posti järele, aga meeskond sai ungarlaste järel teise koha.",
-          "ru": "Не суди по словам человека, а по делам! И смотри разницу: секретарь пошёл за почтой (järele), а команда заняла второе место вслед за венграми (järel).",
+          "ru": "Не суди по словам человека, а по делам! И смотри разницу: секретарь пошёл за почтой (järele), а команда заняла второе место после венгров (järel).",
           "grammarNote": "järgi (согласно/по), järele (за чем-то пойти), järel (вслед за/после).",
           "glossary": {},
           "track": "/audio/tts/tt07/tt07-bk-d2-01.mp3",
@@ -158,9 +158,9 @@
           "id": "tt07-bk-d2-03",
           "speaker": "kati",
           "emotion": "happy",
-          "et": "Suurepärane! Ja selle asemel et viriseda, võiksite parem tegutseda — nii ütleb ka õpikunäide!",
-          "ru": "Прекрасно! И вместо того чтобы ныть, лучше бы действовали — так гласит и пример из грамматики!",
-          "grammarNote": "selle asemel et (вместо того чтобы).",
+          "et": "Suurepärane! Ja selle asemel, et viriseda, võiksite parem tegutseda!",
+          "ru": "Прекрасно! И вместо того чтобы ныть, лучше бы действовали!",
+          "grammarNote": "selle asemel, et (вместо того чтобы).",
           "glossary": {},
           "track": "/audio/tts/tt07/tt07-bk-d2-03.mp3",
           "start": 0.0,
@@ -187,7 +187,7 @@
     },
     {
       "id": "g2",
-      "title": "Ключевые послелоги Keeletark (Unit 15)",
+      "title": "Ключевые послелоги",
       "summary": "abil (= -ga, при помощи), ajal (= -s, во время), asemel (вместо), eest (за/о ком-то: hoolitsema kasside eest), hulgas (= seas, среди), jaoks (для), jooksul (в течение), kaudu (через), kohta (о/насчёт), korral (в случае), meelest (= arvates, по мнению), puhul (по случаю), põhjal (на основании).",
       "examples": [
         {
@@ -196,14 +196,14 @@
         },
         {
           "et": "Õnnitleme sind suure võidu puhul!",
-          "ru": "Поздравляем тебя по случаю большой победы!"
+          "ru": "Поздравляем тебя с большой победой!"
         }
       ]
     },
     {
       "id": "g3",
-      "title": "Устойчивые выражения происшествий и помощи (Unit 15)",
-      "summary": "kiirabi kohale kutsuma (вызвать скорую), haava kinni siduma (перевязать рану), kätt kipsi panema (наложить гипс), veest välja tõmbama (вытащить из воды), elektrit välja lülitama (отключить электричество), otse teolt tabama (поймать с поличным), üle kallaste tõusma (выйти из берегов).",
+      "title": "Устойчивые выражения происшествий и помощи",
+      "summary": "kiirabi kohale kutsuma (вызвать скорую), haava kinni siduma (перевязать рану), käe kipsi panema (наложить гипс), veest välja tõmbama (вытащить из воды), elektri välja lülitama (отключить электричество), otse teolt tabama (поймать с поличным), üle kallaste tõusma (выйти из берегов).",
       "examples": [
         {
           "et": "Politsei tabas varga otse teolt.",
@@ -216,7 +216,7 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Аудирование (Unit 15): Куда пошла знакомая дама в первой истории в Тарту?",
+      "prompt": "Аудирование: Куда пошла знакомая дама в первой истории в Тарту?",
       "options": [
         "Silmaarsti juurde",
         "Hambaarsti juurde",
@@ -224,12 +224,12 @@
         "Panka"
       ],
       "answer": "Silmaarsti juurde",
-      "hint": "Из транскрипта Tund 15: «Minu tuttav keskealine daam läks kord Tartus silmaarsti juurde.»"
+      "hint": "В записи: «Minu tuttav keskealine daam läks kord Tartus silmaarsti juurde.»"
     },
     {
       "id": "ex2",
       "kind": "choice",
-      "prompt": "Keeletark (послелоги): «Ära otsusta tema sõnade, vaid tegude ___.»",
+      "prompt": "Грамматика (послелоги): «Ära otsusta tema sõnade, vaid tegude ___.»",
       "options": [
         "järgi",
         "järele",
@@ -242,7 +242,7 @@
     {
       "id": "ex3",
       "kind": "choice",
-      "prompt": "Keeletark (послелоги): «Sekretär juba läks posti ___.»",
+      "prompt": "Грамматика (послелоги): «Sekretär läks juba posti ___.»",
       "options": [
         "järele",
         "järgi",
@@ -255,7 +255,7 @@
     {
       "id": "ex4",
       "kind": "choice",
-      "prompt": "Keeletark (послелоги): «Halva ilma ___ jääb etendus ära.»",
+      "prompt": "Грамматика (послелоги): «Halva ilma ___ jääb etendus ära.»",
       "options": [
         "korral",
         "puhul",
@@ -268,7 +268,7 @@
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Keeletark (послелоги): «Kelle ___ sa selle tähtsa kirja andsid?»",
+      "prompt": "Грамматика (послелоги): «Kelle ___ sa selle tähtsa kirja andsid?»",
       "options": [
         "kätte",
         "käes",
@@ -281,7 +281,7 @@
     {
       "id": "ex6",
       "kind": "choice",
-      "prompt": "Происшествия (ключ Unit 15): «Kevadel tõusis jõgi üle ___.»",
+      "prompt": "Происшествия: «Kevadel tõusis jõgi üle ___.»",
       "options": [
         "kallaste",
         "teolt",
@@ -294,7 +294,7 @@
     {
       "id": "ex7",
       "kind": "choice",
-      "prompt": "Происшествия (ключ Unit 15): «Päästjad tõmbasid mehe veest ___.»",
+      "prompt": "Происшествия: «Päästjad tõmbasid mehe veest ___.»",
       "options": [
         "välja",
         "kinni",
@@ -376,7 +376,7 @@
       "lesson": 7,
       "et": "häirekeskus",
       "forms": "häirekeskus · häirekeskuse · häirekeskust",
-      "ru": "центр тревоги (112)",
+      "ru": "центр экстренных вызовов (112)",
       "en": "emergency center",
       "pos": "noun"
     },
@@ -493,7 +493,7 @@
       "lesson": 7,
       "et": "püsti tõusma",
       "forms": "püsti tõusma · püsti tõusta · tõuseb püsti",
-      "ru": "вставать на ноги",
+      "ru": "вставать, подниматься",
       "en": "to stand up",
       "pos": "verb"
     },
@@ -583,7 +583,7 @@
       "lesson": 7,
       "et": "arestimaja",
       "forms": "arestimaja · arestimaja · arestimaja",
-      "ru": "изолятор, отделение полиции",
+      "ru": "изолятор временного содержания",
       "en": "detention house",
       "pos": "noun"
     }

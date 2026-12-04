@@ -163,14 +163,14 @@
     {
       "id": "tj04-ex3",
       "kind": "fill_gap",
-      "prompt": "Вставь слово «известный»: «Tuntud eestlased — ___ nad on?»",
+      "prompt": "Вставь вопросительное слово «кто»: «Tuntud eestlased — ___ nad on?»",
       "etTemplate": "Tuntud eestlased — ___ nad on?",
       "answer": "kes",
       "accepted": [
         "kes"
       ],
       "hint": "Кто они?",
-      "explanation": "Заголовок раздела IV."
+      "explanation": "Kes nad on? — «Кто они?»"
     },
     {
       "id": "tj04-ex4",
@@ -200,7 +200,7 @@
     "title": "Викторина «Tuntud eestlased»",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Проверь знания об эстонской культуре и лексике биографий!",
-    "victory": "Раздел IV пройден!",
+    "victory": "Глава IV пройдена!",
     "hp": 3,
     "rounds": [
       {

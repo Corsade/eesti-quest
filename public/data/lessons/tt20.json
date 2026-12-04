@@ -130,8 +130,8 @@
           "id": "tt20-bk-d2-02",
           "speaker": "player",
           "mood": "happy",
-          "et": "Ja \"ehk\" tähendab tihti \"teisisõnu\": maateadus ehk geograafia! Kõik 20 tundi on nüüd vallutatud!",
-          "ru": "А «ehk» часто значит «то есть»: maateadus ehk geograafia! Все 20 глав теперь пройдены!",
+          "et": "Ja \"ehk\" tähendab tihti \"teisisõnu\": maateadus ehk geograafia! Kõik 20 peatükki on nüüd läbitud!",
+          "ru": "А «ehk» часто значит «то есть»: maateadus ehk geograafia! Все 20 глав пройдены!",
           "note": "ehk = то есть / или (синоним); või = или (выбор).",
           "track": "/audio/tts/tt20/tt20-bk-d2-02.mp3",
           "start": 0.0,
@@ -269,7 +269,7 @@
       {
         "id": "b2",
         "kind": "choice",
-        "prompt": "Vana Tallinn on tuntud oma legendide ___. (благодаря/по)",
+        "prompt": "Vana Tallinn on tuntud oma legendide ___. (чем знаменит? — poolest)",
         "options": [
           "poolest",
           "pärast",

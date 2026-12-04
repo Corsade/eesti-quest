@@ -654,7 +654,7 @@
         {
           "id": "b1-q20",
           "section": "Управление",
-          "prompt": "Kas see korter vastab teie ___ ?",
+          "prompt": "Kas see korter vastab teie ___?",
           "options": [
             "nõudmistele",
             "nõudmistest",

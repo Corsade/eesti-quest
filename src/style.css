@@ -11,6 +11,7 @@
   --crimson: #e11d48;
   --emerald: #10b981;
   --border: rgba(148, 179, 224, 0.2);
+  --on-accent: #ffffff; /* text on var(--cobalt) fills; dark in light-accent themes */
   --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
   --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
 }
@@ -25,6 +26,7 @@
   --crimson: #ec4899;
   --amber: #facc15;
   --border: rgba(34, 211, 238, 0.28);
+  --on-accent: #041018;
 }
 
 [data-theme="crimson"] {
@@ -48,6 +50,7 @@
   --cobalt-bright: #7dd3fc;
   --amber: #e2e8f0;
   --border: rgba(186, 230, 253, 0.28);
+  --on-accent: #06121f;
 }
 
 * { box-sizing: border-box; }
@@ -111,6 +114,7 @@ button:focus-visible, input:focus-visible {
   font-size: 0.72rem;
   font-weight: 700;
   background: var(--cobalt);
+  color: var(--on-accent);
   transform: skewX(-10deg);
   border-radius: 3px;
 }
@@ -132,10 +136,12 @@ button:focus-visible, input:focus-visible {
 .nav-pill:hover { background: rgba(56, 163, 255, 0.14); }
 .nav-pill.is-active {
   background: var(--cobalt);
+  color: var(--on-accent);
   border-color: var(--cobalt-bright);
 }
 .nav-pill.is-boss-pill.is-active {
   background: var(--crimson);
+  color: #fff;
   border-color: #fb7185;
 }
 
@@ -217,9 +223,9 @@ button:focus-visible, input:focus-visible {
   padding: 10px 18px;
   border: 0;
   background: var(--cobalt);
-  color: #fff;
+  color: var(--on-accent);
 }
-.btn-primary:hover:not(:disabled) { background: #1485e0; }
+.btn-primary:hover:not(:disabled) { filter: brightness(1.12); }
 .btn-primary:disabled { opacity: 0.45; cursor: not-allowed; }
 .btn-ghost {
   padding: 10px 16px;
@@ -238,7 +244,7 @@ button:focus-visible, input:focus-visible {
   background: rgba(255,255,255,0.06);
   font-size: 0.84rem;
 }
-.btn-icon.is-on { background: var(--cobalt); border-color: var(--cobalt-bright); }
+.btn-icon.is-on { background: var(--cobalt); color: var(--on-accent); border-color: var(--cobalt-bright); }
 .btn-link {
   background: none;
   border: 0;
@@ -428,14 +434,16 @@ button:focus-visible, input:focus-visible {
   align-items: baseline;
   gap: 10px;
   padding: 4px 14px;
-  background: var(--speaker-accent, var(--cobalt));
+  /* character accents are often light (#60A5FA, #E89D3C): darken the plate so white text stays ≥4.5:1 */
+  background: color-mix(in srgb, var(--speaker-accent, var(--cobalt)) 62%, #000);
+  color: #fff;
   transform: skewX(-10deg);
   border-radius: 4px;
 }
 .vn-speaker-plate > * { transform: skewX(10deg); }
 .vn-speaker-name { font-family: var(--font-display); font-weight: 800; font-size: 1rem; }
 .vn-speaker-role { font-size: 0.78rem; opacity: 0.9; }
-.vn-line-meta { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--muted); }
+.vn-line-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--muted); }
 
 .vn-et {
   font-size: clamp(1.15rem, 2.2vw, 1.45rem);
@@ -532,7 +540,7 @@ button:focus-visible, input:focus-visible {
   background: rgba(0, 114, 206, 0.2);
   font-weight: 600;
 }
-.token-chip.is-placed { background: var(--cobalt); }
+.token-chip.is-placed { background: var(--cobalt); color: var(--on-accent); }
 
 .et-template { font-size: 1.2rem; font-weight: 700; color: var(--amber); margin: 0 0 10px; }
 .diacritic-bar { display: flex; gap: 6px; margin-bottom: 10px; }
@@ -555,7 +563,7 @@ button:focus-visible, input:focus-visible {
 }
 .speak-model { font-size: 1.25rem; font-weight: 700; color: var(--cobalt-bright); margin: 0 0 10px; }
 .mic-player { display: block; width: 100%; max-width: 420px; margin-top: 12px; }
-.btn-primary.is-recording { background: var(--crimson); }
+.btn-primary.is-recording { background: var(--crimson); color: #fff; }
 
 .feedback {
   margin-top: 14px;
@@ -628,6 +636,8 @@ button:focus-visible, input:focus-visible {
     padding-bottom: 2px;
   }
   .mode-nav::-webkit-scrollbar { display: none; }
+  /* fade the trailing edge so the swipeable pill strip reads as scrollable */
+  .mode-nav { -webkit-mask-image: linear-gradient(90deg, #000 86%, transparent); mask-image: linear-gradient(90deg, #000 86%, transparent); padding-right: 28px; }
   .nav-pill { flex: 0 0 auto; white-space: nowrap; padding: 6px 11px; font-size: 0.82rem; }
   .stage { padding: 12px 12px 36px; }
   .toast-host { top: 96px; right: 10px; left: 10px; }
@@ -642,7 +652,7 @@ button:focus-visible, input:focus-visible {
 /* Stage 4 Release Modules */
 .speed-group { display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
 .speed-btn { padding: 4px 8px; border: 0; background: rgba(255,255,255,0.05); font-size: 0.78rem; font-weight: 700; }
-.speed-btn.is-on { background: var(--cobalt); color: #fff; }
+.speed-btn.is-on { background: var(--cobalt); color: var(--on-accent); }
 
 .is-exam-card { border-color: rgba(225, 29, 72, 0.55); box-shadow: 0 0 0 1px rgba(225, 29, 72, 0.25); }
 
@@ -1200,4 +1210,12 @@ button:focus-visible, input:focus-visible {
   .shop-grid, .ach-grid, .blitz-mode-grid, .bounties-grid { grid-template-columns: 1fr; }
   .title-chip { display: none; }
   .mascot-card { max-width: 100%; }
+}
+
+/* Phone layout overrides must come after the base two-column grid rules above
+   (an earlier @media block lost the cascade and caused 200–330px horizontal scroll). */
+@media (max-width: 720px) {
+  .map-grid, .dialogs-layout, .seasons-grid { grid-template-columns: minmax(0, 1fr); }
+  .dialogs-layout > *, .seasons-grid > *, .map-grid > * { min-width: 0; }
+  .choice-grid { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
 }

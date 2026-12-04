@@ -276,7 +276,7 @@
         "üheksandal"
       ],
       "hint": "üheksas -> üheksandal.",
-      "explanation": "Harjutus 4."
+      "explanation": "üheksas -> üheksandal korrusel (на девятом этаже)."
     },
     {
       "id": "l16-ex3",
@@ -316,7 +316,7 @@
         "käinud"
       ],
       "hint": "käima -> ei käinud.",
-      "explanation": "Harjutus 5."
+      "explanation": "Отрицание в прошедшем: ei käinud (ei + -nud)."
     },
     {
       "id": "l16-ex6",
@@ -375,7 +375,7 @@
         "accepted": [
           "üheteistkümnendasse"
         ],
-        "explanation": "Harjutus 4: mitmendasse klassi?",
+        "explanation": "Kuhu? mitmendasse klassi? — üheteistkümnendasse.",
         "hint": "üheteistkümnes → üheteistkümnendasse"
       },
       {

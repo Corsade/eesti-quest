@@ -80,7 +80,7 @@
           "mood": "happy",
           "et": "Alexandrale meeldib koolis käimise juures kõige rohkem see, et seal on vahva õppida ja ta saab väga häid hindeid.",
           "ru": "Александре больше всего нравится в школе то, что там здорово учиться и она получает отличные оценки.",
-          "note": "koolis käimise juures — в посещении школы; hinne, hinde, hinnet — оценка.",
+          "note": "koolis käimise juures — в том, чтобы ходить в школу; hinne, hinde, hinnet — оценка.",
           "track": "/audio/tts/tt13/tt13-bk-d1-01.mp3",
           "start": 0.0,
           "end": 7.16
@@ -130,8 +130,8 @@
           "id": "tt13-bk-d2-02",
           "speaker": "player",
           "mood": "happy",
-          "et": "Ja kui kell on 8.50, ütleme: kümne minuti pärast üheksa või kümme minutit üheksa peal!",
-          "ru": "А когда 8:50, говорим: без десяти девять — kümne minuti pärast üheksa!",
+          "et": "Ja kui kell on 8.50, ütleme: kümne minuti pärast üheksa!",
+          "ru": "А когда 8:50, говорим: «без десяти девять» — kümne minuti pärast üheksa!",
           "note": "viie minuti pärast kolm = 2:55; kümme minutit kolm läbi = 3:10.",
           "track": "/audio/tts/tt13/tt13-bk-d2-02.mp3",
           "start": 0.0,
@@ -148,11 +148,11 @@
       "examples": [
         {
           "et": "Tund algab kell kolmveerand kümme (9.45).",
-          "ru": "Урок начинается в без четверти десять (9:45)."
+          "ru": "Урок начинается без четверти десять (9:45)."
         },
         {
           "et": "Kell on viis minutit pool kolm läbi (14.35).",
-          "ru": "Сейчас пять минут четвёртого (14:35)."
+          "ru": "Сейчас тридцать пять минут третьего (14:35)."
         }
       ]
     },
@@ -162,8 +162,8 @@
       "summary": "läbi saama kellega (ладить с кем), ära leppima kellega (мириться с кем), aitama keda (помогать кому — osastav!), oskama + -da (уметь делать).",
       "examples": [
         {
-          "et": "Ma aitan sõpra kodutööga ja pärast me lepime ära.",
-          "ru": "Я помогаю другу с домашней работой, а потом мы миримся."
+          "et": "Ma aitan sõpra kodutööga. Kui me tülli läheme, lepime kiiresti ära.",
+          "ru": "Я помогаю другу с домашним заданием. Если мы ссоримся, то быстро миримся."
         }
       ]
     }

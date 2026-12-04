@@ -4,7 +4,7 @@
   "sourceBook": "course-b1",
   "lessonNumber": 2,
   "title": "Ega haigus käi mööda puid",
-  "subtitle": "Акт V · Глава II: дигирецепт, формы лекарств (-na), запись в поликлинике, isikukood и täisminevik (olema + -nud)",
+  "subtitle": "Акт V · Глава II: цифровой рецепт, формы лекарств (-na), запись в поликлинике, isikukood и täisminevik (olema + -nud)",
   "location": "Стоматологическая клиника Тынисмяэ и аптека",
   "season": null,
   "assets": {
@@ -67,7 +67,7 @@
   "scenes": [
     {
       "id": "d1",
-      "title": "Registratuuris · Личный код, дигирецепт и запись к врачу",
+      "title": "Registratuuris · Личный код, цифровой рецепт и запись к врачу",
       "setting": "Реальный эстонский опыт A2–B1: называем isikukood, проверяем запись и оплачиваем visiiditasu картой.",
       "background": "/assets/bg/tallinn_polyclinic_pharmacy.png",
       "lines": [
@@ -129,12 +129,12 @@
           "speaker": "player",
           "emotion": "neutral",
           "et": "Tere! Arst on mulle digiretsepti välja kirjutanud. Ja on teil midagi kurguvalu vastu — aerosoolina või imemistablettidena?",
-          "ru": "Здравствуйте! Врач выписал мне дигирецепт. И есть ли у вас что-нибудь от боли в горле — в виде аэрозоля или таблеток для рассасывания?",
+          "ru": "Здравствуйте! Врач выписал мне цифровой рецепт. И есть ли у вас что-нибудь от боли в горле — в виде аэрозоля или таблеток для рассасывания?",
           "start": 0.0,
           "end": 9.59,
           "grammarNote": "on välja kirjutanud = täisminevik (выписал, результат актуален); -na (millena?) = в виде чего.",
           "glossary": {
-            "digiretsepti": "дигирецепт",
+            "digiretsepti": "цифровой рецепт",
             "aerosoolina": "в виде аэрозоля",
             "imemistablettidena": "в виде леденцов/таблеток для рассасывания"
           },
@@ -206,7 +206,7 @@
       "accepted": [
         "peast"
       ],
-      "hint": "Словарь.",
+      "hint": "peast = «из головы», то есть без бумажки.",
       "explanation": "peast teadma = знать наизусть."
     },
     {
@@ -233,7 +233,7 @@
         "käinud"
       ],
       "hint": "olema + -nud.",
-      "explanation": "Раздел 10: Täisminevik."
+      "explanation": "Täisminevik: olete käinud (olema + -nud)."
     },
     {
       "id": "tj02-ex5",
@@ -260,10 +260,10 @@
   ],
   "boss": {
     "name": "Peainspektor · Главврач Тынисмяэ",
-    "title": "Экзамен по дигирецепту и täisminevik",
+    "title": "Экзамен по цифровому рецепту и täisminevik",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Пройди регистратуру, аптеку и täisminevik без единой ошибки!",
-    "victory": "Раздел II пройден!",
+    "victory": "Глава II пройдена!",
     "hp": 3,
     "rounds": [
       {
@@ -277,7 +277,7 @@
           "сироп от кашля"
         ],
         "answer": "шампунь от перхоти",
-        "explanation": "kõõmašampoon."
+        "explanation": "kõõm (перхоть) + šampoon = шампунь от перхоти."
       },
       {
         "id": "tj02-b2",
@@ -301,7 +301,7 @@
           "Mul on selline mure, või..."
         ],
         "answer": "Mul on selline mure, et...",
-        "explanation": "Раздел 9: Mul on selline mure, et..."
+        "explanation": "После selline mure перед придаточным ставится союз et («что»)."
       }
     ]
   },

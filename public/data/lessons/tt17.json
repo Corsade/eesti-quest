@@ -91,7 +91,7 @@
           "mood": "happy",
           "et": "Ja tema näidend \"Ristumine peateega\" on Saksamaal olnud juba kahekümne viies teatris ning kokku kaheksas riigis!",
           "ru": "А его пьеса «Пересечение с главной дорогой» шла в Германии уже в двадцати пяти театрах и всего в восьми странах!",
-          "note": "esietendus (премьера), tõlge (перевод), hämmastav (удивительный).",
+          "note": "kahekümne viies teatris — seesütlev от «kakskümmend viis»; kokku (всего).",
           "track": "/audio/tts/tt17/tt17-bk-d1-02.mp3",
           "start": 0.0,
           "end": 7.81
@@ -131,7 +131,7 @@
           "speaker": "player",
           "mood": "happy",
           "et": "Aga käima nõuab -mas vormi (käisin ujumas), ja tahtma, oskama, saama, võima nõuavad -da vormi!",
-          "ru": "А käima требует формы -mas (käisin ujumas), а tahtma, oskama, saama, võima требуют -da!",
+          "ru": "А käima требует формы -mas (käisin ujumas), и tahtma, oskama, saama, võima требуют -da!",
           "note": "käima + -mas; tahtma/oskama/saama/võima/meeldima + -da.",
           "track": "/audio/tts/tt17/tt17-bk-d2-02.mp3",
           "start": 0.0,
@@ -148,7 +148,7 @@
       "examples": [
         {
           "et": "Me peame varsti minema hakkama.",
-          "ru": "Нам скоро нужно начинать уходить."
+          "ru": "Нам скоро пора уходить."
         },
         {
           "et": "Ema saatis mind poodi saia tooma.",

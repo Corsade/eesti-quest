@@ -41,6 +41,10 @@ export const WHITE_LABEL_RE = new RegExp([
   String.raw`\bISBN\b`,
   String.raw`\bлк\.\s*\d`,
   String.raw`\bstr\.\s*\d`,
+  String.raw`\bkeeletark\b`,
+  String.raw`\bunit\s+\d`,
+  String.raw`\bp\.\s?\d{2,3}\b`,
+  String.raw`ключ\s+учебника`,
 ].join('|'), 'iu');
 
 function walkFiles(dir, exts, out = []) {

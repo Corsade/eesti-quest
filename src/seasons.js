@@ -21,7 +21,7 @@ const SEASONS = {
     bg: '/assets/bg/season_summer_jaanipaev.png',
     lessons: ['l28-suvi'],
     weather: 'Valged ööd! Jaanilaupäeval (23. juunil) tehakse jaanituld.',
-    weatherRu: 'Белые ночи! В канун Иванова дня (23 июня) разжигают костёр Jaanituli.',
+    weatherRu: 'Белые ночи! В канун Иванова дня (23 июня) разжигают Иванов костёр (jaanituli).',
     quiz: { q: 'Когда в Эстонии отмечают Jaanipäev?', answer: '24. juunil', options: ['24. juunil', '24. detsembril', '1. mail'] }
   },
   autumn: {

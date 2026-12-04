@@ -252,7 +252,7 @@
       ],
       "answer": "jäine",
       "hint": "jää -> jäine.",
-      "explanation": "Harjutus 1.5: Puhub jäine tuul."
+      "explanation": "jää -> jäine: Puhub jäine tuul."
     },
     {
       "id": "l26-ex2",
@@ -266,7 +266,7 @@
       ],
       "answer": "lumi (снег)",
       "hint": "lumi -> lumine (не lumene!).",
-      "explanation": "Harjutus 1.7."
+      "explanation": "lumi -> lumine (снежный)."
     },
     {
       "id": "l26-ex3",
@@ -354,12 +354,12 @@
           "äikesevihm"
         ],
         "answer": "madalrõhkkond",
-        "explanation": "Harjutus 4: kõrgrõhkkond — madalrõhkkond."
+        "explanation": "kõrgrõhkkond (высокое давление) — madalrõhkkond (низкое давление)."
       },
       {
         "id": "l26-b2",
         "kind": "fill_gap",
-        "prompt": "Образуй уменьшительное от «väike klaas» (-ke): «Jooksin ühe ___!» (nimetav)",
+        "prompt": "Образуй уменьшительное (-ke, nimetav): «väike klaas = ___»",
         "etTemplate": "väike klaas = ___",
         "answer": "klaasike",
         "accepted": [
@@ -391,7 +391,7 @@
           "suveline päeval"
         ],
         "answer": "suvisel päeval",
-        "explanation": "Harjutus 1.11: ilusal suvisel päeval."
+        "explanation": "suvine -> suvisel päeval (в летний день)."
       }
     ]
   },

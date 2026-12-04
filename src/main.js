@@ -268,7 +268,7 @@ const ACTS = [
   { id: 'act4', label: 'Акт IV · Сезоны (26–30)' },
   { id: 'act5', label: 'Акт V · Продвинутый (A2/B1)' },
   { id: 'act6', label: 'Акт VI · Мастерство (B1/B2)' },
-  { id: 'act7', label: 'Акт VII · Бонус B1/B2 (11–20)' },
+  { id: 'act7', label: 'Акт VII · Бонус (B1/B2)' },
 ];
 
 function esc(s) {

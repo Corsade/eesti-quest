@@ -281,7 +281,7 @@
     {
       "id": "l15-ex4",
       "kind": "choice",
-      "prompt": "Что означает «Pane porgandid potti -> Porgandid on ___»?",
+      "prompt": "Закончи по образцу: «Pane porgandid potti» -> «Porgandid on ___.» (где?)",
       "options": [
         "potis",
         "potti",
@@ -290,7 +290,7 @@
       ],
       "answer": "potis",
       "hint": "Kuhu? potti -> Kus? potis.",
-      "explanation": "Таблица контейнеров."
+      "explanation": "Kuhu? potti -> Kus? potis -> Kust? potist."
     },
     {
       "id": "l15-ex5",
@@ -302,7 +302,7 @@
         "elasime"
       ],
       "hint": "ela + -sime.",
-      "explanation": "Harjutus 2.1: Me elasime Tallinnas."
+      "explanation": "Me elasime Tallinnas (ela- + -sime)."
     },
     {
       "id": "l15-ex6",
@@ -611,7 +611,7 @@
       "id": "v15-25",
       "lesson": 15,
       "et": "maitsma",
-      "forms": "maitsma · maista · maitseb",
+      "forms": "maitsma · maitsta · maitseb",
       "ru": "быть вкусным, пробовать",
       "en": "to taste",
       "pos": "verb"

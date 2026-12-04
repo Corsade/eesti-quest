@@ -245,7 +245,7 @@
     },
     {
       "id": "d3",
-      "title": "Dialoog 3 · Ошибка с именем и рассказ Лайне",
+      "title": "Dialoog 3 · Ошибка с именем и карта Эстонии",
       "setting": "Мартин перепутал имя знакомой, а затем Hõbekass показывает карту Эстонии.",
       "background": "/assets/bg/tallinn_oldtown_day.png",
       "lines": [
@@ -468,7 +468,7 @@
       ],
       "answer": "Saame tuttavaks. Minu nimi on Tiiu Kivi.",
       "hint": "«Давайте познакомимся. Меня зовут Тийу Киви.»",
-      "explanation": "Стандартная формула знакомства со.",
+      "explanation": "Стандартная формула знакомства.",
       "audioTrack": "/audio/tts/l01/ex-l01-ex5.mp3",
       "audioStart": 0.0,
       "audioEnd": 4.21
@@ -540,7 +540,7 @@
           "Nägemist!"
         ],
         "answer": "Head ööd!",
-        "explanation": "Head ööd!."
+        "explanation": "Head ööd! — «Спокойной ночи!»."
       },
       {
         "id": "l01-b4",

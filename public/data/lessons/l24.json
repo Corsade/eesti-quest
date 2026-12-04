@@ -260,7 +260,7 @@
       ],
       "answer": "tolmuimeja",
       "hint": "tolm (пыль) + imeja (всасыватель).",
-      "explanation": "Рисунок кухни А."
+      "explanation": "tolm (пыль) + imeja = tolmuimeja (пылесос)."
     },
     {
       "id": "l24-ex4",
@@ -336,7 +336,7 @@
           "riidekapp"
         ],
         "answer": "tugitool",
-        "explanation": "tugi (опора) + tool (стул) —."
+        "explanation": "tugi (опора) + tool (стул) = tugitool — кресло."
       },
       {
         "id": "l24-b2",
@@ -373,7 +373,7 @@
           "elektripliit"
         ],
         "answer": "triikraud",
-        "explanation": "triikima + raud (железо) —."
+        "explanation": "triikima (гладить) + raud (железо) = triikraud — утюг."
       }
     ]
   },

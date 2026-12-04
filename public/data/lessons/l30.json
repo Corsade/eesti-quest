@@ -123,7 +123,7 @@
           "grammarNote": "käiakse, süüakse, lastakse liugu — безличный залог для традиций.",
           "glossary": {
             "verivorste": "кровяные колбаски",
-            "piparkooke": "пряники пипаркоок",
+            "piparkooke": "имбирные пряники",
             "vastlakukleid": "масленичные булочки"
           },
           "track": "/audio/tts/l30/l30-d1-03.mp3"
@@ -144,7 +144,7 @@
           "ru": "Привет, дорогой друг! Я хоть и далеко от Эстонии, но не хочу забывать ни эстонский язык, ни своих новых друзей.",
           "start": 0.0,
           "end": 7.11,
-          "grammarNote": "Письмо соидеальный образец связной речи уровня A2!",
+          "grammarNote": "Письмо — идеальный образец связной речи уровня A2!",
           "glossary": {
             "kaugel": "далеко",
             "unustada": "забыть"
@@ -220,7 +220,7 @@
         "1918"
       ],
       "answer": "1441",
-      "hint": "Факт из рубрики «Huvitav teada».",
+      "hint": "Это было в XV веке.",
       "explanation": "Esimene avalik jõulukuusk Tallinnas — 1441."
     },
     {
@@ -306,7 +306,7 @@
     "title": "ФИНАЛЬНЫЙ БОСС КУРСА (30 уроков!)",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Пять финальных раундов по зиме и всему базовому курсу A1. Победи — и открой Акт V: Тарту (A2–B1)!",
-    "victory": "КУРС базового курса A1 ПОЛНОСТЬЮ ПРОЙДЕН! Добро пожаловать на уровень A2–B1 в Тарту!",
+    "victory": "БАЗОВЫЙ КУРС A1 ПОЛНОСТЬЮ ПРОЙДЕН! Добро пожаловать на уровень A2–B1 в Тарту!",
     "hp": 5,
     "rounds": [
       {
@@ -325,12 +325,12 @@
       {
         "id": "l30-b2",
         "kind": "fill_gap",
-        "prompt": "Закончи фразу «кататься на лыжах» (глагол на -ma):",
+        "prompt": "Закончи фразу «кататься на лыжах» (da-инфинитив после meeldib):",
         "etTemplate": "Talvel meeldib mulle ___. (кататься на лыжах, -da)",
         "answer": "suusatada",
         "accepted": [
           "suusatada",
-          "suusatama"
+          "suusatada"
         ],
         "explanation": "suusatama -> meeldib suusatada."
       },
@@ -345,12 +345,12 @@
           "кататься с горки"
         ],
         "answer": "гадать на расплавленном олове",
-        "explanation": "Традиция со."
+        "explanation": "õnne valama — новогоднее гадание на расплавленном олове."
       },
       {
         "id": "l30-b4",
         "kind": "choice",
-        "prompt": "Откуда открывается знаменитый вид в письме об Эстонии?",
+        "prompt": "Где находится высшая точка Эстонии и всей Прибалтики (318 м)?",
         "options": [
           "С башни на горе Мунамяги (Munamägi)",
           "С вокзала в Пярну",
@@ -371,7 +371,7 @@
           "Kõige rohkem õpid, parim räägid."
         ],
         "answer": "Mida rohkem õpid, seda paremini räägid.",
-        "explanation": "Конструкция Mida..., seda...."
+        "explanation": "Конструкция Mida…, seda…"
       }
     ]
   },

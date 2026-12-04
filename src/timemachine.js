@@ -28,7 +28,7 @@ const CHALLENGES = [
     prompt: 'Как отправить срочное сообщение другу в современной цифровой Эстонии (e-Eesti)?',
     options: ['Saadan sulle e-kirja või sõnumi.', 'Saadan sulle kasseti.', 'Helistan kaugekõnega.'],
     answer: 'Saadan sulle e-kirja või sõnumi.',
-    fact: 'Эстония — мировой лидер e-riik: бумажные письма (kiri, mark) уступили место e-kiri, sõnum и посылочным автоматам (pakiautomaat).'
+    fact: 'Эстония — один из мировых лидеров цифрового государства (e-riik): бумажные письма (kiri, mark) уступили место e-kiri, sõnum и посылочным автоматам (pakiautomaat).'
   },
   {
     id: 'tm-04', lesson: 'Урок 17', vintage: 'Ostan kioskist ühe trammitalongi.',

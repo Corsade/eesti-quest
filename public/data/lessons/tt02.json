@@ -272,7 +272,7 @@
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Keeletark (võtma): «Millal ___ tööle uus sekretär?» (наст. безличный)",
+      "prompt": "Грамматика (võtma): «Millal ___ tööle uus sekretär?» (наст. безличный)",
       "options": [
         "võetakse",
         "võtakse",
@@ -285,7 +285,7 @@
     {
       "id": "ex6",
       "kind": "choice",
-      "prompt": "Keeletark (andma): «Kas neile ___ toetust?» (прош. безличный)",
+      "prompt": "Грамматика (andma): «Kas neile ___ toetust?» (прош. безличный)",
       "options": [
         "anti",
         "andti",
@@ -298,7 +298,7 @@
     {
       "id": "ex7",
       "kind": "choice",
-      "prompt": "Keeletark (kütma): «Millega seda maja ___?» (наст. безличный)",
+      "prompt": "Грамматика (kütma): «Millega seda maja ___?» (наст. безличный)",
       "options": [
         "köetakse",
         "kütakse",

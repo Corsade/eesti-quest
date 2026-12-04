@@ -298,13 +298,13 @@
         "müts, sall, mantel, kindad"
       ],
       "answer": "taldrik, lusikas, kahvel, nuga",
-      "hint": "Столовые приборы со.",
+      "hint": "Ищи ряд, где все слова — посуда и столовые приборы.",
       "explanation": "Таблица посуды."
     },
     {
       "id": "l11-ex6",
       "kind": "listen_build",
-      "prompt": "Собери вопрос из упражнения 3: «Ты пьёшь кофе или чай?»",
+      "prompt": "Собери вопрос «Ты пьёшь кофе или чай?»:",
       "tokens": [
         "Kas",
         "sa",
@@ -315,7 +315,7 @@
       ],
       "answer": "Kas sa jood kohvi või teed?",
       "hint": "Вопросительное слово Kas на первом месте.",
-      "explanation": "Harjutus 3.1.",
+      "explanation": "Kas + глагол, выбор — через või: kohvi või teed (osastav).",
       "audioTrack": "/audio/tts/l11/ex-l11-ex6.mp3",
       "audioStart": 0.0,
       "audioEnd": 2.51
@@ -326,7 +326,7 @@
       "prompt": "Скажи вслух: «Обычно я ем бутерброд и пью кофе»:",
       "answer": "Tavaliselt ma söön võileiba ja joon kohvi.",
       "hint": "Протяни öö в söön.",
-      "explanation": "Модель завтрака со."
+      "explanation": "Типичный завтрак: еда и напитки после sööma / jooma — в osastav (võileiba, kohvi)."
     }
   ],
   "boss": {

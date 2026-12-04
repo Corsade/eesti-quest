@@ -166,7 +166,7 @@
     {
       "id": "g1",
       "title": "Личные местоимения (Asesõna 1): основные падежи",
-      "summary": "Полные и краткие формы: mina/ma (кто?), minu/mu (чей?), mind (кого?), minusse (в кого?), minus (в ком?), minust (о ком/чем выше), minule/mulle (мне), minul/mul (у меня), minult/mult (от меня).",
+      "summary": "Полные и краткие формы: mina/ma (кто?), minu/mu (чей?), mind (кого?), minusse (в кого?), minus (в ком?), minust (обо мне / из меня; при сравнении — «чем я»), minule/mulle (мне), minul/mul (у меня), minult/mult (от меня).",
       "examples": [
         {
           "et": "Kas sa usud mind? Ta on sinusse armunud.",
@@ -283,7 +283,7 @@
       {
         "id": "b1",
         "kind": "choice",
-        "prompt": "Kas sa tõesti usud ___ ? (мне / меня)",
+        "prompt": "Kas sa tõesti usud ___? (мне)",
         "options": [
           "mind",
           "minule",
@@ -295,7 +295,7 @@
       {
         "id": "b2",
         "kind": "choice",
-        "prompt": "Meil ei ole ___ midagi varjata. (от тебя)",
+        "prompt": "Ma ei ole ___ midagi kuulnud. (о тебе)",
         "options": [
           "sinult",
           "sinust",

@@ -191,7 +191,7 @@
     },
     {
       "id": "g2",
-      "title": "Неправильные основы безличного залога (Keeletark)",
+      "title": "Неправильные основы безличного залога",
       "summary": "Запомните особые основы: minna → minnakse/mindi; tuua → tuuakse/toodi; lüüa → lüüakse/löödi; pidada → peetakse/peeti; ajada → aetakse/aeti; võtta → võetakse/võeti; jätta → jäetakse/jäeti; katta → kaetakse/kaeti; kütta → köetakse/köeti.",
       "examples": [
         {
@@ -220,7 +220,7 @@
     {
       "id": "ex1",
       "kind": "choice",
-      "prompt": "Аудирование (Vox populi): Какое утверждение из 5 в учебнике верно (jah) по мнению выступающей о квотах?",
+      "prompt": "Аудирование (Vox populi): Какое утверждение верно по мнению выступающей о квотах?",
       "options": [
         "Kvootide kehtestamine ei tooks rohkem naisi poliitikasse",
         "Naised esindavad naiste huvisid alati paremini kui mehed",
@@ -228,12 +228,12 @@
         "Naised muudavad ühiskonna alati pehmemaks"
       ],
       "answer": "Kvootide kehtestamine ei tooks rohkem naisi poliitikasse",
-      "hint": "Официальный ключ учебника (Unit 9, ex 1): 1-ei, 2-ei, 3-ei, 4-ei, 5-jah."
+      "hint": "По её мнению, квоты не приведут больше женщин в политику."
     },
     {
       "id": "ex2",
       "kind": "choice",
-      "prompt": "Преобразование в безличный залог (ключ Unit 9): «Parlament pidas istungit» →",
+      "prompt": "Преобразование в безличный залог: «Parlament pidas istungit» →",
       "options": [
         "Istungit peeti",
         "Istungit pidati",
@@ -267,12 +267,12 @@
         "Lipp heisanud"
       ],
       "answer": "Lipp heisati",
-      "hint": "heiskama → heisata → heisati (ключ: «lipp heisati»)."
+      "hint": "heiskama → heisata → heisati: lipp heisati."
     },
     {
       "id": "ex5",
       "kind": "choice",
-      "prompt": "Пословица (Keeletark): «Kingitud hobuse suhu ei ___.»",
+      "prompt": "Пословица: «Kingitud hobuse suhu ei ___.»",
       "options": [
         "vaadata",
         "vaata",
@@ -285,7 +285,7 @@
     {
       "id": "ex6",
       "kind": "choice",
-      "prompt": "Словосочетание (Unit 9): Как сказать «воздержаться при голосовании»?",
+      "prompt": "Словосочетание: Как сказать «воздержаться при голосовании»?",
       "options": [
         "erapooletuks jääma",
         "umbusaldust avaldama",
@@ -298,7 +298,7 @@
     {
       "id": "ex7",
       "kind": "choice",
-      "prompt": "Словосочетание (Unit 9): «Opositsioon otsustas ministrile ___ avaldada.»",
+      "prompt": "Словосочетание: «Opositsioon otsustas ministrile ___ avaldada.»",
       "options": [
         "umbusaldust",
         "põhiseadust",

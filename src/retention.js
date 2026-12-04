@@ -38,12 +38,12 @@ export function applyTheme(state) {
 
 const MASCOT_PHRASES = {
   morning: [
-    { et: 'Tere hommikust! Kohv on valmis — teeme ühe peatüki?', ru: 'Доброе утро! Кофе готов — пройдём одну главу?' },
+    { et: 'Tere hommikust! Kohv on valmis — teeme ühe peatüki läbi?', ru: 'Доброе утро! Кофе готов — пройдём одну главу?' },
     { et: 'Hommikune õppimine annab jõudu terveks päevaks!', ru: 'Утренняя учёба даёт силы на весь день!' },
   ],
   day: [
     { et: 'Päev on täies hoos! Proovi 60-sekundilist Blitzi!', ru: 'День в разгаре! Попробуй 60-секундный Блиц!' },
-    { et: 'Väike samm iga päev viib B2 tasemeni!', ru: 'Маленький шаг каждый день ведёт к уровню B2!' },
+    { et: 'Väike samm iga päev viib B2-tasemeni!', ru: 'Маленький шаг каждый день ведёт к уровню B2!' },
   ],
   evening: [
     { et: 'Tere õhtust! Kordame mõned SRS-kaardid enne und?', ru: 'Добрый вечер! Повторим пару SRS-карточек перед сном?' },
@@ -51,7 +51,7 @@ const MASCOT_PHRASES = {
   ],
   night: [
     { et: 'Öökull! Hiline õppimine on tõeline pühendumus!', ru: 'Ночная сова! Поздняя учёба — настоящая преданность делу!' },
-    { et: 'Tasa ja targu — öösel jäävad käänded eriti hästi meelde!', ru: 'Тихо и мудро — ночью падежи запоминаются особенно хорошо!' },
+    { et: 'Tasa ja targu — öösel jäävad käänded eriti hästi meelde!', ru: 'Потихоньку-полегоньку — ночью падежи запоминаются особенно хорошо!' },
   ],
   streak: [
     { et: 'Võimas seeria! Ära lase tulel kustuda!', ru: 'Мощная серия! Не дай огню погаснуть!' },

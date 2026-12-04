@@ -80,7 +80,7 @@
           "ru": "Здравствуйте! Можете посоветовать мне что-нибудь нарядное? У меня в выходные приём.",
           "start": 0.0,
           "end": 6.69,
-          "grammarNote": "Kas te oskate midagi soovitada? — заголовок раздела 2.",
+          "grammarNote": "Kas te oskate midagi soovitada? — вежливая просьба о совете (oskama + -da).",
           "glossary": {
             "pidulikku": "нарядного, праздничного",
             "soovitada": "посоветовать"
@@ -148,7 +148,7 @@
       ],
       "answer": "sõrmkindad = перчатки, labakindad = варежки",
       "hint": "sõrm = палец.",
-      "explanation": "Список одежды."
+      "explanation": "sõrm = палец: sõrmkindad — перчатки, labakindad — варежки."
     },
     {
       "id": "tj05-ex2",
@@ -162,7 +162,7 @@
       ],
       "answer": "кошелёк",
       "hint": "raha (деньги) + kott (сумка/мешок).",
-      "explanation": "Словарь аксессуаров."
+      "explanation": "raha (деньги) + kott (мешок) = rahakott — кошелёк."
     },
     {
       "id": "tj05-ex3",
@@ -188,7 +188,7 @@
       ],
       "answer": "kaabu",
       "hint": "kaabu (муж.) vs kübar (жен.).",
-      "explanation": "."
+      "explanation": "kaabu — мужская шляпа, kübar — женская."
     },
     {
       "id": "tj05-ex5",
@@ -196,7 +196,7 @@
       "prompt": "Попроси продавца: «Вы не могли бы что-нибудь посоветовать?»:",
       "answer": "Kas te oskate midagi soovitada?",
       "hint": "oskama + -da.",
-      "explanation": "Заголовок раздела 2."
+      "explanation": "oskama + -da: Kas te oskate midagi soovitada?"
     }
   ],
   "boss": {
@@ -204,7 +204,7 @@
     "title": "Дресс-код B1 (без подсказок!)",
     "sprite": "/assets/sprites/boss_inspector.png?v=2",
     "intro": "Назови все нюансы гардероба и аксессуаров без единой ошибки!",
-    "victory": "Безупречный стиль! Раздел V пройден!",
+    "victory": "Безупречный стиль! Глава V пройдена!",
     "hp": 3,
     "rounds": [
       {
@@ -231,7 +231,7 @@
           "käekott"
         ],
         "answer": "käevõru",
-        "explanation": "käsi (рука) + võru (обод/кольцо) —."
+        "explanation": "käsi (рука) + võru (обод, кольцо) = käevõru — браслет."
       },
       {
         "id": "tj05-b3",
@@ -242,7 +242,7 @@
         "accepted": [
           "pusa"
         ],
-        "explanation": "pusa."
+        "explanation": "pusa = толстовка, худи."
       }
     ]
   },
